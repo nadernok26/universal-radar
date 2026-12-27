@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-27T20:20:23.786Z",
-  "total": 151,
+  "updatedAt": "2026-12-27T20:24:18.392Z",
+  "total": 152,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -1959,6 +1959,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.156Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBiZWNvbWVzIG9mZmljaWFsIGRpc3Ry",
+      "title": "EVA Pharma becomes official distributor for Eli Lilly in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGFvdGYyWlppaWZIV2ZlLUpkdy1FaHRrOGgyalhtak5zMEhyOHNxbk94NlQ1S3hEdm9XR3d1cjZ1WWI0T0dOZ1I2OGVnWndxc3pvX2dxOEdJUVRDSTEtMlFHeEoxSTFjbFl2bzQtWlFvSGwwT2RtQnp6YXZnOGFjZXZsanlUeVVWZGR1b3RvYmFTYXBTSHBPaFJuTDdqTmFiVER3",
+      "source": "Daily News Egypt",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-12-18T08:00:00.000Z",
+      "summary": "EVA Pharma becomes official distributor for Eli Lilly in Egypt  Daily News Egypt",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T20:24:15.521Z"
     },
     {
       "id": "m_aG93IG9uZSBlZ3lwdGlhbiBkcnVnIG1ha2VyIGhhcyBj",
