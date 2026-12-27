@@ -13,5 +13,5 @@
   "maxItems": 1500,
   "perFeedLimit": 60,
   "maxKeywordQueries": 10,
-  "repoUrl": ""
+  "repoUrl": "https://github.com/nadernok26/universal-radar"
 }

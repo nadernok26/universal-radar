@@ -2,8 +2,8 @@ name: Collect feeds
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
-  workflow_dispatch:
+    - cron: '*/30 * * * *'   # every 30 minutes (GitHub may delay a few minutes)
+  workflow_dispatch:           # lets you run it on demand from the Actions tab
 
 permissions:
   contents: write
@@ -17,13 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+
       - name: Collect feeds
         run: node collector/fetch.js
+
       - name: Commit updated mentions
         run: |
           git config user.name "radar-bot"
