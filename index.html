@@ -176,18 +176,8 @@
   </section>
 
   <section class="view hide" id="view-reports">
-    <div class="panel">
-      <div class="ph">
-        <h2>Daily report</h2>
-        <div class="row" style="margin:0">
-          <button class="btn sm" id="repPrev">← Prev</button>
-          <select id="repDay" class="jselect"></select>
-          <button class="btn sm" id="repNext">Next →</button>
-          <button class="btn sm" id="repCopy">Copy</button>
-        </div>
-      </div>
-      <div id="report"></div>
-    </div>
+    <div class="note">Automated summaries generated <b>3× daily</b> (08:00, 14:00, 20:00 Cairo) from the latest collected mentions — computed counts + headlines, no AI. Each covers what was collected since the previous report.</div>
+    <div id="reportsList"></div>
   </section>
 
   <section class="view hide" id="view-leaderboard">
@@ -267,8 +257,8 @@
 <script>
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
-let CFG = {}, DATA = { items: [] };
-let fromDate = '', toDate = '', repDayKey = null;
+let CFG = {}, DATA = { items: [] }, REPORTS = { reports: [] };
+let fromDate = '', toDate = '';
 
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
@@ -304,10 +294,15 @@ async function load(){
   // mentions straight from the repo (raw) so freshness isn't held back by Pages' deploy cache;
   // fall back to the Pages-served copy if raw is unavailable.
   const rp = repoParts();
-  let d = null;
-  if(rp) d = await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/mentions.json?t=${Date.now()}`);
+  let d = null, rep = null;
+  if(rp){
+    d = await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/mentions.json?t=${Date.now()}`);
+    rep = await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/reports.json?t=${Date.now()}`);
+  }
   if(!d) d = await fetchJSON('./data/mentions.json'+bust());
+  if(!rep) rep = await fetchJSON('./data/reports.json'+bust());
   if(d) DATA = d;
+  if(rep) REPORTS = rep;
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
   const topic=DATA.topic||CFG.topic||'(no topic set)';
   $('sub').textContent='Monitoring: '+topic;
@@ -447,41 +442,34 @@ function renderLeaderboard(){
   barList($('lbJournalists'), byAuthor, 'No bylines found yet. Author names appear when a feed provides them — direct outlet RSS feeds usually do; Google News often doesn\u2019t. Add outlet feeds in config to populate this.');
 }
 
-/* REPORTS */
-function daysWithData(){
-  return Array.from(new Set((DATA.items||[]).map(i=>dayKey(i.publishedAt)).filter(Boolean))).sort().reverse();
-}
-function reportText(){
-  const items=(DATA.items||[]).filter(i=>dayKey(i.publishedAt)===repDayKey);
-  const lines=[(DATA.topic||'Radar')+' — daily report — '+repDayKey, items.length+' mentions',''];
-  items.slice(0,60).forEach(i=>lines.push('• '+(i.title||'')+' — '+(i.source||'')+(i.author?(' / '+i.author):'')+(i.link?(' ('+i.link+')'):'')));
-  return lines.join('\n');
+/* REPORTS — generated 3x/day, read from data/reports.json */
+function fmtDT(iso){ const d=new Date(iso); return isNaN(d)?'':d.toLocaleString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
+function copyReport(r){
+  const lines=[(r.topic||DATA.topic||'Radar')+' report — '+fmtDT(r.createdAt), r.summary||'', ''];
+  (r.headlines||[]).forEach(h=>lines.push('• '+(h.title||'')+' — '+(h.source||'')+(h.author?(' / '+h.author):'')+(h.link?(' ('+h.link+')'):'')));
+  navigator.clipboard.writeText(lines.join('\n')).catch(()=>{});
 }
 function renderReports(){
-  const days=daysWithData();
-  const sel=$('repDay');
-  sel.replaceChildren(...days.map(d=>el('option',{value:d},d)));
-  const box=$('report');
-  if(!days.length){ box.replaceChildren(el('div',{class:'empty'},'No data yet to report on.')); repDayKey=null; return; }
-  if(!repDayKey||!days.includes(repDayKey)) repDayKey=days[0];
-  sel.value=repDayKey;
-  const items=(DATA.items||[]).filter(i=>dayKey(i.publishedAt)===repDayKey);
-  const byOutlet={}, byEnt={};
-  items.forEach(i=>{ const s=i.source||'Web'; byOutlet[s]=(byOutlet[s]||0)+1; const e=i.entity||'—'; byEnt[e]=(byEnt[e]||0)+1; });
-  const topOut=Object.entries(byOutlet).sort((a,b)=>b[1]-a[1]).slice(0,6);
-  const ents=Object.entries(byEnt).sort((a,b)=>b[1]-a[1]);
-  const dt=new Date(repDayKey).toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
-  box.replaceChildren(
-    el('div',{style:'font-size:13px;color:var(--muted);margin-bottom:4px'},dt),
-    el('div',{style:'font-size:26px;font-weight:750;letter-spacing:-.02em;margin-bottom:12px'},items.length+' mention'+(items.length===1?'':'s')),
-    el('div',{class:'kv',style:'margin-bottom:14px'},
-      el('b',{},'Top outlets'), el('span',{},topOut.map(([k,v])=>k+' ('+v+')').join(', ')||'—'),
-      el('b',{},'By entity'), el('span',{},ents.map(([k,v])=>k+': '+v).join(' · ')||'—')),
-    el('div',{style:'font-weight:700;font-size:13px;margin:6px 0'},'Headlines'),
-    ...items.slice(0,40).map(i=>el('div',{style:'padding:7px 0;border-top:1px solid var(--line)'},
-      el('div',{class:'small muted'},(i.source||'Web')+(i.author?(' · '+i.author):'')),
-      i.link?el('a',{href:i.link,target:'_blank',rel:'noopener',style:'font-weight:600'},i.title):el('span',{style:'font-weight:600'},i.title)))
-  );
+  const box=$('reportsList');
+  const reps=(REPORTS&&REPORTS.reports)||[];
+  if(!reps.length){ box.replaceChildren(el('div',{class:'empty'},'No reports yet. They generate automatically at 08:00, 14:00 and 20:00 — or run the “Daily reports” workflow in the Actions tab to make one now.')); return; }
+  box.replaceChildren(...reps.map(r=>{
+    const outlets=(r.byOutlet||[]).map(([n,c])=>n+' ('+c+')').join(', ')||'—';
+    const ents=(r.byEntity||[]).map(([n,c])=>n+': '+c).join(' · ')||'—';
+    const headlines=(r.headlines||[]).map(hd=>el('div',{style:'padding:6px 0;border-top:1px solid var(--line)'},
+      el('div',{class:'small muted'}, (hd.source||'Web')+(hd.author?(' · '+hd.author):'')+(hd.publishedAt?(' · '+fmtDate(hd.publishedAt)):'')),
+      hd.link?el('a',{href:hd.link,target:'_blank',rel:'noopener',style:'font-weight:600'},hd.title):el('span',{style:'font-weight:600'},hd.title)));
+    const det=(r.headlines&&r.headlines.length)?el('details',{style:'margin-top:4px'},
+      el('summary',{style:'cursor:pointer;font-weight:600;font-size:13px;color:var(--accent)'},'Headlines ('+r.headlines.length+')'),
+      ...headlines):null;
+    return el('div',{class:'panel',style:'margin-bottom:14px'},
+      el('div',{class:'ph'}, el('h2',{},fmtDT(r.createdAt)), el('span',{class:'meta'}, (r.total||0)+' new')),
+      el('p',{style:'font-size:14px;margin:2px 0 10px'}, r.summary||''),
+      el('div',{class:'kv',style:'margin-bottom:8px'}, el('b',{},'Top outlets'), el('span',{},outlets), el('b',{},'By entity'), el('span',{},ents)),
+      det,
+      el('button',{class:'btn sm',style:'margin-top:10px',onclick:()=>copyReport(r)},'Copy')
+    );
+  }));
 }
 
 /* SETTINGS */
@@ -587,10 +575,6 @@ $('fFrom').addEventListener('change',e=>{ fromDate=e.target.value; renderMention
 $('fTo').addEventListener('change',e=>{ toDate=e.target.value; renderMentions(); });
 $('fClear').addEventListener('click',()=>{ fromDate=''; toDate=''; $('fFrom').value=''; $('fTo').value=''; renderMentions(); });
 document.querySelectorAll('[data-days]').forEach(b=>b.addEventListener('click',()=>{ const d=parseInt(b.dataset.days,10)||7; toDate=todayKey(); fromDate=new Date(Date.now()-(d-1)*86400000).toISOString().slice(0,10); $('fFrom').value=fromDate; $('fTo').value=toDate; renderMentions(); }));
-$('repDay').addEventListener('change',e=>{ repDayKey=e.target.value; renderReports(); });
-$('repPrev').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>=0&&i<d.length-1){ repDayKey=d[i+1]; renderReports(); } });
-$('repNext').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>0){ repDayKey=d[i-1]; renderReports(); } });
-$('repCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText(reportText()); $('repCopy').textContent='Copied'; setTimeout(()=>$('repCopy').textContent='Copy',1500); }catch(_){}});
 
 /* SCAN NOW — real dispatch via optional local token, else open GitHub */
 const GHKEY='ur_gh_token';
