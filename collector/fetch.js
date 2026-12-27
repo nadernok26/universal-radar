@@ -13,9 +13,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'config.json');
 const OUT = path.join(ROOT, 'data', 'mentions.json');
+const FEEDS = path.join(ROOT, 'data', 'feeds.json');
 
 const parser = new Parser({
-  timeout: 20000,
+  timeout: 12000,
   headers: { 'User-Agent': 'UniversalRadar/1.0 (+github actions)' },
   customFields: { item: [['source', 'source'], ['dc:creator', 'creator']] }
 });
@@ -158,23 +159,33 @@ async function run() {
   for (const it of (prev.items || [])) byId.set(it.id, it);
 
   const entities = entitiesOf(cfg);
-  const customFeeds = (cfg.customFeeds || []).filter(f => f && f.url).map(f => ({ name: f.name || f.url, url: f.url }));
-  console.log(`Entities: ${entities.map(e => e.name).join(', ')}`);
+  const discovered = (readJSON(FEEDS, { feeds: [] }).feeds) || [];
+  const customFeeds = [...(cfg.customFeeds || []), ...discovered]
+    .filter(f => f && f.url).map(f => ({ name: f.name || f.url, url: f.url }));
+  console.log(`Entities: ${entities.map(e => e.name).join(', ')} | custom feeds: ${customFeeds.length}`);
 
-  let added = 0, scanned = 0;
-
+  // Build the full task list (entity x feed), then fetch with a concurrency pool
+  // so hundreds of feeds finish in minutes instead of serially.
+  const tasks = [];
   for (const ent of entities) {
     const feeds = googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(ent.main ? customFeeds : []);
-    for (const feed of feeds) {
+    for (const feed of feeds) tasks.push({ ent, feed });
+  }
+  console.log(`Fetching ${tasks.length} feeds…`);
+
+  let added = 0, scanned = 0, ti = 0;
+  const CONC = cfg.concurrency || 16;
+  async function worker() {
+    while (ti < tasks.length) {
+      const { ent, feed } = tasks[ti++];
       const items = await fetchFeed(feed);
       if (!items) continue;
       for (const item of items.slice(0, cfg.perFeedLimit || 60)) {
         scanned++;
         if (!passesGlobal(item, cfg)) continue;
         const hit = hitKeywords(item, ent.keywords);
-        // Search engines (Google/Bing News) already matched the query, so keep their items
-        // even if the short RSS snippet doesn't repeat the phrase. Custom feeds are generic,
-        // so they must mention the entity.
+        // Search engines (Google/Bing News) already matched the query, so keep their items even
+        // if the snippet doesn't repeat the phrase. Custom/discovered feeds must mention the entity.
         if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
         const rec = toRecord(item, feed, ent.name, hit);
         if (byId.has(rec.id)) continue;
@@ -183,6 +194,7 @@ async function run() {
       }
     }
   }
+  await Promise.all(Array.from({ length: Math.min(CONC, tasks.length) }, worker));
 
   let all = Array.from(byId.values()).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
   const cap = cfg.maxItems || 1500;

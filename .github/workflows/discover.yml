@@ -1,0 +1,34 @@
+name: Discover feeds
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Discover RSS feeds for every site in data/sites.json
+        run: node collector/discover-feeds.js
+      - name: Commit discovered feeds + report
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/feeds.json data/feed-discovery.json data/feed-discovery.csv
+          if git diff --staged --quiet; then
+            echo "No change."
+          else
+            git commit -m "Feed discovery ($(date -u +%FT%TZ))"
+            git push
+          fi
