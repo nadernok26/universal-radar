@@ -1,9 +1,10 @@
 {
   "title": "Universal Radar",
   "topic": "EVA Pharma",
-  "keywords": ["EVA Pharma", "إيفا فارما", "ايفا فارما"],
+  "keywords": ["EVA Pharma", "Eva Pharma", "إيفا فارما", "ايفا فارما", "إيڤا فارما", "ايڤا فارما"],
   "mustAlso": [],
   "exclude": [],
+  "exactPhrase": true,
   "competitors": [],
   "customFeeds": [],
   "useGoogleNews": true,

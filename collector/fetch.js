@@ -97,7 +97,8 @@ function googleNewsFeeds(keywords, cfg) {
   const kws = (keywords || []).slice(0, cfg.maxKeywordQueries || 10);
   for (const lang of langs) {
     for (const kw of kws) {
-      const q = encodeURIComponent('"' + kw + '"');
+      // exact phrase (quoted) by default for precision; set "exactPhrase": false for looser, higher-volume matching
+      const q = encodeURIComponent(cfg.exactPhrase === false ? kw : ('"' + kw + '"'));
       feeds.push({ name: `Google News (${lang.label}): ${kw}`, url: `https://news.google.com/rss/search?q=${q}&hl=${lang.hl}&gl=${lang.gl}&ceid=${lang.ceid}`, google: true });
     }
   }
@@ -106,7 +107,10 @@ function googleNewsFeeds(keywords, cfg) {
 
 function toRecord(item, feed, entityName, hit) {
   const link = cleanLink(item.link || (item.guid || ''));
-  const id = 'm_' + Buffer.from(norm(link || item.title || '')).toString('base64').slice(0, 44);
+  // de-dup on the cleaned title so the same story found via several keyword/language
+  // queries collapses to one (Google News redirect links differ per query, titles don't)
+  const base = norm(cleanTitle(item.title)) || norm(link) || String(Math.random());
+  const id = 'm_' + Buffer.from(base).toString('base64').slice(0, 44);
   const when = item.isoDate || item.pubDate || new Date().toISOString();
   return {
     id,
@@ -147,7 +151,9 @@ async function run() {
         scanned++;
         if (!passesGlobal(item, cfg)) continue;
         const hit = hitKeywords(item, ent.keywords);
-        if (ent.keywords.length && hit.length === 0) continue; // custom feed item must still mention the entity
+        // Google News already matched the query, so keep its items even if the short
+        // RSS snippet doesn't repeat the phrase. Custom feeds are generic, so they must mention the entity.
+        if (!feed.google && ent.keywords.length && hit.length === 0) continue;
         const rec = toRecord(item, feed, ent.name, hit);
         if (byId.has(rec.id)) continue;
         byId.set(rec.id, rec);
