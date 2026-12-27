@@ -444,11 +444,27 @@ function renderLeaderboard(){
 
 /* REPORTS — generated 3x/day, read from data/reports.json */
 function fmtDT(iso){ const d=new Date(iso); return isNaN(d)?'':d.toLocaleString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
-function copyReport(r){
-  const lines=[(r.topic||DATA.topic||'Radar')+' report — '+fmtDT(r.createdAt), r.summary||'', ''];
-  (r.headlines||[]).forEach(h=>lines.push('• '+(h.title||'')+' — '+(h.source||'')+(h.author?(' / '+h.author):'')+(h.link?(' ('+h.link+')'):'')));
-  navigator.clipboard.writeText(lines.join('\n')).catch(()=>{});
+function reportMarkdown(r){
+  const L=['# '+(r.topic||DATA.topic||'Radar')+' — report', fmtDT(r.createdAt)+'  ·  '+(r.total||0)+' new mentions',''];
+  if(r.ai){
+    L.push('## Summary', r.ai.summary||'', '');
+    if((r.ai.stoodOut||[]).length){ L.push('## What stood out'); r.ai.stoodOut.forEach(x=>L.push('- '+x)); L.push(''); }
+    if((r.ai.risks||[]).length){ L.push('## Risks to watch'); r.ai.risks.forEach(x=>L.push('- '+x)); L.push(''); }
+    if((r.ai.nextSteps||[]).length){ L.push('## Suggested next steps'); r.ai.nextSteps.forEach(x=>L.push('- '+x)); L.push(''); }
+  } else { L.push('## Summary', r.summary||'', ''); }
+  L.push('## Sources');
+  (r.headlines||[]).forEach(h=>L.push('- '+(h.title||'')+' — '+(h.source||'')+(h.author?(' / '+h.author):'')+(h.link?(' ('+h.link+')'):'')));
+  return L.join('\n');
 }
+function copyReport(r){ navigator.clipboard.writeText(reportMarkdown(r)).catch(()=>{}); }
+function downloadReport(r){
+  const name=(r.topic||'radar').replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-report-'+String(r.createdAt||'').slice(0,10)+'.md';
+  const b=new Blob([reportMarkdown(r)],{type:'text/markdown'}); const u=URL.createObjectURL(b);
+  const a=el('a',{href:u,download:name}); document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(u);
+}
+function secBullets(title,arr){ return (arr&&arr.length)?el('div',{style:'margin-top:10px'},
+  el('div',{style:'font-weight:700;font-size:13px;margin-bottom:4px'},title),
+  el('ul',{style:'margin:0;padding-left:18px'}, ...arr.map(x=>el('li',{style:'font-size:13.5px;margin:3px 0'},x)))):null; }
 function renderReports(){
   const box=$('reportsList');
   const reps=(REPORTS&&REPORTS.reports)||[];
@@ -456,18 +472,26 @@ function renderReports(){
   box.replaceChildren(...reps.map(r=>{
     const outlets=(r.byOutlet||[]).map(([n,c])=>n+' ('+c+')').join(', ')||'—';
     const ents=(r.byEntity||[]).map(([n,c])=>n+': '+c).join(' · ')||'—';
-    const headlines=(r.headlines||[]).map(hd=>el('div',{style:'padding:6px 0;border-top:1px solid var(--line)'},
+    const sources=(r.headlines||[]).map(hd=>el('div',{style:'padding:6px 0;border-top:1px solid var(--line)'},
       el('div',{class:'small muted'}, (hd.source||'Web')+(hd.author?(' · '+hd.author):'')+(hd.publishedAt?(' · '+fmtDate(hd.publishedAt)):'')),
       hd.link?el('a',{href:hd.link,target:'_blank',rel:'noopener',style:'font-weight:600'},hd.title):el('span',{style:'font-weight:600'},hd.title)));
-    const det=(r.headlines&&r.headlines.length)?el('details',{style:'margin-top:4px'},
-      el('summary',{style:'cursor:pointer;font-weight:600;font-size:13px;color:var(--accent)'},'Headlines ('+r.headlines.length+')'),
-      ...headlines):null;
+    const srcDet=(r.headlines&&r.headlines.length)?el('details',{style:'margin-top:10px'},
+      el('summary',{style:'cursor:pointer;font-weight:700;font-size:13px;color:var(--accent)'},'Sources ('+r.headlines.length+')'), ...sources):null;
+    const body = r.ai ? [
+      el('div',{style:'font-weight:700;font-size:13px;margin:6px 0 2px'},'Summary'),
+      el('p',{style:'font-size:14px;margin:0'}, r.ai.summary||''),
+      secBullets('What stood out', r.ai.stoodOut),
+      secBullets('Risks to watch', r.ai.risks),
+      secBullets('Suggested next steps', r.ai.nextSteps)
+    ] : [ el('p',{style:'font-size:14px;margin:2px 0 6px'}, r.summary||'') ];
     return el('div',{class:'panel',style:'margin-bottom:14px'},
-      el('div',{class:'ph'}, el('h2',{},fmtDT(r.createdAt)), el('span',{class:'meta'}, (r.total||0)+' new')),
-      el('p',{style:'font-size:14px;margin:2px 0 10px'}, r.summary||''),
-      el('div',{class:'kv',style:'margin-bottom:8px'}, el('b',{},'Top outlets'), el('span',{},outlets), el('b',{},'By entity'), el('span',{},ents)),
-      det,
-      el('button',{class:'btn sm',style:'margin-top:10px',onclick:()=>copyReport(r)},'Copy')
+      el('div',{class:'ph'}, el('h2',{},fmtDT(r.createdAt)), el('span',{class:'meta'}, (r.total||0)+' new'+(r.ai?' · AI brief':''))),
+      ...body,
+      el('div',{class:'kv',style:'margin-top:10px'}, el('b',{},'Top outlets'), el('span',{},outlets), el('b',{},'By entity'), el('span',{},ents)),
+      srcDet,
+      el('div',{class:'row',style:'margin-top:12px;margin-bottom:0'},
+        el('button',{class:'btn sm',onclick:()=>copyReport(r)},'Copy'),
+        el('button',{class:'btn sm',onclick:()=>downloadReport(r)},'↓ Download'))
     );
   }));
 }

@@ -23,6 +23,10 @@ jobs:
           node-version: '20'
       - name: Build report
         run: node collector/report.js
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ secrets.AI_BASE_URL }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
       - name: Commit report
         run: |
           git config user.name "radar-bot"
