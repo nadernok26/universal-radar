@@ -132,7 +132,8 @@ function toRecord(item, feed, entityName, hit) {
   // queries collapses to one (Google News redirect links differ per query, titles don't)
   const base = norm(cleanTitle(item.title)) || norm(link) || String(Math.random());
   const id = 'm_' + Buffer.from(base).toString('base64').slice(0, 44);
-  const when = item.isoDate || item.pubDate || new Date().toISOString();
+  let d = new Date(item.isoDate || item.pubDate || Date.now());
+  if (isNaN(d.getTime())) d = new Date(); // guard against malformed feed dates
   return {
     id,
     title: cleanTitle(item.title),
@@ -140,7 +141,7 @@ function toRecord(item, feed, entityName, hit) {
     source: sourceOf(item, feed.prematched ? 'Web' : feed.name),
     author: cleanAuthor(item),
     entity: entityName,
-    publishedAt: new Date(when).toISOString(),
+    publishedAt: d.toISOString(),
     summary: String(item.contentSnippet || item.summary || '').slice(0, 320),
     matched: hit && hit.length ? hit : [entityName],
     collectedAt: new Date().toISOString()
@@ -182,15 +183,17 @@ async function run() {
       if (!items) continue;
       for (const item of items.slice(0, cfg.perFeedLimit || 60)) {
         scanned++;
-        if (!passesGlobal(item, cfg)) continue;
-        const hit = hitKeywords(item, ent.keywords);
-        // Search engines (Google/Bing News) already matched the query, so keep their items even
-        // if the snippet doesn't repeat the phrase. Custom/discovered feeds must mention the entity.
-        if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
-        const rec = toRecord(item, feed, ent.name, hit);
-        if (byId.has(rec.id)) continue;
-        byId.set(rec.id, rec);
-        added++;
+        try {
+          if (!passesGlobal(item, cfg)) continue;
+          const hit = hitKeywords(item, ent.keywords);
+          // Search engines (Google/Bing News) already matched the query, so keep their items even
+          // if the snippet doesn't repeat the phrase. Custom/discovered feeds must mention the entity.
+          if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
+          const rec = toRecord(item, feed, ent.name, hit);
+          if (byId.has(rec.id)) continue;
+          byId.set(rec.id, rec);
+          added++;
+        } catch (_) { /* skip any malformed item — never let it kill the run */ }
       }
     }
   }
