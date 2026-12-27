@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-27T19:46:34.427Z",
-  "total": 150,
+  "updatedAt": "2026-12-27T19:58:36.315Z",
+  "total": 151,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -1419,6 +1419,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_J9in2YnZhNmJINmE2YnZhNmJJyDYqtmI2YLYuSDYp9iq",
+      "title": "'إيلي ليلي' توقع اتفاقية لتصنيع علاجها لالتهاب المفاصل مع إيفا فارما المصرية",
+      "link": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxPb3A2ajVzR2dBZVVYRWpxWHMzSE5KbkI1clFYdGppQnk1OEJXRXhoejdxeGNhQ0RmWTQtdzZGYzU5MzMtNzhLWG0zUmhPME9fRXRkVmJyZDRDb0JZYkp1NXprSE5XYnpLVmJOY3ExMXg3X1J2Zy1leHNHemlPa2JiZzd5R1pFSzRuel9nZTMteDVDdWp2b0dSQ19rWHF5Q3VIbWJVeW0wdTB6cHpXOW52c3FKM29KRExQTFNJUkxXYWlEQ1BlMkRPeFNYaE8yWFZ2UmdYeElTY2RDa0Nsb1p3eVRWdEphOW5idGtFOFhZelFTNXJ6c1lxTXVkN0J6VFROS0hvZ19wN0Q1bHFnaXFwSXJWdFJSczlxY3ZPdkhXanhqZEZyUkV4V2xPNk04MUMyUHh1cmI5TFRKT1FjMkM3T0x2MTJTc2Npb0NXOXlPbkwyeU1lcVIwRlU1S0RXWng1S0xzUHA1SzR3dUIxZFB2TXRhb1ZLT0tRRW1MWjFNaUZ3TVk0RjVkTVc2RWpwQkVkSWdoZVR4QUU1NFFYTVZ4TEtQYmtnZWRPb3BQelRrREhxcm9QekhLWmxuckpfQ2RyVlZRbGtCWUw4YnhZMWtLNnIyU1RaZTFTT2JPQXlSdEtXVHBLZHVJcF8xZ0R0dmd0NGNzVzQ3emFlclBvdVNiTTU1SFVQRERpVjNLcWJqTXZBam02cDdLeXBoNWM3RDRJZzlmQlpZajEyN2k5dmFYYXdQOHlvNGJNSzdKS0tzMFptMHJmdXZ1ejl6UXNjNGpmOUxDNjRUcWZod1J5Uk9xWDZiZFlpR24xMEhleHlubUdBNTRFLVdFR0dhY1E",
+      "source": "annahar.com",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-04T07:00:00.000Z",
+      "summary": "'إيلي ليلي' توقع اتفاقية لتصنيع علاجها لالتهاب المفاصل مع إيفا فارما المصرية  annahar.com",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:58:35.835Z"
     },
     {
       "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGdyYW50ZWQgbGljZW5j",
