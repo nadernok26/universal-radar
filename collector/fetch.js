@@ -148,8 +148,11 @@ function toRecord(item, feed, entityName, hit) {
   };
 }
 
+function withTimeout(p, ms) {
+  return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('hard timeout')), ms))]);
+}
 async function fetchFeed(feed) {
-  try { return (await parser.parseURL(feed.url)).items || []; }
+  try { const parsed = await withTimeout(parser.parseURL(feed.url), 9000); return (parsed && parsed.items) || []; }
   catch (e) { console.warn(`  ! ${feed.name}: ${e.message}`); return null; }
 }
 
@@ -175,7 +178,7 @@ async function run() {
   console.log(`Fetching ${tasks.length} feeds…`);
 
   let added = 0, scanned = 0, ti = 0;
-  const CONC = cfg.concurrency || 40;
+  const CONC = cfg.concurrency || 50;
   async function worker() {
     while (ti < tasks.length) {
       const { ent, feed } = tasks[ti++];
