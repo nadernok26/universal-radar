@@ -168,6 +168,10 @@
       <button class="btn sm" data-days="7" type="button">7d</button>
       <button class="btn sm" data-days="30" type="button">30d</button>
     </div>
+    <div class="panel" id="mChartPanel" style="margin-bottom:14px">
+      <div class="ph"><h2 id="mCount">Mentions</h2><span class="meta">over time · current filter</span></div>
+      <div id="mChart"></div>
+    </div>
     <div id="mentions"></div>
   </section>
 
@@ -286,6 +290,11 @@ function fmtWhen(iso){
   if(s<7*86400) return Math.round(s/86400)+'d ago';
   return d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});
 }
+function fmtDate(iso){
+  if(!iso) return '';
+  const d=new Date(iso); if(isNaN(d)) return '';
+  return d.toLocaleDateString(undefined,{day:'2-digit',month:'short',year:'numeric'});
+}
 const PALETTE=['#4f46e5','#0ea5e9','#f59e0b','#ec4899','#10b981','#8b5cf6','#ef4444','#14b8a6'];
 
 async function fetchJSON(url){ try{ const r=await fetch(url,{cache:'no-store'}); return r.ok?await r.json():null; }catch(_){ return null; } }
@@ -383,11 +392,16 @@ function renderMentions(){
     if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')+' '+(i.author||'')).toLowerCase().includes(q);
     return true;
   });
+  // result count + filter-aware timeline
+  const filtered = curE||curS||q||fromDate||toDate;
+  $('mCount').textContent = list.length + (list.length===1?' mention':' mentions') + (filtered?' (filtered)':'');
+  const bk = dayBuckets(list);
+  $('mChart').replaceChildren(bk.days.length ? lineChart(bk.days, bk.counts) : el('div',{class:'muted small',style:'padding:14px 0'},'No dated mentions to chart.'));
   const box=$('mentions');
   if(!items.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions collected yet. Once the collector runs on GitHub, matching headlines appear here automatically.')); return; }
   if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions in this range or filter.')); return; }
   box.replaceChildren(...list.map(i=>el('div',{class:'card'},
-    el('div',{class:'mtop'}, el('span',{class:'src'},i.source||'Web'), el('span',{class:'when'},fmtWhen(i.publishedAt))),
+    el('div',{class:'mtop'}, el('span',{class:'src'},i.source||'Web'), el('span',{class:'when'},fmtDate(i.publishedAt))),
     el('div',{class:'mtitle'}, i.link?el('a',{href:i.link,target:'_blank',rel:'noopener'},i.title||'(untitled)'):(i.title||'(untitled)')),
     i.author?el('div',{class:'small muted',style:'margin:-1px 0 6px'},'By '+i.author):null,
     i.summary?el('p',{class:'msum'},i.summary):null,
@@ -402,6 +416,18 @@ function inRange(iso){
   return true;
 }
 function todayKey(){ const n=new Date(); return new Date(n.getFullYear(),n.getMonth(),n.getDate()).toISOString().slice(0,10); }
+function dayBuckets(items){
+  const keys=items.map(i=>dayKey(i.publishedAt)).filter(Boolean).sort();
+  if(!keys.length) return {days:[],counts:[]};
+  let start = fromDate || keys[0];
+  let end   = toDate   || keys[keys.length-1];
+  if(start>end){ const t=start; start=end; end=t; }
+  let days=[]; const sD=new Date(start+'T00:00:00Z'), eD=new Date(end+'T00:00:00Z');
+  for(let d=new Date(sD); d<=eD && days.length<400; d.setUTCDate(d.getUTCDate()+1)) days.push(d.toISOString().slice(0,10));
+  if(days.length>60) days=days.slice(days.length-60); // keep the chart legible
+  const map={}; items.forEach(i=>{ const k=dayKey(i.publishedAt); if(k) map[k]=(map[k]||0)+1; });
+  return {days, counts:days.map(k=>map[k]||0)};
+}
 
 /* LEADERBOARD */
 function barList(box, obj, emptyMsg){
