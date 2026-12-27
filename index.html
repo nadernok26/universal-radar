@@ -232,6 +232,17 @@
       </div>
       <div class="small muted" style="margin-top:8px">Paste the copied JSON into <code>config.json</code> on GitHub (replace the whole file), commit, then open Actions ▸ run the workflow.</div>
     </div>
+    <div class="panel">
+      <div class="ph"><h2>One-click scan (optional)</h2><span class="meta">makes “Scan the web now” run instantly</span></div>
+      <div class="small muted" style="margin-bottom:10px">Paste a GitHub <b>fine-grained token</b> with <b>Actions: Read and write</b> on this repo. It's stored <b>only in this browser</b> (localStorage) and never committed or shared. Without it, the Scan button just opens GitHub so you can click Run manually.</div>
+      <div class="row">
+        <input id="ghToken" type="password" placeholder="github_pat_…" autocomplete="off" style="flex:1;min-width:230px">
+        <button class="btn primary" id="ghSave">Save token</button>
+        <button class="btn" id="ghClear">Clear</button>
+        <span id="ghNote" class="small muted"></span>
+      </div>
+      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" class="small" style="display:inline-block;margin-top:8px">Create a fine-grained token ↗</a>
+    </div>
   </section>
 
 </main>
@@ -537,8 +548,31 @@ $('repPrev').addEventListener('click',()=>{ const d=daysWithData(); const i=d.in
 $('repNext').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>0){ repDayKey=d[i-1]; renderReports(); } });
 $('repCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText(reportText()); $('repCopy').textContent='Copied'; setTimeout(()=>$('repCopy').textContent='Copy',1500); }catch(_){}});
 
+/* SCAN NOW — real dispatch via optional local token, else open GitHub */
+const GHKEY='ur_gh_token';
+function repoParts(){ const m=(CFG.repoUrl||'').match(/github\.com\/([^/]+)\/([^/]+?)(?:\.git)?\/?$/); return m?{owner:m[1],repo:m[2]}:null; }
+function refreshGhNote(){ const n=$('ghNote'); if(!n) return; n.textContent=localStorage.getItem(GHKEY)?'Token saved — Scan runs instantly.':'No token — Scan opens GitHub.'; const t=$('ghToken'); if(t&&localStorage.getItem(GHKEY)) t.placeholder='•••••• saved ••••••'; }
+$('scanBtn').addEventListener('click', async e=>{
+  e.preventDefault();
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
+  if(!rp){ return; }
+  if(!tok){ window.open(CFG.repoUrl.replace(/\/+$/,'')+'/actions/workflows/collect.yml','_blank','noopener'); return; }
+  const btn=$('scanBtn'); const label=btn.textContent; btn.textContent='Scanning…';
+  try{
+    const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/collect.yml/dispatches`,{
+      method:'POST',
+      headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},
+      body:JSON.stringify({ref:'main'})
+    });
+    if(r.status===204){ btn.textContent='✓ Scan started'; setTimeout(()=>{btn.textContent=label;},3000); }
+    else{ btn.textContent=label; alert('Could not start scan (HTTP '+r.status+'). Make sure the token is a fine-grained token with Actions: Read and write on this repository.'); }
+  }catch(err){ btn.textContent=label; alert('Scan request failed: '+err.message); }
+});
+$('ghSave').addEventListener('click',()=>{ const v=$('ghToken').value.trim(); if(!v){ return; } localStorage.setItem(GHKEY,v); $('ghToken').value=''; refreshGhNote(); });
+$('ghClear').addEventListener('click',()=>{ localStorage.removeItem(GHKEY); $('ghToken').value=''; $('ghToken').placeholder='github_pat_…'; refreshGhNote(); });
+
 /* GO */
-loadContacts(); loadOcc(); renderContacts(); load();
+loadContacts(); loadOcc(); renderContacts(); load(); refreshGhNote();
 setInterval(load,5*60*1000);
 </script>
 </body>
