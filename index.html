@@ -85,6 +85,16 @@
   .seg{display:inline-flex;background:#eef0f4;border-radius:10px;padding:3px}
   .seg button{border:0;background:transparent;font:inherit;font-weight:600;font-size:13.5px;padding:7px 14px;border-radius:8px;cursor:pointer;color:var(--muted)}
   .seg button.active{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+  .daterange{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:10px;padding:3px 4px 3px 12px;background:#fff}
+  .daterange:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--soft)}
+  .daterange .dl{font-size:13px;color:var(--muted);white-space:nowrap}
+  .daterange .arrow{color:var(--accent);font-weight:700}
+  .daterange input[type=date]{flex:0 0 auto;width:auto;border:0;background:transparent;padding:6px;font:inherit;color:var(--ink);cursor:pointer;border-radius:6px;min-width:0}
+  .daterange input[type=date]:hover{background:var(--soft)}
+  .daterange input[type=date]:focus{outline:none;background:var(--soft)}
+  .daterange input[type=date]::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.7}
+  .daterange input[type=date]::-webkit-calendar-picker-indicator:hover{opacity:1}
+  @media(max-width:720px){.daterange{flex-wrap:wrap;max-width:100%}}
   .sov-row{display:grid;grid-template-columns:120px 1fr 46px;align-items:center;gap:10px;margin:9px 0;font-size:13px}
   .sov-track{height:18px;background:#f0f1f5;border-radius:6px;overflow:hidden}
   .sov-fill{height:100%;border-radius:6px}
@@ -142,17 +152,21 @@
   </section>
 
   <section class="view hide" id="view-mentions">
-    <div class="seg" id="dateSeg" style="margin-bottom:12px">
-      <button data-d="1">Today</button>
-      <button data-d="2">Yesterday</button>
-      <button data-d="7">7 days</button>
-      <button data-d="30">30 days</button>
-      <button data-d="0" class="active">All</button>
-    </div>
     <div class="bar">
       <input id="search" type="search" placeholder="Filter by word, title or source…" autocomplete="off">
       <select id="entFilter"><option value="">All entities</option></select>
       <select id="srcFilter"><option value="">All sources</option></select>
+    </div>
+    <div class="bar" style="margin-top:-6px">
+      <div class="daterange" role="group" aria-label="Published date range">
+        <span class="dl">Published</span>
+        <input id="fFrom" type="date" aria-label="Published from">
+        <span class="dl arrow">→</span>
+        <input id="fTo" type="date" aria-label="Published to">
+        <button class="btn sm" id="fClear" type="button" title="Show every date">All dates</button>
+      </div>
+      <button class="btn sm" data-days="7" type="button">7d</button>
+      <button class="btn sm" data-days="30" type="button">30d</button>
     </div>
     <div id="mentions"></div>
   </section>
@@ -250,7 +264,7 @@
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
 let CFG = {}, DATA = { items: [] };
-let dateRange = 0, repDayKey = null;
+let fromDate = '', toDate = '', repDayKey = null;
 
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
@@ -363,7 +377,7 @@ function renderMentions(){
   srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
   const q=($('search').value||'').toLowerCase().trim();
   const list=items.filter(i=>{
-    if(!inRange(i.publishedAt,dateRange)) return false;
+    if(!inRange(i.publishedAt)) return false;
     if(curE&&i.entity!==curE) return false;
     if(curS&&i.source!==curS) return false;
     if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')+' '+(i.author||'')).toLowerCase().includes(q);
@@ -380,16 +394,14 @@ function renderMentions(){
     el('div',{class:'chips'}, i.entity?el('span',{class:'chip ent'},i.entity):null, ...(i.matched||[]).slice(0,4).filter(m=>m!==i.entity).map(m=>el('span',{class:'chip'},m)))
   )));
 }
-function inRange(iso, d){
-  if(!d) return true;
-  const t=new Date(iso); if(isNaN(t)) return false;
-  const now=new Date();
-  const startToday=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime();
-  const ms=t.getTime();
-  if(d===1) return ms>=startToday;
-  if(d===2) return ms>=startToday-86400000 && ms<startToday;
-  return (Date.now()-ms)<=d*86400000;
+function inRange(iso){
+  if(!fromDate && !toDate) return true;
+  const dk=dayKey(iso); if(!dk) return false;
+  if(fromDate && dk<fromDate) return false;
+  if(toDate && dk>toDate) return false;
+  return true;
 }
+function todayKey(){ const n=new Date(); return new Date(n.getFullYear(),n.getMonth(),n.getDate()).toISOString().slice(0,10); }
 
 /* LEADERBOARD */
 function barList(box, obj, emptyMsg){
@@ -545,7 +557,10 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
 $('search').addEventListener('input',renderMentions);
 $('entFilter').addEventListener('change',renderMentions);
 $('srcFilter').addEventListener('change',renderMentions);
-document.querySelectorAll('#dateSeg button').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('#dateSeg button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); dateRange=parseInt(b.dataset.d,10)||0; renderMentions(); }));
+$('fFrom').addEventListener('change',e=>{ fromDate=e.target.value; renderMentions(); });
+$('fTo').addEventListener('change',e=>{ toDate=e.target.value; renderMentions(); });
+$('fClear').addEventListener('click',()=>{ fromDate=''; toDate=''; $('fFrom').value=''; $('fTo').value=''; renderMentions(); });
+document.querySelectorAll('[data-days]').forEach(b=>b.addEventListener('click',()=>{ const d=parseInt(b.dataset.days,10)||7; toDate=todayKey(); fromDate=new Date(Date.now()-(d-1)*86400000).toISOString().slice(0,10); $('fFrom').value=fromDate; $('fTo').value=toDate; renderMentions(); }));
 $('repDay').addEventListener('change',e=>{ repDayKey=e.target.value; renderReports(); });
 $('repPrev').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>=0&&i<d.length-1){ repDayKey=d[i+1]; renderReports(); } });
 $('repNext').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>0){ repDayKey=d[i-1]; renderReports(); } });
