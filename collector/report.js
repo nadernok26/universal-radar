@@ -28,12 +28,23 @@ function run() {
 
   const byOutlet = countBy(fresh, i => i.source || 'Web');
   const byEntity = countBy(fresh, i => i.entity || '—');
-  const topOut = topEntries(byOutlet, 6);
+  const topOut3 = topEntries(byOutlet, 3);
+  const entEntries = Object.entries(byEntity).sort((a, b) => b[1] - a[1]);
+  const withByline = fresh.filter(i => i.author).length;
+  const topicName = data.topic || 'the topic';
 
-  const summary = fresh.length
-    ? `${fresh.length} new mention${fresh.length === 1 ? '' : 's'} across ${Object.keys(byOutlet).length} outlet${Object.keys(byOutlet).length === 1 ? '' : 's'}` +
-      (topOut.length ? `. Top: ${topOut.map(o => o[0]).join(', ')}.` : '.')
-    : 'No new mentions in this window.';
+  let summary;
+  if (!fresh.length) {
+    summary = 'No new coverage was collected in this window.';
+  } else {
+    const nOut = Object.keys(byOutlet).length;
+    const parts = [];
+    parts.push(`${fresh.length} new mention${fresh.length === 1 ? '' : 's'} of ${topicName} ${fresh.length === 1 ? 'was' : 'were'} collected across ${nOut} outlet${nOut === 1 ? '' : 's'}.`);
+    if (topOut3.length) parts.push(`Coverage was led by ${topOut3.map(o => `${o[0]} (${o[1]})`).join(', ')}.`);
+    if (entEntries.length > 1) parts.push(`By entity — ${entEntries.map(e => `${e[0]}: ${e[1]}`).join(', ')}.`);
+    if (withByline) parts.push(`${withByline} carried a named byline.`);
+    summary = parts.join(' ');
+  }
 
   const headlines = fresh
     .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
