@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-27T22:17:24.555Z",
+  "updatedAt": "2026-12-27T22:18:22.556Z",
   "reports": [
+    {
+      "id": "r_1798409902556",
+      "createdAt": "2026-12-27T22:18:22.556Z",
+      "fromISO": "2026-12-27T22:17:24.555Z",
+      "toISO": "2026-12-27T22:18:22.556Z",
+      "topic": "EVA Pharma",
+      "total": 0,
+      "summary": "No new coverage was collected in this window.",
+      "ai": null,
+      "byOutlet": [],
+      "byEntity": [],
+      "headlines": []
+    },
     {
       "id": "r_1798409844555",
       "createdAt": "2026-12-27T22:17:24.555Z",
