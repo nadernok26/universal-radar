@@ -1,0 +1,1800 @@
+﻿name,country,region,website,status,feed,how,reason
+Youm7,Egypt,Egypt,https://www.youm7.com,failed,,,no feed link or pattern matched
+Al-Masry Al-Youm,Egypt,Egypt,https://www.almasryalyoum.com,failed,,,no feed link or pattern matched
+Masrawy,Egypt,Egypt,https://www.masrawy.com,failed,,,no feed link or pattern matched
+Sada El Balad,Egypt,Egypt,https://www.elbalad.news,ok,https://www.elbalad.news/rss.aspx,link-tag,
+Al-Ahram,Egypt,Egypt,https://ahram.org.eg,failed,,,homepage HTTP 403
+El Watan News,Egypt,Egypt,https://www.elwatannews.com,failed,,,homepage HTTP 403
+Al-Shorouk,Egypt,Egypt,https://www.shorouknews.com,failed,,,no feed link or pattern matched
+Mubasher,Egypt,Egypt,https://www.mubasher.info,failed,,,no feed link or pattern matched
+El Consolto,Egypt,Egypt,https://www.elconsolto.com,failed,,,no feed link or pattern matched
+Ahram Gate,Egypt,Egypt,https://gate.ahram.org.eg,failed,,,homepage HTTP 403
+Veto Gate,Egypt,Egypt,https://www.vetogate.com,ok,https://www.vetogate.com/rss.aspx,link-tag,
+Arab Finance,Egypt,Egypt,https://www.arabfinance.com,failed,,,no feed link or pattern matched
+Cairo 24,Egypt,Egypt,https://www.cairo24.com,failed,,,no feed link or pattern matched
+Al-Dostour,Egypt,Egypt,https://www.dostor.org,failed,,,homepage HTTP 403
+Akhbar El-Yom Gate,Egypt,Egypt,https://akhbarelyom.com,failed,,,no feed link or pattern matched
+Al Mal News,Egypt,Egypt,https://almalnews.com,failed,,,no feed link or pattern matched
+Al-Bawaba News,Egypt,Egypt,https://www.albawabhnews.com,failed,,,homepage HTTP 403
+Al-Wafd,Egypt,Egypt,https://www.alwafd.news,failed,,,homepage HTTP 403
+State Information Service,Egypt,Egypt,https://sis.gov.eg,failed,,,homepage fetch failed
+Dar El Hilal,Egypt,Egypt,https://darelhilal.com,failed,,,homepage HTTP 403
+Gomhuria Online,Egypt,Egypt,https://www.gomhuriaonline.com,failed,,,no feed link or pattern matched
+Sout Al-Omma,Egypt,Egypt,https://www.soutalomma.com,failed,,,no feed link or pattern matched
+Maspero (National Media Authority),Egypt,Egypt,https://www.maspero.eg,failed,,,no feed link or pattern matched
+Egypt Radio,Egypt,Egypt,https://egyptradio.net,failed,,,no feed link or pattern matched
+Mobtada,Egypt,Egypt,https://www.mobtada.com,failed,,,homepage HTTP 403
+El Osboa,Egypt,Egypt,https://www.elaosboa.com,ok,https://www.elaosboa.com/feed,link-tag,
+Roaya News,Egypt,Egypt,https://roayahnews.com,failed,,,homepage HTTP 403
+Ahl Masr News,Egypt,Egypt,https://ahlmasrnews.com,ok,https://ahlmasrnews.com/sitemap.xml,link-tag,
+Al Saudi News,Egypt,Egypt,https://alsaudinews.com,failed,,,no feed link or pattern matched
+Dalili Medical,Egypt,Egypt,https://www.dalilimedical.com,failed,,,homepage HTTP 403
+Sada El Balad TV,Egypt,Egypt,https://elbaladtv.net,failed,,,homepage HTTP 403
+Parlmany,Egypt,Egypt,https://www.parlmany.com,failed,,,no feed link or pattern matched
+Al-Manassa,Egypt,Egypt,https://manassa.news,failed,,,homepage fetch failed
+Egypt Telegraph,Egypt,Egypt,https://www.egypttelegraph.com,ok,https://www.egypttelegraph.com/rss.xml,link-tag,
+Al Borsa News,Egypt,Egypt,https://alborsaanews.com,ok,https://alborsaanews.com/feed,link-tag,
+Rose El-Youssef,Egypt,Egypt,https://www.rosaelyoussef.com,failed,,,homepage HTTP 403
+Express El Wadi,Egypt,Egypt,https://www.expresselwadi.com,failed,,,no feed link or pattern matched
+Manshet,Egypt,Egypt,https://manshet.news,failed,,,homepage HTTP 403
+Raseef22,Egypt,Egypt,https://raseef22.net,ok,https://raseef22.net/feed/,pattern,
+Alghad TV,Egypt,Egypt,https://www.alghad.tv,failed,,,homepage HTTP 403
+E3lam,Egypt,Egypt,https://www.e3lam.com,ok,https://www.e3lam.com/rss,pattern,
+Al Masdar,Egypt,Egypt,https://www.almasdar.com,failed,,,no feed link or pattern matched
+Middle East News Agency (MENA),Egypt,Egypt,https://mena.org.eg,failed,,,no feed link or pattern matched
+Nogoum FM,Egypt,Egypt,https://www.nogoumfm.net,failed,,,no feed link or pattern matched
+Al Qahera News,Egypt,Egypt,https://alqaheranews.net,failed,,,no feed link or pattern matched
+El Radio 9090,Egypt,Egypt,https://www.9090.fm,failed,,,no feed link or pattern matched
+Bnok 24,Egypt,Egypt,https://www.bnok24.com,ok,https://www.bnok24.com/feed/,link-tag,
+Sawt News,Egypt,Egypt,https://sawt.news,ok,https://sawt.news/rss.xml,link-tag,
+El Nabaa,Egypt,Egypt,https://www.elnabaa.net,failed,,,no feed link or pattern matched
+Amwal Al Ghad,Egypt,Egypt,https://amwalalghad.com,ok,https://amwalalghad.com/feed/,link-tag,
+Hapi Journal,Egypt,Egypt,https://hapijournal.com,ok,https://hapijournal.com/feed/,link-tag,
+El Gam3a News,Egypt,Egypt,https://elgam3anews.com,failed,,,homepage fetch failed
+Medical Swift,Egypt,Egypt,https://medical-swift.com,ok,https://medical-swift.com/feed/,pattern,
+Sada El Arab,Egypt,Egypt,https://www.sada-elarab.com,failed,,,no feed link or pattern matched
+Mist News,Egypt,Egypt,https://www.mistnews.com,failed,,,no feed link or pattern matched
+Menbar El Tahrir,Egypt,Egypt,https://menbareltahrir.com,failed,,,no feed link or pattern matched
+Health EG,Egypt,Egypt,https://healtheg.com,failed,,,homepage HTTP 403
+Alam Al Mal,Egypt,Egypt,https://alamalmal.net,ok,https://alamalmal.net/rss.xml,pattern,
+Khabry News,Egypt,Egypt,https://khabrynews.com,failed,,,homepage HTTP 403
+EGX News,Egypt,Egypt,https://egx.news,failed,,,no feed link or pattern matched
+Tahia Masr,Egypt,Egypt,https://www.tahiamasr.com,failed,,,homepage HTTP 403
+Al Horia News,Egypt,Egypt,https://alhorianews.com,ok,https://alhorianews.com/feed/,link-tag,
+Al Nahar TV,Egypt,Egypt,https://www.alnaharegypt.com,ok,https://www.alnaharegypt.com/feed/,pattern,
+Masr Times,Egypt,Egypt,https://www.masrtimes.com,ok,https://www.masrtimes.com/rss,pattern,
+Al Raees News,Egypt,Egypt,https://www.alraeesnews.com,failed,,,no feed link or pattern matched
+Newsroom,Egypt,Egypt,https://www.newsroom.info,failed,,,no feed link or pattern matched
+Afaq News,Egypt,Egypt,https://afaq.news,failed,,,homepage HTTP 403
+Al Saa 24,Egypt,Egypt,https://alsaa24.net,failed,,,homepage fetch failed
+Lamha News,Egypt,Egypt,https://www.lamha.news,failed,,,homepage HTTP 403
+Azza Press,Egypt,Egypt,https://azzapress.com,failed,,,homepage fetch failed
+Egypt Today,Egypt,Egypt,https://www.egypttoday.com,failed,,,no feed link or pattern matched
+Nogoum Masrya,Egypt,Egypt,https://www.ngmisr.com,failed,,,homepage HTTP 403
+Daily News Egypt,Egypt,Egypt,https://dailynewsegypt.com,ok,https://dailynewsegypt.com/feed/,link-tag,
+Copts Today,Egypt,Egypt,https://www.coptstoday.com,failed,,,no feed link or pattern matched
+Akhbarak,Egypt,Egypt,https://akhbarak.net,failed,,,no feed link or pattern matched
+Al Wijha 24,Egypt,Egypt,https://alwijha24.com,failed,,,homepage fetch failed
+Hodhod News,Egypt,Egypt,https://hodhodnews.net,failed,,,homepage fetch failed
+Al Bawaba 24,Egypt,Egypt,https://albawaba24.com,ok,https://albawaba24.com/rss/category/all,link-tag,
+Akher Khabar,Egypt,Egypt,https://akher-khabar.com,ok,https://akher-khabar.com/feed,link-tag,
+Altebby,Egypt,Egypt,https://www.altebby.com,ok,https://www.altebby.com/feed/,link-tag,
+Madania News,Egypt,Egypt,https://madanianews.net,failed,,,homepage fetch failed
+Egypt Independent,Egypt,Egypt,https://www.egyptindependent.com,ok,https://www.egyptindependent.com/feed/,link-tag,
+El Fagr,Egypt,Egypt,https://www.elfagr.org,failed,,,homepage HTTP 403
+Egyptian Streets,Egypt,Egypt,https://egyptianstreets.com,ok,https://egyptianstreets.com/feed/,link-tag,
+Sabah El-Kheir,Egypt,Egypt,https://sabah.rosaelyoussef.com,failed,,,homepage HTTP 403
+Rose El-Youssef Daily,Egypt,Egypt,https://daily.rosaelyoussef.com,failed,,,homepage HTTP 403
+Rose El-Youssef Magazine,Egypt,Egypt,https://magazine.rosaelyoussef.com,failed,,,homepage HTTP 403
+Mada Masr,Egypt,Egypt,https://www.madamasr.com,ok,https://www.madamasr.com/feed/,pattern,
+Al-Mussawar,Egypt,Egypt,https://almussawar.darelhilal.com,failed,,,homepage HTTP 403
+El Gomhuria,Egypt,Egypt,https://algomhuria.gomhuriaonline.com,ok,https://algomhuria.gomhuriaonline.com/feed/,link-tag,
+Watani,Egypt,Egypt,https://www.wataninet.com,failed,,,homepage HTTP 403
+CTV (Coptic TV),Egypt,Egypt,https://www.ctvchannel.tv,failed,,,no feed link or pattern matched
+Al-Ahaly,Egypt,Egypt,https://alahalygate.com,failed,,,homepage fetch failed
+Nile TV Network,Egypt,Egypt,https://www.niletc.tv,failed,,,no feed link or pattern matched
+Al-Siyassa Al-Dawliya,Egypt,Egypt,https://www.siyassa.org.eg,failed,,,homepage HTTP 403
+Mega FM,Egypt,Egypt,https://megafm927.com,failed,,,homepage fetch failed
+Mekameleen TV,Egypt,Egypt,https://mekameleen.tv,failed,,,no feed link or pattern matched
+Al Sehha,Egypt,Egypt,https://alsehha.org,failed,,,homepage fetch failed
+Humat Al Watan,Egypt,Egypt,https://humatalwatan.com,ok,https://humatalwatan.com/feed/,link-tag,
+Balad News,Egypt,Egypt,https://www.baladnews.com,ok,https://www.baladnews.com/feed/,link-tag,
+M Masr News,Egypt,Egypt,https://mmasr.news,failed,,,homepage HTTP 403
+Radio Masr,Egypt,Egypt,https://www.radiomasr.net,ok,https://www.radiomasr.net/feed/,pattern,
+Petro Masr News,Egypt,Egypt,https://www.petromasrnews.com,failed,,,homepage fetch failed
+Awatany,Egypt,Egypt,https://www.awatany.com,ok,https://www.awatany.com/feed/,link-tag,
+Al Mihwar News,Egypt,Egypt,https://almihwar-news.com,ok,https://almihwar-news.com/feed/,link-tag,
+Ekhbary 24,Egypt,Egypt,https://ekhbary24.com,failed,,,no feed link or pattern matched
+Economy Gates,Egypt,Egypt,https://economygates.com,failed,,,homepage HTTP 403
+Sot Masr,Egypt,Egypt,https://www.sotmasr.com,failed,,,no feed link or pattern matched
+Sada Misr,Egypt,Egypt,https://sadamisr.com,failed,,,homepage fetch failed
+ICT Business,Egypt,Egypt,https://ictbusiness.org,ok,https://ictbusiness.org/feed/,pattern,
+Misr Al An,Egypt,Egypt,https://misralan.net,failed,,,no feed link or pattern matched
+Misr El Aan,Egypt,Egypt,https://misrelaan.com,failed,,,no feed link or pattern matched
+El Mowaten,Egypt,Egypt,https://www.elmwatin.com,failed,,,no feed link or pattern matched
+Invest in Egypt,Egypt,Egypt,https://investinegy.com,failed,,,no feed link or pattern matched
+Bokor Al Ward,Egypt,Egypt,https://bokoralwrd.com,failed,,,homepage fetch failed
+Qada News,Egypt,Egypt,https://qadanews.com,failed,,,no feed link or pattern matched
+Helwan 360,Egypt,Egypt,https://www.helwan360.com,failed,,,no feed link or pattern matched
+Akher Khabr News,Egypt,Egypt,https://www.akherkhabr.news,failed,,,no feed link or pattern matched
+Teb Today,Egypt,Egypt,https://tebtoday.com,failed,,,homepage fetch failed
+Al Ahram Al Dawly,Egypt,Egypt,https://alahramaldawly.com,ok,https://alahramaldawly.com/feed/,link-tag,
+Burj Al Youm,Egypt,Egypt,https://burjalyoum.com,ok,https://burjalyoum.com/feed/,link-tag,
+Akhbar Al Gomhuria,Egypt,Egypt,https://akhbaralgomhuria.com,failed,,,homepage fetch failed
+Bnok Online,Egypt,Egypt,https://www.bnokonline.com,ok,https://www.bnokonline.com/rss,pattern,
+El Tahrir News,Egypt,Egypt,https://eltahrirnews.com,failed,,,homepage fetch failed
+Tourism Daily News,Egypt,Egypt,https://tourismdailynews.com,failed,,,no feed link or pattern matched
+Siasa Post,Egypt,Egypt,https://siasapost.com,ok,https://siasapost.com/feed/,link-tag,
+Speed News,Egypt,Egypt,https://speednews.org,ok,https://speednews.org/feed/,link-tag,
+EG 24,Egypt,Egypt,https://www.eg24.net,ok,https://www.eg24.net/feed/,link-tag,
+Al Resala News,Egypt,Egypt,https://alresalanews.com,failed,,,homepage HTTP 403
+El Maraya,Egypt,Egypt,https://elmaraya.net,failed,,,no feed link or pattern matched
+Misr Sinai,Egypt,Egypt,https://www.misrsinai.org,failed,,,homepage fetch failed
+Estedama News,Egypt,Egypt,https://estedamanews.com,failed,,,homepage fetch failed
+Oil Masr,Egypt,Egypt,https://oilmasr.com,failed,,,no feed link or pattern matched
+Borsa Bell,Egypt,Egypt,https://borsabell.com,failed,,,no feed link or pattern matched
+Nour Borsa,Egypt,Egypt,https://nourborsa.com,failed,,,homepage fetch failed
+Matn News,Egypt,Egypt,https://www.matnnews.com,failed,,,no feed link or pattern matched
+SNA Business,Egypt,Egypt,https://www.snabusiness.com,ok,https://www.snabusiness.com/rss/iqtisad/rss.xml,link-tag,
+Akhbar El Saa,Egypt,Egypt,https://akhbarelsaa.com,failed,,,no feed link or pattern matched
+Daily Medical Info,Egypt,Egypt,https://dailymedicalinfo.com,ok,https://dailymedicalinfo.com/feed/,pattern,
+Al Shoura News,Egypt,Egypt,https://www.alshouranews.com,failed,,,no feed link or pattern matched
+Sinai News,Egypt,Egypt,https://www.sinai.news,ok,https://www.sinai.news/feed/,link-tag,
+News Massr,Egypt,Egypt,https://www.newsmassr.com,ok,https://www.newsmassr.com/feed/,link-tag,
+Ma3an Kol Youm,Egypt,Egypt,https://ma3ankolyoum.org,failed,,,no feed link or pattern matched
+El Zaman News,Egypt,Egypt,https://www.elzmannews.com,ok,https://www.elzmannews.com/feed/,pattern,
+Dot Masr,Egypt,Egypt,https://www.dotmsr.com,failed,,,no feed link or pattern matched
+CairoScene,Egypt,Egypt,https://cairoscene.com,failed,,,no feed link or pattern matched
+Al-Mesryoon News,Egypt,Egypt,https://almesryoon.news,ok,https://almesryoon.news/rss,pattern,
+Egypt Oil & Gas,Egypt,Egypt,https://egyptoil-gas.com,failed,,,homepage fetch failed
+Al Awda News,Egypt,Egypt,https://alawdanews.com,ok,https://alawdanews.com/feed,link-tag,
+Business Valley News,Egypt,Egypt,https://businessvalleynews.com,failed,,,homepage HTTP 403
+Zawia3,Egypt,Egypt,https://zawia3.com,ok,https://zawia3.com/feed/,link-tag,
+Khabar w Khedma,Egypt,Egypt,https://khabarwkhedma.com,failed,,,homepage fetch failed
+One3 News,Egypt,Egypt,https://www.one3.news,failed,,,no feed link or pattern matched
+Petro News,Egypt,Egypt,https://petro-news.com,ok,https://petro-news.com/feed,link-tag,
+City Today,Egypt,Egypt,https://citytodayeg.com,ok,https://citytodayeg.com/feed/,link-tag,
+Sout Al Omam,Egypt,Egypt,https://soutalomam.net,ok,https://soutalomam.net/feed/,link-tag,
+El Ghad News,Egypt,Egypt,https://elghad.news,failed,,,no feed link or pattern matched
+Hona Misr,Egypt,Egypt,https://honamisr.news,ok,https://honamisr.news/feed/,link-tag,
+Business Trend,Egypt,Egypt,https://businesstrend.news,ok,https://businesstrend.news/feed/,link-tag,
+El Eqtisade News,Egypt,Egypt,https://eleqtisadenews.com,failed,,,homepage HTTP 403
+Osoul Misr Magazine,Egypt,Egypt,https://www.osoulmisrmagazine.com,ok,https://www.osoulmisrmagazine.com/rss.xml,pattern,
+Koll Youm 24,Egypt,Egypt,https://www.kollyoom24.com,ok,https://www.kollyoom24.com/rss.xml,link-tag,
+SEE News,Egypt,Egypt,https://see.news,ok,https://see.news/feed/,pattern,
+Sout Al Malaien,Egypt,Egypt,https://www.soutalmalaien.com,failed,,,no feed link or pattern matched
+Akhbar El Nas El Youm,Egypt,Egypt,https://www.akhbarelnaselyoum.com,failed,,,homepage fetch failed
+Bel Balady,Egypt,Egypt,https://belbalady.net,ok,https://belbalady.net/feed/,pattern,
+Egyptian Economy,Egypt,Egypt,https://egyptianeconomy.com,ok,https://egyptianeconomy.com/feed/,pattern,
+Doctor News,Egypt,Egypt,https://doctornewsweb.com,ok,https://doctornewsweb.com/feed/,link-tag,
+El Messa,Egypt,Egypt,https://almessa.gomhuriaonline.com,ok,https://almessa.gomhuriaonline.com/feed/,link-tag,
+Al Raai Al Masry,Egypt,Egypt,https://alraialmasryeg.com,failed,,,homepage fetch failed
+El Nil News,Egypt,Egypt,https://elnilnews.com,failed,,,homepage fetch failed
+Follow ICT,Egypt,Egypt,https://followict.news,ok,https://followict.news/feed/,link-tag,
+Ayak Al Youm,Egypt,Egypt,https://ayakolyoum.com,failed,,,homepage HTTP 403
+Sada El Omma,Egypt,Egypt,https://www.sadaelomma.com,ok,https://www.sadaelomma.com/feeds/posts/default,link-tag,
+Parliament Gate,Egypt,Egypt,https://www.parlgate.com,ok,https://www.parlgate.com/feed/,pattern,
+Investors in Egypt,Egypt,Egypt,https://investorsinegypt.com,failed,,,homepage fetch failed
+Alam Al Business,Egypt,Egypt,https://www.alamalbusiness.com,ok,https://www.alamalbusiness.com/feed/,link-tag,
+Al Bosla News,Egypt,Egypt,https://alboslanews.com,failed,,,no feed link or pattern matched
+El Midan News,Egypt,Egypt,https://www.elmydannews.com,ok,https://www.elmydannews.com/feed/,pattern,
+El Yom News,Egypt,Egypt,https://el-yomnews.com,failed,,,homepage fetch failed
+Nedaa El Watan,Egypt,Egypt,https://nedaelwatan.com,ok,https://nedaelwatan.com/?format=feed&amp;type=rss,link-tag,
+Masrah Al Gareema,Egypt,Egypt,https://masra7gareema.com,failed,,,no feed link or pattern matched
+Economy Today,Egypt,Egypt,https://www.economy-today.com,failed,,,homepage HTTP 403
+Extera News,Egypt,Egypt,https://exteranews.com,failed,,,homepage fetch failed
+Msdr News,Egypt,Egypt,https://msdrnews.com,ok,https://msdrnews.com/feed?name=posts,link-tag,
+Alam Al Taqa,Egypt,Egypt,https://www.alamaltaqa.com,ok,https://www.alamaltaqa.com/rss,pattern,
+El Mahrousa News,Egypt,Egypt,https://elmahrousanews.com,failed,,,homepage HTTP 403
+Masr 360,Egypt,Egypt,https://masr360.net,ok,https://masr360.net/feed/,link-tag,
+Al Mashhad Al Araby,Egypt,Egypt,https://almashhadalaraby.com,failed,,,no feed link or pattern matched
+El Ahly El Youm,Egypt,Egypt,https://elahlyelyom.net,ok,https://elahlyelyom.net/feed/,link-tag,
+Al Dawla News,Egypt,Egypt,https://www.aldawlanews.com,ok,https://www.aldawlanews.com/feed/,pattern,
+Al Nour News,Egypt,Egypt,https://www.alnournews.com,ok,https://www.alnournews.com/feed/,pattern,
+Al Bayan News,Egypt,Egypt,https://www.albyannews.com,ok,https://www.albyannews.com/rss.xml,link-tag,
+Al Haram El Masry News,Egypt,Egypt,https://www.alhram-elmasry-news.net,ok,https://www.alhram-elmasry-news.net/feeds/posts/default,link-tag,
+Baladna El Youm,Egypt,Egypt,https://www.baladnaelyoum.com,failed,,,no feed link or pattern matched
+El Wekala News,Egypt,Egypt,https://www.elwekalanews.net,failed,,,no feed link or pattern matched
+Arabiy News,Egypt,Egypt,https://arabiynews.com,ok,https://arabiynews.com/feed/,link-tag,
+Alborsagia News,Egypt,Egypt,https://alborsagia.news,ok,https://alborsagia.news/feed/,link-tag,
+El Watan El Youm,Egypt,Egypt,https://elwatanelyoum.com,failed,,,homepage fetch failed
+C News Arab,Egypt,Egypt,https://www.cnewsarab.com,ok,https://www.cnewsarab.com/feed/,link-tag,
+Al Alam Al An,Egypt,Egypt,https://www.alalamalan.com,failed,,,homepage fetch failed
+El Faisal News,Egypt,Egypt,https://elfaisalnews.com,failed,,,homepage fetch failed
+Al Dawla 24,Egypt,Egypt,https://aldawla24.com,failed,,,homepage fetch failed
+Al Gabha Al Wataniya,Egypt,Egypt,https://algabhaalwataniya.com,failed,,,homepage HTTP 403
+Hadith Watan,Egypt,Egypt,https://hadithwatan.com,failed,,,homepage HTTP 403
+BN Economy,Egypt,Egypt,https://www.bneconomy.com,ok,https://www.bneconomy.com/feed/,pattern,
+Akher Al Anbaa,Egypt,Egypt,https://akheralanbaa.com,failed,,,homepage HTTP 403
+Taqa News,Egypt,Egypt,https://taqanews.com,failed,,,homepage fetch failed
+Al Anbaa EG,Egypt,Egypt,https://alanbaa-eg.com,ok,https://alanbaa-eg.com/feed/,link-tag,
+Al Majd News,Egypt,Egypt,https://almajdnews.com,failed,,,homepage fetch failed
+Ghad News,Egypt,Egypt,https://www.ghadnews.net,ok,https://www.ghadnews.net/feed/,link-tag,
+El Hayat News,Egypt,Egypt,https://www.elhayatnews.com,failed,,,homepage HTTP 403
+Mersal News,Egypt,Egypt,https://mersalnews.com,failed,,,homepage fetch failed
+Al Fallah Al Youm,Egypt,Egypt,https://alfallahalyoum.news,ok,https://alfallahalyoum.news/feed/,link-tag,
+El Time,Egypt,Egypt,https://eltime-eg.com,ok,https://eltime-eg.com/feed/,link-tag,
+Her News,Egypt,Egypt,https://www.her-news.com,failed,,,no feed link or pattern matched
+Misr Al Balad,Egypt,Egypt,https://misralbalad.com,ok,https://misralbalad.com/feed/,link-tag,
+FinTech Gate,Egypt,Egypt,https://fintechgate.net,failed,,,no feed link or pattern matched
+El Mogaz,Egypt,Egypt,https://www.elmogaz.com,failed,,,no feed link or pattern matched
+Akhbar El Sabah,Egypt,Egypt,https://akhbarelsabah.com,failed,,,homepage fetch failed
+Post Masr,Egypt,Egypt,https://www.postmasr.com,failed,,,no feed link or pattern matched
+As3ar Al Youm,Egypt,Egypt,https://as3arlyoum.com,failed,,,no feed link or pattern matched
+Invest-Gate,Egypt,Egypt,https://invest-gate.me,ok,https://invest-gate.me/feed/,pattern,
+Economy Plus,Egypt,Egypt,https://economyplusme.com,failed,,,no feed link or pattern matched
+PO News,Egypt,Egypt,https://po-news-eg.net,failed,,,no feed link or pattern matched
+Sada Egypt,Egypt,Egypt,https://www.sada-egypt.com,failed,,,no feed link or pattern matched
+The Egyptian Gazette,Egypt,Egypt,https://egyptian-gazette.com,ok,https://egyptian-gazette.com/feed/,link-tag,
+El Mashhad,Egypt,Egypt,https://www.elmashhad.online,failed,,,no feed link or pattern matched
+Anbaa Al Youm,Egypt,Egypt,https://www.anbaaalyoumeg.com,ok,https://www.anbaaalyoumeg.com/feed/,pattern,
+Al-Ahram Al-Arabi,Egypt,Egypt,https://arabi.ahram.org.eg,failed,,,homepage HTTP 403
+Nile FM,Egypt,Egypt,https://nilefm.com,failed,,,no feed link or pattern matched
+Cairo Live,Egypt,Egypt,https://cairolive.com,failed,,,no feed link or pattern matched
+Le Progrès Egyptien,Egypt,Egypt,https://www.progres.net.eg,ok,https://www.progres.net.eg/feed/,link-tag,
+El Hayah Al Youm,Egypt,Egypt,https://www.elhayahalyoum.com,failed,,,no feed link or pattern matched
+Al Gomhuria Gate,Egypt,Egypt,https://algomhuriagate.com,ok,https://algomhuriagate.com/feed/,link-tag,
+Cairo Mubasher,Egypt,Egypt,https://www.cairomubasher.com,ok,https://www.cairomubasher.com/rss.xml,link-tag,
+El Mogaz El Youm,Egypt,Egypt,https://www.elmogazelyoum.com,ok,https://www.elmogazelyoum.com/feed/,pattern,
+Hurghada Today,Egypt,Egypt,https://hurghada-today.com,ok,https://hurghada-today.com/feed/,link-tag,
+Aqari Post,Egypt,Egypt,https://aqaripost.com,failed,,,no feed link or pattern matched
+Al Sabah Al Youm,Egypt,Egypt,https://www.alsabahalyoum.com,failed,,,no feed link or pattern matched
+Anbaa Massr,Egypt,Egypt,https://www.anbaamassr.com,ok,https://www.anbaamassr.com/?feed=rss2,link-tag,
+KFS News Gate,Egypt,Egypt,https://kfsnewsgate.com,ok,https://kfsnewsgate.com/feed/,link-tag,
+Dawaa News,Egypt,Egypt,https://dawaanews.com,ok,https://dawaanews.com/feed/,link-tag,
+ICT Misr,Egypt,Egypt,https://ict-misr.com,failed,,,homepage HTTP 403
+El Mashreq News,Egypt,Egypt,https://www.elmashreqnews.com,ok,https://www.elmashreqnews.com/feed/,pattern,
+Business Life News,Egypt,Egypt,https://www.businesslifenews.com,ok,https://www.businesslifenews.com/feed/,pattern,
+Al Momen News,Egypt,Egypt,https://almomennews.net,ok,https://almomennews.net/feed/,link-tag,
+Al Masar Al Eqtisady,Egypt,Egypt,https://almasaraleqtsady.com,ok,https://almasaraleqtsady.com/feed,link-tag,
+Business News Egypt,Egypt,Egypt,https://businessnewseg.com,ok,https://businessnewseg.com/feed/,link-tag,
+Cairo Today,Egypt,Egypt,https://cairo-today.com,failed,,,homepage fetch failed
+Daily Press Masr,Egypt,Egypt,https://www.dailypressmasr.com,failed,,,no feed link or pattern matched
+Amwal Al Ghad English,Egypt,Egypt,https://en.amwalalghad.com,ok,https://en.amwalalghad.com/feed/,link-tag,
+Istithmark News,Egypt,Egypt,https://istithmark.news,failed,,,no feed link or pattern matched
+Eqtisad Misr,Egypt,Egypt,https://eqtisadmisr.com,ok,https://eqtisadmisr.com/feed/,link-tag,
+Economy Trend,Egypt,Egypt,https://economy-trend.com,ok,https://economy-trend.com/feed/,link-tag,
+City Money 24,Egypt,Egypt,https://citymoney24.com,ok,https://citymoney24.com/rss,pattern,
+Economy Live,Egypt,Egypt,https://economy-live.com,ok,https://economy-live.com/feed/,link-tag,
+Egypt Health Gate,Egypt,Egypt,https://egypthealthgate.com,failed,,,homepage fetch failed
+Misr 5,Egypt,Egypt,https://misr5.com,ok,https://misr5.com/feed/,link-tag,
+Fawry News,Egypt,Egypt,https://fawrynews.com,ok,https://fawrynews.com/feed/,link-tag,
+Masr Al Youm News,Egypt,Egypt,https://www.masralyoum.news,ok,https://www.masralyoum.news/rss,pattern,
+Cairo Press,Egypt,Egypt,https://cairopresseg.com,failed,,,no feed link or pattern matched
+Parliament Economic,Egypt,Egypt,https://parliamenteconomic.com,failed,,,no feed link or pattern matched
+El Watan El Masry,Egypt,Egypt,https://elwatanelmasry.com,ok,https://elwatanelmasry.com/feed/,link-tag,
+Journal Teb,Egypt,Egypt,https://journalteb.com,ok,https://journalteb.com/feed/,link-tag,
+Fasel News,Egypt,Egypt,https://www.faselnews.com,failed,,,homepage timeout
+El Sabah News,Egypt,Egypt,https://elsabahnews.com,failed,,,homepage HTTP 403
+Al Nahar,Egypt,Egypt,https://www.alnahar.news,ok,https://www.alnahar.news/feed/,pattern,
+El Masaar,Egypt,Egypt,https://elmasaar.com,failed,,,homepage HTTP 403
+El Bayan El Masry,Egypt,Egypt,https://www.elbayanelmasry.com,failed,,,homepage fetch failed
+Mega Masr News,Egypt,Egypt,https://megamasr.news,ok,https://megamasr.news/feed/,link-tag,
+Oil News Agency,Egypt,Egypt,https://www.oilnewsagency.com,failed,,,homepage fetch failed
+The Cairo Review of Global Affairs,Egypt,Egypt,https://www.thecairoreview.com,ok,https://www.thecairoreview.com/feed/,link-tag,
+Misr 365,Egypt,Egypt,https://misr365.com,ok,https://misr365.com/feed/,link-tag,
+DMC,Egypt,Egypt,https://dmc.com.eg,failed,,,no feed link or pattern matched
+Aghapy TV,Egypt,Egypt,https://www.aghapy.tv,failed,,,no feed link or pattern matched
+Azhari TV,Egypt,Egypt,https://azharitv.net,ok,https://azharitv.net/feed/,link-tag,
+Business Today Egypt,Egypt,Egypt,https://www.businesstodayegypt.com,failed,,,no feed link or pattern matched
+Hawaa,Egypt,Egypt,https://hawaamagazine.com,failed,,,homepage timeout
+Akhbar Al Estethmar El Yom,Egypt,Egypt,https://www.akhbaralestethmarelyom.com,ok,https://www.akhbaralestethmarelyom.com/feed,link-tag,
+Al Aqarat Al Youm,Egypt,Egypt,https://www.alaqaratalyoum.com,ok,https://www.alaqaratalyoum.com/feeds/posts/default,link-tag,
+Aqarak News,Egypt,Egypt,https://aqaraknews.com,ok,https://aqaraknews.com/feed/,link-tag,
+Teb El Youm,Egypt,Egypt,https://tebelyoum.net,failed,,,no feed link or pattern matched
+Aswaq News,Egypt,Egypt,https://www.aswaqnewseg.com,ok,https://www.aswaqnewseg.com/feed/,pattern,
+Energy News Network,Egypt,Egypt,https://energy-news-network.com,ok,https://energy-news-network.com/feed/,pattern,
+Business Elite News,Egypt,Egypt,https://businesselitenews.com,ok,https://businesselitenews.com/feed/,link-tag,
+Business Bel Arabi,Egypt,Egypt,https://businessbelarabi.com,failed,,,no feed link or pattern matched
+Sada Al Taqa,Egypt,Egypt,https://sadaaltaqa.com,failed,,,homepage fetch failed
+Business Monthly (AmCham Egypt),Egypt,Egypt,https://businessmonthlyeg.com,failed,,,no feed link or pattern matched
+Etisalat Al Youm,Egypt,Egypt,https://etisalatalyom.com,failed,,,homepage HTTP 403
+ICT News Masr,Egypt,Egypt,https://www.ictnewsmasr.com,ok,https://www.ictnewsmasr.com/feed/,link-tag,
+Mubasher EG,Egypt,Egypt,http://www.mubashereg.com,failed,,,no feed link or pattern matched
+Bnok Al Youm,Egypt,Egypt,https://bnokalyoum.com,failed,,,homepage HTTP 403
+Eqtisad Al Youm,Egypt,Egypt,https://eqtisadalyoum.com,ok,https://eqtisadalyoum.com/feed/,link-tag,
+Economyst News,Egypt,Egypt,https://www.economyst.news,ok,https://www.economyst.news/feed/,pattern,
+Dr Life News,Egypt,Egypt,https://drlifenews.com,ok,https://drlifenews.com/?feed=rss2,link-tag,
+Egy Economy,Egypt,Egypt,https://egyeconomy.com,failed,,,homepage fetch failed
+Business in Egypt,Egypt,Egypt,https://businessinegypt.com,ok,https://businessinegypt.com/feed/,pattern,
+Cash News,Egypt,Egypt,https://www.cashnewseg.com,failed,,,homepage HTTP 403
+Economy Masr,Egypt,Egypt,https://economymasr.com,ok,https://economymasr.com/feed/,link-tag,
+Al Jazeera Arabic,Qatar,Gulf,https://www.aljazeera.net,ok,https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9,link-tag,
+Al Arabiya,Saudi Arabia,Gulf,https://www.alarabiya.net,failed,,,homepage HTTP 403
+Gulf News,UAE,Gulf,https://gulfnews.com,ok,https://gulfnews.com/feed/,pattern,
+Khaleej Times,UAE,Gulf,https://www.khaleejtimes.com,ok,https://www.khaleejtimes.com/api/v1/collections/top-section.rss,link-tag,
+Sky News Arabia,UAE,Gulf,https://www.skynewsarabia.com,ok,https://www.skynewsarabia.com/rss.xml,link-tag,
+CNN Arabic,UAE,Gulf,https://arabic.cnn.com,ok,https://arabic.cnn.com/feed/,pattern,
+The National,UAE,Gulf,https://www.thenationalnews.com,failed,,,no feed link or pattern matched
+MBC,Saudi Arabia,Gulf,https://www.mbc.net,failed,,,no feed link or pattern matched
+Asharq Al-Awsat,Saudi Arabia,Gulf,https://aawsat.com,ok,https://aawsat.com/feed/,pattern,
+Al Bayan,UAE,Gulf,https://www.albayan.ae,failed,,,no feed link or pattern matched
+Sabq,Saudi Arabia,Gulf,https://sabq.org,ok,https://sabq.org/api/rss/articles,link-tag,
+Okaz,Saudi Arabia,Gulf,https://www.okaz.com.sa,ok,https://www.okaz.com.sa/rss/all.xml,pattern,
+Asharq Business,Saudi Arabia,Gulf,https://asharqbusiness.com,ok,https://asharqbusiness.com/rss.xml,pattern,
+Indians in Kuwait,Kuwait,Gulf,https://www.indiansinkuwait.com,failed,,,no feed link or pattern matched
+Argaam,Saudi Arabia,Gulf,https://www.argaam.com,failed,,,no feed link or pattern matched
+Al Marsd,Saudi Arabia,Gulf,https://al-marsd.com,failed,,,no feed link or pattern matched
+Saudi Gazette,Saudi Arabia,Gulf,https://saudigazette.com.sa,ok,https://saudigazette.com.sa/rss/all.xml,pattern,
+Emarat Al Youm,UAE,Gulf,https://www.emaratalyoum.com,failed,,,no feed link or pattern matched
+Arab Times,Kuwait,Gulf,https://www.arabtimesonline.com,failed,,,no feed link or pattern matched
+Qatar Living,Qatar,Gulf,https://www.qatarliving.com,failed,,,homepage HTTP 403
+The Peninsula,Qatar,Gulf,https://thepeninsulaqatar.com,failed,,,no feed link or pattern matched
+Arabian Business,UAE,Gulf,https://www.arabianbusiness.com,ok,https://www.arabianbusiness.com/feed,pattern,
+Gulf Times,Qatar,Gulf,https://www.gulf-times.com,failed,,,homepage HTTP 403
+Al Sharq,Qatar,Gulf,https://al-sharq.com,failed,,,no feed link or pattern matched
+Al-Anba,Kuwait,Gulf,https://www.alanba.com.kw,failed,,,no feed link or pattern matched
+Times of Oman,Oman,Gulf,https://timesofoman.com,ok,https://timesofoman.com/feed/,link-tag,
+Al-Qabas,Kuwait,Gulf,https://www.alqabas.com,failed,,,no feed link or pattern matched
+Al Raya,Qatar,Gulf,https://www.raya.com,ok,https://www.raya.com/rss/all.xml,pattern,
+Al Rai,Kuwait,Gulf,https://www.alraimedia.com,failed,,,no feed link or pattern matched
+Oman Observer,Oman,Gulf,https://www.omanobserver.om,failed,,,no feed link or pattern matched
+Al-Jarida,Kuwait,Gulf,https://www.aljarida.com,failed,,,no feed link or pattern matched
+Al Ayam,Bahrain,Gulf,https://www.alayam.com,failed,,,homepage HTTP 403
+Kuwait Times,Kuwait,Gulf,https://kuwaittimes.com,failed,,,no feed link or pattern matched
+Oman Daily,Oman,Gulf,https://www.omandaily.om,failed,,,no feed link or pattern matched
+Al Bilad (Bahrain),Bahrain,Gulf,https://www.albiladpress.com,ok,https://www.albiladpress.com/rss,pattern,
+Al Roya,Oman,Gulf,https://alroya.om,ok,https://alroya.om/rss/category/all,link-tag,
+Time Out Dubai,UAE,Gulf,https://www.timeoutdubai.com,ok,https://www.timeoutdubai.com/feed,pattern,
+Atheer,Oman,Gulf,https://www.atheer.om,failed,,,no feed link or pattern matched
+I Love Qatar,Qatar,Gulf,https://www.iloveqatar.net,failed,,,homepage HTTP 403
+Gulf Daily News (GDN),Bahrain,Gulf,https://www.gdnonline.com,failed,,,no feed link or pattern matched
+Bahrain News Agency (BNA),Bahrain,Gulf,https://www.bna.bh,failed,,,homepage HTTP 405
+The Daily Tribune – News of Bahrain,Bahrain,Gulf,https://www.newsofbahrain.com,ok,https://www.newsofbahrain.com/rss/en.xml,link-tag,
+Akhbar Al Khaleej,Bahrain,Gulf,https://akhbar-alkhaleej.com,failed,,,no feed link or pattern matched
+The Times Kuwait,Kuwait,Gulf,https://timeskuwait.com,failed,,,homepage fetch failed
+Altibbi,UAE,Gulf,https://altibbi.com,ok,https://altibbi.com/rss/editorial,link-tag,
+Erem News,UAE,Gulf,https://www.eremnews.com,failed,,,no feed link or pattern matched
+Arab News,Saudi Arabia,Gulf,https://www.arabnews.com,failed,,,homepage HTTP 403
+Sayidaty,Saudi Arabia,Gulf,https://www.sayidaty.net,ok,https://www.sayidaty.net/rss.xml,link-tag,
+Al Khaleej,UAE,Gulf,https://www.alkhaleej.ae,failed,,,homepage HTTP 403
+Asharq News,Saudi Arabia,Gulf,https://asharq.com,ok,https://asharq.com/rss.xml,pattern,
+Al-Araby Al-Jadeed,Qatar,Gulf,https://www.alaraby.co.uk,ok,https://www.alaraby.co.uk/rss,link-tag,
+Emirates News Agency (WAM),UAE,Gulf,https://www.wam.ae,failed,,,no feed link or pattern matched
+Saudi Press Agency (SPA),Saudi Arabia,Gulf,https://www.spa.gov.sa,failed,,,no feed link or pattern matched
+Al Riyadh,Saudi Arabia,Gulf,https://www.alriyadh.com,failed,,,homepage fetch failed
+Emirates 24/7,UAE,Gulf,https://www.emirates247.com,ok,https://www.emirates247.com/rss/mobile/v2/flash-news.rss,link-tag,
+Gulf Business,UAE,Gulf,https://gulfbusiness.com,ok,https://gulfbusiness.com/feed/,pattern,
+Qatar News Agency (QNA),Qatar,Gulf,https://qna.org.qa,failed,,,no feed link or pattern matched
+Al Watan (Saudi),Saudi Arabia,Gulf,https://www.alwatan.com.sa,ok,https://www.alwatan.com.sa/rss.xml,link-tag,
+Al Yaum,Saudi Arabia,Gulf,https://www.alyaum.com,failed,,,homepage HTTP 403
+Al Jazirah,Saudi Arabia,Gulf,https://www.al-jazirah.com,failed,,,no feed link or pattern matched
+What's On,UAE,Gulf,https://whatson.ae,ok,https://whatson.ae/feed/,pattern,
+Al Madina,Saudi Arabia,Gulf,https://www.al-madina.com,failed,,,no feed link or pattern matched
+Ajel,Saudi Arabia,Gulf,https://ajel.sa,ok,https://ajel.sa/rss.xml,link-tag,
+Slaati (Sada),Saudi Arabia,Gulf,https://slaati.com,ok,https://slaati.com/feed/,pattern,
+Urdu News,Saudi Arabia,Gulf,https://www.urdunews.com,ok,https://www.urdunews.com/rss.xml,link-tag,
+Sharjah24,UAE,Gulf,https://sharjah24.ae,failed,,,no feed link or pattern matched
+Saudi Broadcasting Authority,Saudi Arabia,Gulf,https://sba.sa,failed,,,no feed link or pattern matched
+Al-Ittihad,UAE,Gulf,https://www.aletihad.ae,failed,,,no feed link or pattern matched
+Akhbaar24,Saudi Arabia,Gulf,https://www.akhbaar24.com,ok,https://www.akhbaar24.com/rss,pattern,
+Maaal,Saudi Arabia,Gulf,https://maaal.com,failed,,,no feed link or pattern matched
+24.ae,UAE,Gulf,https://24.ae,failed,,,no feed link or pattern matched
+Kuwait Ministry of Information TV,Kuwait,Gulf,https://media.gov.kw,failed,,,homepage HTTP 403
+Oman News Agency (ONA),Oman,Gulf,https://omannews.gov.om,failed,,,homepage fetch failed
+Al Shabiba,Oman,Gulf,https://shabiba.com,failed,,,no feed link or pattern matched
+Al-Seyassah,Kuwait,Gulf,https://alseyassah.com,failed,,,no feed link or pattern matched
+Hit 96.7,UAE,Gulf,https://www.hit967.ae,failed,,,no feed link or pattern matched
+Kuwait Local,Kuwait,Gulf,https://kuwaitlocal.com,failed,,,homepage HTTP 403
+Sarmad,Kuwait,Gulf,https://sarmad.com,ok,https://sarmad.com/feed/,link-tag,
+Al Wahda News,UAE,Gulf,https://alwahdanews.ae,failed,,,homepage fetch failed
+Al Watan (Oman),Oman,Gulf,https://alwatan.om,failed,,,no feed link or pattern matched
+Kuwait Up2Date,Kuwait,Gulf,https://www.kuwaitup2date.com,ok,https://www.kuwaitup2date.com/feed/,link-tag,
+Doha News,Qatar,Gulf,https://dohanews.co,ok,https://dohanews.co/feed/,link-tag,
+248AM,Kuwait,Gulf,https://248am.com,ok,https://248am.com/feed/,link-tag,
+Kuwait News Agency (KUNA),Kuwait,Gulf,https://www.kuna.net.kw,failed,,,homepage fetch failed
+Qatar Tribune,Qatar,Gulf,https://www.qatar-tribune.com,failed,,,no feed link or pattern matched
+Al-Watan (Bahrain),Bahrain,Gulf,https://alwatannews.net,failed,,,homepage HTTP 403
+Muscat Daily,Oman,Gulf,https://www.muscatdaily.com,failed,,,homepage HTTP 403
+Al-Wasat (archive),Bahrain,Gulf,https://www.alwasatnews.com,failed,,,no feed link or pattern matched
+Annahar (Kuwait),Kuwait,Gulf,https://www.annaharkw.com,failed,,,homepage HTTP 403
+Bahrain This Month,Bahrain,Gulf,https://www.bahrainthismonth.com,failed,,,no feed link or pattern matched
+Oman TV and Radio,Oman,Gulf,https://www.omaninfo.om,failed,,,homepage fetch failed
+FACT Magazine,Bahrain,Gulf,https://fact-magazine.com,ok,https://fact-magazine.com/feed/,link-tag,
+Time Out Doha,Qatar,Gulf,https://www.timeoutdoha.com,ok,https://www.timeoutdoha.com/feed,pattern,
+Shuoon Omania,Oman,Gulf,https://shuoon.om,ok,https://shuoon.om/?feed=rss2,link-tag,
+The Arabian Stories,Oman,Gulf,https://www.thearabianstories.com,failed,,,no feed link or pattern matched
+Marhaba,Qatar,Gulf,https://marhaba.qa,failed,,,no feed link or pattern matched
+Al Naba News,Oman,Gulf,https://alnaba.news,failed,,,homepage HTTP 403
+Gam Media,Kuwait,Gulf,https://gammedias.net,failed,,,no feed link or pattern matched
+Vogue Arabia,UAE,Gulf,https://www.voguearabia.com,ok,https://www.voguearabia.com/feed/rss,link-tag,
+WebTeb,UAE,Gulf,https://www.webteb.com,failed,,,no feed link or pattern matched
+GQ Middle East,UAE,Gulf,https://www.gqmiddleeast.com,ok,https://www.gqmiddleeast.com/feed/rss,link-tag,
+Al Arabiya English,Saudi Arabia,Gulf,https://english.alarabiya.net,failed,,,homepage HTTP 403
+Zawya,UAE,Gulf,https://www.zawya.com,failed,,,no feed link or pattern matched
+Al Araby Television,Qatar,Gulf,https://www.alaraby.com,ok,https://www.alaraby.com/feed/,pattern,
+Hia,Saudi Arabia,Gulf,https://www.hiamag.com,ok,https://www.hiamag.com/rss.xml,pattern,
+Al Hadath,Saudi Arabia,Gulf,https://www.alhadath.net,failed,,,homepage HTTP 403
+Rotana,Saudi Arabia,Gulf,https://rotana.net,failed,,,no feed link or pattern matched
+908 News,Oman,Gulf,https://908news.com,failed,,,homepage timeout
+Gulf Today,UAE,Gulf,https://www.gulftoday.ae,failed,,,no feed link or pattern matched
+Al Eqtisadiah,Saudi Arabia,Gulf,https://www.aleqt.com,failed,,,no feed link or pattern matched
+Umm Al-Qura,Saudi Arabia,Gulf,https://www.uqn.gov.sa,failed,,,no feed link or pattern matched
+Thmanyah,Saudi Arabia,Gulf,https://thmanyah.com,failed,,,homepage HTTP 429
+Dubai Eye 103.8,UAE,Gulf,https://www.dubaieye1038.com,failed,,,no feed link or pattern matched
+AGBI,UAE,Gulf,https://www.agbi.com,ok,https://www.agbi.com/feed/,link-tag,
+Time Out Abu Dhabi,UAE,Gulf,https://www.timeoutabudhabi.com,ok,https://www.timeoutabudhabi.com/feed,pattern,
+Al Muraba Net,Saudi Arabia,Gulf,https://www.almuraba.net,ok,https://www.almuraba.net/feed/,pattern,
+Sahm News,Saudi Arabia,Gulf,https://sahmnews.com.sa,failed,,,homepage HTTP 403
+Nabd Med,Saudi Arabia,Gulf,https://nabd.med.sa,failed,,,no feed link or pattern matched
+Al-Watan (Qatar),Qatar,Gulf,https://www.al-watan.com,failed,,,no feed link or pattern matched
+Al Arab (Qatar),Qatar,Gulf,https://alarab.qa,failed,,,no feed link or pattern matched
+Qatar TV,Qatar,Gulf,https://qtv.qa,failed,,,no feed link or pattern matched
+Marina FM,Kuwait,Gulf,http://www.marinafm.com,failed,,,no feed link or pattern matched
+Bahrain Mirror,Bahrain,Gulf,https://bahrainmirror.com,ok,https://bahrainmirror.com/rss.xml,link-tag,
+Voice of Bahrain,Bahrain,Gulf,https://www.vob.org,ok,https://www.vob.org/?feed=rss2,link-tag,
+Oman 24,Oman,Gulf,https://oman24.news,failed,,,no feed link or pattern matched
+Time Out Bahrain,Bahrain,Gulf,https://www.timeoutbahrain.com,ok,https://www.timeoutbahrain.com/feed,pattern,
+Al Sabla News,Oman,Gulf,https://alsablanews.com,ok,https://alsablanews.com/feed,link-tag,
+Al Mashhad,UAE,Gulf,https://www.almashhad.com,failed,,,no feed link or pattern matched
+Al-Ain News,UAE,Gulf,https://al-ain.com,failed,,,no feed link or pattern matched
+Elaph,Saudi Arabia,Gulf,https://elaph.com,failed,,,homepage HTTP 403
+CNBC Arabia,UAE,Gulf,https://cnbcarabia.com,failed,,,no feed link or pattern matched
+Sharjah Broadcasting Authority,UAE,Gulf,https://www.sba.net.ae,failed,,,no feed link or pattern matched
+Sputnik Arabic,UAE,Gulf,https://sarabic.ae,ok,https://sarabic.ae/export/rss2/archive/index.xml,link-tag,
+Fujairah TV,UAE,Gulf,https://www.fujairahtv.ae,failed,,,no feed link or pattern matched
+WIRED Middle East,UAE,Gulf,https://www.wired.me,ok,https://www.wired.me/feed/rss,link-tag,
+Inc. Arabia,UAE,Gulf,https://www.incarabia.com,failed,,,no feed link or pattern matched
+Forbes Middle East,UAE,Gulf,https://www.forbesmiddleeast.com,ok,https://www.forbesmiddleeast.com/feed/,pattern,
+Independent Arabia,Saudi Arabia,Gulf,https://www.independentarabia.com,ok,https://www.independentarabia.com/rss.xml,link-tag,
+Akhbrna,UAE,Gulf,https://www.akhbrna.ae,ok,https://www.akhbrna.ae/rss.xml,link-tag,
+Arrajol,Saudi Arabia,Gulf,https://www.arrajol.com,ok,https://www.arrajol.com/rss.xml,pattern,
+Foochia,UAE,Gulf,https://www.foochia.com,failed,,,no feed link or pattern matched
+Al Majalla,Saudi Arabia,Gulf,https://www.majalla.com,ok,https://www.majalla.com/rss.xml,pattern,
+CNN Business Arabic,UAE,Gulf,https://cnnbusinessarabic.com,ok,https://cnnbusinessarabic.com/rss/all.xml,pattern,
+Al Jamila,Saudi Arabia,Gulf,https://www.aljamila.com,ok,https://www.aljamila.com/rss.xml,pattern,
+Ultra Sawt,Qatar,Gulf,https://www.ultrasawt.com,ok,https://www.ultrasawt.com/rss.xml,link-tag,
+MEED,UAE,Gulf,https://www.meed.com,failed,,,no feed link or pattern matched
+Smashi,UAE,Gulf,https://smashi.tv,failed,,,no feed link or pattern matched
+Voice of Emirates,UAE,Gulf,https://www.voiceofemirates.com,failed,,,homepage HTTP 403
+Arabian Business Arabic,UAE,Gulf,https://arabic.arabianbusiness.com,failed,,,homepage HTTP 403
+MENAFN,UAE,Gulf,https://menafn.com,failed,,,no feed link or pattern matched
+Harper's Bazaar Arabia,UAE,Gulf,https://www.harpersbazaararabia.com,ok,https://www.harpersbazaararabia.com/feed,link-tag,
+Hotelier Middle East,UAE,Gulf,https://www.hoteliermiddleeast.com,ok,https://www.hoteliermiddleeast.com/feed,pattern,
+Makkah,Saudi Arabia,Gulf,https://makkahnewspaper.com,failed,,,no feed link or pattern matched
+Crimes and Courts,Kuwait,Gulf,https://cckwt.cc,failed,,,homepage fetch failed
+Lovin Dubai,UAE,Gulf,https://lovin.co,ok,https://lovin.co/feed/,pattern,
+Al Bilad,Saudi Arabia,Gulf,https://albiladdaily.com,ok,https://albiladdaily.com/feed/,link-tag,
+Al Weeam,Saudi Arabia,Gulf,https://www.alweeam.com.sa,ok,https://www.alweeam.com.sa/feed/,link-tag,
+Dar Al Sharq Group,Qatar,Gulf,https://www.daralsharq.net,failed,,,no feed link or pattern matched
+Go Dubai,UAE,Gulf,https://www.godubai.com,failed,,,no feed link or pattern matched
+BizBahrain,Bahrain,Gulf,https://www.bizbahrain.com,failed,,,no feed link or pattern matched
+Destination KSA,Saudi Arabia,Gulf,https://destinationksa.com,failed,,,homepage HTTP 403
+LuaLua TV,Bahrain,Gulf,https://lualuatv.net,failed,,,no feed link or pattern matched
+Kuwait News,Kuwait,Gulf,https://kuwaitnews.com,failed,,,homepage HTTP 403
+Virgin Radio Oman,Oman,Gulf,https://virginradiooman.com,ok,https://virginradiooman.com/feed/,pattern,
+Hi FM,Oman,Gulf,https://www.hifmradio.com,failed,,,no feed link or pattern matched
+Al-Wasat (Kuwait),Kuwait,Gulf,https://www.alwasat.com.kw,failed,,,no feed link or pattern matched
+TAG 91.1,UAE,Gulf,https://www.tag911.ae,failed,,,no feed link or pattern matched
+Al Forqan,Kuwait,Gulf,https://al-forqan.net,failed,,,homepage fetch failed
+Al Fajr,UAE,Gulf,https://alfajr-news.net,failed,,,homepage timeout
+Almajd TV Network,Saudi Arabia,Gulf,https://almajdtv.com,failed,,,homepage fetch failed
+Al-Hadath,Saudi Arabia,Gulf,https://al-hadath.com,ok,https://al-hadath.com/rss,pattern,
+Al Jazeera Mubasher,Qatar,Gulf,https://www.aljazeeramubasher.net,failed,,,no feed link or pattern matched
+Al Ray News,Saudi Arabia,Gulf,https://alraynews.net,ok,https://alraynews.net/feed,link-tag,
+Caterer Middle East,UAE,Gulf,https://www.caterermiddleeast.com,ok,https://www.caterermiddleeast.com/feed,pattern,
+Lusail,Qatar,Gulf,https://lusailnews.net,failed,,,no feed link or pattern matched
+GulfWeekly,Bahrain,Gulf,https://www.gulfweekly.com,failed,,,no feed link or pattern matched
+Campaign Middle East,UAE,Gulf,https://campaignme.com,ok,https://campaignme.com/feed/,pattern,
+TradeArabia,Bahrain,Gulf,https://www.tradearabia.com,failed,,,no feed link or pattern matched
+Oil & Gas Middle East,UAE,Gulf,https://www.oilandgasmiddleeast.com,ok,https://www.oilandgasmiddleeast.com/feed,pattern,
+Al Sawt News,Oman,Gulf,https://www.alsawtnews.com,failed,,,no feed link or pattern matched
+Oman Magazine,Oman,Gulf,https://omanmagazine.com,ok,https://omanmagazine.com/feed/,link-tag,
+Time Out Jeddah,Saudi Arabia,Gulf,https://www.timeoutjeddah.com,ok,https://www.timeoutjeddah.com/feed,pattern,
+UAE News 24/7,UAE,Gulf,https://uaenews247.com,ok,https://uaenews247.com/feed/,link-tag,
+Al Eqtisadyah,Kuwait,Gulf,https://aleqtisadyah.com,ok,https://aleqtisadyah.com/rss.xml,link-tag,
+Startup Bahrain,Bahrain,Gulf,https://startupbahrain.com,failed,,,no feed link or pattern matched
+Ghran News,Saudi Arabia,Gulf,https://ghrannews.com,failed,,,homepage HTTP 403
+Logistics Middle East,UAE,Gulf,https://www.logisticsmiddleeast.com,ok,https://www.logisticsmiddleeast.com/feed,pattern,
+Doha Magazine,Qatar,Gulf,https://www.dohamagazine.qa,ok,https://www.dohamagazine.qa/rss.xml,pattern,
+News 50,Saudi Arabia,Gulf,https://news50.sa,ok,https://news50.sa/feed/,link-tag,
+Sarahah News,Saudi Arabia,Gulf,https://www.sra7h.com,ok,https://www.sra7h.com/feed/,pattern,
+Ajman News,UAE,Gulf,https://ajmannews.ae,failed,,,no feed link or pattern matched
+Makkah News,Saudi Arabia,Gulf,https://www.makkahnews.sa,failed,,,homepage fetch failed
+QBC News,Qatar,Gulf,https://www.qbc.news,failed,,,no feed link or pattern matched
+TahawulTech,UAE,Gulf,https://www.tahawultech.com,failed,,,no feed link or pattern matched
+ARN News Centre,UAE,Gulf,https://www.arnnewscentre.ae,failed,,,no feed link or pattern matched
+FACT Magazines,UAE,Gulf,https://www.factmagazines.com,failed,,,no feed link or pattern matched
+Emirati Times,UAE,Gulf,https://emiratitimes.com,ok,https://emiratitimes.com/feed/,link-tag,
+Garb News,Saudi Arabia,Gulf,https://garbnews.net,failed,,,no feed link or pattern matched
+Riyadh Daily,Saudi Arabia,Gulf,https://alriyadhdaily.com,ok,https://alriyadhdaily.com/feed/,pattern,
+SA News,Saudi Arabia,Gulf,https://sanews.sa,ok,https://sanews.sa/feed/,link-tag,
+Q8 News,Kuwait,Gulf,https://www.q8news.com,ok,https://www.q8news.com/feed/,link-tag,
+Al Saudi News,Saudi Arabia,Gulf,https://alsaudi.news,ok,https://alsaudi.news/feed/,link-tag,
+Aviation Business Middle East,UAE,Gulf,https://www.aviationbusinessme.com,ok,https://www.aviationbusinessme.com/feed,pattern,
+Wahh News,Saudi Arabia,Gulf,https://wahhnews.com,ok,https://wahhnews.com/?feed=rss2,link-tag,
+Akhbar Al Malaha,Saudi Arabia,Gulf,https://akhbar-almalaha.com,failed,,,no feed link or pattern matched
+The Global Filipino Magazine,UAE,Gulf,https://theglobalfilipinomagazine.com,ok,https://theglobalfilipinomagazine.com/feed/,link-tag,
+Time Out Riyadh,Saudi Arabia,Gulf,https://www.timeoutriyadh.com,ok,https://www.timeoutriyadh.com/feed,pattern,
+iSaudi News,Saudi Arabia,Gulf,https://isaudinews.com,failed,,,homepage fetch failed
+Adwaa Al Watan,Saudi Arabia,Gulf,https://adwaalwatan.com,failed,,,homepage HTTP 403
+Al Kifah News,Saudi Arabia,Gulf,https://alkifahnews.com,ok,https://alkifahnews.com/feed,link-tag,
+Al Ekhbariya,Saudi Arabia,Gulf,https://www.alekhbariya.net,failed,,,no feed link or pattern matched
+Doha.news,Qatar,Gulf,https://doha.news,failed,,,no feed link or pattern matched
+Aletihad News Center,UAE,Gulf,https://en.aletihad.ae,failed,,,no feed link or pattern matched
+Construction Week,UAE,Gulf,https://www.constructionweekonline.com,ok,https://www.constructionweekonline.com/feed,pattern,
+Ajel 24,Saudi Arabia,Gulf,https://ajel-24.com,ok,https://ajel-24.com/feed,link-tag,
+Wakeel,Saudi Arabia,Gulf,https://www.wakeelkai.com,failed,,,no feed link or pattern matched
+Emirates Woman,UAE,Gulf,https://emirateswoman.com,ok,https://emirateswoman.com/feed/,pattern,
+New Souq,Saudi Arabia,Gulf,https://www.newsouq.com.sa,failed,,,no feed link or pattern matched
+Abariq News,Saudi Arabia,Gulf,https://abariqnews.com,ok,https://abariqnews.com/feed/,link-tag,
+Q8 Press,Kuwait,Gulf,https://q8-press.com,failed,,,homepage fetch failed
+The UAE Times,UAE,Gulf,https://theuaetimes.ae,failed,,,homepage fetch failed
+Dhofar News,Oman,Gulf,https://a3rasdhofar.com,failed,,,no feed link or pattern matched
+Qatar Day,Qatar,Gulf,https://qatarday.com,failed,,,no feed link or pattern matched
+Al Jasra News,Qatar,Gulf,https://aljasranews.com,ok,https://aljasranews.com/rss.xml,pattern,
+Middle East AI News,UAE,Gulf,https://www.middleeastainews.com,ok,https://www.middleeastainews.com/feed,link-tag,
+Sehatok,UAE,Gulf,https://www.sehatok.com,ok,https://www.sehatok.com/feed/,pattern,
+Al Qiyady (Leaders),UAE,Gulf,https://www.alqiyady.com,failed,,,no feed link or pattern matched
+Big News Network,UAE,Gulf,https://www.bignewsnetwork.com,failed,,,no feed link or pattern matched
+Arabic IT News Portal,UAE,Gulf,https://aitnews.com,failed,,,homepage HTTP 403
+Savoir Flair,UAE,Gulf,https://www.savoirflair.com,failed,,,homepage HTTP 403
+Erem Business,UAE,Gulf,https://www.erembusiness.com,failed,,,homepage HTTP 403
+Dubai TV,UAE,Gulf,https://www.dubaitv.ae,failed,,,no feed link or pattern matched
+Union of OIC News Agencies (UNA),Saudi Arabia,Gulf,https://una-oic.org,failed,,,homepage HTTP 403
+Dubai One,UAE,Gulf,https://www.dubaione.ae,failed,,,no feed link or pattern matched
+Sama Dubai,UAE,Gulf,https://www.samadubai.ae,failed,,,no feed link or pattern matched
+Channel 4 FM,UAE,Gulf,https://www.channel4fm.com,ok,https://www.channel4fm.com/feed/,link-tag,
+Fujairah Observer,UAE,Gulf,https://www.fujairahobserver.com,ok,https://www.fujairahobserver.com/feed/,link-tag,
+Business Chief Middle East,UAE,Gulf,https://businesschief.ae,failed,,,no feed link or pattern matched
+Fast Company Middle East,UAE,Gulf,https://fastcompanyme.com,ok,https://fastcompanyme.com/feed/,pattern,
+Al Khafji News,Saudi Arabia,Gulf,https://www.alkhafji.news,failed,,,homepage HTTP 403
+GEC Newswire,UAE,Gulf,https://gecnewswire.com,ok,https://gecnewswire.com/feed/,link-tag,
+Saudia Voice,Saudi Arabia,Gulf,https://saudiavoice.com,failed,,,homepage fetch failed
+Al Tijara Magazine,Saudi Arabia,Gulf,https://altijaramagazine.com,failed,,,homepage fetch failed
+Medina Rasd,Saudi Arabia,Gulf,https://medina-rasd.com,failed,,,homepage HTTP 403
+Bani Khalid News,Saudi Arabia,Gulf,https://www.banikhalidnews.com,failed,,,no feed link or pattern matched
+Communicate,UAE,Gulf,https://communicateonline.me,ok,https://communicateonline.me/feed/,pattern,
+UAE Times,UAE,Gulf,https://uaetimes.ae,ok,https://uaetimes.ae/feed/,link-tag,
+Economy Middle East,UAE,Gulf,https://economymiddleeast.com,ok,https://economymiddleeast.com/web-stories/feed/,link-tag,
+Middle East Construction News,UAE,Gulf,https://meconstructionnews.com,failed,,,no feed link or pattern matched
+Al Riyadh News,Saudi Arabia,Gulf,https://alriyadhnews.net,ok,https://alriyadhnews.net/feed/,link-tag,
+The Brew News,UAE,Gulf,https://thebrewnews.com,ok,https://thebrewnews.com/feed/,link-tag,
+Wamda,UAE,Gulf,https://www.wamda.com,ok,https://www.wamda.com/feed/,pattern,
+Jazan Voice,Saudi Arabia,Gulf,https://www.jazanvoice.com,ok,https://www.jazanvoice.com/feed/,link-tag,
+Al Watan News,Saudi Arabia,Gulf,https://alwatannews.sa,failed,,,no feed link or pattern matched
+Sawt Al Watan,Saudi Arabia,Gulf,https://sawt-alwatan.sa,ok,https://sawt-alwatan.sa/feed,link-tag,
+Esquire Middle East,UAE,Gulf,https://www.esquireme.com,ok,https://www.esquireme.com/feed,link-tag,
+Sada Tabuk,Saudi Arabia,Gulf,https://www.sada-tabuk.com,ok,https://www.sada-tabuk.com/?feed=rss2,link-tag,
+Taajel,Saudi Arabia,Gulf,https://www.taajel.net,failed,,,no feed link or pattern matched
+Utilities Middle East,UAE,Gulf,https://www.utilities-me.com,ok,https://www.utilities-me.com/feed,pattern,
+Images RetailME,UAE,Gulf,https://www.imagesretailme.com,ok,https://www.imagesretailme.com/feed/,link-tag,
+Aajil,Saudi Arabia,Gulf,https://aajil.sa,failed,,,no feed link or pattern matched
+Circle Live News,UAE,Gulf,https://circlelivenews.com,ok,https://circlelivenews.com/feed/,link-tag,
+Business Emirates,UAE,Gulf,https://businessemirates.ae,failed,,,no feed link or pattern matched
+Fintech News Middle East,UAE,Gulf,https://fintechnews.ae,ok,https://fintechnews.ae/feed/,link-tag,
+Samh News,Saudi Arabia,Gulf,https://samhnews.com,ok,https://samhnews.com/wordpress/feed/,link-tag,
+Dubai Standard,UAE,Gulf,https://www.dubaistandard.com,ok,https://www.dubaistandard.com/feed/,link-tag,
+Dubai Post,UAE,Gulf,https://www.dubaipost.ae,failed,,,no feed link or pattern matched
+The Arabian Post,UAE,Gulf,https://thearabianpost.com,ok,https://thearabianpost.com/feed/,link-tag,
+Haqayq News,Saudi Arabia,Gulf,https://haqayq-news.com,failed,,,homepage HTTP 403
+OGN (Oil & Gas News),UAE,Gulf,https://ognnews.com,failed,,,no feed link or pattern matched
+Fex Press,Saudi Arabia,Gulf,https://fexepress.com,failed,,,homepage fetch failed
+Sharjah News,UAE,Gulf,https://sharjahnews.ae,failed,,,homepage HTTP 403
+Property News,UAE,Gulf,https://propertynews.ae,ok,https://propertynews.ae/feed/,link-tag,
+Entrepreneur Al Arabiya,UAE,Gulf,https://entrepreneuralarabiya.com,ok,https://entrepreneuralarabiya.com/feed/,link-tag,
+Al Dstoor News,Saudi Arabia,Gulf,https://al-dstoornews.com,failed,,,homepage fetch failed
+Daily Economic Post,Saudi Arabia,Gulf,https://dailyeconomicpost.com,ok,https://dailyeconomicpost.com/feed/,pattern,
+Emirates Reporter,UAE,Gulf,https://emiratesreporter.com,failed,,,homepage fetch failed
+The Maritime Standard,UAE,Gulf,https://www.themaritimestandard.com,ok,https://www.themaritimestandard.com/feed/,link-tag,
+Eqtisad News,Saudi Arabia,Gulf,https://eqtisadnews.com,failed,,,no feed link or pattern matched
+Al Saa News,Saudi Arabia,Gulf,https://alsaanews.net,ok,https://alsaanews.net/?feed=rss2,link-tag,
+Rabea News,Saudi Arabia,Gulf,https://www.rabeanews.com,ok,https://www.rabeanews.com/feed,link-tag,
+Khaleej Morning,UAE,Gulf,https://www.khaleejmorning.com,ok,https://www.khaleejmorning.com/feed/,link-tag,
+Business Magazine UAE,UAE,Gulf,https://businessmagazineuae.com,failed,,,homepage fetch failed
+ME News 247,UAE,Gulf,https://menews247.com,failed,,,homepage HTTP 403
+Naffaj News,Saudi Arabia,Gulf,https://naffajnews.com,failed,,,no feed link or pattern matched
+UAE News 4U,UAE,Gulf,https://uaenews4u.com,ok,https://uaenews4u.com/feed/,link-tag,
+GCC Tender News,Saudi Arabia,Gulf,https://gcctendernews.com,ok,https://gcctendernews.com/feed/,link-tag,
+Barq News 24,Saudi Arabia,Gulf,https://barqnews-24.com,failed,,,homepage fetch failed
+Saudi Times,Saudi Arabia,Gulf,https://sauditimesonline.com,failed,,,homepage fetch failed
+Saudi Press,Saudi Arabia,Gulf,https://saudipress.com,ok,https://saudipress.com/rss,link-tag,
+Taif Al Youm,Saudi Arabia,Gulf,https://taifalyoum.com,failed,,,homepage HTTP 429
+Al Mashhad Al Khaleeji,Saudi Arabia,Gulf,https://almashhadalkhaleeji.com,failed,,,no feed link or pattern matched
+Health Magazine (SEHA),UAE,Gulf,https://healthmagazine.ae,ok,https://healthmagazine.ae/feed/,link-tag,
+News Middle East,UAE,Gulf,https://newsmiddleeast.ae,failed,,,homepage fetch failed
+The Business Year,UAE,Gulf,https://thebusinessyear.com,ok,https://thebusinessyear.com/feed/,link-tag,
+Al Bayan News,Saudi Arabia,Gulf,https://albayannews.net,failed,,,homepage HTTP 403
+Al-Bilad,Saudi Arabia,Gulf,https://al-bilad.com,failed,,,no feed link or pattern matched
+Food Business Gulf & Middle East,UAE,Gulf,https://foodbusinessgulf.com,failed,,,homepage fetch failed
+The Arab Hospital Magazine,UAE,Gulf,https://www.thearabhospital.com,failed,,,no feed link or pattern matched
+The Guardian,United Kingdom,Europe,https://www.theguardian.com,ok,https://www.theguardian.com/rss,pattern,
+BBC,United Kingdom,Europe,https://www.bbc.com,failed,,,no feed link or pattern matched
+Der Spiegel,Germany,Europe,https://www.spiegel.de,ok,https://www.spiegel.de/schlagzeilen/index.rss,link-tag,
+El País,Spain,Europe,https://elpais.com,failed,,,homepage HTTP 403
+Wirtualna Polska (WP Wiadomości),Poland,Europe,https://wiadomosci.wp.pl,ok,https://wiadomosci.wp.pl/rss/aktualnosci,link-tag,
+Onet,Poland,Europe,https://www.onet.pl,failed,,,no feed link or pattern matched
+T-Online,Germany,Europe,https://www.t-online.de,ok,https://www.t-online.de/feed.rss,link-tag,
+Le Monde,France,Europe,https://www.lemonde.fr,ok,https://www.lemonde.fr/en/rss/une.xml,link-tag,
+La Repubblica,Italy,Europe,https://www.repubblica.it,ok,https://www.repubblica.it/en/rss,pattern,
+Bild,Germany,Europe,https://www.bild.de,ok,"http://www.bild.de/rss-feeds/rss-16725492,feed=home.bild.html",link-tag,
+Corriere della Sera,Italy,Europe,https://www.corriere.it,failed,,,no feed link or pattern matched
+El Mundo,Spain,Europe,https://www.elmundo.es,ok,https://www.elmundo.es/rss/googlenews/portada.xml,link-tag,
+Die Welt,Germany,Europe,https://www.welt.de,failed,,,no feed link or pattern matched
+iDNES.cz,Czechia,Europe,https://www.idnes.cz,ok,https://servis.idnes.cz/rss.aspx,link-tag,
+Focus Online,Germany,Europe,https://www.focus.de,ok,https://www.focus.de/rss,pattern,
+ABC,Spain,Europe,https://www.abc.es,ok,https://www.abc.es/rss/2.0/portada/,link-tag,
+La Vanguardia,Spain,Europe,https://www.lavanguardia.com,ok,https://www.lavanguardia.com/rss/home.xml,link-tag,
+NU.nl,Netherlands,Europe,https://www.nu.nl,ok,https://www.nu.nl/rss,pattern,
+n-tv,Germany,Europe,https://www.n-tv.de,ok,https://www.n-tv.de/rss,link-tag,
+Novinky.cz,Czechia,Europe,https://www.novinky.cz,ok,https://www.novinky.cz/rss,pattern,
+VG,Norway,Europe,https://www.vg.no,ok,https://www.vg.no/rss/feed/?format=rss,link-tag,
+El Español,Spain,Europe,https://www.elespanol.com,ok,https://www.elespanol.com/rss/,link-tag,
+Aftonbladet,Sweden,Europe,https://www.aftonbladet.se,failed,,,no feed link or pattern matched
+Ouest-France,France,Europe,https://www.ouest-france.fr,ok,https://www.ouest-france.fr/rss.xml,pattern,
+Algemeen Dagblad,Netherlands,Europe,https://www.ad.nl,ok,https://www.ad.nl/rss.xml,pattern,
+BFM TV,France,Europe,https://www.bfmtv.com,failed,,,no feed link or pattern matched
+El Confidencial,Spain,Europe,https://www.elconfidencial.com,failed,,,no feed link or pattern matched
+Il Fatto Quotidiano,Italy,Europe,https://www.ilfattoquotidiano.it,ok,https://www.ilfattoquotidiano.it/feed/,link-tag,
+Expressen,Sweden,Europe,https://www.expressen.se,failed,,,no feed link or pattern matched
+Index.hr,Croatia,Europe,https://www.index.hr,ok,https://www.index.hr/rss,pattern,
+Het Laatste Nieuws,Belgium,Europe,https://www.hln.be,ok,https://www.hln.be/rss.xml,pattern,
+Dagbladet,Norway,Europe,https://www.dagbladet.no,failed,,,no feed link or pattern matched
+Iltalehti,Finland,Europe,https://www.iltalehti.fi,ok,https://www.iltalehti.fi/rss.xml,link-tag,
+Proto Thema,Greece,Europe,https://www.protothema.gr,ok,https://www.protothema.gr/rss,pattern,
+El Economista,Spain,Europe,https://www.eleconomista.es,failed,,,homepage HTTP 403
+Ekstra Bladet,Denmark,Europe,https://ekstrabladet.dk,failed,,,no feed link or pattern matched
+Jutarnji list,Croatia,Europe,https://www.jutarnji.hr,ok,https://www.jutarnji.hr/feed/,pattern,
+Okdiario,Spain,Europe,https://okdiario.com,ok,https://okdiario.com/feed/,pattern,
+La Razón,Spain,Europe,https://www.larazon.es,ok,https://www.larazon.es/?outputType=xml,link-tag,
+Il Messaggero,Italy,Europe,https://www.ilmessaggero.it,ok,https://www.ilmessaggero.it/rss/home.xml,link-tag,
+actu.fr,France,Europe,https://actu.fr,failed,,,homepage HTTP 403
+B.T.,Denmark,Europe,https://www.bt.dk,failed,,,no feed link or pattern matched
+Nova.rs,Serbia,Europe,https://nova.rs,ok,https://nova.rs/feed/,pattern,
+Daily Mail,United Kingdom,Europe,https://www.dailymail.com,failed,,,homepage HTTP 403
+Reuters,United Kingdom,Europe,https://www.reuters.com,failed,,,homepage HTTP 401
+The Daily Telegraph,United Kingdom,Europe,https://www.telegraph.co.uk,ok,https://www.telegraph.co.uk/rss,pattern,
+The Independent,United Kingdom,Europe,https://www.independent.co.uk,ok,https://www.independent.co.uk/us/rss,link-tag,
+Deutsche Welle,Germany,Europe,https://www.dw.com,failed,,,no feed link or pattern matched
+The Sun,United Kingdom,Europe,https://www.thesun.co.uk,ok,https://www.thesun.co.uk/feed/,link-tag,
+Daily Mirror,United Kingdom,Europe,https://www.mirror.co.uk,ok,https://www.mirror.co.uk/rss.xml,link-tag,
+RIA Novosti,Russia,Europe,https://ria.ru,ok,https://ria.ru/export/rss2/archive/index.xml,link-tag,
+Sky News,United Kingdom,Europe,https://news.sky.com,failed,,,homepage HTTP 403
+Daily Express,United Kingdom,Europe,https://www.express.co.uk,failed,,,no feed link or pattern matched
+Lenta.ru,Russia,Europe,https://lenta.ru,ok,https://lenta.ru/rss/google-newsstand/main/,link-tag,
+Interia Wydarzenia,Poland,Europe,https://wydarzenia.interia.pl,ok,https://wydarzenia.interia.pl/feed,link-tag,
+SAPO,Portugal,Europe,https://sapo.pt,ok,https://sapo.pt/rss/destaques,link-tag,
+Le Figaro,France,Europe,https://www.lefigaro.fr,failed,,,no feed link or pattern matched
+The Irish Times,Ireland,Europe,https://www.irishtimes.com,failed,,,no feed link or pattern matched
+ITV News,United Kingdom,Europe,https://www.itv.com,failed,,,homepage timeout
+Süddeutsche Zeitung,Germany,Europe,https://www.sueddeutsche.de,failed,,,no feed link or pattern matched
+ANSA,Italy,Europe,https://www.ansa.it,ok,https://www.ansa.it/rss.xml,pattern,
+tagesschau.de,Germany,Europe,https://www.tagesschau.de,ok,https://www.tagesschau.de/index~atom.xml,link-tag,
+Frankfurter Allgemeine Zeitung,Germany,Europe,https://www.faz.net,ok,https://www.faz.net/rss/aktuell/,link-tag,
+ORF.at,Austria,Europe,https://orf.at,ok,https://rss.orf.at/news.xml,link-tag,
+Yle,Finland,Europe,https://yle.fi,failed,,,no feed link or pattern matched
+20 minutos,Spain,Europe,https://www.20minutos.es,ok,https://www.20minutos.es/rss/,link-tag,
+Le Parisien,France,Europe,https://www.leparisien.fr,failed,,,homepage HTTP 403
+RTVE,Spain,Europe,https://www.rtve.es,failed,,,no feed link or pattern matched
+NOS,Netherlands,Europe,https://nos.nl,ok,https://nos.nl/rss.xml,pattern,
+Index.hu,Hungary,Europe,https://index.hu,ok,https://index.hu/24ora/rss/,link-tag,
+RTÉ,Ireland,Europe,https://www.rte.ie,failed,,,no feed link or pattern matched
+Tgcom24,Italy,Europe,https://www.tgcom24.mediaset.it,ok,https://www.tgcom24.mediaset.it/rss,pattern,
+Handelsblatt,Germany,Europe,https://www.handelsblatt.com,failed,,,no feed link or pattern matched
+NRK,Norway,Europe,https://www.nrk.no,ok,https://www.nrk.no/toppsaker.rss,link-tag,
+De Telegraaf,Netherlands,Europe,https://www.telegraaf.nl,ok,https://www.telegraaf.nl/rss,pattern,
+Tagesspiegel,Germany,Europe,https://www.tagesspiegel.de,failed,,,no feed link or pattern matched
+Libération,France,Europe,https://www.liberation.fr,failed,,,homepage HTTP 403
+Der Standard,Austria,Europe,https://www.derstandard.at,ok,https://www.derstandard.at/rss,pattern,
+Stern,Germany,Europe,https://www.stern.de,failed,,,no feed link or pattern matched
+Bayerischer Rundfunk (BR),Germany,Europe,https://www.br.de,failed,,,no feed link or pattern matched
+Westdeutscher Rundfunk,Germany,Europe,https://www1.wdr.de,ok,https://www1.wdr.de/uebersicht-100.feed,link-tag,
+Ukrainska Pravda,Ukraine,Europe,https://www.pravda.com.ua,ok,https://www.pravda.com.ua/rss/,link-tag,
+La Stampa,Italy,Europe,https://www.lastampa.it,ok,https://www.lastampa.it/rss/copertina.xml,link-tag,
+Sky TG24,Italy,Europe,https://tg24.sky.it,failed,,,no feed link or pattern matched
+elDiario.es,Spain,Europe,https://www.eldiario.es,ok,https://www.eldiario.es/rss/,link-tag,
+Norddeutscher Rundfunk,Germany,Europe,https://www.ndr.de,ok,https://www.ndr.de/index~atom.xml,link-tag,
+Seznam Zprávy,Czechia,Europe,https://www.seznamzpravy.cz,ok,https://www.seznamzpravy.cz/rss,pattern,
+Delfi (Lithuania),Lithuania,Europe,https://www.delfi.lt,ok,https://www.delfi.lt/rss,pattern,
+Il Sole 24 Ore,Italy,Europe,https://www.ilsole24ore.com,ok,https://www.ilsole24ore.com/rss/homepage.xml,link-tag,
+SVT,Sweden,Europe,https://www.svt.se,ok,https://www.svt.se/rss.xml,link-tag,
+Vedomosti,Russia,Europe,https://www.vedomosti.ru,ok,https://vedomosti.ru/rss/articles,link-tag,
+TVN24,Poland,Europe,https://tvn24.pl,ok,https://tvn24.pl/najnowsze.xml,link-tag,
+DR,Denmark,Europe,https://www.dr.dk,failed,,,no feed link or pattern matched
+El Periódico,Spain,Europe,https://www.elperiodico.com,failed,,,homepage HTTP 403
+Siol,Slovenia,Europe,https://siol.net,ok,https://siol.net/feeds/latest,link-tag,
+20 minutes,France,Europe,https://www.20minutes.fr,ok,https://www.20minutes.fr/feeds/rss-une.xml,link-tag,
+Ilta-Sanomat,Finland,Europe,https://www.is.fi,failed,,,no feed link or pattern matched
+Kronen Zeitung,Austria,Europe,https://www.krone.at,ok,https://api.krone.at/v1/rss/rssfeed-google.xml?id=2311992,link-tag,
+Money.pl,Poland,Europe,https://www.money.pl,ok,https://www.money.pl/rss/rss.xml,link-tag,
+Europa Press,Spain,Europe,https://www.europapress.es,ok,https://www.europapress.es/rss/rss.aspx?ch=94,link-tag,
+VRT,Belgium,Europe,https://www.vrt.be,failed,,,no feed link or pattern matched
+Schweizer Radio und Fernsehen,Switzerland,Europe,https://w.srf.ch,failed,,,no feed link or pattern matched
+TV 2 News (Denmark),Denmark,Europe,https://nyheder.tv2.dk,failed,,,no feed link or pattern matched
+Blick,Switzerland,Europe,https://www.blick.ch,ok,https://www.blick.ch/rss,pattern,
+Mitteldeutscher Rundfunk,Germany,Europe,https://www.mdr.de,ok,https://www.mdr.de/index~atom.xml,link-tag,
+RTL,Germany,Europe,https://www.rtl.de,failed,,,no feed link or pattern matched
+TV 2 (Norway),Norway,Europe,https://www.tv2.no,ok,https://www.tv2.no/rss/all.xml,pattern,
+B92,Serbia,Europe,https://www.b92.net,ok,https://www.b92.net/feed/,pattern,
+Südwestrundfunk,Germany,Europe,https://www.swr.de,ok,https://www.swr.de/~atom/index.xml,link-tag,
+Helsingin Sanomat,Finland,Europe,https://www.hs.fi,failed,,,no feed link or pattern matched
+La Dépêche du Midi,France,Europe,https://www.ladepeche.fr,ok,https://www.ladepeche.fr/rss.xml,link-tag,
+Münchner Merkur,Germany,Europe,https://www.merkur.de,failed,,,no feed link or pattern matched
+in.gr,Greece,Europe,https://www.in.gr,ok,https://www.in.gr/feed/,pattern,
+Dagens Nyheter,Sweden,Europe,https://www.dn.se,ok,https://www.dn.se/rss/,link-tag,
+Fanpage.it,Italy,Europe,https://www.fanpage.it,failed,,,homepage HTTP 403
+Sud-Ouest,France,Europe,https://www.sudouest.fr,failed,,,homepage fetch failed
+Business Insider Polska,Poland,Europe,https://businessinsider.com.pl,ok,https://businessinsider.com.pl/.feed,link-tag,
+Cadena SER,Spain,Europe,https://cadenaser.com,failed,,,homepage HTTP 403
+Digi24,Romania,Europe,https://www.digi24.ro,ok,https://www.digi24.ro/rss,link-tag,
+Pravda,Slovakia,Europe,https://www.pravda.sk,failed,,,no feed link or pattern matched
+Blic,Serbia,Europe,https://www.blic.rs,ok,https://www.blic.rs/feed/rss/,pattern,
+TSN,Ukraine,Europe,https://tsn.ua,ok,https://tsn.ua/feed/,pattern,
+Obozrevatel,Ukraine,Europe,https://www.obozrevatel.com,failed,,,homepage HTTP 403
+HotNews,Romania,Europe,https://hotnews.ro,ok,https://hotnews.ro/feed,link-tag,
+Radiotelevizija Slovenija,Slovenia,Europe,https://www.rtvslo.si,failed,,,no feed link or pattern matched
+Rai News,Italy,Europe,https://www.rainews.it,failed,,,no feed link or pattern matched
+Het Nieuwsblad,Belgium,Europe,https://www.nieuwsblad.be,ok,https://www.nieuwsblad.be/rss,pattern,
+La Voz de Galicia,Spain,Europe,https://www.lavozdegalicia.es,ok,https://www.lavozdegalicia.es/index.xml,pattern,
+Blesk,Czechia,Europe,https://www.blesk.cz,ok,https://www.blesk.cz/rss,pattern,
+Klix.ba,Bosnia and Herzegovina,Europe,https://www.klix.ba,ok,https://www.klix.ba/rss,link-tag,
+Berliner Zeitung,Germany,Europe,https://www.berliner-zeitung.de,ok,https://www.berliner-zeitung.de/feed/rss/,pattern,
+Kurir,Serbia,Europe,https://www.kurir.rs,ok,https://www.kurir.rs/rss,link-tag,
+Dagospia,Italy,Europe,https://www.dagospia.com,ok,https://www.dagospia.com/feed/rss/,pattern,
+Rzeczpospolita,Poland,Europe,https://www.rp.pl,ok,https://www.rp.pl/rss_main,link-tag,
+Frankfurter Rundschau,Germany,Europe,https://www.fr.de,failed,,,no feed link or pattern matched
+24.hu,Hungary,Europe,https://24.hu,ok,https://24.hu/feed/,link-tag,
+TV Nova,Czechia,Europe,https://nova.cz,failed,,,homepage HTTP 403
+24sata,Croatia,Europe,https://www.24sata.hr,ok,https://www.24sata.hr/feeds/najnovije.xml,link-tag,
+The New Voice of Ukraine,Ukraine,Europe,https://nv.ua,ok,https://nv.ua/ukr/rss/all.xml,link-tag,
+Topky,Slovakia,Europe,https://www.topky.sk,ok,https://www.topky.sk/rss/8/TOPKY,link-tag,
+Bankier.pl,Poland,Europe,https://www.bankier.pl,failed,,,no feed link or pattern matched
+Newsit,Greece,Europe,https://www.newsit.gr,ok,https://www.newsit.gr/feed/,link-tag,
+Adevărul,Romania,Europe,https://adevarul.ro,ok,https://adevarul.ro/rss/index,link-tag,
+Antena 3,Spain,Europe,https://www.antena3.com,ok,https://www.antena3.com/rss/347795.xml,link-tag,
+Telex,Hungary,Europe,https://telex.hu,ok,https://telex.hu/rss,pattern,
+Libertatea,Romania,Europe,https://www.libertatea.ro,ok,https://www.libertatea.ro/feed,pattern,
+Libertad Digital,Spain,Europe,https://www.libertaddigital.com,ok,https://www.libertaddigital.com/rss.xml,link-tag,
+Portfolio,Hungary,Europe,https://www.portfolio.hu,ok,https://www.portfolio.hu/rss/all.xml,link-tag,
+iefimerida,Greece,Europe,https://www.iefimerida.gr,ok,https://www.iefimerida.gr/rss.xml,link-tag,
+15min,Lithuania,Europe,https://www.15min.lt,ok,https://www.15min.lt/rss,pattern,
+HVG,Hungary,Europe,https://hvg.hu,ok,https://hvg.hu/rss,pattern,
+Večernji list,Croatia,Europe,https://www.vecernji.hr,ok,https://www.vecernji.hr/feeds/latest,link-tag,
+Midi Libre,France,Europe,https://www.midilibre.fr,ok,https://www.midilibre.fr/rss.xml,link-tag,
+24ur,Slovenia,Europe,https://www.24ur.com,ok,https://www.24ur.com/rss,link-tag,
+El Correo,Spain,Europe,https://www.elcorreo.com,ok,https://www.elcorreo.com/rss/2.0/?section=,link-tag,
+La Sexta,Spain,Europe,https://www.lasexta.com,ok,https://www.lasexta.com/rss/348128.xml,link-tag,
+Fakt,Poland,Europe,https://www.fakt.pl,ok,https://www.fakt.pl/rss-articles.xml,link-tag,
+Paris Match,France,Europe,https://www.parismatch.com,ok,https://www.parismatch.com/feed/,pattern,
+La Dernière Heure,Belgium,Europe,https://www.dhnet.be,ok,https://www.dhnet.be/rss,pattern,
+RBC Ukraine,Ukraine,Europe,https://www.rbc.ua,ok,https://www.rbc.ua/static/rss/all.rus.rss.xml,link-tag,
+Cadena COPE,Spain,Europe,https://www.cope.es,ok,https://www.cope.es/api/es/news/rss.xml,link-tag,
+oe24,Austria,Europe,https://www.oe24.at,failed,,,no feed link or pattern matched
+Le Dauphiné Libéré,France,Europe,https://www.ledauphine.com,ok,https://www.ledauphine.com/rss,pattern,
+Ziare.com,Romania,Europe,https://ziare.com,ok,https://ziare.com/rss/breaking_news.xml,link-tag,
+TF1 info,France,Europe,https://www.tf1info.fr,ok,https://www.tf1info.fr/feeds/rss-une.xml,link-tag,
+Correio da Manhã,Portugal,Europe,https://www.cmjornal.pt,failed,,,homepage fetch failed
+Morgunblaðið,Iceland,Europe,https://www.mbl.is,failed,,,homepage HTTP 403
+Expresso,Portugal,Europe,https://expresso.pt,failed,,,homepage HTTP 403
+Franceinfo,France,Europe,https://www.franceinfo.fr,failed,,,no feed link or pattern matched
+CdM,Montenegro,Europe,https://www.cdm.me,failed,,,no feed link or pattern matched
+ZDFheute,Germany,Europe,https://www.zdfheute.de,ok,https://www.zdfheute.de/rss/zdf/nachrichten,link-tag,
+The Times,United Kingdom,Europe,https://www.thetimes.com,failed,,,no feed link or pattern matched
+Financial Times,United Kingdom,Europe,https://www.ft.com,failed,,,homepage HTTP 403
+Metro,United Kingdom,Europe,https://metro.co.uk,ok,https://metro.co.uk/feed/,link-tag,
+Die Zeit,Germany,Europe,https://www.zeit.de,failed,,,homepage HTTP 403
+Evening Standard,United Kingdom,Europe,https://www.standard.co.uk,ok,https://www.standard.co.uk/rss,link-tag,
+Interfax,Russia,Europe,https://www.interfax.ru,ok,https://www.interfax.ru/rss,link-tag,
+Les Échos,France,Europe,https://www.lesechos.fr,failed,,,homepage HTTP 403
+Radio France,France,Europe,https://www.radiofrance.fr,failed,,,no feed link or pattern matched
+Delfi,Estonia,Europe,https://www.delfi.ee,failed,,,no feed link or pattern matched
+L'Express,France,Europe,https://www.lexpress.fr,ok,https://www.lexpress.fr/rss/all.xml,pattern,
+Meduza,Latvia,Europe,https://meduza.io,ok,https://meduza.io/rss/all,link-tag,
+De Volkskrant,Netherlands,Europe,https://www.volkskrant.nl,ok,https://www.volkskrant.nl/rss.xml,pattern,
+Expansión,Spain,Europe,https://www.expansion.com,ok,https://www.expansion.com/rss/googlenews/portada.xml,link-tag,
+NRC,Netherlands,Europe,https://www.nrc.nl,ok,https://www.nrc.nl/rss/,link-tag,
+Belarusian Telegraph Agency,Belarus,Europe,https://belta.by,ok,https://belta.by/rss,pattern,
+Aftenposten,Norway,Europe,https://www.aftenposten.no,ok,https://www.aftenposten.no/rss,pattern,
+Le Soir,Belgium,Europe,https://www.lesoir.be,failed,,,homepage HTTP 403
+Svenska Dagbladet,Sweden,Europe,https://www.svd.se,failed,,,no feed link or pattern matched
+E24,Norway,Europe,https://e24.no,ok,https://e24.no/rss,pattern,
+Politiken,Denmark,Europe,https://politiken.dk,failed,,,no feed link or pattern matched
+Nova,Bulgaria,Europe,https://nova.bg,ok,https://nova.bg/rss/latest,link-tag,
+Berlingske,Denmark,Europe,https://www.berlingske.dk,failed,,,no feed link or pattern matched
+Dnevni avaz,Bosnia and Herzegovina,Europe,https://avaz.ba,ok,https://avaz.ba/rss,link-tag,
+Vísir.is,Iceland,Europe,https://www.visir.is,ok,https://www.visir.is/rss/all.xml,pattern,
+Blitz,Bulgaria,Europe,https://blitz.bg,failed,,,homepage HTTP 403
+Top Santé,France,Europe,https://www.topsante.com,ok,https://www.topsante.com/feed/,pattern,
+Vijesti,Montenegro,Europe,https://www.vijesti.me,ok,https://www.vijesti.me/rss,link-tag,
+Latvijas Avīze,Latvia,Europe,https://www.la.lv,ok,https://www.la.lv/feed/,pattern,
+Cinco Días,Spain,Europe,https://cincodias.elpais.com,failed,,,homepage HTTP 403
+ECO,Portugal,Europe,https://eco.sapo.pt,ok,https://eco.sapo.pt/feed/,link-tag,
+Kommersant,Russia,Europe,https://www.kommersant.ru,failed,,,no feed link or pattern matched
+The i Paper,United Kingdom,Europe,https://inews.co.uk,ok,https://inews.co.uk/feed/,pattern,
+SWI swissinfo.ch,Switzerland,Europe,https://www.swissinfo.ch,failed,,,no feed link or pattern matched
+Forbes Russia,Russia,Europe,https://www.forbes.ru,failed,,,no feed link or pattern matched
+Le Point,France,Europe,https://www.lepoint.fr,failed,,,homepage HTTP 403
+Estonian Public Broadcasting,Estonia,Europe,https://www.err.ee,failed,,,homepage HTTP 403
+WirtschaftsWoche,Germany,Europe,https://www.wiwo.de,failed,,,no feed link or pattern matched
+Mediapart,France,Europe,https://www.mediapart.fr,failed,,,no feed link or pattern matched
+Tages-Anzeiger,Switzerland,Europe,https://www.tagesanzeiger.ch,failed,,,homepage fetch failed
+Times of Malta,Malta,Europe,https://timesofmalta.com,ok,https://timesofmalta.com/rss,pattern,
+Deutsches Ärzteblatt,Germany,Europe,https://www.aerzteblatt.de,ok,https://www.aerzteblatt.de/rss/news,link-tag,
+Het Financieele Dagblad,Netherlands,Europe,https://fd.nl,ok,https://fd.nl/?rss,link-tag,
+Dagens Næringsliv,Norway,Europe,https://www.dn.no,failed,,,no feed link or pattern matched
+De Tijd,Belgium,Europe,https://www.tijd.be,failed,,,homepage HTTP 403
+Medycyna Praktyczna,Poland,Europe,https://www.mp.pl,failed,,,no feed link or pattern matched
+Sovetskaya Belorussiya – Belarus' Segodnya,Belarus,Europe,https://www.sb.by,failed,,,homepage HTTP 403
+Kauppalehti,Finland,Europe,https://www.kauppalehti.fi,failed,,,no feed link or pattern matched
+Børsen,Denmark,Europe,https://borsen.dk,ok,https://borsen.dk/rss,pattern,
+Ziarul Financiar,Romania,Europe,https://www.zf.ro,ok,https://www.zf.ro/feed/,pattern,
+Jornal de Negócios,Portugal,Europe,https://www.jornaldenegocios.pt,failed,,,homepage fetch failed
+Puls Biznesu,Poland,Europe,https://www.pb.pl,failed,,,no feed link or pattern matched
+MaltaToday,Malta,Europe,https://www.maltatoday.com.mt,failed,,,homepage HTTP 403
+BalkanWeb,Albania,Europe,https://www.balkanweb.com,ok,https://www.balkanweb.com/feed/,link-tag,
+L'essentiel,Luxembourg,Europe,https://www.lessentiel.lu,failed,,,no feed link or pattern matched
+Philenews (Phileleftheros),Cyprus,Europe,https://www.philenews.com,ok,https://www.philenews.com/feed/,pattern,
+Pharmazeutische Zeitung,Germany,Europe,https://www.pharmazeutische-zeitung.de,failed,,,no feed link or pattern matched
+Gazeta Tema,Albania,Europe,https://www.gazetatema.net,failed,,,no feed link or pattern matched
+Time.mk,North Macedonia,Europe,https://time.mk,failed,,,homepage HTTP 403
+SigmaLive,Cyprus,Europe,https://www.sigmalive.com,ok,https://www.sigmalive.com/rss,pattern,
+Telegrafi,Kosovo,Europe,https://telegrafi.com,ok,https://telegrafi.com/feeds/feed.rss,link-tag,
+cash,Switzerland,Europe,https://www.cash.ch,ok,https://www.cash.ch/rss-article.xml,link-tag,
+Gazeta Express,Kosovo,Europe,https://www.gazetaexpress.com,failed,,,homepage HTTP 403
+Noi.md,Moldova,Europe,https://noi.md,ok,https://noi.md/feed/,pattern,
+Pro TV Chișinău,Moldova,Europe,https://protv.md,ok,https://protv.md/rss,link-tag,
+Tochka,North Macedonia,Europe,https://tocka.com.mk,ok,https://tocka.com.mk/rss,pattern,
+GB News,United Kingdom,Europe,https://www.gbnews.com,ok,https://www.gbnews.com/feeds/feed.rss,link-tag,
+Redacción Médica,Spain,Europe,https://www.redaccionmedica.com,ok,https://www.redaccionmedica.com/rss/,link-tag,
+The Economist,United Kingdom,Europe,https://www.economist.com,failed,,,homepage HTTP 403
+Euronews,Belgium,Europe,https://www.euronews.com,ok,https://www.euronews.com/rss,pattern,
+TASS,Russia,Europe,https://tass.ru,failed,,,no feed link or pattern matched
+France 24,France,Europe,https://www.france24.com,ok,https://www.france24.com/en/rss,link-tag,
+Politico Europe,Belgium,Europe,https://www.politico.eu,failed,,,no feed link or pattern matched
+La Tribune,France,Europe,https://www.latribune.fr,failed,,,no feed link or pattern matched
+Europe 1,France,Europe,https://www.europe1.fr,ok,https://www.europe1.fr/rss.xml,link-tag,
+apotheke adhoc,Germany,Europe,https://www.apotheke-adhoc.de,ok,https://www.apotheke-adhoc.de/rss.xml,pattern,
+The Kyiv Independent,Ukraine,Europe,https://kyivindependent.com,ok,https://kyivindependent.com/news-archive/rss/,link-tag,
+Diari d'Andorra,Andorra,Europe,https://www.diariandorra.ad,ok,https://www.diariandorra.ad/rss/home.xml,link-tag,
+Virgule,Luxembourg,Europe,https://www.virgule.lu,ok,https://www.virgule.lu/rss,pattern,
+Altaveu,Andorra,Europe,https://www.altaveu.com,failed,,,no feed link or pattern matched
+City A.M.,United Kingdom,Europe,https://www.cityam.com,ok,https://www.cityam.com/feed/,link-tag,
+manager magazin,Germany,Europe,https://www.manager-magazin.de,ok,https://www.manager-magazin.de/news/index.rss,link-tag,
+Apotheken Umschau,Germany,Europe,https://www.apotheken-umschau.de,failed,,,homepage HTTP 403
+Santé Magazine,France,Europe,https://www.santemagazine.fr,ok,https://www.santemagazine.fr/feeds/rss,link-tag,
+The Lancet,United Kingdom,Europe,https://www.thelancet.com,failed,,,homepage HTTP 403
+Finanz und Wirtschaft,Switzerland,Europe,https://www.fuw.ch,failed,,,homepage fetch failed
+San Marino RTV,San Marino,Europe,https://sanmarinortv.sm,failed,,,homepage HTTP 403
+Läkartidningen,Sweden,Europe,https://lakartidningen.se,ok,https://lakartidningen.se/feed/,link-tag,
+Le Quotidien du Médecin,France,Europe,https://www.lequotidiendumedecin.fr,ok,https://www.lequotidiendumedecin.fr/rss.xml,pattern,
+Dagens Medicin,Sweden,Europe,https://www.dagensmedicin.se,ok,https://www.dagensmedicin.se/rss,pattern,
+Puls Medycyny,Poland,Europe,https://pulsmedycyny.pl,failed,,,no feed link or pattern matched
+Dagens Medisin,Norway,Europe,https://www.dagensmedisin.no,failed,,,no feed link or pattern matched
+Le Quotidien du Pharmacien,France,Europe,https://www.lequotidiendupharmacien.fr,ok,https://www.lequotidiendupharmacien.fr/rss.xml,pattern,
+Medisch Contact,Netherlands,Europe,https://www.medischcontact.nl,failed,,,no feed link or pattern matched
+Quotidiano Sanità,Italy,Europe,https://www.quotidianosanita.it,ok,https://www.quotidianosanita.it/feed/,link-tag,
+Vademecum,Russia,Europe,https://vademec.ru,ok,https://vademec.ru/rss,pattern,
+New Statesman,United Kingdom,Europe,https://www.newstatesman.com,ok,https://www.newstatesman.com/feed,link-tag,
+Ärzte Zeitung,Germany,Europe,https://www.aerztezeitung.de,failed,,,homepage fetch failed
+Pulse Today,United Kingdom,Europe,https://www.pulsetoday.co.uk,ok,https://www.pulsetoday.co.uk/feed/,pattern,
+Gaceta Médica,Spain,Europe,https://gacetamedica.com,ok,https://gacetamedica.com/feed/,link-tag,
+Agence France-Presse (AFP),France,Europe,https://www.afp.com,failed,,,homepage HTTP 403
+Nursing Times,United Kingdom,Europe,https://www.nursingtimes.net,ok,https://www.nursingtimes.net/feed/,link-tag,
+Deutsche Apotheker Zeitung,Germany,Europe,https://www.deutsche-apotheker-zeitung.de,failed,,,no feed link or pattern matched
+Pharmvestnik,Russia,Europe,https://pharmvestnik.ru,failed,,,no feed link or pattern matched
+ConSalud,Spain,Europe,https://www.consalud.es,ok,https://www.consalud.es/feed/,link-tag,
+Health Service Journal,United Kingdom,Europe,https://www.hsj.co.uk,ok,https://www.hsj.co.uk/20703.rss,link-tag,
+The BMJ,United Kingdom,Europe,https://www.bmj.com,ok,https://www.bmj.com/rss.xml,pattern,
+EUobserver,Belgium,Europe,https://euobserver.com,ok,https://euobserver.com/feed/,link-tag,
+AboutPharma,Italy,Europe,https://www.aboutpharma.com,failed,,,no feed link or pattern matched
+The Pharmaceutical Journal,United Kingdom,Europe,https://pharmaceutical-journal.com,ok,https://pharmaceutical-journal.com/feed,link-tag,
+Sifted,United Kingdom,Europe,https://sifted.eu,ok,https://sifted.eu/feed/,pattern,
+Diario Médico,Spain,Europe,https://www.diariomedico.com,ok,https://www.diariomedico.com/feed/,pattern,
+Healthcare in Europe,Germany,Europe,https://healthcare-in-europe.com,failed,,,no feed link or pattern matched
+Libertas,San Marino,Europe,https://www.libertas.sm,ok,https://www.libertas.sm/feed/,link-tag,
+Monaco Life,Monaco,Europe,https://monacolife.net,ok,https://monacolife.net/feed/,link-tag,
+TVMONACO,Monaco,Europe,https://tvmonaco.com,failed,,,no feed link or pattern matched
+Börsen-Zeitung,Germany,Europe,https://www.boersen-zeitung.de,failed,,,no feed link or pattern matched
+MedWatch,Denmark,Europe,https://medwatch.dk,failed,,,no feed link or pattern matched
+Zorgvisie,Netherlands,Europe,https://www.zorgvisie.nl,failed,,,homepage HTTP 503
+Diariofarma,Spain,Europe,https://diariofarma.com,ok,https://diariofarma.com/feed,link-tag,
+RT,Russia,Europe,https://www.rt.com,ok,https://www.rt.com/feed/,pattern,
+The Spectator,United Kingdom,Europe,https://spectator.co.uk,failed,,,no feed link or pattern matched
+dpa,Germany,Europe,https://www.dpa.com,failed,,,no feed link or pattern matched
+PharmaTimes,United Kingdom,Europe,https://pharmatimes.com,ok,https://pharmatimes.com/feed/,link-tag,
+PMLiVE,United Kingdom,Europe,https://pmlive.com,ok,https://pmlive.com/feed/,link-tag,
+PharmaStar,Italy,Europe,https://www.pharmastar.it,ok,https://www.pharmastar.it/rss,pattern,
+pharmaphorum,United Kingdom,Europe,https://pharmaphorum.com,ok,https://pharmaphorum.com/rss.xml,pattern,
+Labiotech,Germany,Europe,https://www.labiotech.eu,ok,https://www.labiotech.eu/feed/,pattern,
+European Pharmaceutical Review,United Kingdom,Europe,https://www.europeanpharmaceuticalreview.com,failed,,,no feed link or pattern matched
+Pharmaceutical Technology,United Kingdom,Europe,https://www.pharmaceutical-technology.com,ok,https://www.pharmaceutical-technology.com/feed/,link-tag,
+Indiatimes,India,India,https://www.indiatimes.com,failed,,,no feed link or pattern matched
+The Times of India,India,India,https://timesofindia.indiatimes.com,failed,,,no feed link or pattern matched
+NDTV,India,India,https://www.ndtv.com,failed,,,homepage HTTP 403
+Moneycontrol,India,India,https://www.moneycontrol.com,ok,https://www.moneycontrol.com/rss/latestnews.xml,link-tag,
+Eenadu,India,India,https://www.eenadu.net,failed,,,no feed link or pattern matched
+Aaj Tak,India,India,https://www.aajtak.in,ok,https://www.aajtak.in/rss,pattern,
+Dainik Jagran,India,India,https://www.jagran.com,failed,,,no feed link or pattern matched
+Goodreturns,India,India,https://www.goodreturns.in,failed,,,no feed link or pattern matched
+Navbharat Times,India,India,https://navbharattimes.indiatimes.com,failed,,,homepage HTTP 403
+Hindustan Times,India,India,https://www.hindustantimes.com,failed,,,no feed link or pattern matched
+The Indian Express,India,India,https://indianexpress.com,ok,https://indianexpress.com/feed/,pattern,
+News18,India,India,https://www.news18.com,ok,https://www.news18.com/commonfeeds/v1/eng/rss/text.xml,link-tag,
+News18 Hindi,India,India,https://hindi.news18.com,ok,https://hindi.news18.com/commonfeeds/v1/hin/rss/text.xml,link-tag,
+The Hindu,India,India,https://www.thehindu.com,ok,https://www.thehindu.com/feeder/default.rss,link-tag,
+Rediff,India,India,https://www.rediff.com,ok,https://www.rediff.com/rss.xml,pattern,
+Mint,India,India,https://www.livemint.com,failed,,,no feed link or pattern matched
+India Today,India,India,https://www.indiatoday.in,failed,,,no feed link or pattern matched
+oneindia,India,India,https://www.oneindia.com,failed,,,no feed link or pattern matched
+The New Indian Express,India,India,https://www.newindianexpress.com,ok,https://www.newindianexpress.com/feed/,pattern,
+Malayala Manorama,India,India,https://www.manoramaonline.com,failed,,,no feed link or pattern matched
+Deccan Herald,India,India,https://www.deccanherald.com,ok,https://www.deccanherald.com/feed/,pattern,
+Dainik Bhaskar,India,India,https://www.bhaskar.com,failed,,,no feed link or pattern matched
+ABP News,India,India,https://www.abplive.com,failed,,,no feed link or pattern matched
+Amar Ujala,India,India,https://www.amarujala.com,ok,https://www.amarujala.com/rss.xml,pattern,
+Anandabazar Patrika,India,India,https://www.anandabazar.com,failed,,,homepage HTTP 403
+Asianet News,India,India,https://www.asianetnews.com,ok,https://www.asianetnews.com/rss,link-tag,
+The Telegraph,India,India,https://www.telegraphindia.com,failed,,,homepage HTTP 403
+Sakshi,India,India,https://www.sakshi.com,ok,https://www.sakshi.com/rss.xml,pattern,
+Mathrubhumi,India,India,https://www.mathrubhumi.com,ok,https://www.mathrubhumi.com/sitemaps/mathrubhumi/rss,link-tag,
+Hindustan (Hindi),India,India,https://www.livehindustan.com,failed,,,no feed link or pattern matched
+Lokmat,India,India,https://www.lokmat.com,failed,,,no feed link or pattern matched
+Lokmat Samachar,India,India,https://epaper.lokmat.com,failed,,,no feed link or pattern matched
+Andhra Jyothy,India,India,https://www.andhrajyothy.com,failed,,,no feed link or pattern matched
+Dinamalar,India,India,https://www.dinamalar.com,ok,https://www.dinamalar.com/rss.xml,link-tag,
+Loksatta,India,India,https://www.loksatta.com,failed,,,no feed link or pattern matched
+Prabhat Khabar,India,India,https://www.prabhatkhabar.com,ok,https://www.prabhatkhabar.com/feed/,pattern,
+Jansatta,India,India,https://www.jansatta.com,failed,,,no feed link or pattern matched
+India TV,India,India,https://www.indiatv.in,ok,https://api.indiatvnews.com/v3/hi/gp7naGtJSQrs9oi/rss/topstory,link-tag,
+Madhyamam Daily,India,India,https://www.madhyamam.com,failed,,,no feed link or pattern matched
+Prajavani,India,India,https://www.prajavani.net,ok,https://www.prajavani.net/feed/,pattern,
+Vijaya Karnataka,India,India,https://vijaykarnataka.com,ok,https://vijaykarnataka.com/langapi/sitemap/gstandrssfeed.xml,link-tag,
+TV9 Telugu,India,India,https://tv9telugu.com,ok,https://tv9telugu.com/feed,link-tag,
+Business Standard,India,India,https://www.business-standard.com,failed,,,homepage HTTP 403
+Dina Thanthi,India,India,https://www.dailythanthi.com,ok,https://www.dailythanthi.com/feed/,pattern,
+Dinamani,India,India,https://www.dinamani.com,ok,https://www.dinamani.com/stories.rss,link-tag,
+Kannada Prabha,India,India,https://www.kannadaprabha.com,failed,,,no feed link or pattern matched
+TV9 Marathi,India,India,https://www.tv9marathi.com,ok,https://www.tv9marathi.com/feed,link-tag,
+Moneycontrol Hindi,India,India,https://hindi.moneycontrol.com,failed,,,no feed link or pattern matched
+News18 Bangla,India,India,https://bengali.news18.com,ok,https://bengali.news18.com/commonfeeds/v1/ben/rss/latest.xml,link-tag,
+Webdunia,India,India,https://webdunia.com,ok,https://webdunia.com/rss/all.xml,pattern,
+Gujarat Samachar,India,India,https://www.gujaratsamachar.com,failed,,,no feed link or pattern matched
+Malai Malar,India,India,https://www.maalaimalar.com,ok,https://www.maalaimalar.com/feed/,pattern,
+Sakal,India,India,https://www.esakal.com,ok,https://www.esakal.com/feed/,pattern,
+Deepika,India,India,https://www.deepika.com,failed,,,no feed link or pattern matched
+TV9 Bangla,India,India,https://tv9bangla.com,ok,https://tv9bangla.com/feed,link-tag,
+The Economic Times,India,India,https://economictimes.indiatimes.com,failed,,,homepage HTTP 403
+News18 Kerala,India,India,https://malayalam.news18.com,ok,https://malayalam.news18.com/commonfeeds/v1/mal/rss/latest.xml,link-tag,
+The Financial Express,India,India,https://www.financialexpress.com,failed,,,no feed link or pattern matched
+Firstpost,India,India,https://www.firstpost.com,failed,,,homepage HTTP 403
+Outlook,India,India,https://www.outlookindia.com,failed,,,no feed link or pattern matched
+Times Now,India,India,https://www.timesnownews.com,failed,,,no feed link or pattern matched
+The Hindu BusinessLine,India,India,https://www.thehindubusinessline.com,ok,https://www.thehindubusinessline.com/feeder/default.rss,link-tag,
+ThePrint,India,India,https://theprint.in,failed,,,no feed link or pattern matched
+The Tribune,India,India,https://www.tribuneindia.com,failed,,,no feed link or pattern matched
+Business Today,India,India,https://www.businesstoday.in,ok,https://www.businesstoday.in/feed/,pattern,
+The Wire,India,India,https://thewire.in,failed,,,no feed link or pattern matched
+Deccan Chronicle,India,India,https://www.deccanchronicle.com,ok,https://www.deccanchronicle.com/google_feeds.xml,link-tag,
+CNBC-TV18,India,India,https://www.cnbctv18.com,failed,,,no feed link or pattern matched
+Asian News International,India,India,https://www.aninews.in,failed,,,homepage HTTP 403
+Greatandhra,India,India,https://www.greatandhra.com,ok,https://www.greatandhra.com/feed/,link-tag,
+Divya Bhaskar,India,India,https://www.divyabhaskar.co.in,failed,,,no feed link or pattern matched
+Telangana Today,India,India,https://telanganatoday.com,ok,https://telanganatoday.com/feed/,pattern,
+Rajasthan Patrika,India,India,https://www.patrika.com,failed,,,no feed link or pattern matched
+Vikatan Group,India,India,https://www.vikatan.com,ok,https://www.vikatan.com/feed/,pattern,
+Sandesh,India,India,https://sandesh.com,failed,,,no feed link or pattern matched
+Nai Dunia,India,India,https://www.naidunia.com,failed,,,no feed link or pattern matched
+Sangbad Pratidin,India,India,https://www.sangbadpratidin.in,ok,https://www.sangbadpratidin.in/feed/,link-tag,
+Kerala Kaumudi,India,India,https://keralakaumudi.com,ok,https://www.keralakaumudi.com/rss/topstories,link-tag,
+The Lallantop,India,India,https://www.thelallantop.com,failed,,,no feed link or pattern matched
+Ei Samay Sangbadpatra,India,India,https://eisamay.com,ok,https://eisamay.com/feed/,pattern,
+Manorama News,India,India,https://www.manoramanews.com,failed,,,no feed link or pattern matched
+Reporter TV,India,India,https://www.reporterlive.com,ok,https://www.reporterlive.com/feed/,pattern,
+Deshabhimani,India,India,https://www.deshabhimani.com,failed,,,no feed link or pattern matched
+Dinakaran,India,India,https://www.dinakaran.com,failed,,,no feed link or pattern matched
+Akashvani News (AIR),India,India,https://newsonair.gov.in,ok,https://newsonair.gov.in/en/rss,pattern,
+TV9 Kannada,India,India,https://tv9kannada.com,ok,https://tv9kannada.com/feed,link-tag,
+TV9 Gujarati,India,India,https://tv9gujarati.com,ok,https://tv9gujarati.com/feed,link-tag,
+DD News,India,India,https://ddnews.gov.in,failed,,,homepage fetch failed
+Bartaman,India,India,https://bartamanpatrika.com,failed,,,no feed link or pattern matched
+Thejas News,India,India,https://www.thejasnews.com,ok,https://www.thejasnews.com/google_feeds.xml,link-tag,
+Daily Pudhari,India,India,https://pudhari.news,ok,https://pudhari.news/feed/,pattern,
+Varthabharathi,India,India,https://www.varthabharati.in,ok,https://www.varthabharati.in/google_feeds.xml,link-tag,
+Kanak TV,India,India,https://kanaknews.com,ok,https://kanaknews.com/rss,link-tag,
+Chandrika,India,India,https://chandrikadaily.com,failed,,,homepage fetch failed
+NDTV Profit,India,India,https://www.ndtvprofit.com,failed,,,homepage HTTP 403
+TV9 Bharatvarsh,India,India,https://www.tv9hindi.com,ok,https://www.tv9hindi.com/feed/gn,link-tag,
+Zee Business,India,India,https://www.zeebiz.com,ok,https://www.zeebiz.com/rss.xml,pattern,
+Scroll,India,India,https://scroll.in,ok,https://feeds.feedburner.com/ScrollinArticles.rss,link-tag,
+WION,India,India,https://www.wionews.com,failed,,,no feed link or pattern matched
+The Week,India,India,https://www.theweek.in,failed,,,no feed link or pattern matched
+Mid Day,India,India,https://www.mid-day.com,failed,,,no feed link or pattern matched
+The Siasat Daily,India,India,https://www.siasat.com,ok,https://www.siasat.com/feed/,link-tag,
+Press Trust of India (PTI),India,India,https://www.ptinews.com,failed,,,no feed link or pattern matched
+Greater Kashmir,India,India,https://www.greaterkashmir.com,ok,https://www.greaterkashmir.com/rss,link-tag,
+Udayavani,India,India,https://udayavani.com,failed,,,no feed link or pattern matched
+Pune Mirror,India,India,https://punemirror.com,ok,https://punemirror.com/feed/,link-tag,
+Vaartha,India,India,https://vaartha.com,ok,https://vaartha.com/feed/,link-tag,
+Sanjevani,India,India,https://sanjevani.com,failed,,,homepage fetch failed
+Deshonnati,India,India,https://epaper.deshonnati.com,failed,,,no feed link or pattern matched
+Divya Marathi,India,India,https://divyamarathi.bhaskar.com,failed,,,homepage HTTP 403
+The Free Press Journal,India,India,https://www.freepressjournal.in,failed,,,no feed link or pattern matched
+The News Minute,India,India,https://www.thenewsminute.com,ok,https://www.thenewsminute.com/feed/,pattern,
+Inc42,India,India,https://inc42.com,ok,https://inc42.com/feed/,link-tag,
+The Better India,India,India,https://thebetterindia.com,ok,https://thebetterindia.com/rss,link-tag,
+Swarajya,India,India,https://swarajyamag.com,ok,https://swarajyamag.com/feed/,pattern,
+TwentyFour News,India,India,https://www.twentyfournews.com,ok,https://www.twentyfournews.com/feed/,pattern,
+DT Next,India,India,https://www.dtnext.in,ok,https://www.dtnext.in/feed/,pattern,
+Indiantelevision.com,India,India,https://indiantelevision.com,ok,https://indiantelevision.com/feed/,link-tag,
+Pragativadi,India,India,https://pragativadi.com,failed,,,homepage fetch failed
+O Heraldo,India,India,https://www.heraldgoa.in,ok,https://www.heraldgoa.in/feed/,link-tag,
+Prajasakti,India,India,https://prajasakti.com,failed,,,no feed link or pattern matched
+Lokmat News Hindi,India,India,https://www.lokmatnews.in,failed,,,no feed link or pattern matched
+HMTV,India,India,https://www.hmtvlive.com,ok,https://www.hmtvlive.com/google_feeds.xml,link-tag,
+Saamana,India,India,https://www.saamana.com,failed,,,no feed link or pattern matched
+Public TV,India,India,https://publictv.in,ok,https://publictv.in/feed/,link-tag,
+Punjabi Tribune,India,India,https://www.punjabitribuneonline.com,failed,,,no feed link or pattern matched
+Divya Himachal,India,India,https://www.divyahimachal.com,failed,,,no feed link or pattern matched
+Dharitri,India,India,https://www.dharitri.com,ok,https://www.dharitri.com/feed/,link-tag,
+Fortune India,India,India,https://www.fortuneindia.com,ok,https://www.fortuneindia.com/feed/,pattern,
+Zee News,India,India,https://zeenews.india.com,failed,,,no feed link or pattern matched
+DNA India,India,India,https://www.dnaindia.com,ok,https://www.dnaindia.com/rss.xml,pattern,
+Republic World,India,India,https://www.republicworld.com,failed,,,no feed link or pattern matched
+The Hans India,India,India,https://www.thehansindia.com,ok,https://www.thehansindia.com/google_feeds.xml,link-tag,
+Daily Excelsior,India,India,https://www.dailyexcelsior.com,failed,,,no feed link or pattern matched
+Odisha TV (OTV),India,India,https://odishatv.in,ok,https://odishatv.in/rss,link-tag,
+afaqs!,India,India,https://www.afaqs.com,ok,https://www.afaqs.com/rss,link-tag,
+People Matters,India,India,https://www.peoplematters.in,failed,,,no feed link or pattern matched
+Siraj Daily,India,India,https://www.sirajlive.com,ok,https://www.sirajlive.com/feed/,pattern,
+Andhra Prabha,India,India,https://prabhanews.com,ok,https://prabhanews.com/feed/,link-tag,
+Suryaa,India,India,https://www.suryaa.com,failed,,,homepage fetch failed
+Janmabhumi,India,India,https://janmabhumi.in,ok,https://janmabhumi.in/feed/,link-tag,
+Deshdoot,India,India,https://deshdoot.com,ok,https://deshdoot.com/feed/,link-tag,
+Bombay Samachar,India,India,https://bombaysamachar.com,failed,,,no feed link or pattern matched
+Bengaluru Mirror,India,India,https://bangaloremirror.indiatimes.com,failed,,,no feed link or pattern matched
+ETBrandEquity,India,India,https://brandequity.economictimes.indiatimes.com,ok,https://brandequity.economictimes.indiatimes.com/rss/all.xml,pattern,
+ETHealthworld,India,India,https://health.economictimes.indiatimes.com,ok,https://health.economictimes.indiatimes.com/rss/all.xml,pattern,
+News18 Assam/North-East,India,India,https://assam.news18.com,ok,https://assam.news18.com/commonfeeds/v1/asm/rss/latest.xml,link-tag,
+Frontline,India,India,https://frontline.thehindu.com,ok,https://frontline.thehindu.com/feeder/default.rss,link-tag,
+YourStory,India,India,https://yourstory.com,ok,https://yourstory.com/feed/,pattern,
+The Quint,India,India,https://www.thequint.com,ok,https://www.thequint.com/stories.rss?section=news,link-tag,
+Businessworld,India,India,https://www.businessworld.in,failed,,,no feed link or pattern matched
+OpIndia,India,India,https://www.opindia.com,ok,https://www.opindia.com/feed/,link-tag,
+Forbes India,India,India,https://www.forbesindia.com,ok,https://www.forbesindia.com/commonfeeds/v1/frb/rss/text.xml,link-tag,
+IBTimes India,India,India,https://www.ibtimes.co.in,failed,,,homepage HTTP 502
+Dainik Statesman,India,India,https://epaper.thestatesman.com,failed,,,no feed link or pattern matched
+The Statesman,India,India,https://www.thestatesman.com,failed,,,no feed link or pattern matched
+The Pioneer,India,India,https://dailypioneer.com,ok,https://dailypioneer.com/feed/,pattern,
+VCCircle,India,India,https://www.vccircle.com,failed,,,no feed link or pattern matched
+Punjab Kesari,India,India,https://www.punjabkesari.in,failed,,,no feed link or pattern matched
+Jag Bani,India,India,https://jagbani.punjabkesari.in,failed,,,no feed link or pattern matched
+Indo-Asian News Service,India,India,https://www.ians.in,failed,,,homepage HTTP 403
+Exchange4media,India,India,https://www.exchange4media.com,failed,,,no feed link or pattern matched
+The Sentinel,India,India,https://www.sentinelassam.com,ok,https://www.sentinelassam.com/feed/,pattern,
+Newslaundry,India,India,https://www.newslaundry.com,failed,,,homepage HTTP 429
+News 24,India,India,https://news24online.com,failed,,,no feed link or pattern matched
+Sambad English,India,India,https://sambadenglish.com,ok,https://sambadenglish.com/rss,link-tag,
+SocialSamosa,India,India,https://www.socialsamosa.com,ok,https://www.socialsamosa.com/rss,link-tag,
+The Assam Tribune,India,India,https://assamtribune.com,ok,https://assamtribune.com/google_feeds.xml,link-tag,
+Northeast Now,India,India,https://nenow.in,ok,https://nenow.in/feed,link-tag,
+The Federal,India,India,https://thefederal.com,ok,https://thefederal.com/google_feeds.xml,link-tag,
+BOOM Live,India,India,https://www.boomlive.in,ok,https://www.boomlive.in/google_feeds.xml,link-tag,
+Mumbai Mirror,India,India,https://www.mumbaimirror.com,failed,,,no feed link or pattern matched
+The Shillong Times,India,India,https://theshillongtimes.com,ok,https://theshillongtimes.com/feed/,link-tag,
+Mangalam Weekly,India,India,https://www.mangalam.com,failed,,,no feed link or pattern matched
+Alt News,India,India,https://www.altnews.in,ok,https://www.altnews.in/feed/,link-tag,
+Rising Kashmir,India,India,https://risingkashmir.com,ok,https://risingkashmir.com/rss,link-tag,
+Ajit,India,India,https://ajitjalandhar.com,failed,,,no feed link or pattern matched
+MillenniumPost,India,India,https://www.millenniumpost.in,ok,https://www.millenniumpost.in/google_feeds.xml,link-tag,
+NewsX,India,India,https://www.newsx.com,ok,https://newsx.com/feed/,link-tag,
+Akila,India,India,https://akilanews.com,failed,,,no feed link or pattern matched
+The Morung Express,India,India,https://www.morungexpress.com,ok,https://www.morungexpress.com/feed/,pattern,
+Star of Mysore,India,India,https://starofmysore.com,ok,https://starofmysore.com/feed/,link-tag,
+Nagpur Today,India,India,https://www.nagpurtoday.in,ok,https://www.nagpurtoday.in/feed/,link-tag,
+Kashmir Observer,India,India,https://kashmirobserver.net,ok,https://kashmirobserver.net/feed/,link-tag,
+Mana Telangana,India,India,https://epaper.manatelangana.news,failed,,,no feed link or pattern matched
+Hari Bhoomi,India,India,https://www.haribhoomi.com,ok,https://www.haribhoomi.com/feed/,pattern,
+Dalal Street Investment Journal,India,India,https://www.dsij.in,failed,,,no feed link or pattern matched
+Prabhasakshi,India,India,https://www.prabhasakshi.com,ok,https://www.prabhasakshi.com/rss/all.xml,pattern,
+Organiser,India,India,https://organiser.org,ok,https://organiser.org/feed/,link-tag,
+The Navhind Times,India,India,https://navhindtimes.in,ok,https://navhindtimes.in/feed/,link-tag,
+Inext,India,India,https://www.inextlive.com,failed,,,no feed link or pattern matched
+10TV,India,India,https://www.10tv.in,ok,https://www.10tv.in/feed/,pattern,
+PTC News,India,India,https://www.ptcnews.tv,failed,,,no feed link or pattern matched
+Indian Defence News,India,India,https://www.indiandefensenews.in,ok,https://www.indiandefensenews.in/feeds/posts/default,link-tag,
+Nagaland Post,India,India,https://nagalandpost.com,failed,,,homepage fetch failed
+Legally India,India,India,https://www.legallyindia.com,failed,,,no feed link or pattern matched
+G Plus,India,India,https://guwahatiplus.com,ok,https://guwahatiplus.com/feed/,pattern,
+Aajkal,India,India,https://www.aajkaaldaily.com,failed,,,homepage fetch failed
+Panchjanya,India,India,https://panchjanya.com,ok,https://panchjanya.com/feed/,link-tag,
+Good News Today,India,India,https://www.gnttv.com,failed,,,no feed link or pattern matched
+Pratidin Time,India,India,https://www.pratidintime.com,ok,https://www.pratidintime.com/rss,link-tag,
+Asomiya Pratidin,India,India,https://www.asomiyapratidin.in,ok,https://www.asomiyapratidin.in/rss,link-tag,
+Navodaya Times,India,India,https://epaper.navodayatimes.in,failed,,,no feed link or pattern matched
+Punjabi Jagran,India,India,https://www.punjabijagran.com,failed,,,no feed link or pattern matched
+Naya Padkar,India,India,http://nayapadkar.in,failed,,,no feed link or pattern matched
+Supreme Court Observer,India,India,https://www.scobserver.in,ok,https://www.scobserver.in/feed/,link-tag,
+Gujarat Mitra,India,India,https://gujaratmitra.in,ok,https://gujaratmitra.in/rss.xml,link-tag,
+Royal Bulletin,India,India,https://royalbulletin.in,ok,https://royalbulletin.in/rss,link-tag,
+Dainik Agniban,India,India,https://www.agniban.com,ok,https://www.agniban.com/feed/,pattern,
+Pratahkal,India,India,https://www.pratahkal.com,ok,https://www.pratahkal.com/google_feeds.xml,link-tag,
+Prahaar,India,India,https://www.prahaar.in,ok,https://www.prahaar.in/feed/,link-tag,
+Kumudam,India,India,https://kumudam.com,ok,https://kumudamnews.com/sitemaps/category/,link-tag,
+Dainik Janwani,India,India,http://janwani.in,failed,,,no feed link or pattern matched
+Samyukta Karnataka,India,India,https://epaper.samyukthakarnataka.com,failed,,,no feed link or pattern matched
+Nava Bharat,India,India,https://navabharat.com,failed,,,homepage fetch failed
+Gujarati Midday,India,India,https://www.gujaratimidday.com,failed,,,no feed link or pattern matched
+Tripura Times,India,India,https://tripuratimes.com,ok,https://tripuratimes.com/rss.xml,pattern,
+Taasir,India,India,https://taasir.com,failed,,,homepage fetch failed
+Dainik Janambhumi,India,India,https://dainikjanambhumi.co.in,failed,,,no feed link or pattern matched
+Republic TV Bharat,India,India,https://www.republicbharat.com,failed,,,no feed link or pattern matched
+Makkal Kural,India,India,https://makkalkural.net,failed,,,no feed link or pattern matched
+Mysooru Mithra,India,India,https://epaper.mysurumithra.com,failed,,,no feed link or pattern matched
+Tarun Bharat,India,India,https://www.tarunbharat.com,ok,https://www.tarunbharat.com/feed/,link-tag,
+Kutchmitra,India,India,https://www.kutchmitradaily.com,failed,,,homepage fetch failed
+Rozana Spokesman,India,India,https://www.rozanaspokesman.com,ok,https://www.rozanaspokesman.com/rss_feed/,link-tag,
+Ee Sanje,India,India,https://eesanje.com,ok,https://eesanje.com/feed/,link-tag,
+Dainik Navajyoti,India,India,https://dainiknavajyoti.com,ok,https://dainiknavajyoti.com/rss,link-tag,
+Lokasha,India,India,https://elokasha.com,failed,,,no feed link or pattern matched
+Nava Telangana,India,India,https://navatelangana.com,ok,https://navatelangana.com/feeds,link-tag,
+Jago Bangla,India,India,https://epaper.jagobangla.in,failed,,,no feed link or pattern matched
+Ganashakti (Bengali),India,India,https://ganashakti.co.in,failed,,,homepage HTTP 503
+DD India,India,India,https://ddindia.co.in,ok,https://ddindia.co.in/feed/,pattern,
+Sakala,India,India,https://www.sakalaepaper.com,ok,https://www.sakalaepaper.com/rss,link-tag,
+Uttarbanga Sambad,India,India,https://uttarbangasambad.com,ok,https://uttarbangasambad.com/feed/,link-tag,
+Viduthalai,India,India,https://viduthalai.in,ok,https://viduthalai.in/feed/,link-tag,
+Punya Nagari,India,India,https://epunyanagari.com,failed,,,homepage fetch failed
+Storyboard18,India,India,https://www.storyboard18.com,failed,,,no feed link or pattern matched
+South First,India,India,https://thesouthfirst.com,ok,https://thesouthfirst.com/feed/,pattern,
+The Munsif Daily,India,India,https://munsifdaily.in,ok,https://munsifdaily.in/feed/,link-tag,
+Health Shots,India,India,https://www.healthshots.com,ok,https://www.healthshots.com/comments/feed/,link-tag,
+ET Now,India,India,https://www.etnownews.com,ok,https://www.etnownews.com/feeds/gns-etn-latest.xml,link-tag,
+Medical Dialogues,India,India,https://medicaldialogues.in,ok,https://medicaldialogues.in/google_feeds.xml,link-tag,
+Outlook Money,India,India,https://www.outlookmoney.com,failed,,,no feed link or pattern matched
+Adgully,India,India,https://www.adgully.com,failed,,,no feed link or pattern matched
+OnlyMyHealth,India,India,https://www.onlymyhealth.com,failed,,,no feed link or pattern matched
+Moneylife,India,India,https://www.moneylife.in,failed,,,homepage HTTP 403
+The Probe,India,India,https://theprobe.in,ok,https://theprobe.in/rss,link-tag,
+Entrackr,India,India,https://entrackr.com,ok,https://entrackr.com/rss,link-tag,
+ETBFSI,India,India,https://bfsi.economictimes.indiatimes.com,ok,https://bfsi.economictimes.indiatimes.com/rss/all.xml,pattern,
+The Sunday Guardian,India,India,https://sundayguardianlive.com,ok,https://sundayguardianlive.com/feed/,link-tag,
+ScoopWhoop,India,India,https://www.scoopwhoop.com,failed,,,no feed link or pattern matched
+Countercurrents.org,India,India,https://countercurrents.org,ok,https://countercurrents.org/comments/feed/,link-tag,
+National Herald,India,India,https://www.nationalheraldindia.com,ok,https://www.nationalheraldindia.com/feed/,pattern,
+MediaNama,India,India,https://www.medianama.com,ok,https://www.medianama.com/feed/,pattern,
+United News of India (UNI),India,India,https://www.uniindia.com,ok,https://www.uniindia.com/rss,link-tag,
+Kalinga TV,India,India,https://kalingatv.com,failed,,,homepage HTTP 403
+The Caravan,India,India,https://caravanmagazine.in,failed,,,no feed link or pattern matched
+Ahmedabad Mirror,India,India,https://www.ahmedabadmirror.com,failed,,,homepage timeout
+Express Computer,India,India,https://www.expresscomputer.in,ok,https://www.expresscomputer.in/feed/,link-tag,
+Mangalorean,India,India,https://www.mangalorean.com,ok,https://www.mangalorean.com/feed/,link-tag,
+Prameya,India,India,https://www.prameyanews.com,ok,https://www.prameyanews.com/feed/,pattern,
+Odisha Bytes,India,India,https://odishabytes.com,ok,https://odishabytes.com/feed/,link-tag,
+PCQuest,India,India,https://www.pcquest.com,ok,https://www.pcquest.com/rss,link-tag,
+Khas Khabar,India,India,https://www.khaskhabar.com,failed,,,no feed link or pattern matched
+Sangri Today,India,India,https://www.sangritoday.com,failed,,,homepage HTTP 403
+Eastern Mirror,India,India,https://www.easternmirrornagaland.com,failed,,,no feed link or pattern matched
+Northeast Today,India,India,https://northeasttoday.in,failed,,,homepage HTTP 403
+People's Archive of Rural India (PARI),India,India,https://ruralindiaonline.org,failed,,,no feed link or pattern matched
+The Hitavada,India,India,https://www.thehitavada.com,failed,,,no feed link or pattern matched
+Deshbandhu,India,India,https://www.deshbandhu.co.in,ok,https://www.deshbandhu.co.in/google_feeds.xml,link-tag,
+The Arunachal Times,India,India,https://arunachaltimes.in,failed,,,no feed link or pattern matched
+NavGujarat Samay,India,India,https://navgujaratsamay.com,failed,,,no feed link or pattern matched
+Sanmarg Hindi,India,India,https://sanmarg.in,ok,https://sanmarg.in/feed/,pattern,
+Mangalore Today,India,India,https://www.mangaloretoday.com,failed,,,no feed link or pattern matched
+Arunachal24,India,India,https://arunachal24.in,failed,,,homepage fetch failed
+Daily Chhattisgarh,India,India,https://www.dailychhattisgarh.com,ok,https://www.dailychhattisgarh.com/feed/,pattern,
+Hawk,India,India,https://www.thehawk.in,failed,,,homepage HTTP 403
+Lokprashna,India,India,https://www.lokprashna.com,failed,,,no feed link or pattern matched
+Krishak Jagat,India,India,https://www.krishakjagat.org,failed,,,no feed link or pattern matched
+Lokshahi,India,India,https://lokshahilive.com,failed,,,no feed link or pattern matched
+Asomiya Khobor,India,India,https://www.assamiyakhabor.com,failed,,,no feed link or pattern matched
+KNews Odisha,India,India,https://knewsodisha.com,failed,,,no feed link or pattern matched
+Karavali Munjavu,India,India,https://www.karavalimunjavu.com,failed,,,no feed link or pattern matched
+The Morning Context,India,India,https://themorningcontext.com,failed,,,no feed link or pattern matched
+The Ken,India,India,https://the-ken.com,ok,https://the-ken.com/feed/,pattern,
+Outlook Business,India,India,https://www.outlookbusiness.com,failed,,,no feed link or pattern matched
+ETPharma,India,India,https://pharma.economictimes.indiatimes.com,ok,https://pharma.economictimes.indiatimes.com/rss/all.xml,pattern,
+Drugs Control Media,India,India,https://drugscontrol.org,failed,,,no feed link or pattern matched
+Pharmabiz,India,India,https://www.pharmabiz.com,failed,,,no feed link or pattern matched
+BioSpectrum India,India,India,https://www.biospectrumindia.com,failed,,,homepage fetch failed
+BW Marketing World,India,India,https://www.bwmarketingworld.com,failed,,,no feed link or pattern matched
+Express Pharma,India,India,https://www.expresspharma.in,ok,https://www.expresspharma.in/feed/,link-tag,
+eHealth (Elets),India,India,https://ehealth.eletsonline.com,ok,https://ehealth.eletsonline.com/feed/,pattern,
+Healthcare Radius,India,India,https://www.healthcareradius.in,ok,https://www.healthcareradius.in/feed,pattern,
+Campaign India,India,India,https://www.campaignindia.in,failed,,,no feed link or pattern matched
+Express Healthcare,India,India,https://www.expresshealthcare.in,ok,https://www.expresshealthcare.in/feed/,link-tag,
+Medical Buyer,India,India,https://medicalbuyer.co.in,ok,https://medicalbuyer.co.in/feed/,link-tag,
+BW Healthcare World,India,India,https://www.bwhealthcareworld.com,failed,,,no feed link or pattern matched
+Indian Pharma Post,India,India,https://www.indianpharmapost.com,ok,https://www.indianpharmapost.com/feed/,pattern,
+BioVoice News,India,India,https://biovoicenews.com,failed,,,no feed link or pattern matched
+NetEase News,China,China,https://www.163.com,failed,,,no feed link or pattern matched
+East Money,China,China,https://www.eastmoney.com,failed,,,no feed link or pattern matched
+Sohu,China,China,https://www.sohu.com,failed,,,no feed link or pattern matched
+CCTV,China,China,https://www.cctv.com,failed,,,no feed link or pattern matched
+Toutiao,China,China,https://www.toutiao.com,failed,,,no feed link or pattern matched
+HK01,Hong Kong,China,https://www.hk01.com,failed,,,no feed link or pattern matched
+AASTOCKS,Hong Kong,China,https://www.aastocks.com,failed,,,no feed link or pattern matched
+Sing Tao Daily,Hong Kong,China,https://www.stheadline.com,ok,https://www.stheadline.com/rss,link-tag,
+South China Morning Post,Hong Kong,China,https://www.scmp.com,ok,https://www.scmp.com/rss/feed,link-tag,
+on.cc / Oriental Daily News,Hong Kong,China,https://on.cc,failed,,,no feed link or pattern matched
+Radio Television Hong Kong,Hong Kong,China,https://www.rthk.hk,failed,,,no feed link or pattern matched
+Hong Kong Business Times,Hong Kong,China,https://www.businesstimes.com.hk,failed,,,homepage HTTP 403
+etnet,Hong Kong,China,https://www.etnet.com.hk,ok,https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467,link-tag,
+Ming Pao,Hong Kong,China,https://www.mingpao.com,failed,,,homepage HTTP 403
+Hong Kong Economic Times (HKET),Hong Kong,China,https://www.hket.com,failed,,,homepage HTTP 403
+TOPick,Hong Kong,China,https://topick.hket.com,failed,,,homepage HTTP 403
+TVB,Hong Kong,China,https://www.tvb.com,failed,,,no feed link or pattern matched
+Wen Wei Po,Hong Kong,China,https://www.wenweipo.com,failed,,,no feed link or pattern matched
+The Standard,Hong Kong,China,https://www.thestandard.com.hk,failed,,,no feed link or pattern matched
+Hong Kong Economic Journal,Hong Kong,China,https://www.hkej.com,failed,,,no feed link or pattern matched
+Commercial Radio Hong Kong,Hong Kong,China,https://www.881903.com,failed,,,no feed link or pattern matched
+Bastille Post,Hong Kong,China,https://www.bastillepost.com,failed,,,no feed link or pattern matched
+Now News,Hong Kong,China,https://now.com,failed,,,no feed link or pattern matched
+am730,Hong Kong,China,https://www.am730.com.hk,failed,,,no feed link or pattern matched
+Macao Daily News,Macau,China,https://www.macaodaily.com,failed,,,no feed link or pattern matched
+TDM,Macau,China,https://www.tdm.com.mo,failed,,,no feed link or pattern matched
+i-CABLE News,Hong Kong,China,https://www.i-cable.com,ok,https://www.i-cable.com/feed,link-tag,
+Va Kio Daily,Macau,China,http://www.vakiodaily.com,failed,,,no feed link or pattern matched
+Exmoo,Macau,China,https://www.exmoo.com,failed,,,no feed link or pattern matched
+Global Times,China,China,https://www.globaltimes.cn,failed,,,no feed link or pattern matched
+Sina,China,China,https://www.sina.com.cn,failed,,,no feed link or pattern matched
+People's Daily,China,China,https://www.people.com.cn,failed,,,no feed link or pattern matched
+Sina Finance,China,China,https://finance.sina.com.cn,failed,,,no feed link or pattern matched
+Xinhua News Agency,China,China,https://www.xinhuanet.com,failed,,,no feed link or pattern matched
+Phoenix (ifeng),China,China,https://www.ifeng.com,failed,,,no feed link or pattern matched
+The Paper,China,China,https://www.thepaper.cn,failed,,,homepage HTTP 403
+China Daily,China,China,https://www.chinadaily.com.cn,failed,,,no feed link or pattern matched
+China News Service,China,China,https://www.chinanews.com.cn,failed,,,no feed link or pattern matched
+Wallstreetcn,China,China,https://wallstreetcn.com,ok,https://wallstreetcn.com/rss.xml,pattern,
+Cailian Press (CLS),China,China,https://www.cls.cn,failed,,,no feed link or pattern matched
+Guancha (Observer),China,China,https://www.guancha.cn,failed,,,no feed link or pattern matched
+Sina News,China,China,https://news.sina.com.cn,ok,https://rss.sina.com.cn/news/marquee/ddt.xml,link-tag,
+36Kr,China,China,https://36kr.com,failed,,,no feed link or pattern matched
+Tencent News,China,China,https://news.qq.com,failed,,,no feed link or pattern matched
+IT Home,China,China,https://www.ithome.com,ok,https://www.ithome.com/rss/,link-tag,
+Cngold,China,China,https://www.cngold.org,failed,,,homepage fetch failed
+Tonghuashun Finance,China,China,https://www.10jqka.com.cn,failed,,,no feed link or pattern matched
+Hong Kong Free Press,Hong Kong,China,https://hongkongfp.com,ok,https://hongkongfp.com/feed/,link-tag,
+Initium Media,Hong Kong,China,https://theinitium.com,ok,https://theinitium.com/rss/,link-tag,
+DimSum Daily,Hong Kong,China,https://www.dimsumdaily.hk,failed,,,no feed link or pattern matched
+Orange News,Hong Kong,China,https://www.orangenews.hk,failed,,,homepage HTTP 403
+The Collective HK,Hong Kong,China,https://thecollectivehk.com,failed,,,homepage HTTP 403
+Inmedia,Hong Kong,China,https://www.inmediahk.net,ok,https://www.inmediahk.net/rss.xml,pattern,
+Hong Kong Commercial Daily,Hong Kong,China,https://www.hkcd.com.hk,failed,,,no feed link or pattern matched
+Sky Post,Hong Kong,China,https://skypost.hk,failed,,,no feed link or pattern matched
+Macau Daily Times,Macau,China,https://macaudailytimes.com.mo,ok,https://macaudailytimes.com.mo/feed,link-tag,
+Jornal San Wa Ou,Macau,China,https://www.waou.com.mo,ok,https://www.waou.com.mo/feed/,link-tag,
+Hou Kong Daily,Macau,China,https://www.houkongdailynews.com,failed,,,no feed link or pattern matched
+Jornal Cheng Pou,Macau,China,https://www.chengpou.com.mo,failed,,,no feed link or pattern matched
+Jornal Tribuna de Macau,Macau,China,https://jtm.com.mo,failed,,,homepage HTTP 403
+Hoje Macau,Macau,China,https://hojemacau.com.mo,ok,https://hojemacau.com.mo/feed/,link-tag,
+Macau Business,Macau,China,https://macaubusiness.com,failed,,,no feed link or pattern matched
+China Global Television Network,China,China,https://www.cgtn.com,failed,,,no feed link or pattern matched
+Jiemian News,China,China,https://www.jiemian.com,failed,,,homepage fetch failed
+Caixin,China,China,https://www.caixin.com,failed,,,no feed link or pattern matched
+Jiefang Daily,China,China,https://www.jfdaily.com,failed,,,no feed link or pattern matched
+Huxiu,China,China,https://www.huxiu.com,failed,,,no feed link or pattern matched
+China.com,China,China,https://www.china.com,failed,,,no feed link or pattern matched
+Guangming Daily,China,China,https://www.gmw.cn,failed,,,no feed link or pattern matched
+Qiushi,China,China,https://www.qstheory.cn,failed,,,no feed link or pattern matched
+The Beijing News,China,China,https://www.bjnews.com.cn,failed,,,no feed link or pattern matched
+Beijing Daily,China,China,https://www.bjd.com.cn,failed,,,no feed link or pattern matched
+21st Century Business Herald,China,China,https://www.21jingji.com,failed,,,no feed link or pattern matched
+Nanfang Plus,China,China,https://www.nfnews.com,failed,,,homepage HTTP 403
+39 Health Net,China,China,https://m.39.net,failed,,,no feed link or pattern matched
+The Points,Hong Kong,China,https://points-media.com,ok,https://points-media.com/feed/,link-tag,
+Sina Hong Kong,Hong Kong,China,https://sina.com.hk,failed,,,no feed link or pattern matched
+Hong Kong China News Agency,Hong Kong,China,https://www.hkcna.hk,failed,,,no feed link or pattern matched
+Macao News,Macau,China,https://macaonews.org,ok,https://macaonews.org/feed/,link-tag,
+China Radio International,China,China,https://www.cri.cn,failed,,,no feed link or pattern matched
+FT Chinese,China,China,https://www.ftchinese.com,failed,,,no feed link or pattern matched
+Eastday,China,China,https://eastday.com,failed,,,no feed link or pattern matched
+China.com.cn,China,China,http://www.china.com.cn,failed,,,no feed link or pattern matched
+Shenzhen News Net,China,China,https://www.sznews.com,failed,,,homepage HTTP 514
+Economic Daily,China,China,http://www.ce.cn,failed,,,no feed link or pattern matched
+China National Radio,China,China,https://www.cnr.cn,failed,,,no feed link or pattern matched
+China Internet Information Center,China,China,http://www.china.org.cn,failed,,,no feed link or pattern matched
+Shanghai Observer,China,China,https://www.shobserver.com,failed,,,no feed link or pattern matched
+China Youth Daily,China,China,https://m.cyol.com,failed,,,no feed link or pattern matched
+Zhejiang Daily,China,China,https://zjrb.zjol.com.cn,ok,https://zjrb.zjol.com.cn/rss.xml,pattern,
+Zhejiang Online,China,China,https://zjol.com.cn,failed,,,homepage fetch failed
+China Science Daily,China,China,https://www.sciencenet.cn,failed,,,no feed link or pattern matched
+Southcn.com (Guangdong),China,China,https://www.southcn.com,failed,,,no feed link or pattern matched
+Hubei Daily Online,China,China,http://www.cnhubei.com,failed,,,homepage timeout
+Xinmin Evening News,China,China,https://xinmin.cn,failed,,,no feed link or pattern matched
+Yicai Media Group,China,China,https://www.yicai.com,failed,,,no feed link or pattern matched
+TMTPost,China,China,https://www.tmtpost.com,ok,https://www.tmtpost.com/feed/,pattern,
+Hangzhou Net,China,China,https://www.hangzhou.com.cn,failed,,,no feed link or pattern matched
+National Business Daily,China,China,https://www.nbd.com.cn,failed,,,no feed link or pattern matched
+Voice of China Hunan (VOC),China,China,https://m.voc.com.cn,failed,,,no feed link or pattern matched
+Shanghai Securities News,China,China,https://www.cnstock.com,failed,,,no feed link or pattern matched
+Securities Times,China,China,https://www.stcn.com,failed,,,no feed link or pattern matched
+Sichuan Online,China,China,https://scol.com.cn,failed,,,no feed link or pattern matched
+China Education Daily,China,China,http://www.jyb.cn,failed,,,no feed link or pattern matched
+Science and Technology Daily,China,China,https://www.stdaily.com,failed,,,no feed link or pattern matched
+Reference News,China,China,https://www.cankaoxiaoxi.com,failed,,,no feed link or pattern matched
+Yangcheng Evening News,China,China,https://ycwb.com,failed,,,homepage fetch failed
+Workers' Daily,China,China,https://www.workercn.cn,failed,,,no feed link or pattern matched
+China Securities Journal,China,China,https://www.cs.com.cn,failed,,,no feed link or pattern matched
+Southern Metropolis Daily (oeeee),China,China,https://oeeee.com,failed,,,homepage HTTP 493
+Xinhua Daily (Jiangsu),China,China,https://www.xhby.net,failed,,,homepage fetch failed
+Qingdao News,China,China,https://www.qingdaonews.com,failed,,,no feed link or pattern matched
+The Cover,China,China,https://www.thecover.cn,failed,,,homepage HTTP 405
+China Ningbo Net (CNNB),China,China,https://www.cnnb.com.cn,failed,,,no feed link or pattern matched
+Zhejiang TV (CZTV),China,China,https://www.cztv.com,failed,,,no feed link or pattern matched
+Kankan News,China,China,https://www.kankanews.com,failed,,,no feed link or pattern matched
+The Economic Observer,China,China,https://www.eeo.com.cn,ok,https://www.eeo.com.cn/rss.xml,pattern,
+Southern Weekly,China,China,https://www.infzm.com,failed,,,no feed link or pattern matched
+Guangdong Radio and Television,China,China,https://www.gdtv.cn,failed,,,no feed link or pattern matched
+Banyuetan (China Comment),China,China,http://www.banyuetan.org,failed,,,no feed link or pattern matched
+Wenyi Bao (China Writer),China,China,https://www.chinawriter.com.cn,failed,,,no feed link or pattern matched
+Sichuan Daily,China,China,https://scdaily.cn,failed,,,no feed link or pattern matched
+Jimu News,China,China,https://www.ctdsb.net,ok,https://www.ctdsb.net/rss.xml,pattern,
+Changsha Evening News,China,China,https://www.icswb.com,failed,,,no feed link or pattern matched
+Sanlian Lifeweek,China,China,https://www.lifeweek.com.cn,failed,,,no feed link or pattern matched
+CCTV+,China,China,https://www.cctvplus.com,failed,,,no feed link or pattern matched
+City News Service (Shanghai),China,China,https://www.citynewsservice.cn,failed,,,no feed link or pattern matched
+DXY (Dingxiangyuan),China,China,https://www.dxy.cn,ok,https://www.dxy.cn/atom.xml,pattern,
+Henan Broadcasting,China,China,http://www.hnr.cn,failed,,,no feed link or pattern matched
+Hainan Online News,China,China,https://www.hinews.cn,failed,,,homepage HTTP 403
+Zhitong Finance,China,China,https://www.zhitongcaijing.com,failed,,,no feed link or pattern matched
+Fortune China,China,China,https://www.fortunechina.com,failed,,,no feed link or pattern matched
+CBNData,China,China,https://www.cbndata.com,failed,,,no feed link or pattern matched
+Health Industry (Jianzhijia),China,China,https://www.cn-healthcare.com,failed,,,no feed link or pattern matched
+Beijing Time,China,China,https://www.btime.com,failed,,,no feed link or pattern matched
+Gelonghui,China,China,https://www.gelonghui.com,failed,,,no feed link or pattern matched
+GeekPark,China,China,https://www.geekpark.net,failed,,,homepage HTTP 403
+DXY for the public,China,China,https://dxy.com,failed,,,no feed link or pattern matched
+MedSci,China,China,https://www.medsci.cn,failed,,,no feed link or pattern matched
+Synced (Jiqizhixin),China,China,https://www.jiqizhixin.com,failed,,,no feed link or pattern matched
+China Youth Online,China,China,https://www.youth.cn,failed,,,no feed link or pattern matched
+InfoQ China,China,China,https://www.infoq.cn,ok,https://www.infoq.cn/feed/,pattern,
+Yaozh,China,China,https://www.yaozh.com,failed,,,homepage HTTP 403
+LatePost,China,China,https://www.latepost.com,failed,,,no feed link or pattern matched
+Xinhua Finance,China,China,https://www.cnfin.com,failed,,,no feed link or pattern matched
+ZAKER,China,China,https://www.myzaker.com,failed,,,no feed link or pattern matched
+DoNews,China,China,https://www.donews.com,failed,,,no feed link or pattern matched
+PEdaily,China,China,https://www.pedaily.cn,failed,,,no feed link or pattern matched
+People's Daily Online Health,China,China,http://health.people.com.cn,failed,,,no feed link or pattern matched
+JRJ Finance,China,China,https://www.jrj.com.cn,failed,,,no feed link or pattern matched
+EqualOcean (Yiou),China,China,https://www.iyiou.com,failed,,,no feed link or pattern matched
+Forbes China,China,China,https://www.forbeschina.com,ok,https://www.forbeschina.com/rss,pattern,
+Jiangsu Broadcasting,China,China,https://www.jstv.com,failed,,,homepage fetch failed
+QbitAI,China,China,https://www.qbitai.com,ok,https://www.qbitai.com/feed,link-tag,
+CNFOL,China,China,https://cnfol.com,failed,,,no feed link or pattern matched
+Jiangxi Net,China,China,https://jxcn.cn,failed,,,homepage timeout
+PharmCube,China,China,https://www.pharmcube.com,failed,,,no feed link or pattern matched
+Asia Times Online,Hong Kong,China,https://asiatimes.com,ok,https://asiatimes.com/feed/,link-tag,
+Asian Private Banker,Hong Kong,China,https://asianprivatebanker.com,ok,https://asianprivatebanker.com/feed/,pattern,
+Hong Kong Business,Hong Kong,China,https://hongkongbusiness.hk,ok,https://hongkongbusiness.hk/rss.xml,pattern,
+KrASIA,China,China,https://kr-asia.com,failed,,,no feed link or pattern matched
+Hubei TV,China,China,https://m.hbtv.com.cn,failed,,,no feed link or pattern matched
+Dazhong Net (Shandong),China,China,https://w.dzwww.com,failed,,,homepage HTTP 403
+Qilu Net (Shandong TV),China,China,https://iqilu.com,failed,,,no feed link or pattern matched
+Chongqing Morning Post,China,China,https://www.cqcb.com,failed,,,homepage fetch failed
+Qianlong (Beijing),China,China,https://qianlong.com,failed,,,homepage HTTP 400
+Rednet (Hunan),China,China,https://rednet.cn,failed,,,homepage fetch failed
+Guangzhou Daily,China,China,https://dayoo.com,failed,,,no feed link or pattern matched
+Enorth (Tianjin),China,China,https://enorth.com.cn,failed,,,no feed link or pattern matched
+Dahe Daily,China,China,https://dahe.cn,failed,,,homepage HTTP 403
+Caijing,China,China,https://www.caijing.com.cn,failed,,,homepage fetch failed
+Xiamen Net,China,China,https://xmnn.cn,failed,,,homepage HTTP 420
+Chinese Business View,China,China,https://hsw.cn,failed,,,homepage HTTP 567
+Guangxi Daily,China,China,https://www.gxnews.com.cn,failed,,,no feed link or pattern matched
+Hebei Daily,China,China,https://hebnews.cn,failed,,,homepage fetch failed
+Legal Daily,China,China,http://www.legaldaily.com.cn,failed,,,no feed link or pattern matched
+Northeast Net (Heilongjiang),China,China,https://dbw.cn,failed,,,homepage fetch failed
+China Overseas Chinese Net,China,China,https://www.chinaqw.com,failed,,,no feed link or pattern matched
+Fjsen,China,China,https://fjsen.com,failed,,,no feed link or pattern matched
+Yunnan Net,China,China,https://m.yunnan.cn,failed,,,no feed link or pattern matched
+Changjiang Daily,China,China,https://cjrb.cjn.cn,failed,,,no feed link or pattern matched
+Anhui News,China,China,https://anhuinews.com,failed,,,no feed link or pattern matched
+Techweb,China,China,https://www.techweb.com.cn,failed,,,homepage fetch failed
+Straits Metropolis Daily,China,China,http://www.hxnews.com,failed,,,no feed link or pattern matched
+CPPCC Daily,China,China,https://mobile.rmzxb.com.cn,failed,,,no feed link or pattern matched
+Sixth Tone,China,China,https://www.sixthtone.com,ok,http://www.sixthtone.com/rss/index.xml,link-tag,
+Yangtse Evening Post,China,China,https://www.yangtse.com,failed,,,no feed link or pattern matched
+Qilu Evening News,China,China,https://www.qlwb.com.cn,failed,,,homepage fetch failed
+Bandao Metropolis News,China,China,https://www.bandao.cn,failed,,,no feed link or pattern matched
+Procuratorate Daily,China,China,https://www.jcrb.com,failed,,,no feed link or pattern matched
+Liaoning Daily,China,China,https://lnd.com.cn,failed,,,homepage fetch failed
+Economic Information Daily,China,China,https://www.jjckb.cn,failed,,,no feed link or pattern matched
+Wenzhou News (66wz),China,China,https://www.66wz.com,ok,https://www.66wz.com/rss.xml,pattern,
+Economic View,China,China,https://www.jwview.com,failed,,,no feed link or pattern matched
+China Education Television,China,China,https://www.centv.cn,failed,,,homepage HTTP 405
+Tianjin Net,China,China,https://tianjinwe.com,failed,,,homepage fetch failed
+China Business Journal,China,China,http://www.cb.com.cn,failed,,,homepage HTTP 521
+Inner Mongolia News,China,China,https://nmgnews.com.cn,ok,https://nmgnews.com.cn/rss.xml,pattern,
+China Quality Daily,China,China,https://www.cqn.com.cn,ok,https://www.cqn.com.cn/rss.xml,pattern,
+China Economic Times,China,China,https://www.cet.com.cn,failed,,,no feed link or pattern matched
+Fuzhou News Network,China,China,https://m.fznews.com.cn,failed,,,homepage HTTP 420
+Health News (Jiankang Bao),China,China,https://www.jkb.com.cn,failed,,,no feed link or pattern matched
+Chongqing Broadcasting (CBG),China,China,https://www.cbg.cn,failed,,,homepage fetch failed
+Beijing Business Today,China,China,https://www.bbtnews.com.cn,failed,,,homepage HTTP 403
+Henan Satellite TV,China,China,https://www.hntv.tv,failed,,,no feed link or pattern matched
+Wen Hui Bao,China,China,https://www.whb.cn,failed,,,no feed link or pattern matched
+Sichuan Radio and Television,China,China,https://www.sctv.com,failed,,,homepage HTTP 405
+Hebei Radio & Television Station,China,China,https://www.hebtv.com,failed,,,no feed link or pattern matched
+Xin Kuaibao,China,China,https://www.xkb.com.cn,failed,,,no feed link or pattern matched
+Heilongjiang News,China,China,https://hljnews.cn,failed,,,no feed link or pattern matched
+Securities Daily,China,China,http://www.zqrb.cn,ok,http://www.zqrb.cn/rss.xml,pattern,
+Consumption Daily,China,China,https://www.xfrb.com.cn,failed,,,homepage HTTP 403
+Zhongshan News,China,China,https://www.zsnews.cn,failed,,,homepage HTTP 405
+Yicai Global,China,China,https://www.yicaiglobal.com,failed,,,no feed link or pattern matched
+Guizhou TV,China,China,https://www.gzstv.com,failed,,,no feed link or pattern matched
+Dazhong Daily,China,China,https://dzrb.dzng.com,failed,,,no feed link or pattern matched
+Dongguan Times (timedg),China,China,https://timedg.com,failed,,,homepage fetch failed
+Yunnan Daily,China,China,https://www.yndaily.com,failed,,,no feed link or pattern matched
+Blue Whale Finance,China,China,https://www.lanjinger.com,failed,,,no feed link or pattern matched
+Harbin News,China,China,https://www.my399.com,failed,,,no feed link or pattern matched
+Chengdu Economic Daily,China,China,https://cdsb.com,failed,,,homepage fetch failed
+China Newsweek,China,China,https://www.inewsweek.cn,failed,,,no feed link or pattern matched
+Jiujiang News,China,China,https://www.jjxw.cn,failed,,,no feed link or pattern matched
+China Entrepreneur,China,China,https://www.iceo.com.cn,failed,,,no feed link or pattern matched
+Youth Daily,China,China,http://www.why.com.cn,failed,,,homepage fetch failed
+Beijing Review,China,China,http://www.beijingreview.com.cn,ok,http://www.beijingreview.com.cn/rss,pattern,
+Shanghai Media Group,China,China,https://www.smg.cn,failed,,,homepage HTTP 521
+Study Times,China,China,https://www.studytimes.cn,failed,,,no feed link or pattern matched
+Health Times (Jiankang Shibao),China,China,http://www.jksb.com.cn,failed,,,no feed link or pattern matched
+Southeast Express (Fujian),China,China,https://www.dnkb.com.cn,failed,,,no feed link or pattern matched
+China Business Herald,China,China,https://www.zgswcn.com,failed,,,homepage HTTP 403
+CAAC News,China,China,http://www.caacnews.com.cn,failed,,,no feed link or pattern matched
+Fujian Daily,China,China,https://fjrb.fjdaily.com,failed,,,no feed link or pattern matched
+International Financial News,China,China,https://www.ifnews.com,failed,,,no feed link or pattern matched
+Xiamen TV,China,China,https://www.xmtv.cn,failed,,,no feed link or pattern matched
+Life Times,China,China,https://www.lifetimes.cn,failed,,,no feed link or pattern matched
+Laodong Daily,China,China,https://www.51ldb.com,failed,,,no feed link or pattern matched
+Hainan Daily,China,China,https://hndaily.cn,failed,,,homepage HTTP 405
+Beijing Radio & Television Station,China,China,https://www.brtv.org.cn,failed,,,homepage HTTP 405
+United Times,China,China,https://www.icppcc.cn,failed,,,no feed link or pattern matched
+Guizhou Daily,China,China,https://eyesnews.cn,failed,,,homepage fetch failed
+99 Health Net,China,China,https://m.99.com.cn,failed,,,homepage HTTP 403
+Yangtse Evening Post (Ziniu),China,China,https://www.yzwb.net,failed,,,no feed link or pattern matched
+Cnwest (Shaanxi),China,China,http://m.cnwest.com,failed,,,no feed link or pattern matched
+Jing Daily,China,China,https://jingdaily.com,failed,,,no feed link or pattern matched
+Chongqing Daily,China,China,https://www.cqrb.cn,failed,,,no feed link or pattern matched
+Bioon,China,China,https://bioon.com,failed,,,no feed link or pattern matched
+TechNode,China,China,https://technode.com,ok,https://technode.com/feed/,link-tag,
+Hexun,China,China,https://www.hexun.com,failed,,,no feed link or pattern matched
+Pandaily,China,China,https://pandaily.com,ok,https://pandaily.com/feed/,pattern,
+China Energy Net,China,China,https://www.china5e.com,failed,,,no feed link or pattern matched
+China Finance Information,China,China,https://cfi.cn,failed,,,no feed link or pattern matched
+China Tibet Online,China,China,http://www.tibet.cn,failed,,,no feed link or pattern matched
+Hualong Net (Chongqing),China,China,https://www.cqnews.net,failed,,,no feed link or pattern matched
+China Jiangsu Net,China,China,https://jschina.com.cn,failed,,,homepage fetch failed
+China Pharmaceutical News,China,China,https://www.cnpharm.com,failed,,,no feed link or pattern matched
+VBData,China,China,https://www.vbdata.cn,failed,,,no feed link or pattern matched
+ChinaVenture,China,China,https://www.chinaventure.com.cn,failed,,,no feed link or pattern matched
+Ebrun,China,China,https://www.ebrun.com,failed,,,no feed link or pattern matched
+Beijixing Power Net,China,China,https://www.bjx.com.cn,failed,,,no feed link or pattern matched
+Cyzone (Chuangyebang),China,China,https://www.cyzone.cn,failed,,,no feed link or pattern matched
+Pharnex Cloud,China,China,https://www.pharnexcloud.com,failed,,,no feed link or pattern matched
+China Health Preservation,China,China,https://m.cnys.com,failed,,,no feed link or pattern matched
+PhIRDA,China,China,https://www.phirda.com,failed,,,homepage fetch failed
+MENET,China,China,https://www.menet.com.cn,failed,,,no feed link or pattern matched
+Newsgd (Guangdong),China,China,https://www.newsgd.com,failed,,,no feed link or pattern matched
+China Gansu Net,China,China,https://gscn.com.cn,failed,,,no feed link or pattern matched
+Minnan Net,China,China,https://www.mnw.cn,failed,,,no feed link or pattern matched
+Leiphone,China,China,https://www.leiphone.com,failed,,,homepage fetch failed
+Dute News (Shenzhen),China,China,https://www.dutenews.com,failed,,,no feed link or pattern matched
+Ta Kung Pao,Hong Kong,China,https://takungpao.com,failed,,,no feed link or pattern matched
+Campaign Asia-Pacific,Hong Kong,China,https://www.campaignasia.com,failed,,,no feed link or pattern matched
+RADII,Hong Kong,China,https://radii.co,ok,https://radii.co/feed,link-tag,
+Photon Media,Hong Kong,China,https://photonmedia.net,failed,,,no feed link or pattern matched
+Shenzhen Special Zone Daily,China,China,https://sztqb.sznews.com,failed,,,homepage HTTP 567
+Jiangxi News,China,China,https://jxnews.com.cn,failed,,,homepage timeout
+Sichuan News Net,China,China,https://newssc.org,failed,,,homepage fetch failed
+Gansu Daily,China,China,https://gansudaily.com.cn,failed,,,no feed link or pattern matched
+Shaanxi Daily,China,China,https://www.sxdaily.com.cn,failed,,,homepage timeout
+Farmer's Daily,China,China,https://www.farmer.com.cn,failed,,,no feed link or pattern matched
+Financial News,China,China,https://www.financialnews.com.cn,failed,,,homepage HTTP 403
+Shaoxing News,China,China,https://www.shaoxing.com.cn,failed,,,homepage timeout
+Time Weekly,China,China,https://www.time-weekly.com,failed,,,homepage HTTP 404
+China Women's News,China,China,https://www.cnwomen.com.cn,failed,,,no feed link or pattern matched
+China Tourism News,China,China,https://www.ctnews.com.cn,failed,,,no feed link or pattern matched
+China Times (Huaxia Shibao),China,China,https://www.chinatimes.net.cn,failed,,,homepage fetch failed
+Southern People Weekly,China,China,https://www.nfpeople.com,failed,,,no feed link or pattern matched
+Zhengguan News,China,China,https://www.zhengguannews.cn,failed,,,no feed link or pattern matched
+China Energy News,China,China,https://www.cnenergynews.cn,failed,,,no feed link or pattern matched
+China News of Traditional Chinese Medicine,China,China,https://www.cntcm.com.cn,failed,,,no feed link or pattern matched
+ChinaFile,China,China,https://www.chinafile.com,failed,,,homepage HTTP 403
+Taihai Net,China,China,https://www.taihainet.com,failed,,,homepage fetch failed
+Family Doctor,China,China,https://www.familydoctor.com.cn,failed,,,no feed link or pattern matched
+Medical Community (Yixuejie),China,China,https://yxj.org.cn,failed,,,no feed link or pattern matched
+China Jilin Net,China,China,https://cnjiwang.com,failed,,,no feed link or pattern matched
+EJ Insight,Hong Kong,China,https://www.ejinsight.com,failed,,,no feed link or pattern matched
+SHINE (Shanghai Daily),China,China,https://shine.cn,failed,,,no feed link or pattern matched
+That's,China,China,https://thatsmags.com,ok,https://thatsmags.com/feed/,pattern,
+VCBeat (Artery Network),China,China,https://vcbeat.top,failed,,,no feed link or pattern matched
+China Medical Tribune,China,China,https://cmt.com.cn,failed,,,homepage timeout
+IOL (Independent Online),South Africa,Africa,https://iol.co.za,ok,https://iol.co.za/rss/,link-tag,
+Business Insider Africa,Nigeria,Africa,https://africa.businessinsider.com,ok,https://africa.businessinsider.com/rss,link-tag,
+The Punch,Nigeria,Africa,https://punchng.com,ok,https://punchng.com/feed/,link-tag,
+GhanaWeb,Ghana,Africa,https://www.ghanaweb.com,failed,,,no feed link or pattern matched
+BusinessTech,South Africa,Africa,https://businesstech.co.za,failed,,,homepage HTTP 403
+Hespress,Morocco,Africa,https://www.hespress.com,ok,https://www.hespress.com/feed/,pattern,
+The Citizen,South Africa,Africa,https://www.citizen.co.za,ok,https://www.citizen.co.za/feed/,pattern,
+Vanguard (Nigeria),Nigeria,Africa,https://www.vanguardngr.com,ok,https://www.vanguardngr.com/feed/,pattern,
+The Guardian,Nigeria,Africa,https://guardian.ng,failed,,,no feed link or pattern matched
+TimesLIVE,South Africa,Africa,https://www.timeslive.co.za,failed,,,no feed link or pattern matched
+The Standard,Kenya,Africa,https://www.standardmedia.co.ke,failed,,,no feed link or pattern matched
+Daily Post,Nigeria,Africa,https://dailypost.ng,ok,https://dailypost.ng/feed/,link-tag,
+Legit.ng,Nigeria,Africa,https://www.legit.ng,ok,https://www.legit.ng/rss/all.rss,link-tag,
+Premium Times,Nigeria,Africa,https://www.premiumtimesng.com,ok,https://www.premiumtimesng.com/feed,link-tag,
+Daily Maverick,South Africa,Africa,https://www.dailymaverick.co.za,ok,https://www.dailymaverick.co.za/rss,pattern,
+MyBroadband,South Africa,Africa,https://mybroadband.co.za,failed,,,homepage HTTP 403
+The South African,South Africa,Africa,https://www.thesouthafrican.com,ok,https://www.thesouthafrican.com/feed/,pattern,
+The Star,Kenya,Africa,https://www.the-star.co.ke,failed,,,no feed link or pattern matched
+The Nation,Nigeria,Africa,https://thenationonlineng.net,failed,,,homepage HTTP 403
+Seneweb.com,Senegal,Africa,https://seneweb.com,ok,https://www.seneweb.com/feed,link-tag,
+Daily Nation,Kenya,Africa,https://nation.africa,failed,,,homepage HTTP 403
+Eyewitness News (EWN),South Africa,Africa,https://www.ewn.co.za,failed,,,no feed link or pattern matched
+Daily Monitor,Uganda,Africa,https://www.monitor.co.ug,failed,,,homepage HTTP 403
+MyJoyOnline,Ghana,Africa,https://www.myjoyonline.com,ok,https://www.myjoyonline.com/feed/,link-tag,
+Tuko,Kenya,Africa,https://www.tuko.co.ke,ok,https://www.tuko.co.ke/rss/all.rss,link-tag,
+Echorouk El Yawmi,Algeria,Africa,https://www.echoroukonline.com,ok,https://www.echoroukonline.com/feed/,pattern,
+Business Daily Africa,Kenya,Africa,https://www.businessdailyafrica.com,ok,https://www.businessdailyafrica.com/bd/rss.xml,link-tag,
+Moneyweb,South Africa,Africa,https://www.moneyweb.co.za,ok,https://www.moneyweb.co.za/feed/,pattern,
+Channels Television,Nigeria,Africa,https://www.channelstv.com,ok,https://www.channelstv.com/feed/,pattern,
+eNCA,South Africa,Africa,https://www.enca.com,ok,https://www.enca.com/rss.xml,pattern,
+Ennahar newspaper,Algeria,Africa,https://www.ennaharonline.com,ok,https://www.ennaharonline.com/feed/,pattern,
+SABC News,South Africa,Africa,https://www.sabcnews.com,failed,,,homepage fetch failed
+Mosaïque FM,Tunisia,Africa,https://www.mosaiquefm.net,ok,https://www.mosaiquefm.net/rss,pattern,
+Le360,Morocco,Africa,https://fr.le360.ma,failed,,,no feed link or pattern matched
+Kenyans.co.ke,Kenya,Africa,https://www.kenyans.co.ke,ok,https://www.kenyans.co.ke/feeds/news,link-tag,
+El Khabar,Algeria,Africa,https://www.elkhabar.com,ok,https://www.elkhabar.com/feed/,pattern,
+Le Matin du Sahara et du Maghreb,Morocco,Africa,https://lematin.ma,failed,,,no feed link or pattern matched
+Igihe,Rwanda,Africa,https://igihe.com,failed,,,homepage HTTP 403
+Médias24,Morocco,Africa,https://medias24.com,failed,,,homepage HTTP 403
+Algérie 360,Algeria,Africa,https://www.algerie360.com,ok,https://www.algerie360.com/feed/,pattern,
+TSA (Tout sur l'Algérie),Algeria,Africa,https://www.tsa-algerie.com,ok,https://www.tsa-algerie.com/feed/,link-tag,
+Goud,Morocco,Africa,https://www.goud.ma,failed,,,no feed link or pattern matched
+Caasimada Online,Somalia,Africa,https://www.caasimada.net,failed,,,no feed link or pattern matched
+Al Chourouk,Tunisia,Africa,https://www.alchourouk.com,ok,https://www.alchourouk.com/rss,pattern,
+People Daily (Kenya),Kenya,Africa,https://peopledaily.digital,ok,https://peopledaily.digital/feed,link-tag,
+Daily Investor,South Africa,Africa,https://dailyinvestor.com,failed,,,homepage HTTP 403
+Jeune Afrique,Tunisia,Africa,https://www.jeuneafrique.com,ok,https://www.jeuneafrique.com/feed/,pattern,
+Mail & Guardian,South Africa,Africa,https://mg.co.za,ok,https://mg.co.za/atom/,link-tag,
+This Day,Nigeria,Africa,https://www.thisdaylive.com,ok,https://www.thisdaylive.com/feed/,pattern,
+TheCable,Nigeria,Africa,https://www.thecable.ng,failed,,,homepage HTTP 403
+Nairametrics,Nigeria,Africa,https://nairametrics.com,ok,https://nairametrics.com/feed/,pattern,
+Modern Ghana,Ghana,Africa,https://www.modernghana.com,failed,,,no feed link or pattern matched
+Daily Trust,Nigeria,Africa,https://dailytrust.com,ok,https://dailytrust.com/feed/,pattern,
+Sahara Reporters,Nigeria,Africa,https://saharareporters.com,ok,https://saharareporters.com/rss.xml,pattern,
+Leadership,Nigeria,Africa,https://leadership.ng,ok,https://leadership.ng/feed/,link-tag,
+The Namibian,Namibia,Africa,https://namibian.com.na,failed,,,no feed link or pattern matched
+Briefly,South Africa,Africa,https://briefly.co.za,ok,https://briefly.co.za/rss/all.rss,link-tag,
+New Vision,Uganda,Africa,https://www.newvision.co.ug,failed,,,no feed link or pattern matched
+Nigerian Tribune,Nigeria,Africa,https://tribuneonlineng.com,ok,https://tribuneonlineng.com/feed/,link-tag,
+Yen.com.gh,Ghana,Africa,https://yen.com.gh,ok,https://yen.com.gh/rss/all.rss,link-tag,
+Algeria Press Service,Algeria,Africa,https://www.aps.dz,failed,,,no feed link or pattern matched
+Daily Graphic,Ghana,Africa,https://www.graphic.com.gh,ok,https://www.graphic.com.gh/?format=feed&amp;type=rss,link-tag,
+Maliweb.net,Mali,Africa,https://www.maliweb.net,failed,,,no feed link or pattern matched
+Maroela Media,South Africa,Africa,https://maroelamedia.co.za,ok,https://maroelamedia.co.za/feed/,pattern,
+Senego,Senegal,Africa,https://senego.com,ok,https://senego.com/feed,link-tag,
+New Zimbabwe,Zimbabwe,Africa,https://www.newzimbabwe.com,failed,,,no feed link or pattern matched
+Dakaractu,Senegal,Africa,https://www.dakaractu.com,ok,https://www.dakaractu.com/xml/syndication.rss,link-tag,
+Business News (Tunisia),Tunisia,Africa,https://businessnews.com.tn,ok,https://businessnews.com.tn/feed/,link-tag,
+Nyasa Times,Malawi,Africa,https://www.nyasatimes.com,ok,https://www.nyasatimes.com/feed/,link-tag,
+Citi Newsroom,Ghana,Africa,https://www.citinewsroom.com,failed,,,no feed link or pattern matched
+Senenews,Senegal,Africa,https://www.senenews.com,ok,https://www.senenews.com/feed,link-tag,
+African Press Agency,Senegal,Africa,https://apanews.net,failed,,,no feed link or pattern matched
+Africaguinée,Guinea,Africa,https://www.africaguinee.com,ok,https://www.africaguinee.com/feed/,link-tag,
+Babnet,Tunisia,Africa,https://www.babnet.net,failed,,,homepage HTTP 403
+Cape Town ETC,South Africa,Africa,https://www.capetownetc.com,ok,https://www.capetownetc.com/feed/,link-tag,
+L'Express,Mauritius,Africa,https://lexpress.mu,failed,,,no feed link or pattern matched
+Défi Media,Mauritius,Africa,https://defimedia.info,ok,https://defimedia.info/rss.xml,pattern,
+KOACI,Côte d'Ivoire,Africa,https://www.koaci.com,failed,,,no feed link or pattern matched
+LeFaso.net,Burkina Faso,Africa,https://lefaso.net,failed,,,no feed link or pattern matched
+Mwananchi,Tanzania,Africa,https://www.mwananchi.co.tz,failed,,,no feed link or pattern matched
+Sunday World,South Africa,Africa,https://sundayworld.co.za,ok,https://sundayworld.co.za/feed/,link-tag,
+La Presse de Tunisie,Tunisia,Africa,https://www.lapresse.tn,failed,,,no feed link or pattern matched
+Actualité.cd,DR Congo,Africa,https://actualite.cd,ok,https://actualite.cd/feed/,pattern,
+Daily Voice,South Africa,Africa,https://dailyvoice.co.za,ok,https://dailyvoice.co.za/rss/,link-tag,
+Son,South Africa,Africa,https://www.son.co.za,failed,,,no feed link or pattern matched
+Sudan Akhbar,Sudan,Africa,https://www.sudanakhbar.com,failed,,,homepage HTTP 403
+Business Day (South Africa),South Africa,Africa,https://www.businessday.co.za,failed,,,no feed link or pattern matched
+The New Times,Rwanda,Africa,https://www.newtimes.co.rw,failed,,,homepage HTTP 403
+P.M. News,Nigeria,Africa,https://pmnewsnigeria.com,ok,https://pmnewsnigeria.com/feed/,pattern,
+GlobalNet (Gnet),Tunisia,Africa,https://www.gnet.tn,failed,,,no feed link or pattern matched
+Abidjan.net,Côte d'Ivoire,Africa,https://www.abidjan.net,failed,,,no feed link or pattern matched
+Pulse Ghana,Ghana,Africa,https://www.pulse.com.gh,ok,https://www.pulse.com.gh/rss-articles.xml,link-tag,
+Libya Akhbar,Libya,Africa,https://www.libyaakhbar.com,failed,,,homepage HTTP 403
+Guinéenews,Guinea,Africa,https://guineenews.org,ok,https://guineenews.org/feed/,link-tag,
+Malijet,Mali,Africa,https://malijet.com,ok,https://malijet.com/rss,link-tag,
+Actu Cameroun,Cameroon,Africa,https://actucameroun.com,ok,https://actucameroun.com/feed/,link-tag,
+Bulawayo24,Zimbabwe,Africa,https://bulawayo24.com,ok,https://bulawayo24.com/rss,pattern,
+Citizen Digital (Citizen TV),Kenya,Africa,https://citizen.digital,ok,https://citizen.digital/feed.xml,link-tag,
+The Observer,Uganda,Africa,https://observer.ug,ok,https://observer.ug/feed/,link-tag,
+Leral.net,Senegal,Africa,https://www.leral.net,ok,https://www.leral.net/xml/syndication.rss,link-tag,
+El Bilad,Algeria,Africa,https://www.elbilad.net,ok,https://www.elbilad.net/feed/,pattern,
+Radio Okapi,DR Congo,Africa,https://www.radiookapi.net,ok,https://www.radiookapi.net/feed/,pattern,
+Ethiopian News Agency,Ethiopia,Africa,https://www.ena.et,failed,,,no feed link or pattern matched
+Hiiraan Online,Somalia,Africa,https://www.hiiraan.com,ok,https://www.hiiraan.com/rss.xml,pattern,
+Kapitalis,Tunisia,Africa,https://kapitalis.com,ok,https://kapitalis.com/tunisie/feed/,link-tag,
+iHarare,Zimbabwe,Africa,https://iharare.com,ok,https://iharare.com/feed/,link-tag,
+Tunisie Numerique,Tunisia,Africa,https://www.tunisienumerique.com,ok,https://www.tunisienumerique.com/feed/,link-tag,
+Guinéematin,Guinea,Africa,https://guineematin.com,ok,https://guineematin.com/feed/,link-tag,
+Daily News,Tanzania,Africa,https://dailynews.co.tz,failed,,,no feed link or pattern matched
+Radio Algeria,Algeria,Africa,https://radioalgerie.dz,failed,,,no feed link or pattern matched
+TelQuel,Morocco,Africa,https://telquel.ma,ok,https://telquel.ma/feed/,pattern,
+Jawhara FM,Tunisia,Africa,https://www.jawharafm.net,failed,,,no feed link or pattern matched
+Al Rakoba,Sudan,Africa,https://www.alrakoba.net,failed,,,no feed link or pattern matched
+Al Akhbar,Mauritania,Africa,https://www.alakhbar.info,ok,https://www.alakhbar.info/latest/rss/,link-tag,
+TV3 Ghana,Ghana,Africa,https://3news.com,ok,https://3news.com/feed.xml,link-tag,
+ChimpReports,Uganda,Africa,https://chimpreports.com,failed,,,no feed link or pattern matched
+Wasat TV,Libya,Africa,https://alwasat.ly,failed,,,no feed link or pattern matched
+IGFM (Groupe Futurs Médias),Senegal,Africa,https://www.igfm.sn,failed,,,no feed link or pattern matched
+Linfodrome,Côte d'Ivoire,Africa,https://www.linfodrome.com,ok,https://www.linfodrome.com/rss,link-tag,
+L'Express de Madagascar,Madagascar,Africa,https://www.lexpress.mg,ok,https://www.lexpress.mg/feeds/posts/default,link-tag,
+MMO Notícias,Mozambique,Africa,https://www.mmo.co.mz,failed,,,no feed link or pattern matched
+TVC News,Nigeria,Africa,https://www.tvcnews.tv,ok,https://www.tvcnews.tv/feed/,pattern,
+La Nouvelle Tribune,Benin,Africa,https://lanouvelletribune.info,ok,https://lanouvelletribune.info/feed/,link-tag,
+ZimEye,Zimbabwe,Africa,https://www.zimeye.net,ok,https://www.zimeye.net/feed/,link-tag,
+CamerounWeb,Cameroon,Africa,https://www.camerounweb.com,failed,,,no feed link or pattern matched
+Le Mauricien,Mauritius,Africa,https://www.lemauricien.com,ok,https://www.lemauricien.com/feed/,pattern,
+saharamedias.net,Mauritania,Africa,https://saharamedias.net,failed,,,no feed link or pattern matched
+Pindula,Zimbabwe,Africa,https://www.pindula.co.zw,failed,,,homepage HTTP 403
+Republic of Togo,Togo,Africa,https://www.republicoftogo.com,failed,,,no feed link or pattern matched
+Malawi 24,Malawi,Africa,https://malawi24.com,ok,https://malawi24.com/feed/,link-tag,
+Kenyan Daily Post,Kenya,Africa,https://www.kenyan-post.com,ok,https://www.kenyan-post.com/feeds/posts/default,link-tag,
+Ghana News Agency,Ghana,Africa,https://gna.org.gh,failed,,,no feed link or pattern matched
+Agence d'Information d'Afrique Centrale,Republic of the Congo,Africa,https://www.adiac-congo.com,ok,https://www.adiac-congo.com/rss.xml,pattern,
+Nile Post,Uganda,Africa,https://nilepost.co.ug,ok,https://nilepost.co.ug/feed/,pattern,
+Jornal de Angola,Angola,Africa,https://www.jornaldeangola.ao,failed,,,no feed link or pattern matched
+Eye Radio,South Sudan,Africa,https://eyeradio.org,ok,https://eyeradio.org/feed/,pattern,
+The Zimbabwean,Zimbabwe,Africa,https://www.thezimbabwean.co,ok,https://www.thezimbabwean.co/feed/,link-tag,
+Midi Madagasikara,Madagascar,Africa,https://midi-madagasikara.mg,ok,https://midi-madagasikara.mg/feed/,pattern,
+Radio Tamazuj,South Sudan,Africa,https://www.radiotamazuj.org,ok,https://www.radiotamazuj.org/en/feed,link-tag,
+Cridem.org,Mauritania,Africa,https://cridem.org,failed,,,homepage fetch failed
+Agence ivoirienne de presse,Côte d'Ivoire,Africa,https://www.aip.ci,ok,https://www.aip.ci/feed/,link-tag,
+ZimLive,Zimbabwe,Africa,https://www.zimlive.com,failed,,,homepage HTTP 403
+Le Soleil,Senegal,Africa,https://lesoleil.sn,ok,https://lesoleil.sn/feed/,link-tag,
+NTV Uganda,Uganda,Africa,https://ntv.co.ug,ok,https://ntv.co.ug/feed,link-tag,
+Algérie Eco,Algeria,Africa,https://algerie-eco.com,failed,,,homepage fetch failed
+Burkina 24,Burkina Faso,Africa,https://burkina24.com,ok,https://burkina24.com/feed/,link-tag,
+The Zambian Observer,Zambia,Africa,https://zambianobserver.com,ok,https://zambianobserver.com/feed/,link-tag,
+7sur7.cd,DR Congo,Africa,https://7sur7.cd,failed,,,no feed link or pattern matched
+News Diggers!,Zambia,Africa,https://diggers.news,ok,https://diggers.news/feed/,link-tag,
+Times of Swaziland,Eswatini,Africa,https://times.co.sz,failed,,,no feed link or pattern matched
+Angonotícias,Angola,Africa,https://www.angonoticias.com,failed,,,no feed link or pattern matched
+Inyarwanda,Rwanda,Africa,https://inyarwanda.com,failed,,,no feed link or pattern matched
+Novo Jornal,Angola,Africa,https://novojornal.co.ao,failed,,,no feed link or pattern matched
+Club-K,Angola,Africa,https://www.club-k.net,failed,,,homepage HTTP 403
+Mwebantu,Zambia,Africa,https://www.mwebantu.com,failed,,,homepage HTTP 403
+Assarih,Tunisia,Africa,https://assarih.com,ok,https://assarih.com/feed/,link-tag,
+Notícias,Mozambique,Africa,https://www.jornalnoticias.co.mz,ok,https://www.jornalnoticias.co.mz/feed/,link-tag,
+Expresso das Ilhas,Cabo Verde,Africa,https://expressodasilhas.cv,ok,https://expressodasilhas.cv/rss,link-tag,
+RTC (Cabo Verde),Cabo Verde,Africa,https://rtc.cv,failed,,,no feed link or pattern matched
+Umuryango,Rwanda,Africa,https://umuryango.rw,ok,https://umuryango.rw/rss.xml,pattern,
+Umuseke,Rwanda,Africa,https://umuseke.rw,ok,https://umuseke.rw/feed/,link-tag,
+Le Sahel,Niger,Africa,https://www.lesahel.org,ok,https://www.lesahel.org/feed/,link-tag,
+Guinee360,Guinea,Africa,https://www.guinee360.com,ok,https://www.guinee360.com/feed/,link-tag,
+Windhoek Observer,Namibia,Africa,https://observer24.com.na,ok,https://observer24.com.na/feed/,link-tag,
+Agence Nigérienne de Presse,Niger,Africa,https://anp.ne,ok,https://anp.ne/feed/,link-tag,
+Gabon Actu,Gabon,Africa,https://gabonactu.com,ok,https://gabonactu.com/feed/,link-tag,
+Dayniile,Somalia,Africa,https://dayniiile.com,ok,https://dayniiile.com/feed/,link-tag,
+Établissement de la Radiodiffusion-Télévision Tunisienne,Tunisia,Africa,https://www.tunisiatv.tn,failed,,,no feed link or pattern matched
+Ean Libya,Libya,Africa,https://www.eanlibya.com,ok,https://www.eanlibya.com/feed/,link-tag,
+RTS 1,Senegal,Africa,https://www.rts.sn,failed,,,no feed link or pattern matched
+Congolese press agency,DR Congo,Africa,https://acp.cd,failed,,,homepage HTTP 503
+Correio da Kianda,Angola,Africa,https://correiokianda.info,failed,,,no feed link or pattern matched
+La Nouvelle Chaîne Ivoirienne,Côte d'Ivoire,Africa,https://www.nci.ci,failed,,,no feed link or pattern matched
+Le Matinal,Benin,Africa,https://lematinal.bj,ok,https://lematinal.bj/feed/,link-tag,
+Sika Finance,Côte d'Ivoire,Africa,https://www.sikafinance.com,ok,https://www.sikafinance.com/rss/actualites_bourse_brvm,link-tag,
+Ilboursa,Tunisia,Africa,https://www.ilboursa.com,failed,,,homepage HTTP 403
+Investir au Cameroun,Cameroon,Africa,https://www.investiraucameroun.com,ok,https://www.investiraucameroun.com/index.php/component/obrss/fullrss,link-tag,
+News24,South Africa,Africa,https://news24.com,ok,https://news24.com/feed/,pattern,
+Bizcommunity,South Africa,Africa,https://www.bizcommunity.com,ok,https://www.bizcommunity.com/rss/196/1.html,link-tag,
+Africanews,Republic of the Congo,Africa,https://www.africanews.com,ok,https://www.africanews.com/feed/,pattern,
+Pulse Nigeria,Nigeria,Africa,https://www.pulse.ng,ok,https://www.pulse.ng/rss-articles.xml,link-tag,
+The EastAfrican,Kenya,Africa,https://www.theeastafrican.co.ke,failed,,,no feed link or pattern matched
+ITWeb,South Africa,Africa,https://www.itweb.co.za,ok,https://www.itweb.co.za/rss,pattern,
+Business Day,Nigeria,Africa,https://businessday.ng,ok,https://businessday.ng/feed/,pattern,
+Morocco World News,Morocco,Africa,https://www.moroccoworldnews.com,failed,,,no feed link or pattern matched
+BellaNaija,Nigeria,Africa,https://www.bellanaija.com,ok,https://www.bellanaija.com/feed/,link-tag,
+Independent Nigeria,Nigeria,Africa,https://independent.ng,failed,,,no feed link or pattern matched
+TechCabal,Nigeria,Africa,https://techcabal.com,ok,https://techcabal.com/feed/,link-tag,
+CNBC Africa,South Africa,Africa,https://www.cnbcafrica.com,failed,,,no feed link or pattern matched
+Agence Ecofin,Cameroon,Africa,https://www.agenceecofin.com,ok,https://www.agenceecofin.com/component/obrss/agence-ecofin-full,link-tag,
+Peoples Gazette,Nigeria,Africa,https://gazettengr.com,ok,https://gazettengr.com/feed/,link-tag,
+TechCentral,South Africa,Africa,https://techcentral.co.za,ok,https://techcentral.co.za/feed/,link-tag,
+KBC,Kenya,Africa,https://www.kbc.co.ke,ok,https://www.kbc.co.ke/feed/,link-tag,
+Blueprint Newspaper,Nigeria,Africa,https://blueprint.ng,ok,https://blueprint.ng/feed/,link-tag,
+Defenceweb,South Africa,Africa,https://defenceweb.co.za,ok,https://defenceweb.co.za/feed/,pattern,
+Barlamane.com,Morocco,Africa,https://barlamane.com,failed,,,homepage HTTP 403
+SA News,South Africa,Africa,https://www.sanews.gov.za,ok,https://www.sanews.gov.za/rss-old.xml,link-tag,
+Nessma El Jadida,Tunisia,Africa,https://www.nessma.tv,failed,,,homepage HTTP 403
+WebManagerCenter,Tunisia,Africa,https://www.webmanagercenter.com,failed,,,no feed link or pattern matched
+GroundUp,South Africa,Africa,https://groundup.org.za,ok,https://www.groundup.org.za/sitenews/rss/,link-tag,
+L'Expression,Algeria,Africa,https://www.lexpressiondz.com,failed,,,homepage HTTP 403
+Arise News,Nigeria,Africa,https://www.arise.tv,ok,https://www.arise.tv/feed/,pattern,
+Le Soir d'Algérie,Algeria,Africa,https://www.lesoirdalgerie.com,failed,,,homepage HTTP 403
+Voice of Nigeria,Nigeria,Africa,https://von.gov.ng,ok,https://von.gov.ng/feed/,link-tag,
+L'Opinion,Morocco,Africa,https://lopinion.ma,failed,,,no feed link or pattern matched
+Al Aoula,Morocco,Africa,https://www.snrt.ma,ok,https://www.snrt.ma/rss.xml,pattern,
+H24info,Morocco,Africa,https://h24info.ma,failed,,,no feed link or pattern matched
+Algerian Television (EPTV),Algeria,Africa,https://entv.dz,failed,,,homepage HTTP 403
+News Express Nigeria,Nigeria,Africa,https://newsexpressngr.com,failed,,,homepage fetch failed
+FIJ (Foundation for Investigative Journalism),Nigeria,Africa,https://fij.ng,failed,,,no feed link or pattern matched
+George Herald,South Africa,Africa,https://www.georgeherald.com,ok,https://www.georgeherald.com/feed/,pattern,
+Assabah,Morocco,Africa,https://assabah.ma,failed,,,homepage HTTP 403
+Tech-ish,Kenya,Africa,https://tech-ish.com,failed,,,homepage fetch failed
+Voice of the Cape,South Africa,Africa,https://vocfm.co.za,failed,,,homepage fetch failed
+The Witness,South Africa,Africa,https://witness.co.za,ok,https://witness.co.za/feed/,pattern,
+Boursenews,Morocco,Africa,https://boursenews.ma,failed,,,no feed link or pattern matched
+The Africa Report,South Africa,Africa,https://www.theafricareport.com,ok,https://www.theafricareport.com/feed/,pattern,
+Mining Weekly,South Africa,Africa,https://www.miningweekly.com,failed,,,no feed link or pattern matched
+FrontPage Africa,Liberia,Africa,https://frontpageafricaonline.com,failed,,,no feed link or pattern matched
+Liberian Observer,Liberia,Africa,https://www.liberianobserver.com,failed,,,no feed link or pattern matched
+Mali Actu,Mali,Africa,https://maliactu.net,ok,https://maliactu.net/feed/,pattern,
+Shabait (Eritrea Ministry of Information),Eritrea,Africa,https://shabait.com,failed,,,no feed link or pattern matched
+Alwihda Info,Chad,Africa,https://www.alwihdainfo.com,ok,https://www.alwihdainfo.com/rss/,link-tag,
+Guinea Ecuatorial Press,Equatorial Guinea,Africa,https://www.guineaecuatorialpress.com,failed,,,no feed link or pattern matched
+Madagascar Tribune,Madagascar,Africa,https://www.madagascar-tribune.com,ok,https://www.madagascar-tribune.com/spip.php?page=backend,link-tag,
+Gabon Review,Gabon,Africa,https://www.gabonreview.com,ok,https://www.gabonreview.com/feed,link-tag,
+24 Heures au Bénin,Benin,Africa,https://www.24haubenin.info,ok,https://www.24haubenin.info/spip.php?page=backend,link-tag,
+A Nação,Cabo Verde,Africa,https://www.anacao.cv,ok,https://www.anacao.cv/feed/,link-tag,
+Téla Nón,Sao Tome and Principe,Africa,https://www.telanon.info,failed,,,homepage HTTP 503
+Sudan Tribune,Sudan,Africa,https://sudantribune.com,failed,,,homepage HTTP 403
+Addis Standard,Ethiopia,Africa,https://addisstandard.com,failed,,,homepage HTTP 403
+Global Publishers,Tanzania,Africa,https://globalpublishers.co.tz,ok,https://globalpublishers.co.tz/feed/,link-tag,
+Borkena,Ethiopia,Africa,https://borkena.com,failed,,,no feed link or pattern matched
+CEO East Africa,Uganda,Africa,https://www.ceo.co.ug,ok,https://www.ceo.co.ug/feed/,link-tag,
+Financial Afrik,Senegal,Africa,https://www.financialafrik.com,failed,,,homepage fetch failed
+Seychelles News Agency,Seychelles,Africa,https://www.seychellesnewsagency.com,failed,,,homepage HTTP 403
+The Maravi Post,Malawi,Africa,https://www.maravipost.com,failed,,,no feed link or pattern matched
+ActuNiger,Niger,Africa,https://www.actuniger.com,ok,https://www.actuniger.com/?format=feed&amp;type=rss,link-tag,
+The Point,Gambia,Africa,https://thepoint.gm,ok,https://thepoint.gm/posts/rss/xml,link-tag,
+Namibia Economist,Namibia,Africa,https://economist.com.na,ok,https://economist.com.na/feed/,link-tag,
+Sidwaya,Burkina Faso,Africa,https://www.sidwaya.info,ok,https://www.sidwaya.info/feed/,link-tag,
+The New Dawn,Liberia,Africa,https://www.thenewdawnliberia.com,ok,https://www.thenewdawnliberia.com/feed/,link-tag,
+L'Union (Gabon),Gabon,Africa,https://www.union.sonapresse.com,ok,https://www.union.sonapresse.com/rss.xml,pattern,
+The Voice,Botswana,Africa,https://thevoicebw.com,failed,,,homepage HTTP 403
+Tchadinfos,Chad,Africa,https://tchadinfos.com,ok,https://tchadinfos.com/feed/,link-tag,
+Lesotho Times,Lesotho,Africa,https://lestimes.com,failed,,,homepage timeout
+Seychelles Broadcasting Corporation,Seychelles,Africa,https://sbc.sc,failed,,,homepage fetch failed
+Foroyaa,Gambia,Africa,https://foroyaa.net,failed,,,homepage fetch failed
+STP-Press,Sao Tome and Principe,Africa,https://www.stp-press.st,ok,https://www.stp-press.st/feed/,link-tag,
+Al-Watwan,Comoros,Africa,https://alwatwan.net,failed,,,no feed link or pattern matched
+Daily News Botswana,Botswana,Africa,https://dailynews.gov.bw,failed,,,homepage HTTP 401
+Togo - Presse,Togo,Africa,https://togopresse.tg,ok,https://togopresse.tg/feed/,link-tag,
+Ndjoni Sango,Central African Republic,Africa,https://ndjonisango.com,failed,,,homepage HTTP 403
+L'Alternative,Togo,Africa,https://lalternative.info,failed,,,no feed link or pattern matched
+Radiodiffusion Télévision de Djibouti,Djibouti,Africa,https://rtd.dj,failed,,,no feed link or pattern matched
+The Calabash Newspaper,Sierra Leone,Africa,https://thecalabashnewspaper.com,failed,,,homepage fetch failed
+Journal de Bangui,Central African Republic,Africa,https://www.journaldebangui.com,ok,https://www.journaldebangui.com/feed/,link-tag,
+Habari za Comores,Comoros,Africa,https://www.habarizacomores.com,ok,https://www.habarizacomores.com/feeds/posts/default,link-tag,
+TVGE,Equatorial Guinea,Africa,https://tvgelive.gq,failed,,,no feed link or pattern matched
+Diario Rombe,Equatorial Guinea,Africa,https://diariorombe.es,ok,https://diariorombe.es/feed/,link-tag,
+Oubangui Médias,Central African Republic,Africa,https://oubanguimedias.com,ok,https://oubanguimedias.com/feed/,link-tag,
+La Gazette des Comores,Comoros,Africa,https://lagazettedescomores.com,failed,,,no feed link or pattern matched
+ADI,Djibouti,Africa,https://www.adi.dj,failed,,,no feed link or pattern matched
+Agência de Notícias da Guiné (ANG),Guinea-Bissau,Africa,https://ang.gw,failed,,,homepage fetch failed
+The Organiser,Sierra Leone,Africa,https://theorganiser.net,failed,,,homepage HTTP 403
+The Standard (Gambia),Gambia,Africa,https://standard.gm,failed,,,no feed link or pattern matched
+O Democrata,Guinea-Bissau,Africa,https://www.odemocratagb.com,ok,https://www.odemocratagb.com/?feed=rss2,link-tag,
+The Libya Observer,Libya,Africa,https://libyaobserver.ly,failed,,,no feed link or pattern matched
+The Sierra Leone Telegraph,Sierra Leone,Africa,https://www.thesierraleonetelegraph.com,ok,https://www.thesierraleonetelegraph.com/feed/,link-tag,
+Sunday Standard,Botswana,Africa,https://www.sundaystandard.info,failed,,,homepage HTTP 403
+Addis Fortune,Ethiopia,Africa,https://addisfortune.news,ok,https://addisfortune.news/feed,link-tag,
+Radio Isanganiro,Burundi,Africa,https://isanganiro.org,failed,,,no feed link or pattern matched
+Vox Congo,Republic of the Congo,Africa,https://www.vox.cg,failed,,,homepage fetch failed
+SOICO,Mozambique,Africa,https://soico.co.mz,failed,,,homepage HTTP 502
+Burundi Eco,Burundi,Africa,https://burundi-eco.com,ok,https://burundi-eco.com/feed/,link-tag,
+Public Eye News,Lesotho,Africa,https://publiceyenews.com,ok,https://publiceyenews.com/feed/,link-tag,
+Pachodo,South Sudan,Africa,https://pachodo.org,failed,,,no feed link or pattern matched
+Burundi AGnews,Burundi,Africa,https://burundi-agnews.org,ok,https://burundi-agnews.org/feed/,link-tag,
+Le N'Djam Post,Chad,Africa,https://lendjampost.com,ok,https://lendjampost.com/feed/,link-tag,
+Today in Seychelles,Seychelles,Africa,https://www.todayinseychelles.com,failed,,,no feed link or pattern matched
+The Post (Lesotho),Lesotho,Africa,https://thepost.co.ls,failed,,,no feed link or pattern matched
+2M,Morocco,Africa,https://2m.ma,failed,,,homepage HTTP 403
+Libya Herald,Libya,Africa,https://libyaherald.com,ok,https://libyaherald.com/rss.xml,link-tag,
+L'Économiste Maghrébin,Tunisia,Africa,https://www.leconomistemaghrebin.com,ok,https://www.leconomistemaghrebin.com/feed/,pattern,
+Les Inspirations Éco,Morocco,Africa,https://leseco.ma,ok,https://leseco.ma/feed,link-tag,
+Challenge,Morocco,Africa,https://www.challenge.ma,failed,,,homepage fetch failed
+HealthTimes,Zimbabwe,Africa,https://healthtimes.co.zw,failed,,,no feed link or pattern matched
+Proshare,Nigeria,Africa,https://proshare.co,failed,,,no feed link or pattern matched
+Engineering News,South Africa,Africa,https://www.engineeringnews.co.za,failed,,,no feed link or pattern matched
+Health-e News,South Africa,Africa,https://health-e.org.za,ok,https://health-e.org.za/feed/,link-tag,
+Bhekisisa,South Africa,Africa,https://bhekisisa.org,ok,https://bhekisisa.org/feed/,link-tag,
+Nigeria Health Watch,Nigeria,Africa,https://nigeriahealthwatch.com,failed,,,homepage fetch failed
+Spotlight,South Africa,Africa,https://www.spotlightnsp.co.za,ok,https://www.spotlightnsp.co.za/feed/,link-tag,
+Business Report,South Africa,Africa,https://businessreport.co.za,ok,https://businessreport.co.za/rss/,link-tag,
+African Health Report,Nigeria,Africa,https://africanhealthreport.com,failed,,,homepage fetch failed
+Ecofin Agency,Cameroon,Africa,https://www.ecofinagency.com,ok,https://www.ecofinagency.com/component/obrss/agency-rss,link-tag,
+Medical Brief,South Africa,Africa,https://www.medicalbrief.co.za,failed,,,homepage HTTP 403
+Pharmanews,Nigeria,Africa,https://pharmanewsonline.com,failed,,,no feed link or pattern matched
+Finances News Hebdo,Morocco,Africa,https://fnh.ma,failed,,,no feed link or pattern matched
+PUNCH Healthwise,Nigeria,Africa,https://healthwise.punchng.com,ok,https://healthwise.punchng.com/feed/,link-tag,
