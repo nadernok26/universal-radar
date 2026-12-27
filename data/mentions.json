@@ -3,12 +3,506 @@
   "topic": "EVA Pharma",
   "keywords": [
     "EVA Pharma",
+    "Eva Pharma",
     "إيفا فارما",
-    "ايفا فارما"
+    "ايفا فارما",
+    "إيڤا فارما",
+    "ايڤا فارما"
   ],
-  "updatedAt": "2026-12-27T19:14:58.568Z",
-  "total": 1,
+  "entities": [
+    "EVA Pharma"
+  ],
+  "updatedAt": "2026-12-27T19:46:34.427Z",
+  "total": 150,
   "items": [
+    {
+      "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
+      "title": "يستخدم في علاج الصرع.. هيئة الدواء تحذر من عبوات مقلدة لمستحضر كونفنتين 400",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmU1lIM2Y5RElQZmY3dlF0M3BZVXpSTVdYNDhRQmcwb3lWSnd0QTh3SEdoTDRwV3lVUU9vNzJYT3gySUVER2c",
+      "source": "القاهرة 24",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-24T19:58:10.000Z",
+      "summary": "يستخدم في علاج الصرع.. هيئة الدواء تحذر من عبوات مقلدة لمستحضر كونفنتين 400  القاهرة 24",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.239Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnZhiDYs9mF",
+      "title": "إيفا فارما تعيّن سمر يحيى رئيساً تنفيذياً للموارد البشرية لدعم خطة التحول المتكاملة 2028",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWndxSEJQTHVwQUZzWUZyT0RmbzhvS09JbmRjTlFlVDNfNzljWVotXzd4R0ltMEgwanBRUGNVQmtZTFRIZVFwOWh5WTZENXVPZ2ZZVmVRM1NRSzZFRlRrd2FJZVpGQXpHY2dhTGhtLW9VTUNONGgtckRYOFd5SHdNZg",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-22T15:48:49.000Z",
+      "summary": "إيفا فارما تعيّن سمر يحيى رئيساً تنفيذياً للموارد البشرية لدعم خطة التحول المتكاملة 2028  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyBldmEgcGhhcm1hOiDZ",
+      "title": "إيفا فارما EVA Pharma: نبذة ومنتجات وأحدث الأخبار",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15UGxmVnEzdi1PQ2JXWHctXzJYNTlubS1RMGVYdHZhZzNGRnhkTnJ3ald1WlJMclJtcGdMSVR4UmNpU1lKNFVZbw",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "summary": "إيفا فارما EVA Pharma: نبذة ومنتجات وأحدث الأخبار  Dawaa News MENA",
+      "matched": [
+        "eva pharma",
+        "eva pharma",
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.978Z"
+    },
+    {
+      "id": "m_Z2VvcmdlIHNhYWRhbiBzdGFydHMgbmV3IHJvbGUgYXMg",
+      "title": "George Saadan Starts New Role as Corporate Chief People Officer at EVA Pharma Group",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnI0THJOb01YRWZuUzhUcmF3SXVBS19ZYjVLR2lhaGpfRUd0dlF0SnF0M2gzdExwT004ZDVJUThiTEpteW5Fa2FIUHFQZGhXa0dpcEJFNU1oOXpwY19qQ3ZDdF9zMVVLbmlXTzJLZHl1V0VLSUl0ZTNhV3BVVXZsRW9xZlBiV1hBaFpoNjluVUNyTk9QeUtFaEMxMVBXeUlEenhOVlRn",
+      "source": "https://hrtoday.in/",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-21T16:59:37.000Z",
+      "summary": "George Saadan Starts New Role as Corporate Chief People Officer at EVA Pharma Group  https://hrtoday.in/",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.658Z"
+    },
+    {
+      "id": "m_dml2byB2ODAgZmUgYXJyaXZlcyBpbiBlZ3lwdDogZmxh",
+      "title": "vivo V80 FE Arrives in Egypt: Flagship-Inspired Design Meets ZEISS Photography and Powerful Performance",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPODB4V216eVZTZEhUN0lCOTlNV3lGNVFhM3Vad2ZEbm4xMXVuODdUb2RDOVBKMkZzbG9MVDNSdFZLMXcyc0stbGtEZGhTLVlUT0dmdjJUYWhtT2VHWmhsVGJCcnA2bC03M3JnWEFveFU4MU5fSVBkeFV4ZEREWS1RM0RITnppM3BlVlFNQmVXWFNya1dabXdOVzNXM3R5WERmMlRvVmgtZndDSDhpT3NmeWRZVDBObGIwelliMzVTQm1qc1BVc1l3",
+      "source": "بوابة الاقتصاد",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-17T08:50:55.000Z",
+      "summary": "vivo V80 FE Arrives in Egypt: Flagship-Inspired Design Meets ZEISS Photography and Powerful Performance  بوابة الاقتصاد",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.156Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YTZhiDYudmG",
+      "title": "إيفا فارما تعلن عن إطلاق «لاكريليفت» في السوق المصرية لعلاج علامات وأعراض مرض جفاف العين",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNG5XcTBsckdUSE9RRnJnNU0zbFVZcEpoaXo5Njd1TzA3dUF0R1d2TjlncV9DWDUyaFlRdENzcjhXVThKZXMyajlUZFhIV1VSUG9FNE1zMDZ5dnFnTW5WXzhHc3RmQ1pkczc5UzAtamUwbXhGT3hmamdzMXl0UDdGVDhqZUp2RFFjTlYta3VXNnltQzI1c1N6UVNwZ2VuUDRvZDljLVBqbXQ4UlIzZmtfU2FUeWFQdXlFVEstcUswLWZkNE9aTV9LSnNDUEFkVGdtY0lHLWJhS3ZDR0hRdm5aQ0FHdFU3bmtTMWFENVBRbVRRc2YxdkhndFQyZkI0bHB4a2djNWJqa3dUQjA0azI0ZDFfaERadVVjcjNjRUluUG83UjJUV2VKam95V0FDaVRVMHpMSmN5R2FnVWNoMWVMTzhkOTQ2eHh2SlJJaFZza3Yydw",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-16T05:45:43.000Z",
+      "summary": "إيفا فارما تعلن عن إطلاق «لاكريليفت» في السوق المصرية لعلاج علامات وأعراض مرض جفاف العين  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.606Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDigJzZ",
+      "title": "إيفا فارما تطلق “لاكريليفت” في السوق المصرية لعلاج علامات وأعراض مرض جفاف العين",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPdmdrZWxNeHJJLUpoTm5OSU44eUVWOTg1NzMwc3BfbXdCU05RdjZJb2dwVnVqc3pOaXJLUTZYVzdVLWpVcWowRUJSVGxKV3NqQmU1aEhGcXpaVFlrVUxSbXFWQjZzV2Q5a2x1MllDR25Lb1BxMGN0YnNaS3c3aXNieWd5UDhhNVlnRnR5WnpJaGJ0b3YwZ3lhNnFYaVU5ZUk5NTVGTzJSUWRJcUpJVFNVZXdmOFlLbk10a2NnWWR6cFVzWkYwWVl4VWVpSFJmeWxFWlV3R1NScmYyUno5YkJtT2dzOGh5NWJuTmU5NGlXVUttVHZfdTJ2NTg3LUtRRURraE1qbnJPVXl0THExc2cxRnNjZ0gtU3JqeTUxdndxMUJNX1ZJcy1PX05CU09Zb19hMENXMnZNbC1NVzlfZHZiM245NzZGLU9iSmZlY3RoZGl1TW5TNDdaXzFHWmZMaF90bVRteGd3",
+      "source": "بوابة بلوم",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-15T10:55:20.000Z",
+      "summary": "إيفا فارما تطلق “لاكريليفت” في السوق المصرية لعلاج علامات وأعراض مرض جفاف العين  بوابة بلوم",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZhNin",
+      "title": "إيفا فارما تطلق لاكريليفت في مصر لعلاج جفاف العين بتركيز 5% من ليفيتيجراست",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-15T08:45:21.000Z",
+      "summary": "إيفا فارما تطلق لاكريليفت في مصر لعلاج جفاف العين بتركيز 5% من ليفيتيجراست  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZhdmJ",
+      "title": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-14T07:13:52.000Z",
+      "summary": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_ZWRhIGNoYWlybWFuIG1lZXRzIHdpdGggcmVwcmVzZW50",
+      "title": "EDA Chairman Meets with Representatives of Eli Lilly and EVA Pharma to Strengthen Cooperation, Localize Pharmaceutical Manufacturing, and Support Access to Innovative pharmaceutical products",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMFVQYjhzSlNtczhkZVRzYTNoYnJXb1ZoRHQyeVJyRWJ0WE1pOEJORFZ2N1E3UWRPeUVmSU0welJRbkZ4V3VJMXVmREtoZFd1QkhOSXZJNl9wWjZFWGFxZldXaGlYSWgyMkt5ekhIMmlBVzZLMzFJQ05uVWlZVjF6bVlkTVdkdGRpc3U1NkRISjE1bTVLV0E4YkZBRjR4aWdqNDRxZlk1TDFpcmdJT1Z0bklSOThibTlZRDFlWnhfZDdDR19SSWpORDhLQ0kxRjZrdXB6VGFVSFJ3NFhPajU1WU5xU3FwbHp4XzVDaDhjSTA5dnpTVnM4U2plWDVtUTV3X1ZCMUFFcTUtQmF3MXE2OUNaUGQ2TkJDcHNJbUQzTURfcmg2VjBsU3RHUnFCZFpPaWpzeHFGU0h3WXhzUXVUYnhFSHdVa3VlamFxcmdQRUpkbVJE",
+      "source": "EDA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "EDA Chairman Meets with Representatives of Eli Lilly and EVA Pharma to Strengthen Cooperation, Localize Pharmaceutical Manufacturing, and Support Access to Innovative pharmaceutical products  EDA",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.658Z"
+    },
+    {
+      "id": "m_2KfZhNi62YXYsdin2YjZiSDZidio2K3YqyDZhdi5INi0",
+      "title": "الغمراوي يبحث مع شركتي «إيلي ليلي» و«إيفا فارما» تعزيز التعاون وتوطين الصناعة الدوائية",
+      "link": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxQWEhzeEdRU1JsTndHb212ZEs1ZTZRRHdoTjcxUzNzWmpWM3puMUVTemNZOS1QZWdHckd4Y1hVMUFjOHlsN05SUzBCOW1WVDE0LXpTdG41VV9CTVpuZU1Lbmp6bkVXZnRCZlA2SU5CYnp5VFJ2dFBSX2FNd2djQ2JuMm5OWl9rbVRtanJobGdSelRGLVRVbUE0SHBTVWVDRUpNcFBVcURMam1JTE01UWVVQTZjVDkyNEpJYnBTTlBUclRlMmZfc1BtRHZnZC1Oa3MtcHVROG9RNmFSTGZCaGJWajZLWWswWWhZNXZFbDZoUTgzWFhacUtkUjBfWlFKdE5XUm02Q3hYNm5KV0RmYWtpN3NQZW1US1pFcmFsc2FsMGY0ZllQZmZyRTRMTVpVMWV0T2NWdmt5OEduWmt5RmVldzBhcTlTR19mbnM3c1JtRmJUbk92TDMxTUpFNXhfMlZ6REtHdWMzOXQwM3B3dTREX1U3RmRPSS10NlJpLWZuVm5rVjVHOVhiRVA4bWtUYlRNNGo4VS0xRXlqN3h3MVVIZzJaNWxUcVJFOTlWMG50NkVMbERMQkFnUElvZE9MeHQtbkRuZ1Jpdjl1WGJnWFo4N1BSSi1Xa0k1UmV4LW9BaFItRkh1ZUdIN2IxNE5oY1hmdWh0OUtrcVgyeE56dk1neHlGZTM1WDJ4c211bU1hUzBMalV1MFlTWmw0cUVrR0VRajN5QzVMa2U4cEMxZlpXNDNWOFZlakx6WGc2NTBZWmQ2ZzQ3RXFZeWtWQlZaS0tTUWprU0Z1dWdIckRBN2ljYWNDZDZ0c0NQZy04NU1IZXhYTkNtMWdMd0tYSWgxcjNQaWw0eXJ6X2NvalZmTm53dmRXTkdUeEtVZEtLMXBGaTFsSklxVjhra1FwRzNWeHFmWXg5VFRhWjU3NEZzNlZJSmxWdXl3anp4ZG9qTE1OVHhNTVlDVWlfY1RfV05mUDNyWkdQNzBkN3VHbl9PMUVfYlJMaHJjTVcwdG9qUjVtWk9xeVFSaG9hZjVWb0ZpTVVWY3EyNFJ2ODZyejBLVUJPbFMxTk01V1lJRnlvUGRhYjFvVy1KY2Mwa3dXaHo1UTlQTnZvbEdmVVpCNFUwSXBlTk10WE1jck1vSnBybEpkX19XNXNWZWlUeEZKU05xY0Jibnc",
+      "source": "الهيئة العامة للاستعلامات",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "summary": "الغمراوي يبحث مع شركتي «إيلي ليلي» و«إيفا فارما» تعزيز التعاون وتوطين الصناعة الدوائية  الهيئة العامة للاستعلامات",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_Itin2YTYr9mI2KfYoSIg2KfZhNmF2LXYsdmJ2Ycg2KrY",
+      "title": "\"الدواء\" المصرية تبحث مع «إيلي ليلي» و«إيفا فارما» تعزيز التعاون وتوطين الصناعة",
+      "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxQSkNCSkhUVWNMbUNkOU5CbGtKVGFPbmdMWGNaUWZiNHBTQk80MXJiRzFMOGJkVkRyaEM0WFdPRG5XZWMwY0lfMWstSXBqMzVTU2x4Sl91RUhGV2ZmaDJ1RUt2TUJmTkVKZC1maW9XZTlIQVZ1cURRNWNHTzVxamF5cnNHNzhrX3lRaDB2OUN2WnNyWXVPU3NtUUk1bUZ2N1FBSmJxZ3B6MnFYZHduSzlobmxmTlhkeXluWDF2TWFkcENlRV9mTmFNRnRBeS1BZjdVMzNURnVGSS1xemJPeXFGQlUwOG1ubFl6V0VKWVVsczRudHRnTEUwcmF2Q1dJa3dYQkVXYnJpZnlVbkFkVlJtVE5zTEwxTVdnVTdmXzQ1cUtMdnRRRm5yQmhnLTZUaDg4VDNCNFRqaHhKZW9nOG55ZWtxQWdmNDFSZkl5UGF2anNRdkZwWWZFYWQ4cU8zamcwc3hLQldKTjllbUNKZjFLZjZoS1c0NjJ2bU1nWVRjUDhtdUQtNUYtanc5OC1DbmxyWVpqbTZyNEJ5MzR2c3IxdlIwcHlqZm11dlZaR253UTI3YUZRYlBOdmtOZFd4M2pLN2NuaFBURDZPVHZKVDB1VklzZW02aVJKYmUxSEFwNHFLT2lWS2x3Y2JGM2xvYVNNQVN0eGNnSXN5R01LZV96SlFDU2t4UDFKbm9LeVRlczNKejBrbHRsenVLamRCMkdEZVI5bmc0UEVWR0JDTGtkaXVZMEJhbTRFT2EySnduR0hLUkc1YUN6TTJ6UE9MNWt1Q3c",
+      "source": "مباشر",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "summary": "\"الدواء\" المصرية تبحث مع «إيلي ليلي» و«إيفا فارما» تعزيز التعاون وتوطين الصناعة  مباشر",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrZiNmC2Lkg",
+      "title": "«إيفا فارما» توقع اتفاقية لإتاحة العلاج المحتمل لفيروس إيبولا بالتعاون مع «جلياد»",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOUmdwd0RnZmllWHlvUlhWNzlRRzFIeVM4c3ZRZm0wWFQwWFV0Rl9kVkJ4aHpZZ2RRNlpMTnlCUUtYVnpIUEF3OWhJalJ2ZlVHRWlPREdQZkFKQ1hqMzlIc3E2bUFQdEJYQXNUTUx6aHItbkdFeEtVODRWcXFwQ0pCN0RQR1ZzVFozemVPUWRHZTlxTUNsVEFyMnkyVllhR1dQTW5zZTFiOUx1azNjdjVpZmhvc1NtVzBjS0diYnRLdldocXRvdWVScE5jN2VNWlNuT2djMU9DYi1LeE5CZHlMclR2bzRXWlhfdlhXWjlTZTZfc1Ftc0RacmFKb2xNTEgzNkpvcTRwQV9PM1hsNW1IbExObzBQdmlCcTloNlMzMUxtZmFILUt0ajVSRzZ2YV9LMGxRblJ3",
+      "source": "بوابة الاقتصاد",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-26T08:27:45.000Z",
+      "summary": "«إيفا فارما» توقع اتفاقية لإتاحة العلاج المحتمل لفيروس إيبولا بالتعاون مع «جلياد»  بوابة الاقتصاد",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_ItmH2YnYptmHINin2YTYr9mI2KfYoSIg2KfZhNmF2LXY",
+      "title": "\"هيئة الدواء\" المصرية تبحث مع \"إيفا فارما\" تعزيز التعاون",
+      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNSE1ybW85Yk1LVnNDcUQ0d0Q0VnhCSEF0SmR3dkhUX0Nnd0thakVndjdXcmMyY1FJVUFfYWNKWERxUEthWlNGXy1jbFVJVHQyNUtlcEhyRTZPOUFOSmhSbTlQSlluckJJN3h1QlAzZ0Y3YUF5M3FlX0kwWmp2ZjBhSGZ2MGtpZ19pYjhuMTZlejF4ak1oRUVvQmpXMmFvRENtay15LVNMWWpMTTJlOVEwbjd0MDZEUTFjbHJ6STBWTEhiR0hVN2dqWC1XdmFvTU5haVNwUjljU1VGdE82VExrdTVVN1U1VjNydng2ZnlBZzVzV2tLLWVUeXY4dm9rWEswY2t0SUJiYWhiVXExSFFQZUJodU1qNmo5VVQxakhEa1paUXV4aUN4T2o5UGdJWTdibFJ6MEs0QnJabGZmemk0Z1VsaWpCSklEQUhIZXF3UzVlcWlNU051bXVpajFmeE1GOEE2Q1JQQWM1RXlqYzUwaUhoZmxuOVE3RUZISmN6Q0F1SHhrLV9yQVJpVGZ6c0RZTXJUV0hfemVJLTZJWEJtc0JqMkl5SmZaODlZT0RDUzkzaWh5MHRsRmdnRzc",
+      "source": "مباشر",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "summary": "\"هيئة الدواء\" المصرية تبحث مع \"إيفا فارما\" تعزيز التعاون  مباشر",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_wqvZh9mJ2KbZhyDYp9mE2K/ZiNin2KHCuyDYqtio2K3Y",
+      "title": "«هيئة الدواء» تبحث مع «إيفا فارما» دعم الاستثمارات والتوسع بالسوق المصري",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14d3RYbFZlYVlPYTRSVVkydHE0eElMMFR1M3hVaGtmM0ZxTWgyT1YwWjRTbVZDQm1WUVNXNnZONllmWkdnUWtHU2czYXhiMXdZTG0wbktR",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "summary": "«هيئة الدواء» تبحث مع «إيفا فارما» دعم الاستثمارات والتوسع بالسوق المصري  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_2LHYptmJ2LMg2YfZidim2Ycg2KfZhNiv2YjYp9ihINin",
+      "title": "رئيس هيئة الدواء المصرية يبحث مع ممثلي شركة \"إيفا فارما\" تعزيز التعاون",
+      "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQelpMeF9Lay1PTm1Dc19FMmNzU3NhNXBsY1RkbGZjWTNzZ0VfdEw3d1QyZ2ZkSk1iQWt4Mm4zcTZKc1lFQ1BuRkVMcVRPVk9HWlZORi1wVnh3NnNVUk9keHJNSDVoWm5JRkFMQWFyYVNNbEM5WEEzb0FRNTEwOV9aTUVoYXpVRnFIdmlXZlpHaUhkMlFIVWRQMDZHblZvcVp2cll5THhBOTFBQU5KNUoxRkotM2JMOG5GVU9MVVc5M1hrT3Z3YXZJZWZkVC1VTHZkUGV2Q0VWamRuWVdzTjFEbW5pWU9wdzkxMTBGS1hual9fZmFuQTB0T2VHUGFxSXEwZ0prSktEX0g3YmhYM0dTM2JZME41ZDNySVF6TlpXdjJ2NFA4dGpfek9CeERJMWdwOHRYMl9KUF9DbG5XcHBKMDJUM2t3d3RYWDd0NTJUSmdkYUlfdWFmNUFZZ1lUTnpIY2Nock9SdU12ZkFhR01GRmRnUFNqR0RpMkMtbDdTTmtDZE4xZERvb1BMUHFUTklfUHJhRTU5Z3ZwWEZiSGdoN3lUWXhDNkM4cVZES1E4WkpLYjdHNFJVYlNMbXRtb0Y2Z3ZzS0U0T2daYTM1U1l1ejFmdTlQVWgyU3ktdV8xeVdZYXZsaHRkS3VnWEVIRDlGdzFPVko4dUtvVmhQMTUzYUxpLVRRTGNISkN4SGEwek5kR2JBWll1SHpvcktkcXNNY1hVWjBvcEF1WlF6TTZVRU0wYw",
+      "source": "الهيئة الوطنية للإعلام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "summary": "رئيس هيئة الدواء المصرية يبحث مع ممثلي شركة \"إيفا فارما\" تعزيز التعاون  الهيئة الوطنية للإعلام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_2YfZidim2Ycg2KfZhNiv2YjYp9ihINiq2KTZg9ivINiv",
+      "title": "هيئة الدواء تؤكد دعم خطط «إيفا فارما» الاستثمارية والتوسعية في مصر",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPN1JNcGMwa0U1SFBRemFVajJKTmY2REIzS2hObVRSNVJqQi1oN0ZLSzZJc1phb0tHMkQxVGhtUk5lcUhWQlA1T3J0ZUNFTmpBRXZmV3V6U21lZVFkaWtKUUxYSHgzaHFOc1N0Q2drN25OT0RhZG1GOFRCZHhKb3lXRWJWLXNPQW1WcUN4SS1SMUFiX1FBMTJBdVJZM0hIYUVfcW92SFF4cDZCOW83cUx1ejM0c1NUX3ZUTno2QnpuVVFmeWhMMlVCdTVwc25wLWhoVkR2dDUyX0ZyZnVxTERkS25KUnlpaUtHWXhKNjlweUptY1hiSUhOckZULXlTYUQ3U1lnb29SUlpPMi1aSDd0ZjduSXJEaVYyMWhCZ1A1NHVPeGUzSTNkM1E1MUpBaTNPSVlDSmVIUlZJUldUZEhiV1MtR1dkdw",
+      "source": "جريدة حابي",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "summary": "هيئة الدواء تؤكد دعم خطط «إيفا فارما» الاستثمارية والتوسعية في مصر  جريدة حابي",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDZiNmF2YnYr9ix2KfZ",
+      "title": "إيفا فارما وميدرايت توقعان شراكة استراتيجية لدعم المرضى",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGRxajRhNFdqUVAwdzZrQ0VGM2ZobkFIcWE2ZkdIVDF6UnloVnI0QXhnSnpNLXJvc3VfTlRfUGdkSDB1b2pvMk9mZHRGdzhIUUppMVNDd1YzbUxjNW5oTVBWZDVGRVdMd0pwYllON0VSUEIwVTFYWmV2emNKWUgwVG5wODRaTkR5V1ZJcmRVdV9zNjhX",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "summary": "إيفا فارما وميدرايت توقعان شراكة استراتيجية لدعم المرضى  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2LTYsdin2YPZhyDYp9iz2KrYsdin2KrZidis2YnZhyDY",
+      "title": "شراكة استراتيجية بين «إيفا فارما» و«ميدرايت لإدارة برامج الرعاية الصحية» لتعزيز برامج دعم المرضى والارتقاء بالرعاية الصحية",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQSGJlaldTQ0g1QkotV0tYRnZTdWNCNU8zWWtIN0dlM1RWNm1XMHVqZC1FWVZKZEdfQ3d2MUdUVG5paklRbmtBeVlRWlJHV3g5SnpqbFpiV3BMQlRIcWFoSnczNzQwSkpmVmJjZENtaDF6SDZlZUZIYUZoQXZZbkIxNTUtUnZwanJGdzN5N3FNODEzX3F1S0lBOWUtbG5vT01OOHljbFQ0ZF9wUGgxYmlzYm1nMzZrUU8yU3VsN3JLanZfeXpENE11WUd6ZTEwRlh5WGFweE9FZjM3VHZoR2V4ZDJ0T0kxM3NmM2lqWHpPTGFaLTExMmpsY25meUhLZmF5SjE2ZWl6b3J1VDVudnNuUEJQZDM5LWtTNDFZZko2N3VrT0IybjFjUmhjb0t2Q0NSbmZJZ2NnNjBuWFBRY1NseU5QM3ZFRUpKN2k0UDZ0QnEzdC1SdFFoSmlucDZ0TmhXNTkxbmFGeTdmaXVlMU9WV1RjWVMtU2s",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "summary": "شراكة استراتيجية بين «إيفا فارما» و«ميدرايت لإدارة برامج الرعاية الصحية» لتعزيز برامج دعم المرضى والارتقاء بالرعاية الصحية  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYttmF2YYg2KfZgdi2",
+      "title": "إيفا فارما ضمن أفضل 5 شركات مصرية في تبني الذكاء الاصطناعي لتعزيز الإنتاجية والابتكار",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTk9JZzQ5ZDd0RU9xMnJGampMNGxtMXZ4S3B3bGxQZGZSa1BWaFk2WVJTTlBuM0FrSzRXcE5Xa2JQRzNZWEIwSDJ5Yk5wX0tIZ21aTXVkeW9yT19oLVU4VXQwQVg2Q1FmYzc3elZZMVhMVDYxdHRSRHFQTzNVMEJQRXgyVlI2TWs2elZVeksxQQ",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "summary": "إيفا فارما ضمن أفضل 5 شركات مصرية في تبني الذكاء الاصطناعي لتعزيز الإنتاجية والابتكار  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2YXZhtmHINin2YTZhNmHINio2LHZg9in2Kog2KrYqtmI",
+      "title": "منة الله بركات تتولى منصب المدير المالي في EVA Pharma بعد مسيرة قيادية في PwC وEY وAccenture",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS0lpZ3VIdW54SmQ5UDlyd3V5NUVKUWlCbkV5SkV0UVhlZEs2VkJJNGNrSXM5NnJiWk04bGEtR1hZY1k3VjdOYTAxbEN6dG0xRHNEdFhWV1U1WWlZbUZIdVRQQlRGLWdKWjVjei1tbkQ",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "summary": "منة الله بركات تتولى منصب المدير المالي في EVA Pharma بعد مسيرة قيادية في PwC وEY وAccenture  Dawaa News MENA",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnZhiDZh9in",
+      "title": "إيفا فارما تعين هانز كريستيان ماير رئيساً للعمليات بخبرة 30 عاماً لدعم توسعها العالمي",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3lpVGlUZ1pGeXcyS0dtNUJZSVJsekZPUm9LckdrSVR1NEZ4UnBsUVJsTloyazdEWXlqWlhRLU1EVlp2cTgzUjVZc0UzNGZwSVczYWhYOTd0Wjl6Rmtpa29JWGRNaHVNc2RwVU1qa09rUzlLSjc1eTh6SmFfNHNxcmI4RlJ0bnI5ekJEWVY5MnI1eDQtc3Z3",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-10-31T07:00:00.000Z",
+      "summary": "إيفا فارما تعين هانز كريستيان ماير رئيساً للعمليات بخبرة 30 عاماً لدعم توسعها العالمي  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDZiNi12YnYr9mE2YnY",
+      "title": "إيفا فارما وصيدليات المتحدة: علاج ثلاثي للسكري بالسعودية",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemhpNjVZVTVYNGpRaXJ0b0VfN2tFaU9faWFVSzhtZkIxelhIQjFmTEQ4U2pRMGotQWJ0dEE5cUpEWU90NDEzZFZMNl90ZHF1VTdvWU9sS19OcENYUGVhRHdZbF9NaXl1Y0IxQ0NwM1piTC1RbHdCQ1ZIVFVfXzRnRlNVaG9qd0ozNmE2TFNB",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "summary": "إيفا فارما وصيدليات المتحدة: علاج ثلاثي للسكري بالسعودية  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2LTYsdin2YPZhyDCq9in2YnapNinINmB2KfYsdmF2KfC",
+      "title": "شراكة «إيڤا فارما» و«سقالة» تُدخل أول تركيبة دوائية ثلاثية جديدة لمرضى السكري إلى السوق السعودي",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcUJUX0Y1emZyUDdNYmdvUG5xcVM0dXFZUEVZM1RZZW9IemdWQWxyajMtSHhvME42X0djSThOMEJwRERaUkZYUEh0eDMxVkUyenBQQdIBVEFVX3lxTFBwNU1MU08wcWdtWldITG9YNGNiVjlqZlliS0RwTUVDNGx6ZTFVS3BZWjVfY3hIVHV6OThzQmxFcGt3STRnLThlaUdPT1EyR3lmVTJYaA",
+      "source": "عكاظ",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
+      "summary": "شراكة «إيڤا فارما» و«سقالة» تُدخل أول تركيبة دوائية ثلاثية جديدة لمرضى السكري إلى السوق السعودي  عكاظ",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtix2YHYuSDZhdit",
+      "title": "إيفا فارما ترفع محفظة الأورام إلى 9 أدوية وتستهدف 21 علاجاً بحلول 2029",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWpIYWNtT1BaS1hBTkFQN1F2Qjh5bFUzS1hLN241UGdMS003RDBlM2o3RFdrcFpoWk5MTS1PSXBBNkNPZFZwam5scF93OXJYdUZsdjRoVEV3NF83a3cxNkhkU2o2MzFLcW5MZUV2WG1NWkEwWnRSTGdNVWVlUUtEYklKeGwzeUFva2c",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
+      "summary": "إيفا فارما ترفع محفظة الأورام إلى 9 أدوية وتستهدف 21 علاجاً بحلول 2029  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrZiNi32YYg",
+      "title": "«إيفا فارما» توطن صناعة 9 أدوية للأورام وأمراض الدم",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81RkxZVnRMSm13SXE2RkJsdVF5d3d6YVZDNmJUNnRlX3JGLW4xeXNVT1RtR2l1LUhvTWF1VUhTRkswZ1FRQWkzUVgtZDVPWnNoU251RDhB",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-17T07:00:00.000Z",
+      "summary": "«إيفا فارما» توطن صناعة 9 أدوية للأورام وأمراض الدم  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmI2LfZhiDYtdmG",
+      "title": "إيفا فارما توطن صناعة 9 أدوية للأورام وأمراض الدم لعلاج 8500 مريض",
+      "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPdjVhYWlzaENjeDl3SWRDbDZRa0haTkpsY2pTSkhLT2UyZ1hNR2w1MTRqS3l6LVZrQXBJWmNxRDF3eEJoVVRicHprUEswRTdKNmpCWTJUTldsUjJYZF9qVmcyUWowQjN1dlR4RmZ5eVFBLVFQTFo5Y3JOZF9WV2NxVDNrRGx2REFhRWt1ZG9PVTZhNFhfOE1yYjNSdzJBb243SDdIREJWTThoREQtd3pwdnBuX3dvTmFzcGhjREM0cDc3eEFZeWdDOEt4T3ZWeGQzOXEtaFg4MzIyb3E5QkxxQS0ybThYbnR5SVVaSlRUYkVFb0xlQmloc3g1VGtMZVk4NEo3OGd1V3JtNmtIcFB5NlRVd3BEb0JDdlFuU20xa2pCa0FHMFg4Y0JtOWc1VmptQVpJSFdjbUVwdmpoTTh6ZXRGVDBHVm9pbjc1TzZXR190dDV4QXhydHZLT1J5T1kyclNvYTk3Zm1rUDJKeTBNYjF5TlhGMTdVNjFpdlZSMVo3WGp1dHZKNmNtNk54X2hMWGR0cHdES0gwaVNuSGNWdGpqUkpNNlpINER6ckVBY2IzeWlpTkw4V0plUktlcENNSGpneUpuUFlJRHIzRTFZU01yRUI4TC1DUzhUMTI2QVR6UEFSemhpRTlMa0JSaE93eEdSX01iMFlUZGF6dmpYOHYyb19Eek1LSjRxSGpxQjJCZ9IBlwRBVV95cUxQUTlHUXdVT000NmxSQTQzUzBtdzE1TkJia2hoQ252bDRqMkI1UzB0U0JucG1FSS1xdEUyeXVaaXhiaWdsdUdoYzd4ZER4dk5EQ3liWVJ3bmZJdlZhV0haVExFSjRueGNld2pyaDdNMldlZy1xYWVpazFaR0c0SHFNNGlwMk9CREViZWF4QkctTEpSRGRIWDZxRW1XekZ6Um84LVZDdm9icFRtWTAyRmRxRXFfcllYLUhMOTNjTjFqN0xiY0pHcjE4bC0tdHlKaFp4M0hrYTFYWU95anJza3cwbDdDNzZiaWtDQUlCY0U3YWNlMjhOM0ItdVZqaXc1QnZaZWxGaFI4Sl9MdHFhb0IxLVdCMnFKVGVnMy1OR0xwUFIxRG1sdDJwRWppSmdkSlQ4al9rY2w4QndJVVJHdzlpYjVRUjk4NV9HMmZJUElhd1BrNzVJMU9SMjd4MWtWd0Y0eUVuRmMxR0U3bDk3M3lHN0dkbnV6VzFqOGdPbGlLSkhrbkJ1ZWRYbmFhQkRDdmdtaGplV2tEb1hrb2JhV0s2NVZfUWtmQnNaSlFjbkRRTmlKTXBLalRhcHJkSlF6YWNpOGR3bDd5THc0dU9GY0k2YU9BNHpMcmZiU1FfSkc2T0lIU0xPQVU4U2dLU05fNTRtempLbFlQd0hkUjlUZWY2aFZndF83ZWp2cmotaUlyU1Y0VUtVX0VJ",
+      "source": "Masrawy",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-17T07:00:00.000Z",
+      "summary": "إيفا فارما توطن صناعة 9 أدوية للأورام وأمراض الدم لعلاج 8500 مريض  Masrawy",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDZiGNjbCDYqtiq2YHZ",
+      "title": "إيفا فارما وCCL تتفقان على توسيع علاجات GLP-1 في أسواق آسيوية",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYTFHakxDcm5nb3RkZ1FaWHNpNGhKSnhURHhoemVLSGhCaUxZX20ySjZ3by1oYldSNkVoS3BUYWRvZVV0TmR3NkNBampBX090cWxURHhjX1pCUFhYTFE2YUM0aTh6YXFLWUlrUzNkV1M3bWhGcExfdThXX1NnRzA3RUo5dEpSWUY2UXF5Z2lxNDhFVElheTdmSEJnMS1FZ00",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-16T07:00:00.000Z",
+      "summary": "إيفا فارما وCCL تتفقان على توسيع علاجات GLP-1 في أسواق آسيوية  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiNiz2YLYp9mE2Ycg",
+      "title": "إيڤا فارما وسقالة تطلقان أول تركيبة ثلاثية لعلاج السكري من النوع الثاني في المملكة",
+      "link": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNdlJRbnJMbGhLYmpuc3RuakJNOUItMmJISHRDcjZCSTk4cFJSQXFHTzZkb1YyX0lkek5QZkZrQl9YSmh6czR2c2daZll3LUV4LUNZTGlfbUpsOGIzSUtJMWpCN0JFdXNETDNvdHlBWXFUWTRkTm92MnJzUWVyRnN4amFHdXhPeVpPWmZQTGtFcmFBZVQwTkg2Tjh1NkRQcW1KV18wZFJQbDE3OEZWdkJReTdtMVlIVi1tZDJKR01WSFJITGVhSXIzbzVxdUtlWFAzSHZYMmxNa09Ea3NjQ2dDdU9EbXpWNG5TYzNUWmlwWXR1QU43SGRhSkF6WndDOURNRlkyMHRpVU9vZTJWRU8ybHpHc0psd1VweEtRVkdmeHZycDljR0xwdDRDYWdEUnVuR3lQb0RUemwwVWphWlhBRU5OeFhsQ2dUZEQxMDljY2dLc0xmZXdCTkpJekpVR1pIa3duRktFOXVhSDdyTVdrcWJxalc4d0lpbFVyMmNGQkJwTzdkclJPYllaVlN1ZmNvTXlHS3loWGNTbEdHbzh1a2p1MVRrU2tYNnNnYVBVU25KNmtGd18wbG94Q2ZqNmpuVkZ3WDU4Y1l5QUpaSXJBZW96aVZXWkVxZUhoYWZrZzhOblJJZHpOeXFMN2tCaUo4a09WVDVXdmxlcmtlREZmd2tUOVF2NHgxMDRCM1hHRXBQM1NTdG5FOEZpcGFvN01iUHE2WnlOSzB3RzY4QTdpT1BQRW5naTJxazdyM0pYcGpvRTYzQlEwMlZ2SWpsVEtiZm1aZWxNWnBBUWM2TjJObEJ6WE1OaGtwdlB1aG9qcXdxSEs5VzcwemN6YnJNOTZQbU1jZ0l1WW10bTFCTXdN",
+      "source": "صحيفة الحدث",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-16T07:00:00.000Z",
+      "summary": "إيڤا فارما وسقالة تطلقان أول تركيبة ثلاثية لعلاج السكري من النوع الثاني في المملكة  صحيفة الحدث",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.239Z"
+    },
+    {
+      "id": "m_2LPZgtin2YTZhyDZiNin2YnZgdinINmB2KfYsdmF2Kcg",
+      "title": "سقالة وإيفا فارما توقعان اتفاقًا جديدًا لتوزيع علاج للسكري في السعودية",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONE9ibTR1d3lGdEUwNWd0Q2EzSS1zYWdUVmcxUXdXaHRDRnhEYm1iTXFLd0h2dndhcEN3alFwVzRiOXNvb1RFSWRiQWhJbjlqcDZfV19GN2ZyU2pHYVJjX3dVU3N3NTNMeXRvS2NfV3RFakNFdm5zN2EyUEZ6bE9UUnVnbXFRQUNJ",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-15T07:00:00.000Z",
+      "summary": "سقالة وإيفا فارما توقعان اتفاقًا جديدًا لتوزيع علاج للسكري في السعودية  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmF2YjZhCDYp9iz",
+      "title": "إيفا فارما تمول استشارات مرضى السمنة والسكري عبر شراكة مع فيزيتا",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkNYMmg2NWNzOEl3S0RkVnhkWm14RWdxWEpQakdtSl9wMXhVRU55Nng0c0s2WmFndzYybUl4eG9TVkFKanpQdzU2T3dZcDJGYXpnaTBvREEyUHRJLWgtWV9EV253ZEZLVDRLaFVoV082dUpDb0ZRZ2haWGdWSklhUlVCcjd0QWpIdnFVZ21fcWp3M0dMUUc5Wk5n",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-14T07:00:00.000Z",
+      "summary": "إيفا فارما تمول استشارات مرضى السمنة والسكري عبر شراكة مع فيزيتا  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDZiNis2LHYp9mG2LLZ",
+      "title": "ايفا فارما وجرانزيا تتعاونان لتسهيل علاج مرضى الجهاز التنفسي في مصر",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdlFEcFhSekdNeHBmeEluazN3VW5DeDVXUVVJOUt2NFBYdUhNYjV4TGxUVFBZd09qampPYXJyTVIwSHRJU0Vkd2tNYnNSZW0xc2g1OUtrMmc4dXRGTWZ2N0dOQ0Vnd3RKTXdDaGhDYlVsWU9fekJRQkNZZjBpSUhuck1pNmF2cm04WEhIMUYwZw",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-31T07:00:00.000Z",
+      "summary": "ايفا فارما وجرانزيا تتعاونان لتسهيل علاج مرضى الجهاز التنفسي في مصر  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiNis2LHYp9mG2LLZ",
+      "title": "إيڤا فارما وجرانزيا تتعاونان في الرعاية التنفسية",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNa1VyS0M1UE93Z1JXTGtYNEk4VkM1QXlveGtTOWtmYVdMSmVncDhjWVlSM0JqZk1VZ0o3WV9JQXdJb1I2OEZ4Tjc3ejUtQk0xWWZtekdyNTMwZU8zcTlZRkY0OGVVaF9Ba2pkUE1nQ0ZnY04xYlQ0TzBuRE14S0YxU2hHR0p3bWM1Q2dHcHB4MnJ1VnFVYS1ka2pMMjBMN1JpLWQtYXlUdV9Vb3RGWHlIWFlwWmQtQnVQT1cyblU4T2FGWWlZSUNuX196SHB0SmVXTjh0RUxCR0gxS0dMUjVKOFVEWDZJcE5qWEFQNHgxVDd6NkhTZEx0LVZNM3FMRU1mR2RJd2hpZU4wOTNhWUJTSjRYUU9FSnNBa2k2VU44ZTNfYW53cUV3NzZkWnFPQ01GZEJkQWNuZS1PbGdPTzE0RE1MYVYzaFU",
+      "source": "موقع بوابة القاهرة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-30T07:00:00.000Z",
+      "summary": "إيڤا فارما وجرانزيا تتعاونان في الرعاية التنفسية  موقع بوابة القاهرة",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_2LrZidixINmF2LfYp9io2YIg2YTZhNmF2YjYp9i12YHY",
+      "title": "غير مطابق للمواصفات.. هيئة الدواء تسحب تشغيلة من سيمباتكس 20 مجم",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLZ2R1ekJEOUFTdl9lVXM1WWhqMUF1UFBPeTJRZVlMN2puOXV1a2RpdjBhY0Z6cW8xVlRiaFd0eDllUld3Q3c",
+      "source": "القاهرة 24",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-10T07:00:00.000Z",
+      "summary": "غير مطابق للمواصفات.. هيئة الدواء تسحب تشغيلة من سيمباتكس 20 مجم  القاهرة 24",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2KfYs9mH2YUg2KfZhNin2K/ZiNmJ2Ycg2KrZgtmI2K8g",
+      "title": "أسهم الأدوية تقود البورصة المصرية.. جلاكسو ترتفع 65.9% وتداولات القطاع تتجاوز 15 مليار جنيه",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVhobDl6ZDAzdGhhQkJQWE5xRmNmWWUtazNnTTJlNlhDWFhvODJYMUlUSm9Jb0dmS1JoS0tmNUsyNmNMS0dVRm1MclZwMUk2STU4NUhmdGpfSUhUcGU5Y0kxMVpuTFhXcUdrTTJOUW1DUmY4WTZGaW0tTk1YTmVyVEI2Rk8taXJuQzRz",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-09T07:00:00.000Z",
+      "summary": "أسهم الأدوية تقود البورصة المصرية.. جلاكسو ترتفع 65.9% وتداولات القطاع تتجاوز 15 مليار جنيه  Dawaa News MENA",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.972Z"
+    },
     {
       "id": "m_aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL2Fy",
       "title": "Eva Pharma Pharms & Med Number of Employees 2026 | Employee Count & Headcount Data",
@@ -21,6 +515,1572 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:13:42.364Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBwaGFybXMgJiBtZWQgbnVtYmVyIG9m",
+      "title": "Eva Pharma Pharms & Med Number of Employees 2026 | Employee Count & Headcount Data",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SDBhVi02ZmtEUWRMUFpyUVJmTUk1NmlxODBFQjQ4aEpWZmxVdVN1YkJ4T05fNGtpR21BWXhnX0pYV0NYcHJGYURrZktiUllmUnRVNE9BMU1rQTFSM3RHbWdFUWtDTjh5TlF1NUc3STN0dTJmdHdhcQ",
+      "source": "Revelio Labs",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-07-31T22:05:20.000Z",
+      "summary": "Eva Pharma Pharms & Med Number of Employees 2026 | Employee Count & Headcount Data  Revelio Labs",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.657Z"
+    },
+    {
+      "id": "m_2YXYs9ik2YjZhDog2YXYtdixINiq2LPYqtmH2K/ZgSDY",
+      "title": "مسؤول: مصر تستهدف رفع صادرات الأدوية إلى 1.8 مليار دولار بنهاية 2026",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSUtmZG1hUThSemhaWWR3RG1ibHJmX2ZHTHJTc3pLanVGLWhOLUdqZE1NTWtBanZrb2xTVFlsS2V0SDB4Tm1RUVdieHVLbjhfdXdwYk4wUQ",
+      "source": "إرم بزنس",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-06-18T07:00:00.000Z",
+      "summary": "مسؤول: مصر تستهدف رفع صادرات الأدوية إلى 1.8 مليار دولار بنهاية 2026  إرم بزنس",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_wqvYp9mE2LTYsdin2KEg2KfZhNmF2YjYrdivwrsg2KrY",
+      "title": "«الشراء الموحد» تتعاون مع «إيفا فارما» لدعم الأمن الدوائي المصري",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPZi1fY2RxUWdYSmx0RjRQbktLTWR3MXpTZnUtZlJqMFhJalRBeVc2VFE2dmZSMTdhWVJKQWltcTNvZEVQVE14UkFQcDJXeEstR3g3UUZ0OFRYNW4yM05kWjhwVGNSTm0wX0VVNngzZ3R0VUxkV1lMdGVpTGZSRF9OWG9zZUFsbXJ4bzM3ZDJCZDUxbjV4TG9EelhhZjU4ei1KTXkxQ2hEZS1TYzR3OVNDd0JRUWpPeXVQV0lTNHhCblFoMmpBU1dta194WTJSU3FnWXIzXzNjdlFQLUdmNWFidUxaRm5mcHdqWHdsVklKTy1Ob1c0VjJWaUFZbXVXRmRtOUl6V2paWnhyejhQQlRuQTU2bTVlYXg3NGtNdVVRbWl3a0tLQTBDWGk1bDdSNERjLTB2TDhlRHB0WWMyNVY3NHhnd1QzYk8yU0lqNkdRTVZ0Vy1BdzFMNWQzb2h5RE9BWjlVXzFFbUtjR3Y0UkhxNUN0QQ",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-06-16T07:00:00.000Z",
+      "summary": "«الشراء الموحد» تتعاون مع «إيفا فارما» لدعم الأمن الدوائي المصري  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_2YHZiSDYstmJ2KfYsdiq2Ycg2YTZhdi12YbYuSDYtNix",
+      "title": "في زيارته لمصنع شركة \"إيفا فارما\" خلال جولته اليوم بمحافظة الجيزة:\n\nرئيس الوزراء: الحكومة تعمل على دعم وتشجيع المشروعات الصناعية الجادة لاسيما في قطاع الصناعات الدوائية\n\n#المركز_الإعلامي_لمجلس_الوزراء \n#رئاسة_مجلس_الوزراء",
+      "link": "https://news.google.com/rss/articles/CBMinAVBVV95cUxOc0xBRGV1MHlPVWNjWXB6MnNoTXNKYklRcDVhSERrb3BFU3FZd2dURWNfcndoY2FZWmR3MTdpbjVKNFMwTEMtYmo5aTI2M2ZyS0o2cV9lTDBhcDkzbUpHWnl2ZVlvS0d3ejdORFhxMWFDN0VrNERqa29UZ2Y4V3NYbGpBUXRwRC1SV2Vyc1hyVjc5Z3pzNnFpS1cyUlVWV1hNZmYxbDAtTXdySEJ2THBNUTZIVmhSSXR3amhMQnROMTJFdXZGT1ltZzgwZ3pHS09KTUNjSkNYRGVUOUtSUkRMWW9DOEY1UHhmcy1hOV9CVXFWckJXZUhzc1B5YkxWd0NDbzZMSi03VHVKY1VIOEROTGRBeFJSbk9uNGJPaUdSNFk2TVJqbVowTnhmSGNpTlhYa3BvSnRkbHRNbHo3MmFfTlpBRjZFbkZDdEhUb1MzdWtqYjJnNkdjWXZMMFBhLUNUQ2IwUlhTZkVrVGs0amhyNElnZTJRWUVEQmU2X3I2MjlLTEZmdjBFTUdGVExuQlQ4VFNFQ0NNNnYxeFpva3lUSjE0R3FTYkx5RHRLa01nbWlsbWVrSHJnenBXblFzaHhidEktbDRfTHM4dTViRml0dXpGdzE1OVdXQnVDZ3ZtRTdJR1MxcHNWWlh4WUJHdmlSWDRaY29HVWZVUXZTei0tV0tSV0RwM2J1Qmc0MWRnM2hud2w4Y3BoSDVneUtHMGVQeDROMjNlNnk2Wmk5TXBPa1N3eEo1RkJxcFZQUzB0Y0ZudkE0Wm1ZWERTdWdaLXppdHJGN3d6NWlOSEpHV1YzTTRXNlpfdEF5Rk14N29VX3NzNHByS1BRdHVuM3IyTWZMdTFSQmwwcklFTnk0OUY2SG9ndFE1a0NFRjJlYg",
+      "source": "Facebook",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-23T07:00:00.000Z",
+      "summary": "في زيارته لمصنع شركة \"إيفا فارما\" خلال جولته اليوم بمحافظة الجيزة:\n\nرئيس الوزراء: الحكومة تعمل على دعم وتشجيع المشروعات الصناعية الجادة لاسيما في قطاع الصناعات الدوائية\n\n#المركز_الإعلامي_لمجلس_الوزراء \n#رئاسة_مجلس_الوزراء  Facebook",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.606Z"
+    },
+    {
+      "id": "m_2LHYptmJ2LMg2KfZhNmI2LLYsdin2KEg2YnYqtmB2YLY",
+      "title": "رئيس الوزراء يتفقد مصنع شركة \"إيفا فارما\"ويؤكد دعم الحكومة للمشروعات الصناعية",
+      "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQUjNnLXZEaFZtMVNzMUdEZzlsZl83LVBpOWUzQk8tbFNwU3MyY19hUHg3NFJyQnR3R2RYMlNSRjktWmczRDNVbXBzak1NWnVDY0w1QWJYbTJRSUxLOWNWVlFoNWtUQU9qcVBIdDFXT2dkZnNjTVZXTjF6RkRmS3FjVm9ocG1Zck9UdmF4blR1ZnZ5aE1XUnMwVTJISU94ZjBBUGk5eTJRckMxQzBQSXFWSU5nWjQ1U1hJQW1tdUphOFpYSzF6QUQ4d09YcE1TMnZNSnFDMjFBT1ZhcFpYcFZWQVhGNVBFMDRleGlEdEJPMHk3RktUNk9tUHYzbVVOWTZGZXF1c09CMENFcnRmb3JaZGtQbzNpRUdMbDVCZXFUQUpiWUc0LVVZMG1peWUySU5xVG9vNU13ZlVMZ29vYjNrd3Zpdzc4TF90MDlZVnYzRDZIaC03TF84RENXWGlwMjhibmNDdmpYSk9FVUV0S1FLaVU1UklsRHM1eVBKTFYyeTBmMGtQM3ZNUkpJZGNiT3NFUFgtbm9CTUVGN3VxcXBWMWhOMjNnLVNULUItNm1KNTBaZkp1cEpxVEItdmNjNldRR1FYeElBQjR2Ri1odDFOd1ZHdHpnTlJ2d0lzWlQ5UkNxQ3dVTTlyaTFPU2hEZXFiVGZxY3kwQjVqelZDb2tqUlpHak9sZWt1TndfcUppX0xpMnZCcTFlREtfSEI3V1hESmJBNi14MllHRXM1M19lZXlfX2QxdUN4bVJrRTFVbkJTMnMwT1l3VTNGTG1paDFZdG1zbEtJQkQ0eFdoUzJOR2kteWl5Nm9XMFJtM3VsRDdCcnM",
+      "source": "الهيئة الوطنية للإعلام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-23T07:00:00.000Z",
+      "summary": "رئيس الوزراء يتفقد مصنع شركة \"إيفا فارما\"ويؤكد دعم الحكومة للمشروعات الصناعية  الهيئة الوطنية للإعلام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.607Z"
+    },
+    {
+      "id": "m_ZGFsaWEgYWhtZWQ6IG9uY29sb2d5IG1lZGljYWwgYWZm",
+      "title": "Dalia Ahmed: Oncology Medical Affairs and Top Performer Recognition at EVA Pharma",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbDZSNFExLUhZYWhBNHJ1LTlRQV90aURUcHUydmFSUklMeXZ6YWhXUmRURU5oV0otLU5PSXpZUE00RXRvaVFNZGc1c2xPWGdId09lV3pKM213MGc",
+      "source": "Oncodaily",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-10T07:00:00.000Z",
+      "summary": "Dalia Ahmed: Oncology Medical Affairs and Top Performer Recognition at EVA Pharma  Oncodaily",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.658Z"
+    },
+    {
+      "id": "m_2KrYrdiw2YnYsdin2Kog2KzYr9mJ2K/ZhyDZhdmGINin",
+      "title": "تحذيرات جديدة من أدوية مغشوشة.. بينها علاج لتضخم البروستاتا",
+      "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOSnI4aVNlRW0tR3FJdUhyWFVwZ2pYZmw5aS1wUVBYV1lScGNmaE1UUlpMalBmbTU4QmcyTzF2Zl9qd1lnTlZKUURRcHBwWmJLMC1ETHBzQ3c4Rng1Z1JmRGNsZ25YSWkxNVFLSnBwN0lBSHA0RFllYTgyTjFrY21KTk9jY2Y5M1Q5MDh4ZXpHRVhaX0x5LU92bWFEOFNQYWVRMllvQjNhdEMxT2VSZGhXaDg0S3BVYVhiOVU4LUNqckItbFdOQklOeWtrRFZIb2N5bk9RTWlYQnppemJvM3g0dUZpYXp5YndkUG0tcWRwT29wamR5c3RTVEFjTjZGWDNtN1NYQ0szS1VZTTJ0SldVRlVrZWtveG9vY0JNaUtkMkF2elZKZnlyOUFGa2s5c1NhTElUbFZld1BURTQ3UTYxYkhUSGU1Z05DRUJnV1l2WjdBTUQwNkozekI3blR4S01VQkU1TjJENHQ3azM4T1l6UE5INUp3dFkxTkVPUEtxaE44c2pSM19DVmUtM2pUWEd3ajdvb2FuUVB2RUJOZ0IySTAzZlYxZVRKSW81emJsVmpTZTRBWEFIR0dfUUZTMTY4VWt1cHRGeHV5bmtGRjRLUGJYN0Vfd2dqdlBsdzhZbFlUT0VEV1RjVmNld25QOEFGblJFSGk3dGtMXzFuSGd2NTdoZ1RveUXSAYwEQVVfeXFMTlhTdzAtZWRQcU95RmNnTTh3czhjX3RReUdGOTdmMzZlT2tMWUlOMUtiaTgyUm5USU1MUGdGY3ZKZkVZTmJic2R2MmlCOF9IWHFKMjMzYlR3aTdySjNCNm5mZHFwSk1XeDUxVDUxQzdlZzM4MFgtYklyWGRjOFdJRlVOY3BuT2R3OFdydGc0R3RmUk9HWU1iR3lfVWw5ZXV1cXpHT3RmZHMwcnNPS1NFVHp2d1RFaFlJMndTZzJqMEFTaUo5VmVtb1dra25ad0VPSzRxWHI0NGtFVWQtN2NGd3FpMTYyN202Y3lBWi1EUUxwMG5kMXlLRFhiNTVTTzlLUHFvVGJzVzZIV21NVDlaaWZDMTdZMHd6MXZKZ2J6Wm5vRG9tWnR3eGU0czNCeHZEQXM0ZmxaRTlYcVN3cjl0Z1NaZ3d0aGptM3BCXy1rM19TcXJ6eHVJMDZOVllXNnJkNDJtZnB6YlNDR0tLZEN5VXVXUHpvUVBWMF9DSmdxaW5BT3lSOG04bEtjZjhYZGgzeThDQll6bTNMa2lFdzlxYmlEd3RtSHVGMS0wbkFCdEU3VFZjS1hycjJkR0ZabU0xY2FUcUtGSGJTNlJCanFNVk5vSWVTTFBGU1dweld1c3ZvTGRiYjFVX1NFS241SHFzZnRLYUZjdWhXV2VtSDdoRXVyWHJ4UDZPaHBvazI",
+      "source": "Masrawy",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "summary": "تحذيرات جديدة من أدوية مغشوشة.. بينها علاج لتضخم البروستاتا  Masrawy",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2KvZidmI2KrYp9iz2YnYryDYqNmE2LMgeHIgKHRoaW90",
+      "title": "ثيوتاسيد بلس XR (Thiotacid Plus XR): المكونات والجرعة والسعر",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHpxMjE0TG9OSURuWHFOaGl4ZmtPeGprTnZ0RGxvSDZjX2hJTHlwMlpTbW5Ra0xnU28ySzVud0VSZm5EbzZLTElqM09xOTF2a3RHSGJjeE8xQ2dza3VIc2xTbXhjSVBSci1TTmRmRG9ycDhLZzRVeFlSOGxBOWcta0RFaEhFR0JOWGhUV3pkRQ",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-04-14T07:00:00.000Z",
+      "summary": "ثيوتاسيد بلس XR (Thiotacid Plus XR): المكونات والجرعة والسعر  Dawaa News MENA",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_2YHYp9mJ2LHZg9iq2Kcg2KjZhNizIHZpcmVjdGEgcGx1",
+      "title": "فايركتا بلس Virecta Plus: سيلدينافيل + دابوكسيتين في قرص واحد من إيفا فارما",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjJTdzlENFA1M0dpc3U0Tk9WeGsxQnhSemNIclNLZFJGNXd3bHRrbzE0ZWNUWkYzR1ptTHpWVUxDbTBBM0dqckswdmZSVlpadUNCV1kzTzhGNk1UTXluOWV3SnZpMVJLSXR2dnJ0LU5jYXVVUjNzckZhcTVEenZiQTVES2RRV2ZHd005TW10Q1NWQlBJYTJQanRyczhsS3lTeVFtWTZsNA",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-03-30T07:00:00.000Z",
+      "summary": "فايركتا بلس Virecta Plus: سيلدينافيل + دابوكسيتين في قرص واحد من إيفا فارما  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_dGhlIGxvY2FsaXphdGlvbiBwdXNoOiBhIG5ldyBmb3Jt",
+      "title": "The localization push: A new formula for the Egyptian pharma industry",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmd2M0YySU9qUkNUWkNUOUptRGtnVlIwS05JZnVEZ3d5VXkwek4tV2xmcGZYR0JnaVZHQ0xHN0pBQXhzclNRZk5XZ0J6TVBrM0pCNDVwaUJKVHZydXpUODlPdW4zZG1CR0Z0S0duLTNrTm9nNUJqZTBtempseGRQRG51akhacFpNWHYtWFRLTU83ZTcyNzhCMTNLejd6aGdFX3dFcjlVLVJnTDNHUWkwajJPeE5ZMVk",
+      "source": "EnterpriseAM",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-01-18T08:00:00.000Z",
+      "summary": "The localization push: A new formula for the Egyptian pharma industry  EnterpriseAM",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_2YXZiNmG2KzYp9ix2Ygg2YnYqti12K/YsSDZhdio2YnY",
+      "title": "مونجارو يتصدر مبيعات الدواء في مصر بالقيمة في نوفمبر 2025 (363.1 مليون جنيه) تحت مظلة EVA Pharma",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRE9CbmVGeUdab3pZNDZON0ZmSWJvbjZSX2ktV0JQcUx1XzhuMkxJM0tCX0hZbHdYOWh2VS04TGEtcFJiWmRUVG1KUTBMUVRTcnI3NzR4ZFd0SExTdXpuSFNLZnlhSDFFX0FWaDVJblA1LUMwNFhBcXFtcVh0YnplVGJmLXhfdw",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-28T08:00:00.000Z",
+      "summary": "مونجارو يتصدر مبيعات الدواء في مصر بالقيمة في نوفمبر 2025 (363.1 مليون جنيه) تحت مظلة EVA Pharma  Dawaa News MENA",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmB2YjYsiDYqNiq",
+      "title": "ايفا فارما تفوز بتوريد دواء فيروس الكبد الحكومي .. تعرف على سعره",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNNWdNcGZfaTJuVEJHVDBxNnJlTW1YN1ZleWcxaTk0N2pDN1dGUTMzd01EVmRiLXJxNVdid3UxazdOWjdyeWdSbnNRRVExTHhzUV9vWGN5VGRSd29zamF5TFN4QV9ETzBPM08zUUpkTjh0UnRvVDNOMGM5YmUzeHhxSUdFNXhxWjVqS1dGcURuNmo4c1FkQ0gxanREWW9SM1Y0d2xWSU9zblQzZVNKSlNHZVAwSkc5U2FFWTJFT3luaERsZWVIM253ckFXUmllWTgwVTY2cVVBTUhCc0poeGNaSGliM3ZUSGE5Zm5TSDkyMGdBZkM3VUNIRHVIajVKTHBiR181TGctZGNJbG5tUXJWdk1SR3djeUdsZ0kzOXJWcDFSVGFoTm1HODVoMmxULTNXNDlTd2Q0VmZSNkRCTTJQMGZINkJPamJSaGo0c0JzNXhzRlRJ",
+      "source": "جريدة المال",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-25T06:19:09.000Z",
+      "summary": "ايفا فارما تفوز بتوريد دواء فيروس الكبد الحكومي .. تعرف على سعره  جريدة المال",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_ZWxpeGlyIHBoYXJtYSB1bnZlaWxzIGVuenltYXggY2Fw",
+      "title": "Elixir Pharma Unveils Enzymax Cap-in-Cap at A Year in Review",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yYkE0YjNqR3NyM3c1WTZFNnBSU0F6MUxVNTU3dlk5SFR3OW1rblc3V0xISWxBUkNVS0hrNlV3ZVYtOC1nUHE0cnpzbmNqT2pTRVdGY0MxNTVUSXJjXzVBdklUS1dYajktampsbWRRWUFhSVJha1JxUXlwNVY",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-16T08:00:00.000Z",
+      "summary": "Elixir Pharma Unveils Enzymax Cap-in-Cap at A Year in Review  Dawaa News MENA",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.156Z"
+    },
+    {
+      "id": "m_cGhhcm1hamV0wq4gc2lnbnMgZGlzdHJpYnV0aW9uIGFn",
+      "title": "PharmaJet® Signs Distribution Agreement with EVA Pharma to Provide Needle-free Injection Systems to Support Routine Polio Immunization in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNTEJURFNZS0RNOExuR201N0VDZzdVaHJuQWhtN2RpU0U2ZkxnRVNlblB1dlpZdjFuM3hzYVg3dGNKcUE5a09sZmJpclVTZzhtZTBtbVkwZDFQU1FKZmhfSDZ1VU9TUmtYMUF2bVNkTzI3T3dZSGFIY2ZNejZNb0hhVVlWM3YtZzN3MFZiQXp1czJkOHBVYU16NzNSanpPMzRHcVNOMER2YUtXMndIdVNCLUhDdU9INGN1X0EtZTJQN0F1OXFBYXZnQmZyZGdFUi01WjFDdmZtUDF4b2JTUEw3UFA3ZUVSeVNUaFFnNGFqVVlORjNGZFUyU0prQnhuamVLc2gxZ0o5UGpNNVRkTkNZNTloZ1hkNFI3SmVTNEtJeW5CQ25YSWc",
+      "source": "Business Wire",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-06T08:00:00.000Z",
+      "summary": "PharmaJet® Signs Distribution Agreement with EVA Pharma to Provide Needle-free Injection Systems to Support Routine Polio Immunization in Egypt  Business Wire",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.661Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBsYXVuY2hlcyBvbmNvbG9neSBhcm0g",
+      "title": "Eva Pharma launches oncology arm with 18 locally-manufactured drugs",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOejVoanF2MEk1VTNyem5Kb2lXeW5XNVc4Wl9laDFLLTBCYXlDUGY0cjE4eVp6eDJvQWpvYW9NWTlUOXZDRHItS2hGTkNELW1tajdPWnRmU2JRREUwVnhRdDhGaHpYR09xd3VnRnRYZ2RtQjlTRGcyTkN0Y1Fuel9ZRFB5TldXMi10RTd5UmRXV3oycUw1OWNnODU0LTB1T2pWQXBfVWJvWFlBSXA1Vms0",
+      "source": "EnterpriseAM",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-05T08:00:00.000Z",
+      "summary": "Eva Pharma launches oncology arm with 18 locally-manufactured drugs  EnterpriseAM",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_ZWRhIHBhcnRpY2lwYXRlcyBpbiB0aGUgbGF1bmNoIG9m",
+      "title": "EDA Participates in the Launch of Local Manufacturing Project for Oncology and Haematology Treatments at Eva Pharma",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNanRFYlROT0ZLekM1Q2JsUjlyZ2U2aVpVeUNyWmRNek56d2hNanVzTWNjdFV4QktETlRnZmZFNTNxaGZCSVhCUS1hUFNwTEpzSURmLU5jeWJhZ2c5R2JDcnlLcVc1MUNsZjNRRWxmWTRrTzFQbVB6SkltTHltU1R1THFCS1ZjSUJiOVE5dXk0WVZpTlYtWHprRlZnRkwwbmdvLVgzRjZKeUEzYWxXeEpPaHphcWcwLUhSNzN5ZjNSWTFwQm52T0tTZVFUMnpqVGs5V25lWExjZUNmRWNhZnozQXlfMHExaURyM0V6TWFrYllEaDQ",
+      "source": "EDA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-05T08:00:00.000Z",
+      "summary": "EDA Participates in the Launch of Local Manufacturing Project for Oncology and Haematology Treatments at Eva Pharma  EDA",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_ZWd5cHQgbGF1bmNoZXMgbmV3IGNhbmNlciBwaGFybWFj",
+      "title": "Egypt launches new cancer pharmaceuticals sector to boost drug industry localization",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1JKRWFidmdiSkFSTzZwZDQ3ZzNDUTJ3cjVPTGlnYmhOQVZzb1NHdzdOVnlsWmNVZWdiMTBiSVFUTmhpWHA3UEdINVdySW9WX3pSZGt1NW00UHN1Qm5JMEY0d1pzNlRHWXk0Xzd1NUNhTVdDcER2OG5Kakw3Y2lRV2ctc3hRNjFFanozelpWVUZTUVd0azJSc3huRkpXeE41OEZ1WGdNUzl6X3A5VnkxbFdpSms4bEoxRWRsMDdzbUQ",
+      "source": "Daily News Egypt",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-04T08:00:00.000Z",
+      "summary": "Egypt launches new cancer pharmaceuticals sector to boost drug industry localization  Daily News Egypt",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZgti3",
+      "title": "إيفا فارما تطلق قطاع أدوية الأورام رسميًا في مصر لتحقيق السيادة الدوائية وتوطين علاجات السرطان في مصر",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBUGY3bjREOUEwV21NYlNBUHFDemF1cjJjSTY3RHItM1EyOUliWm0wZnpSTFotdndrTWxvTU5naWxvYnM4bm1iQ3JyaTFVSHAzUjkzb3NTTFdadTQxS0c5R19oaWtJMmhIMFZvOTVuaVhlbjNZYWF2THJxNA",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-04T08:00:00.000Z",
+      "summary": "إيفا فارما تطلق قطاع أدوية الأورام رسميًا في مصر لتحقيق السيادة الدوائية وتوطين علاجات السرطان في مصر  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYr9i02YYg",
+      "title": "«إيفا فارما» تدشن «قطاع أدوية الأورام» رسميًا",
+      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPZzdfYzVrYm0ydFJQWU43OU5YcGM1QXdOVnNGclRQWDdLbGp5dTM0MUpZOTVaOU1BTkM3OUloMFdmNUZrcXQ5NkY1YjA3SHNEUkJxRWs4Mi1pQ0JFVkNCT2hKWm85MXI0VnNRM21ZbGx5YWQwNGdJRVo3b290SlhyWUNSc3JXbmk0X09Dbm85NnNXZWRhSjBSWjBEeWlzYVZ4cGREeTdndVZxdlM3cG51dUtFQkwzb3I3M2JkdEpuVFNlTFo5OFNjSlY0UFVkTklmZGxyM3p3SkRFM21USzBrSGhzSkxYNlo1YjdWWlpScHI5ak5aRW9EUk1nVWU1WUxtREZIT3Y4YV9kV2lIUldjeC1rS25KU0pzZU42dmgyYWktZjk3VXdYdVpBZmxZY1JfY1E1Zy1ZRU9LTllKS2NqeElvVURHeGc3cU5lWEJ4X19wVl9HNjB3ZkNRaDdvXzczZEUzTDJDSEpOekY2YU9BLQ",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-04T08:00:00.000Z",
+      "summary": "«إيفا فارما» تدشن «قطاع أدوية الأورام» رسميًا  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_cmlhZCBhcm1hbmlvdXM=",
+      "title": "Riad Armanious",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck9XTHpsLTVJWmZSSmxNcGFYY05kN2Z4bnZjb1FSRWx5X1BXWDZJcHVFRmtZM1pNSGxYUlRHMHJob1hFN094YnR2cHBPY2dTYVlSdHdBNVdWeXVHRmxpczNoTUlBTmRBcWdMd2praDh3U3gtdkRjbm4wNkIwdjJXcEo0a3FmNHBjdVM3cHpfY2FWYmFiSXJUbDM4RVIzOVNseVA5RlZ0NA",
+      "source": "Forbes Middle East",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-20T07:00:00.000Z",
+      "summary": "Riad Armanious  Forbes Middle East",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiB2aXJl",
+      "title": "إيفا فارما تطلق Virecta Plus لصحة الرجال في مصر",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczZDRGtPdm16UXY4a3ExZlpvUzJRMmh1YTh4TmlXM0xuMzZlX0xpekpHSERHbE9ENklSNGYxTDNSYXNPQjB6Uk03WHkyWkpmRlktLWp6UnJHOFkyNkFYTjBVQTUwdzRkRkhzYW9QRi1kRzF6SEhzRnhwNzZVejFFdnR0cmY",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-20T07:00:00.000Z",
+      "summary": "إيفا فارما تطلق Virecta Plus لصحة الرجال في مصر  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2LHZidin2LYg2KfYsdmF2KfZhtmJ2YjYsw==",
+      "title": "رياض أرمانيوس",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmU3QmpRX1dRcTlpYUstdDFPWTV6b1dSQWdEV3o4VXJmTldvZTFNdFBCZkZWTGl6azFGa0pUYlVPNVd1cGx3UUF5Z3VRczBqOC1FZ1BzRGExY2xzS0pTV2xJZ1dFQnNNczBaaEtieHBGaTdXYnBreUdRZGpLazJyNTdabWFUbEVMVFJoalJSTkZqUTIxZzJGbnhjSnNzcFphZGp6ckZaWS1aajA",
+      "source": "Forbes Middle East",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-20T07:00:00.000Z",
+      "summary": "رياض أرمانيوس  Forbes Middle East",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDYrdmF",
+      "title": "إيفا فارما تطلق حملة “My Journey… Beyond Weight Loss” في مهرجان الجونة 2025 للتوعية بالسمنة كمرض مزمن",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUxIejFpODZ6WFAzcFhoQm82VEUzOE1oV0NWN3RXcXdVcklkaXJXNFRBVUdoUjQtZVR3TjQxTWZKQ2l5Z2F2NzJSbmdsOEJJUWQzVnVVTVpFd09sSnJmQW1jaXZpMzBZQ094ODJwNjBicGZEN1JoUDZuYTBVMm9kZVFtZURzRGYzeTQwQnZieXV6UVVh",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-19T07:00:00.000Z",
+      "summary": "إيفا فارما تطلق حملة “My Journey… Beyond Weight Loss” في مهرجان الجونة 2025 للتوعية بالسمنة كمرض مزمن  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2YXZiNmG2KzYp9ix2YggLSBtb3VuamFybyDZhdmGINin",
+      "title": "مونجارو - Mounjaro من إيلي ليلي وإيفا فارما يصبح الرائد في سوق أدوية الإنكريتين في مصر خلال عام 2025",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0U5LXNwdGNyWjZSNlA4MEV5RHBSaEpJeUE0cm5jM2x5WlpnS3JDWm1CaXJOcElfNUpKaXE5cTExVmFhSmdqdUVwYmF1dGlIRjJHSkdGV3paaWFFR3JmNkxFbjFfUno2QkUtM19RT2QyekdQamtkdHFNRU41X2ZRLXMwR200ZU15",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-18T07:00:00.000Z",
+      "summary": "مونجارو - Mounjaro من إيلي ليلي وإيفا فارما يصبح الرائد في سوق أدوية الإنكريتين في مصر خلال عام 2025  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDYp9mI",
+      "title": "إيفا فارما تطلق أول إنتاج محلي من الإنسولين البشري «هيوماكسين» لدعم الأمن الدوائي في مصر",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ka2tad3U5bzFBeWhDSVdiLWdIWDVQSkZSS1Bsemp6OWh1UG1LcHE2dnRqZDVzaUVwVjRCYTVLRms1Y291Sm5yMnJHV2tOajhVUjNEZzBKclZiRmdRQVdGZnVZWnRxYVBuU0kxLTZVb19HUWlVYzZB",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-13T07:00:00.000Z",
+      "summary": "إيفا فارما تطلق أول إنتاج محلي من الإنسولين البشري «هيوماكسين» لدعم الأمن الدوائي في مصر  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_bmlnZXJpYSBkZWFsIHdpdGggY2hpbmEgd2lsbCBlbmFi",
+      "title": "Nigeria Deal With China Will Enable It To Make Insulin Alongside Egypt And South Africa",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnJLdWI5RWI3SktINVNUZEdEYUg2Qm9SajBwNVExd1lPX25hM3FETVQ0S3VjY2JndDVRMjRHUWREbHg1QlJoRUVWeFNqZFJWVWNwQ0JSS2dMOVlUcHJPZVVmSEJSQ2FnRnVOdnRvYUo1VXd0TElsVFEzanBIb3VHLTRtMlJwMmVya3JTVmZpNVZ5azRTb3ZZMi1SUmhKN2xia3owdjRNLXh0VEd5ODNQUjV2MFNITnZlWXp1Ng",
+      "source": "Health Policy Watch",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-09-29T07:00:00.000Z",
+      "summary": "Nigeria Deal With China Will Enable It To Make Insulin Alongside Egypt And South Africa  Health Policy Watch",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBhcHBvaW50cyBkZWVuYSBnZXJnaXMg",
+      "title": "EVA Pharma Appoints Deena Gergis as Head of AI and Data Analytics",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlNUOUZTZFE5VjJ3enFKSl9EUlRuNEtHOTZFdnRjTzFZNHpJLTVTa1RWYkdXT19rMUlfd1NBdnNodVh0UkJOdE1mUm9valdEUkZJcXdVQmlpZTFkTFBaX0w1YmFlaTEyMVZjUDdjYTNpR1VaQ0traWhJNVNUbExKODdDa1BsRmw3X0JENjVzZFBpN193T0hYR0taanVDOUYwbmpQVzFRX1lZOW1nRjdWbg",
+      "source": "CDO Magazine",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-09-25T07:00:00.000Z",
+      "summary": "EVA Pharma Appoints Deena Gergis as Head of AI and Data Analytics  CDO Magazine",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.659Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDYp9mD",
+      "title": "إيفا فارما تُطلق أكبر حملة علمية لمرض السكري في ليبيا – سكرك معدل",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiSTA4LVhYNnRJUVdoSTlpemoyRHZ6OW9KUEdVWmpFVVpJblBXeE5jUy11dFRpOTJyaGJiX2dKSHNqMXdQbWk2Ukg2ZWZOQmpsMGNKNWJVckU2R0lDRS1zY0VxYw",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-09-14T07:00:00.000Z",
+      "summary": "إيفا فارما تُطلق أكبر حملة علمية لمرض السكري في ليبيا – سكرك معدل  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.981Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYudiq2LLZ",
+      "title": "«إيفا فارما» تعتزم توطين تصنيع أدوية الأورام نهاية العام الجارى",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbTF5amxzbHJ1RnNsQ01nc1doVmltdm9mUGFHQnJQV3Y0R085ODNQU1BzdllsbEUtTjJ4WElqZXpUVDYxcDU3aU9uWFIyeDNjWV9pZUpn",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-09-11T07:00:00.000Z",
+      "summary": "«إيفا فارما» تعتزم توطين تصنيع أدوية الأورام نهاية العام الجارى  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2LnZhNmJINmH2KfZhdi0INmF2LnYsdi2INmB2KfYsdmF",
+      "title": "على هامش معرض فارما كونكس 2025.. «إيفا فارما» تُوقع 5 اتفاقيات مع شركات محلية كبرى",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNMnJWSGJ0bEVDNmpXMFJwbGx2WDB6RFh1Z1VYUWNuWWpxNXlPc3RTNUwyZkNJa0hWemtMSzIzVGNoTGpVQnU4cUpncU5EVjlDc0FoQ3FPb2owZGxCOXRVa2g1dWNSbk9DSGlCS1ZwZGo0RVhKdUEtT0dhbG96dmRmeFpkcFVaaGZmaHdlNk9zQkVaY3RxZjJOY1IySUI4T3VJSDN3d040bU5KY01RcDdUbl9oNUxlUGVOZVNMcmVPTUt1NDNIcGNHelBTT3Z3Um4yTUVTc1hocXgzbU5XeGp5aEx3d2JaNFp4SEtwQ3ZXSlVKbzN0U0FTNEdxdURvc3hTVUFWZ1dlRG11clpOUExFR0tZRXFvX1dhV0IydkYxcWdDa1k",
+      "source": "جريدة المال",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-09-05T07:00:00.000Z",
+      "summary": "على هامش معرض فارما كونكس 2025.. «إيفا فارما» تُوقع 5 اتفاقيات مع شركات محلية كبرى  جريدة المال",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnZhiDYr9mJ",
+      "title": "إيفا فارما تعيّن دينا جرجس رئيسًا لقطاع الذكاء الاصطناعي وتحليلات البيانات لدعم رحلة التحول الرقمي",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMU93VHFxR2dJMUZNMnhxaktibDlpREdEUWdsaTA1LVlFUW5DVm9VXzNwYk9pOV92OW9JZGtUeUFFZDJNRExoOXBrcllMT1JSVThFYnFKOUpwdDY5Sk9Uek1SYjFJWXNrQWhsdl95NEM1cEdp",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-27T07:00:00.000Z",
+      "summary": "إيفا فارما تعيّن دينا جرجس رئيسًا لقطاع الذكاء الاصطناعي وتحليلات البيانات لدعم رحلة التحول الرقمي  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.981Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZhdmI",
+      "title": "إيفا فارما تطلق موقع \"زي أي مرض\" للتوعية بفيروس HIV ودعم المرضى",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YSTY0dEVaYkJJZzdhWE9XeC1iWXZuT3hCZlY2Y2s0ZVdLWU9wQmo1MXdidWRtSlhLOFVYQU10dTlBSURlb1N4ZHhhN3V5Njg0TFpyTndZT2FMTXBtQXNma1EwN0NiMjVwOUJHNA",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-19T07:00:00.000Z",
+      "summary": "إيفا فارما تطلق موقع \"زي أي مرض\" للتوعية بفيروس HIV ودعم المرضى  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSDYqtmB2KrYqtitINmF2YPYqtio2Kcg",
+      "title": "Eva Pharma تفتتح مكتبًا جديدًا في الهند لتوسيع Curium تحت EVA Holding",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dXZlbl9Pc2xBQ3MxUEhkeXQyTXF4bFkwSVpXOGhMem1HTDJQYTVfbWI4bnJSSVR5YzRnWGd5X1FXdDhJb0ptaF91bzd6VUFUZ3pRSDZJdll5cDZYSW9xdVJYTEdWTXRQSXdqay1PbHM",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-05T07:00:00.000Z",
+      "summary": "Eva Pharma تفتتح مكتبًا جديدًا في الهند لتوسيع Curium تحت EVA Holding  Dawaa News MENA",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmI2YLYuSDZhdiw",
+      "title": "إيفا فارما توقّع مذكرة تفاهم استراتيجية مع جامعة طرابلس الأهلية في ليبيا لتدريب وتأهيل الجيل الجديد من الكوادر الطبية",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40UF9wUDhtdFViS21rQU1ocnZIcFhMQ2lpUXFwTmUwbGZwZWcxZ29fWDI2TVItNWJSUnRDVi0zbF9GZzRDbEFIWnJ3VDJTZC1RejZ5Y3FTbGctRHI0OTVUSlRXRTliWFlTSEE",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-05T07:00:00.000Z",
+      "summary": "إيفا فارما توقّع مذكرة تفاهم استراتيجية مع جامعة طرابلس الأهلية في ليبيا لتدريب وتأهيل الجيل الجديد من الكوادر الطبية  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2LPYudixINmF2YjZhtis2KfYsdmIINmB2Ykg2YXYtdix",
+      "title": "سعر مونجارو في مصر 2026: الأسعار الرسمية لأقلام Mounjaro KwikPen بجميع التركيزات",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMUl6Q1ZWaVQ4c2dkdURWWEpETDFTdWZ4X3BvU0c4OWtrMG9Mc0tRcmd4SWpzMmVHdmtKc2hLU2dNRklZT05zMmRZbTdXdEkwWF8ta19iQ1l6MkRpWGJ5c3FQZ0hnd1lQTV9UZA",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-07-22T07:00:00.000Z",
+      "summary": "سعر مونجارو في مصر 2026: الأسعار الرسمية لأقلام Mounjaro KwikPen بجميع التركيزات  Dawaa News MENA",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2KfZhNiq2YLYr9mJ2YUg2K7ZhNin2YQg2KfZidin2YUu",
+      "title": "التقديم خلال أيام.. مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية 2025- 2026 ضمن بدائل الثانوية العامة",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBVWRTMzZXdzZpVk9pU0pvNXVJZUtFcHhjcjY3Q0tLM1M3VnBkTVJkdkVfaTVhNDFFTzZvOEU3b294R19zM1hKTkx6SEFfMmVKSmlqdlE1V0tXYURMYlJz",
+      "source": "المصري اليوم",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-07-07T07:00:00.000Z",
+      "summary": "التقديم خلال أيام.. مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية 2025- 2026 ضمن بدائل الثانوية العامة  المصري اليوم",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.973Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2LPYqtmH2K/Z",
+      "title": "\"إيفا فارما\" تستهدف التصنيع الكامل بـ5 منشآت في السعودية بنهاية 2026",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQNnlLbVJaLVlScGRwOFV1UGQ1cGtldHFHbThGUWY3cjU2cElac3M3ZlV5aXRFck9TTl9zUkJlQS16MExUTmJKbTZIOXRZSE01VzVzRFRBN1pJUFNnU2s3Z2ZXVEhRZHNHcW5qYVFrQVNndDJSU2IyNWtKV21FOEtGS0twSGZGVGNDZkxFNWdNdXhVRmtpRVd4ZW1WRll3Q1lValRGVTE3bUZQYjRRNFVxVkZDbHZNZWdEYUg4R0M3elpCc1dWRFp4RkZlTXZjLXZSZ2R1WDhfSFktRTJRVGFEakYyeTJsZDdUZ2RIU3RXX050S1UyZ0ZmN1J1RmhtcHpabGdvSGVKSkx1QndfYWNhdTBxQWFvWklCenU3SjFqVWoyT3hSejZvU2hTakdmUHM3T2p2YVhZWTVCRkM3Q0tSa0xZZHpSNTVvclBkWTBBcThJNk52dkUwYmpkU1VNSjU5QnRXbGpTVGREYUp2ZTNkVFNSWTZSRXR3U1U3eGZxRGsxdk1DR0NsejJHTzN1V0VjRElJbWx6cGJuN3RycHo3YzY5bXk1aHBhN0trZktEaXNKRkNZejAya3VaTUl5QkFvcloyN19iVkc0QklRelREb3RMWQ",
+      "source": "الشرق بلومبرغ",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-05-12T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" تستهدف التصنيع الكامل بـ5 منشآت في السعودية بنهاية 2026  الشرق بلومبرغ",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_2KfYt9mE2KfZgiDYtNix2KfYqCDYp9mG2KrZidiq2YjY",
+      "title": "إطلاق شراب أنتيتوسين لعلاج السعال من إيفا فارما في السوق المصري",
+      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMkpwRlRjaUxOTjgzMU9hRVE1RWdjRG1GT3lvUzdhQUtIdXNjWnhGWFJhSXJUVzl0cWdnSXFzcGw3WDc1V3Nkd3ZsbTRiYTBPQk52aE9ncjdxZU9EU3p2NEpMeG4tQkEyaTktMnVqRjN0Zzk0Zk9ReW43eFZJWVdmOVZVeXEybEFCUE1PR3pjSWhHNXZvRU9NcHlsUlJGMmhRZHVPSmVZc2w2YmpxcWxOTkNKUlNoVG9nVUtCcVptcWFjdF9PNjVmNG1yNFlMYnFrU2ZmSGQ5WnFvWDZJX0sySFY0d2t3UHBPTG91WDAwbGswMkRDRmRnVkNLV1JwTjc2dVhHNVhBamx5S0gtRG5STWFLa3lTaWJ5b2Y5UXJtcWNFeGp3dFk4Z0hhQllpaUwtMldacExKT0dQLU1hLWdJd2lKVVV3Nmg1cGZha1BYZTRzQ2oxR1pjZkhjOE5veldSWnFVak4xUFNwTFJNZlJEODAxTnVDa3I4ZHgyc2M1V3hVVktFTEtLcV9fMHlrazZPdUlqaEFiblREa1g5cFRKeTRmYVpfNG1oeWZ1QjN4Z0FsdU5rc1kzTVFPaV9XcFdka2pWVTVLYlpSZlNBb0x0Tk10VjN4aUExZGJ2dG9TejBSM0tqazJlbTRFNHFVRlRw",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-04-30T07:00:00.000Z",
+      "summary": "إطلاق شراب أنتيتوسين لعلاج السعال من إيفا فارما في السوق المصري  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmI2YHYsSDYp9it",
+      "title": "إيفا فارما توفر أحدث علاجات الأورام محليًا بالتعاون مع شركة بيجين إنترناشيونال",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSXM5MGxHYTBmS1N0T0NsMmE3QzFTSTRqRko2Y1hxd0JPb1BmX3ZnNzdKZS1zNDhQLWhRX2FvdVMzelhpR0dXaHhUNnp2Uk5Wa045V2Jn",
+      "source": "بوابة الأهرام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-04-15T07:00:00.000Z",
+      "summary": "إيفا فارما توفر أحدث علاجات الأورام محليًا بالتعاون مع شركة بيجين إنترناشيونال  بوابة الأهرام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_wqvYrtiz2YnYqiAzINmD2YnZhNmIINmB2Ykg2KfYs9io",
+      "title": "«خسيت 3 كيلو فى أسبوع».. إلهام شاهين تعلن سر خفض وزنها باستخدام «مونجارو»",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPQUlnZE8xZFR4dzV0dnloTGxvNmJsLTBaWWVRRzVyMXFhVXBoUllhUTljOXFYWmo0dVE2b1BBSHhlQ245ZjRIM1RBRXJFLUtua0g4QkR5cGJvaEd4cS1yWExwaHVvWEVSMl84T0Q1bzN3MllfQmhkNmhpZVN5aHNRX1A5SlZhOC11VTlDYmJLUHpYM1B3Zk9MRnBvb3l1d0tzMGRDUndDMGhmMENPbURoeERaRGpfemx3bkN2bW9GREF4TWR2cWthemRvbFhzMy1oZXR0U0Z6Z2NFdHRVbG5WbF9mdHh0R3djVXpiV3RjWUp1dEF2anFQX0JieTF2cTNiTGVsLUNQWGFwTF9XWVRyRko5azdmaXZ0djFHVnVfR0c0S1VvcE1HZks4QmttTVZkRWZYLWdRMGZndnJUbzJ5cEJuYmd1VzZPUU5zMUpxYnpaZWVVOVJPa0lUaDA3TURuRGxneGNmOEFQWXBKSEF2WVNIaEtMcGhZQzlOUzNid3d6VTI2V0pn0gGCA0FVX3lxTE43cEtzOWVtamxmWlZUck9Ob0NieEdDemlFSG5uWWplNmFMWmZ0dS1ScnFHV09GYU9ZTXBCM0tYM0JrTk4tVlU1NU1DaGdWRXpaX29Yd2JBZlNIZmdoVTJJSFpxeUdtUm9NR3Ntc2lveHpLVmVIazd2S3BXWHU1VWtDOWMwcTh5TW5YWmZOVUZxVXJ5OVg3cTJlWUE0eTJuMWhJUGliWmpUYVh5OHNhU3A4aFRIRnM1T2ZIQXY3cmx0QVRCYnRiQTdoSTdYU3p2QkJuSElEd2p0QVF1SjZ5aFpTRHdGWS1GeVg1dl8xV0ZqUXgtMXRZVmdJbDh6cmE5Ty03VVlhaVVueUxxazhYV0R2bXpjTGJjenF6X1dWcUo1MnN2U09PcVpiYUt0c3lfQ0ZmUmlDdjJ4Q29RX3Q5MDJWb0pyMy1ULUNYdkotam0yRy1vN2NOVWJ2cTNRUnRVdExsVUJ1VkVTckdjWml6TDJPZXdPZjBNMFpJV0Q1cWtaOUJR",
+      "source": "اليوم السابع",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-03-22T07:00:00.000Z",
+      "summary": "«خسيت 3 كيلو فى أسبوع».. إلهام شاهين تعلن سر خفض وزنها باستخدام «مونجارو»  اليوم السابع",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.975Z"
+    },
+    {
+      "id": "m_2KjYudivINio2YTYp9i6INmF2YYg2KfYrtmG2KfYqtmI",
+      "title": "بعد بلاغ من أخناتون وإيفا فارما.. هيئة الدواء تحذر المواطنين من حقن مونجارو مجهولة المصدر",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JMGpfV3MycktEOW1DWm5mWHBNV0xaVTBEV0VqcDVOSzcwV0sySFYzRWFVbl9LWGdtVktrb3JuVjQ3cFlNcWc",
+      "source": "القاهرة 24",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-03-21T07:00:00.000Z",
+      "summary": "بعد بلاغ من أخناتون وإيفا فارما.. هيئة الدواء تحذر المواطنين من حقن مونجارو مجهولة المصدر  القاهرة 24",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_YWZyaWNhIHJuYSB2YWNjaW5lIG1hbnVmYWN0dXJpbmcg",
+      "title": "Africa RNA Vaccine Manufacturing Effort will Use AI and Automation",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTdYQ1VWQ3BQanowbnY5dHl0OXYtMlZPZkpIWWo0d2VXcFBYZlhnYzh5eTg3QmdOWDVnUHoxVkVYNDkxQUx1dkhaZlJ1RG1xdVJYeVl4LXFfVDZDNzNBcXRaVzZ0bG82UE1rZ2s5UmlQdlNtaDU3YVc4R0VDRnotYXVTMGVPMnJWbnRYM1ZUWlJCTVgtOHZHS0JoQ216MUMtWHRqYTVGNFc3YUY4VzdESWtGeUl1UQ",
+      "source": "Genetic Engineering and Biotechnology News",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-03-05T08:00:00.000Z",
+      "summary": "Africa RNA Vaccine Manufacturing Effort will Use AI and Automation  Genetic Engineering and Biotechnology News",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_ZWd5cHQsIGluIHBhcnRuZXJzaGlwIHdpdGggbW9yb2Nj",
+      "title": "Egypt, in Partnership with Morocco, Selected as Headquarters for the North Africa Biomanufacturing Center",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSkFVMFJQYmdMTVNzNzBDM1pWTEkwdmpQbDQxSWZVNzBHRlVLcHpzdHV4czZhWXpkODBCckNKVFpQQmZvNUtUVzBKOVJCZFdKX3FtV0NrNTdjeWNvbHlrZTFTUHBNYXRlN2hvWWZrU3M5QjRGRmlsT1Y1TnNOMTBXd3dWQ0d1ZzRkSmU3OFQzenhUcjEyU3Zfa09EQTZKWU1CdDB0RmFrYTdPYTEwYjlrc1NEaERLMHg5ZndVeVhwTUNCMV9IQ2VCQ3FzSGRQSGxDcXVPMHYyMl84UVBqcFFkeUdEeGZrS0E",
+      "source": "Genetic Engineering and Biotechnology News",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-02-10T08:00:00.000Z",
+      "summary": "Egypt, in Partnership with Morocco, Selected as Headquarters for the North Africa Biomanufacturing Center  Genetic Engineering and Biotechnology News",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_cXVhbnRvb20sIGRuYSBzY3JpcHQgYW5kIGV2YSBwaGFy",
+      "title": "Quantoom, DNA Script and EVA Pharma unite on Africa mRNA project",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzYxZmpnTWJfSWF5VmIxRlZMWjlWNlpHMkJsSG1CTlZReFNPRUhFNjZPNnBZb2dlUGRfM1kxYVNfeGlmOUZIVzhLeF9ZeTBnT0FNZDIyb25SMUkyRENTWlhhU3IwcWRYRnFZUHdBRDl3OFlvdGhWUlc1UDI0OFRHRnFVbVhGVG43ZzRMOFBUNjZTMTJ1Qmt2eGtPMEE3OWJLQVJTMVBpa01WSlR4bF9hVTRyRDdUSXlObjVuOVVxWlhqR2pCR2c",
+      "source": "Fierce Pharma",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-02-06T08:00:00.000Z",
+      "summary": "Quantoom, DNA Script and EVA Pharma unite on Africa mRNA project  Fierce Pharma",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_bW91IHNpZ25lZCB0byBkZXZlbG9wIG1ybmEgcHJvZHVj",
+      "title": "MoU signed to develop mRNA production platform in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HUHM5VUpMb2E3bi16MTIzS1N3SDA4YmNGb29udXZlTWhfZlo2aUNrLTdXc1dOY0dNMDFwQUxBNmxzVTRnNTc4QkVpeXBYUHI1NmVLbUNfdjFsVkpSekpNU0hIWmtWVXNVUnBsV3JZOTJMdlVGUmc",
+      "source": "Pharmaceutical Technology",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-02-06T08:00:00.000Z",
+      "summary": "MoU signed to develop mRNA production platform in Egypt  Pharmaceutical Technology",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_ZWd5cHQgbGF1bmNoZXMgbG9jYWxseSBwcm9kdWNlZCBp",
+      "title": "Egypt Launches Locally Produced Insulin Pens for the First Time",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYkl4a3ZJN0R3S0xiTVFIbF9qZGptdlZlam9IaTF2aXNpQUFmZzM3dFVoc2FneE92X0tLcDZIQUtxbzJaQ1d2Qk9PUXNFdWtEWUtyWlhCWTQ5UXZjWlFza0RpRVVrLVRjbGlKS1AyYjh6bjFjWXdpQ1hreXJ4UC1GTWxKVy05Z2F5OWpndjNaVjM1YUF2MDBXS0IydkZsX2s0cUhnTnlMb0E",
+      "source": "NAVLIN DAILY",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-01-06T08:00:00.000Z",
+      "summary": "Egypt Launches Locally Produced Insulin Pens for the First Time  NAVLIN DAILY",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_wqvYp9mE2LXYrdmHwrsg2KrYudmE2YYg2KfYt9mE2KfZ",
+      "title": "«الصحة» تعلن إطلاق أول دفعة من الأنسولين المحلي «جلارجين» ممتد المفعول",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBibEF5RjRUZzM0QzI1QkdiOVNSVU1YVDRXWE01dXAwdHhmMTUyOWtGVmFvc0tEbXBINW1ZOHlhaDBsNnMwRFFlWF93VXFHZ3hoNUpqRG40Q3lVaU5y",
+      "source": "الوطن",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-29T08:00:00.000Z",
+      "summary": "«الصحة» تعلن إطلاق أول دفعة من الأنسولين المحلي «جلارجين» ممتد المفعول  الوطن",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBwYXJ0bmVyc2hpcCB3aXRoIGVsaSBs",
+      "title": "EVA Pharma Partnership With Eli Lilly Will Boost Egypt’s Pha",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaUkzWTJvZWtFYy1EcFpqS1dDQl9ROTgtOHVTM0IzSmhGWll1QjhQLTRfR3ppbFdDeU9BNUZkb3lqTEtnU09PdWNyUzBVdk5FZlRVYjFhN1lvMFlEamFzbDhpSzF0ekxEZFF0OW9YVUlqXzQ2S2xZTHJ0RDlobzlsUmQ3LUVDLVYwZDlvOXZtSGRaUm01ZDR6YnBzUk5kZllSWkFNdU8tTkNTVHhmeU1TcW15MnZsbEVzcmtSZno3RFRmdUMtWVJSSHFOdERiNXB2NlhzZkxNLUJPTWlk",
+      "source": "Fitch Solutions",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-24T08:00:00.000Z",
+      "summary": "EVA Pharma Partnership With Eli Lilly Will Boost Egypt’s Pha  Fitch Solutions",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.659Z"
+    },
+    {
+      "id": "m_ZWd5cHQgdGFrZXMgYSBsZWFwIHRvd2FyZCBoZWFsdGgg",
+      "title": "Egypt Takes a Leap Toward Health Independence with Locally Produced Insulin",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblpWWlNtS1JTaXFHdVl1S1lNSVNWTmxDTzdvS3BSYWJOb25ZM01xNlhfeHJJZmFnUTNhcEdHSHNZQ0VVdEpTU2NvMGZBQVEzVjc1M2c2cmc2b0pZakwzSUwtZkNaajJQd1pLOVZwVG1hR3ItNmRCTmZaV3ZwZXB2V1pHYjZFcVFmNTVwZnU3VjNGOHowZkZsc2VGdkhpZHdqR25KUk96dXNSMzd1bHJYOHRyX3pmUQ",
+      "source": "Egyptian Streets",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-19T08:00:00.000Z",
+      "summary": "Egypt Takes a Leap Toward Health Independence with Locally Produced Insulin  Egyptian Streets",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBicmluZ3MgbG9jYWxseSBwcm9kdWNl",
+      "title": "Eva Pharma brings locally produced insulin glargine to market for the first time",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTc2MzhlY3VfNEpKbkxWbVM1SjVnTlJsUVhSVVJ4cVZRZ3ZkUHJaWEgtcG4wUWxUbnBmeS1aSzA0cV9MNzVQY1VYazhIejFiWnhqV0tWWGVXN2JRTGZQQXhaUFBfUFRwODV1aU9uNlptN2JuR2EtcUNUNUVVVEYtU3U4aDdpdXZtNl9OZm1FMXpiRWhRd2RGZkhId0ctSE4xV2ZUeEN2RjJYWjd6Rl9FVF9YZW1neVk0TFFzQnpjU2k",
+      "source": "EnterpriseAM",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-18T08:00:00.000Z",
+      "summary": "Eva Pharma brings locally produced insulin glargine to market for the first time  EnterpriseAM",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgYW5ub3VuY2UgcmVn",
+      "title": "Lilly and EVA Pharma announce regulatory approval and release of locally manufactured insulin in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV3cxd2VXbDh6bW8tMU02TnJPcy1kRTlhcmtXVWR2Zzk1UGM5Sk95U01Zel9CYjQwYnlYeUh1Qlp4ck1hTktWRmtKNHJpSjBsVWNEeFFWeU5VSzJQci1Ed002VVNFNEFxdjRlQ2IzeHZ2QVdvYmJ6RHpmVVJ4ZHZxSGM2LXhrdUw4TGVvTk5sVjJmaHcyT3FrajJGQ09nSm0xZ2V3ck5QQl9iMWFlQ3l4Vmp0Z2hLdkFrNkZILWJqSGgxbGJTQWlXZnMxSkRsZzBmMzQ2djJpQUMtWmxjcl9KbEpUa0lzMHBvVmVQNElOdw",
+      "source": "PR Newswire",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-17T08:00:00.000Z",
+      "summary": "Lilly and EVA Pharma announce regulatory approval and release of locally manufactured insulin in Egypt  PR Newswire",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_ZWd5cHQgbGF1bmNoZXMgZmlyc3QgbG9jYWxseSBwcm9k",
+      "title": "Egypt launches first locally produced long-acting insulin for diabetes ​ - Health - Egypt",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3BwS0t4dXRZQkx1S1BUM2ZySFFkejk3UFdUdmhRZFdWZGhhcExNT0hvN2N1M3Eya1FLUWRVa2dHQ3NnZFJ0d1ZSRlREdVRmZnRrakl1NE1UZ2d1TENFZjlyRWNCVEpLSk1RRUo0b2dacy1zTWUteXltN1dOa0c5SUI2ZzU2Ny16QUoyME10YXYydHQ3TnYtQU9ZWnp3eUNRdi1FSnJXLXRGS2U0MG14ZTdn",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-17T08:00:00.000Z",
+      "summary": "Egypt launches first locally produced long-acting insulin for diabetes ​ - Health - Egypt  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2KjYr9inINin",
+      "title": "\"إيفا فارما\" تبدأ إنتاج \"الإنسولين\" في مصر وتستهدف 100 مليون دولار صادرات",
+      "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxNYlppbFlKVzVtUVdvdDV2cnNWZl9MMkhMc01XbXp4b05pSy1UeWhtcjZQdlQ5eVE3ZFlRSlhEM2dpS21ValpibEh5MDlvMy0ydk5MbGtlYmVxQ0NQaTF6Q3dkSUhkd25pcFFtT0ZmZXJURi12NkVMOS1CeGNQZ3Q4Ul9lTHptdGgzTEpva1FhOFdnVFhPeVY5LVNtZ3BRWFA2NmhpN296Z0ZwLXNMNWpwdlpzWVdxb3JzdGtDQzBjcHU0clZfQWtSdWRtRkY0QnQybklZeVJfMEdzZ3J3NHJ3eU1YQkJJRFJ0SVR1OWRCb1ZSYVQxZWxGQ2dtYWY3RFNwa0FLUXhER0VOQV9tRTZzX0Y4NERzeFNrbnpZNnluNUhnVFhxWnI1MXczeno2b2NRRGhtX2pLSE1OanBUdi1GUlRfcnBmLTlsRXNPS3lSX0VPSDJvTndZeFNVUm1hR2pKcEZXRWx3akZMT2hfOVdiM1JlVjBhRDVXZnFOZmxDOHRudGE1VU5oeDlhMmFRZG0wVExqUDRQcHhiZmJWMW1mby04S3ZFSzRmZnJDc1hJRWtZQnhTNFFteVU5RDBJOC00eTRHRmVBbDlzYXkxNWpnUmR4LVBEbzJpWk9RNDNqQ21TNXRmWVNGbmh5aDJQNnZwVmY3RG9Vb0c5YjFqUUQ0b0hWRFJrTlplaDVwTURlS29JbXVBNi1UTTdSQWszQXZVNGpral8yTHRRVHI1bERr0gG0BEFVX3lxTE45N2d1UmZUUXptZWpGX0xsQXdSYXpKWEVsLTBsSHdwbFBTa2docmt0U212MV9pZTFFRk5VUmotQ0t4TzlVRG5VMnZVeWJ2N3NNWG1zclpDUU1FZ05BUTZLSU1BSXdtLVAta1haSUpoODRTY3MzQm5wY09ROW5aUmx1ZExuQnFrS0szemg3TlZPX21LNjBCM0FIdF8wWlFPbEZQMXY3X0lDWUdybVFYbEN1WTQ1bng1amRYU1UtRU9UcWRBSHZKWWpSLVFMYlN2N25UcG1IVS1BVGpFZFlwZklvcDByR3VycG1VVkFxdTFYbzhHX1NDSWNFakhkTVhVczJoQ1g1Mm1YVDhLbFF0SDdUd0d6SV9LZ0NLa2NZek5WemZLZWZFaEhJNzBtNW5STkE0U2VMaGtnNWJXNnV2ZFluX2lnNER5OFlPYm90T3dldEhua2lqejZ3V2s1VDQ5WXpnLXZDNWs3RS1DNFh4RmZpcFJMNjUxRUdjV0pXQk85VmRrTzJtRmNObHlRVndJMFR2YmpaMDVVeDRXWG00WktWY2NRa2lNU01Bc2tPM1ZtQWJxSS1zbUJuREJ5RG5sUFBodEh4blRlbFZIeGY4UUZadkhJWG0tUEdGWUlfdGl4UEV1ekVibUJSVkNkZHBoQTV0VkRQc0hKeVBoVC1mOWNDYURMQVZXel8yeDBOTGxVRU81SGRJUng4ZWlsZHRXYWMxblVyWklfU21YWXNmSlE3SzJnWA",
+      "source": "العربية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-17T08:00:00.000Z",
+      "summary": "\"إيفا فارما\" تبدأ إنتاج \"الإنسولين\" في مصر وتستهدف 100 مليون دولار صادرات  العربية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.611Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnYryDYqti5",
+      "title": "إيفا فارما تعيد تعريف الرعاية الصحية في نيجيريا بإطلاق مجموعة منتجات مبتكرة لإدارة الأمراض المزمنة",
+      "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxPenJYWDdIREtGUXFZTGVrX1pBVVg0WVpqLVQ5XzBuSUVodlJaR2lXMU80aHI2Y2U1eVJ1a1E2SV84b1JrRUtsRTFEaTRHR1dEUnVkYkp0aWFWcWlBSkVQdlU4X2hwU1dnSmpNSE4yeS15UFlieURqV29zYUYzWFprdWZVdFNhYzRDLVFNVURLWTl4TUFMQmlWb29yOFlWanFyak1VX1IxNmpZYWhBeEdfMFIwNHNyaWtXSm9vS25nY3JvSGtJcWZoS3hHTG5MYXFCQnA5YUNSQUlfZ1IwWmMwaVBjWEdTZGZqTE9QZjZZQUh1SlY1cGpTWEJpcGo1dzlHNW1KOGpfSktUMDFIdzc0cGxuMEhGcENnT1p0ZVlMNjBrODFzeGNEOEI0X2ZTNHlSRnpiOVNZR1pOemIwRzVudVl0cHduS1A3MlFIQ0h5dnhweV85bE9GVEZDZFJMR1FuTWlWNUhXMFNCdFcwdXZDaUY3b0pyZllKZHlJVzFQTGxPQklDWWRPQi05b3g4d2dtbmVkWFU1SWtBS2twNTMwdWZVVVFCdGFuaE83T1ZlMXBnVndXUkZLYm0tZVJkSjJsTnJ4QlVsQkZxcG1neFBfV0p5NWtzdExLMEU1bkhPc0VqX0pRMFVaMklseXd1V0oyNnk3R3g0RWNudjZpODBMNGlyR0hiWDJlMnFsNnppancyTE1wRGJPWnhsbTJTM2FuUklBVXlFSHF0Uy1EajM2enkxNkUwUVpTMk1aWXhTUHc5bFAySm1ETTZhaVVnZTNGMWwwZ1lteS1uQnVjRHNra1gyNDE3TjBhT05sRmFPV0FXRVpvcWR6dkd1UWxuQ215cTE3STdfYjFXTjN4R194Zm1MQkx3ZUkwR284UXUwWnNwbXA1aFZMX2xaVUJ5OVRwdkstNG1DWnhtUHR5dTVXV2NxSHNCRTFlUVd5UTRLTjh0S0lUQzR1NTQzYkZOVDhmaUpyazF3V0ZERm5yTHc",
+      "source": "Dawaa News MENA",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-11-19T08:00:00.000Z",
+      "summary": "إيفا فارما تعيد تعريف الرعاية الصحية في نيجيريا بإطلاق مجموعة منتجات مبتكرة لإدارة الأمراض المزمنة  Dawaa News MENA",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.975Z"
+    },
+    {
+      "id": "m_Y2hpIHBoYXJtYWNldXRpY2FscywgZXZhIHBoYXJtYSBt",
+      "title": "CHI Pharmaceuticals, EVA Pharma Move To Enhance Access To Quality Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmoxR0QwZWJfeEVwR2JLdDVubmpBa1pLN2VsS1p6cnRjQjJKcmZFaXJtWnBEQTZ6YnphVnk5bE9fYVBta2E0Q3cwdFhuVUdxYlBjMWM1NUNzenNwNTg5dzZ0ZkFZVjZxZzloRl9OTnNoU2hlUFVJYWVvNWlDd2tKVmdXZDdyNWktNzQ4a3M4cXVFLXZMWGhEUUhQcTVteFB5Y2YyaEpR",
+      "source": "New Telegraph",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-25T07:00:00.000Z",
+      "summary": "CHI Pharmaceuticals, EVA Pharma Move To Enhance Access To Quality Healthcare  New Telegraph",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_Y2hpIHBoYXJtYWNldXRpY2FsIHBhcnRuZXJzIGV2YSBw",
+      "title": "CHI Pharmaceutical Partners EVA Pharma To Expand Access To Quality Healthcare Solutions In Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDhPT3pob2RvOVVueGdKdlRDcXV5NHRXMEZUQWtOcUFvcEFNclhKRUUzQ0ZJMHpJLU1WWGdtUldEQVhqcnl3WTZOQTZYYzFWM2lEM2ZzYTh5djBTR05FaGJzNG9CeXRSa0gyVmRsbjR1UUxKYUdTNWZoZDFNYmhndVlrUVluSzE2Wk5Qd2x6ZWJ1V3Bkb2w3N3VIekEyeDV4cHpFQ3BjdDhWbXhfYkRBTG9lWW9UeGhfRVlSbUhnWQ",
+      "source": "Independent Newspaper Nigeria",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-24T07:00:00.000Z",
+      "summary": "CHI Pharmaceutical Partners EVA Pharma To Expand Access To Quality Healthcare Solutions In Nigeria  Independent Newspaper Nigeria",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_cGhhcm1hY2V1dGljYWxzIHBhcnRuZXIgdG8gZXhwYW5k",
+      "title": "Pharmaceuticals Partner To Expand Access To Quality Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUU4cUt1VUQyWnk0WmFyaVpqcnpMT0d3OWd3ZnQ5VmJtaDRXYzBIeW1zb0V0NEFBdF9ZU19wTFVMd2RtTDN5T3NQSU1mNTBLX2JuNWpGRmppUERqUkpYSUFvejVNbGNvSnVicWRsV3lIYXpXWlRuWldrRmRPS0ZGZ3VGYktGbEV6RWhBN1Bn",
+      "source": "LEADERSHIP Newspapers",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-24T06:41:34.000Z",
+      "summary": "Pharmaceuticals Partner To Expand Access To Quality Healthcare  LEADERSHIP Newspapers",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSwgZ2lsZWFkIHNpZ24gZGVhbCB0byBi",
+      "title": "EVA Pharma, Gilead sign deal to boost HIV treatment in Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUC1WajZIR2JSMlRycTg5amJKVmMtak5xTElwcVJuZ2pjdXNZazFySkRSQVMtbGpseHYwNGQ0aTBER3M1RXAtVks2Qnh3bFNIX0J5b3UwTko2bktXUFNMZjJzLTRwT1pzeWpTaEFSOVFrNUJvcmNCaHVqMmJscEo5T2x3Z0xTVTBuZXQ5d1FDRS1hbEZCbDA1QlFxY2ZjaG8",
+      "source": "Business News Nigeria",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-08T07:00:00.000Z",
+      "summary": "EVA Pharma, Gilead sign deal to boost HIV treatment in Nigeria  Business News Nigeria",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2LHYp9iv2KfYqiDYqtiq2LbYp9i52YEg2YjY",
+      "title": "«إيرادات تتضاعف وأصناف تنهار».. إيفا فارما تفقد 9% من إجمالي العبوات المباعة",
+      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPTEN5N1NZWUdySUlac2tFcUFHYU1yTFU3NWRMUWRlOFZad3NlOXBTZERxbG5uMHlOU2ozNGtwSjFDb21jbG42MVVkMktFUFdtd1U3dzFVZ3JOcV9PSUdTdDZ3RGJ2RS05ck9WTHo0OHBMdVRvdjdZSTZVYVY1ZkktT250SUVlZ3lQMVlkMC1Sd3pvLThWZnlVLV9acGJwOTFtZjRfTUh4bUtZVDcwR25SNkJaeEdJUDR1T1c1enV6bWppaEhKQWhSY0pVYkRoYXF1M01aaDBrbmR5ejdSMUZIU3hLYUlPZGNHeXR0RnB4QTd1YlV0ZGpidjF0ZkFKdFlqa1pmVE84UnBLTEJ2Q0tpZEpUT3hiaXlXUVRUaUk0UW11T1dpdDI0UEdJa0NRS0RUOTBBMjdweWxiSXl3ckNkMkpqNi03R0pnM0lPczdkdVBtb1NiODltbDV4WXZZbmFDVFBYY0RRMnhGZjlndEtlaXZtWGIyb0NNcE5XVmx2T3paRTQ5THc",
+      "source": "جريدة المال",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-05T07:00:00.000Z",
+      "summary": "«إيرادات تتضاعف وأصناف تنهار».. إيفا فارما تفقد 9% من إجمالي العبوات المباعة  جريدة المال",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2K7ZhNin2YQg2LLZidin2LHYqtmHINmE2LnYr9ivINmF",
+      "title": "خلال زيارته لعدد من مصانع الأدوية بمدينة 6 أكتوبر:\n\nرئيس الوزراء يتفقد مجمع مصانع شركة \"إيفا فارما للصناعات الدوائية\"\n\nمصانع الشركة تُنتج أكثر من مليون منتج للرعاية الصحية يوميًا\n\nخلال زيارته اليوم لمدينة \"السادس من أكتوبر\" لتفقد عدد من مصانع الأدوية المهمة، قام الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، ومرافقوه، بزيارة تفقدية لمجمع مصانع شركة \"إيفا فارما للصناعات الدوائية\"، وهي إحدى الشركات الوطنية الرائدة بمجال صناعة الدواء والمستحضرات الطبية.\n\nوحرص رئيس مجلس الوزراء، خلال زيارته للمجمع على تفقد خطوط الإنتاج وعدد من منشآته التي تضم أحدث التقنيات الإنتاجية في مختلف المجالات، والمُعتمدة من وكالة الدواء الأوروبية، والتي تُصدر منتجاتها لعدة دول حول العالم.\n\nوأوضح الدكتور خالد عبد الغفار، نائب رئيس مجلس الوزراء للتنمية البشرية، وزير الصحة والسكان، أن زيارة اليوم تشمل مصانع مهمة ومتنوعة، ما بين تلك التابعة لشركات وطنية، ومصانع أخرى تابعة لشركات القطاع الخاص؛ وتستهدف جميعها بشكل رئيس تلبية الاحتياجات المحلية وتوطين صناعة مختلف المستحضرات الدوائية، فضلًا عن زيادة التصدير للخارج، لا سيما في ظل",
+      "link": "https://news.google.com/rss/articles/CBMijgVBVV95cUxPdWV0SXpBYVJWRDlTbEFzY2JIZWlkNnd6TmRWazBRZkVZcEVjajZPOVpQbktuN1A0NFlnMDc5T0tMTmlUbnYxamJIZDFNOGQ0NTR4eUhaOGlNWnJEX1ZENVJYZ2NyR0k0WTdTdjJZZllDTHB4WUxubWY0clBjWmg1eHBIRkNQN0JKUUQtakJkOFgxQUxHdVRzMktyZ2hVRzg4RXRWbnc1SDE5Rm91ZVVESnE0NlFZUXpQeGFGMW94MElILWFQVkcxckV0UUk0Vll5aTFEUm83aUhUUGdvQnIySUpic0U2RGlUQmFXTVZvWnE5YnlnM2oycHpIYnpnMzJ4eGI5RUlsc1RJUkp4bUZPREdqdnVYZ2lXVmNaQXRrdjhhd1FHa0tPdmFCaFdyUGxZTkR6RnVOWjBaYzZiQWVXdnBjbWdZTjNQZThDM0hXQjcyM1dqY3E1Q1VXWXFkdDl3ZURya09Bdm1GWWxQWHJFNWM3LWRxakhMelljcTNtX29DUWwtUy14YTliS0xhSGM2UEpkZVFCT0hhQTRTWkdYejdBeW9qRGdFb0JmWklyUnVMODBzck1TS295Nkt6LWJ1SEpKTzVlY252U0hWQnhFOTZpZ0Y0cDdScnJFU0EtZTFGLTZ6X3p1M3AzUklrZjBqSFQ4dGFQVE9veTd1YTd4dlRZenNidjY1b2NuQ2tfWmpqZEFLVW85RFlRRjNwcVlGTDhXSlJxTm05VWptbkw2S1c5anlVUGw2Q1ZYbkd3TDh5SkJ2UURFNFFYWGxESW1kZVB6Smw0Q1NvLXZ4U1VZNFVhN3dFS3ZzYjBBYk1sUkR6MTJLMUt5T1hMdTR5MUE3aElLaUg0TjIxWWZCcVE",
+      "source": "Facebook",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-21T07:00:00.000Z",
+      "summary": "خلال زيارته لعدد من مصانع الأدوية بمدينة 6 أكتوبر:\n\nرئيس الوزراء يتفقد مجمع مصانع شركة \"إيفا فارما للصناعات الدوائية\"\n\nمصانع الشركة تُنتج أكثر من مليون منتج للرعاية الصحية يوميًا\n\nخلال زيارته اليوم لمدينة \"السادس من أكتوبر\" لتفقد عدد من مصانع الأدوية المهمة، قام الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، ومرافقوه، بزيارة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2YjZgdixINin",
+      "title": "\"إيفا فارما\" توفر أكثر من مليون منتج للرعاية الصحية يوميًا",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBbVVrcklmVmxURTVRWmxUUFFHUWRlSVN3YTF5aF9WbWFZcmd3YW43dXgyVnlSRll6WU1kQUR2T0ZRaFlhNFhQazZ5QkRqMXZacUN2SWpn",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-21T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" توفر أكثر من مليون منتج للرعاية الصحية يوميًا  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgdG8gZXhwYW5kIGJh",
+      "title": "Lilly and EVA Pharma to expand baricitinib access in Africa",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORF9GTlJfNGNIeDZBWFB0cjdRUFptUUlMV1cxSVRvdDNCNzdSbHEyWW5KbVp1MWVjY0xyRHZYWmt4dGIxV01LWHlVQzE0eENKeThNdEZZcUp0UkVGNUw1a2U4OWxrWFhoaWRpWVpnLW1pakNHRXl0X05QWTZJbkVyWElB",
+      "source": "Pharmaceutical Technology",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-05T07:00:00.000Z",
+      "summary": "Lilly and EVA Pharma to expand baricitinib access in Africa  Pharmaceutical Technology",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.659Z"
+    },
+    {
+      "id": "m_ZWxpIGxpbGx5IGxvb2tzIHRvIGV4cGFuZCBhY2Nlc3Mg",
+      "title": "Eli Lilly looks to expand access to Olumiant across Africa with Eva Pharma licensing deal",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYi1sdUEtT3E3eTVwbkt6OS1ZbjRBeTJ3RWkxNEE2MUl6NHdGNlRKa25lRGVmY3h1UUNBRTJab1B2WW9KQzZONXIwcmZ5UVJMUlBlcnVlMWxkaEJoLW40a1NsR3JaUENRQVVhQnpBcGlVWVVuYlRrM2dtZWpHNjNJZ1V6cnpQcU5oXzBKajk2WjMwS2RCN2hjV24wNGtfeUFlQXVFT25wMU5CWFRBMWtvbmgteWZLaUNrMWNN",
+      "source": "Fierce Pharma",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-04T07:00:00.000Z",
+      "summary": "Eli Lilly looks to expand access to Olumiant across Africa with Eva Pharma licensing deal  Fierce Pharma",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.659Z"
+    },
+    {
+      "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgY29sbGFib3JhdGUg",
+      "title": "Lilly and EVA Pharma collaborate to expand access to baricitinib in low- to middle-income countries",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUpkRGNsQ2YyaWc2MXczdTdXUm4yMTBzTC1DS3M1M3djUjdjREZveXpKbVJEcFZwWkN3OXNreUJxUEc4dEpjWGpNRTJDN2VUNXpwc0dYUHlTZzdYVVVPN3BidU1BR09uYWlabU1JR2xqdmhNZVhnNmk1YUhtd0NhMHdwNTNFNlREYUdnQXh5bE5hOTJEQjRDbjdkSVozU0tnTk9qbmFIbEEtcVFodm1VajVJREVORWlMRl95LUNHSXZaV0pXUENXNVZpZzQ2WmE4Q2NkblZ4b1JrSm5NYXJUdU1ucUVwQ1pzeGFn",
+      "source": "PR Newswire",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-04T07:00:00.000Z",
+      "summary": "Lilly and EVA Pharma collaborate to expand access to baricitinib in low- to middle-income countries  PR Newswire",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_ZWxpIGxpbGx5IHNpZ25zIG1hbnVmYWN0dXJpbmcgZGVh",
+      "title": "Eli Lilly signs manufacturing deal for rheumatoid arthritis drug in Africa",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXdfREViYzhHNzk4cGRrY1hhS3VxaHk3bmhwa09tdjBYdGRSXzVJUXFnNWxHT1FWOHFSNDlwZkhlOHYxODFLN1BXT2xXOXp4NUlJblUyR2JqSi1PTHptWE5mblpSUWVCbnAtYjJ3VUFic0tOOW9LcnlmVlFYSEF0UVFwaHhYUGVsYURiN0JMbVItQjlxQmpfWWItOXBVaElHbFVmWlJtVE9qV1lvcDVMNXRMdUdwS2k3cDY3UEFYRQ",
+      "source": "Reuters",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-04T07:00:00.000Z",
+      "summary": "Eli Lilly signs manufacturing deal for rheumatoid arthritis drug in Africa  Reuters",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_wqvZhNmJ2YTZicK7INmIwqvYp9mJ2YHYpyDZgdin2LHZ",
+      "title": "«ليلي» و«إيفا فارما» تتعاونان لتعزيز إتاحة عقار «باريسيتينيب» في البلدان ذات الدخل المنخفض والمتوسط",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nS0I5ajBNaTd4UzlQVlJxQ2l1RTQ2MnBySkFkTkYzdVg4eEhTUENjX2FvUTh5YXQ4SzVIeEd5OVhaMXJlamNhTm5ub1RJVU1ETldzTGFR",
+      "source": "بوابة الأهرام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-04T07:00:00.000Z",
+      "summary": "«ليلي» و«إيفا فارما» تتعاونان لتعزيز إتاحة عقار «باريسيتينيب» في البلدان ذات الدخل المنخفض والمتوسط  بوابة الأهرام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGdyYW50ZWQgbGljZW5j",
+      "title": "Egypt's Eva Pharma granted licence to manufacture, distribute Gilead’s COVID-19 drug remdesivir in 127 countries",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QX2hkd0UxTHp1NUc5SEtmYUhneHMtSTdSZmZpeTRhR0FsdnJPbzRwUnE4QjN5cGtjZHdiOVZtNjZVLTNIQWZ1VTRicUk3TGxiVnRxbi1CZF9Ga1R3TDVj",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-08-16T08:19:28.000Z",
+      "summary": "Egypt's Eva Pharma granted licence to manufacture, distribute Gilead’s COVID-19 drug remdesivir in 127 countries  Ahram Online",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyByYW1lZGEgdG8gb2ZmZXIgZHJ1ZyBmb3Ig",
+      "title": "Egypt's Rameda to offer drug for treating critical COVID-19 cases starting September",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HN2k0am1RdGZ4Q29iV3VGcE5Rb28wcUpDOUlOb2tHR19UR3kzQmtwM1R3b2RNSGFsTzBmNWY2b2dYaTI3ejFxLVZ3LXRSQjVpenhHZTM0dzRmMS1FMFFr",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-08-16T07:45:40.000Z",
+      "summary": "Egypt's Rameda to offer drug for treating critical COVID-19 cases starting September  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_2LTYsdmD2Ycg2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtit",
+      "title": "شركة إيفا فارما تحقق مبيعات بـ 1.7 مليار جنيه في 5 أشهر.. ومايو الأعلى مبيعا",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PT3lTdkFjeDNRN2FZcmJPb0pZZTg5YWdDc1ZxQ0pQbGpIcjJfR19TNkFabW9DWHd5dVh2dkVmcmhxY0xrMUE",
+      "source": "القاهرة 24",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-07-24T07:00:00.000Z",
+      "summary": "شركة إيفا فارما تحقق مبيعات بـ 1.7 مليار جنيه في 5 أشهر.. ومايو الأعلى مبيعا  القاهرة 24",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.973Z"
+    },
+    {
+      "id": "m_2K/ZiNin2KEg2YXYtdix2Ykg2KzYr9mJ2K8g2YTYudmE",
+      "title": "دواء مصري جديد لعلاج أمراض العيون البكتيرية",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQZVFhLTMwMGVINlFNTTluYW9JZVItSWxQTlpYNWpqN0ZZTDJiQWZaQ28xakZJM2Z0T1NBTy1mYmhtbmprSTI5TGNxM1RYa2puVTQ5ajBMUnBpU2ItZE9jUHF0eFdqRmhBLU9hcWtzbEZYMGVWbEx6dXRuX3E5Z1F1elIzUnJjU2JwQUtZdVZGOEQ3V0JHR3hwSHFnSzd3WG9QUkJfS2tFbTdmQThDUEpldWxiWV80czBWN18tRndlSkFlRGNEWEUtcFNBb2l4bGUzdnRQX3pkZkJRa3YyT2FTNzZScm9pbllFUUdrVlg4bEJyZDk5VkxWbkhyazItQVVWX0ZITTBGNjlVRm9pQ0ZJTUlzdnBDeWRXWkJNU1hIMFU4VC1GRUdKLU5JcklaRDFZSW0tY0YtbG1lY2kydVZZMktSSXdUMC1sSktid3o5cFc2a3hDSjZBMklmcFBWMTJMcHhFNEZwR0NPdkhOa3F2MmNjTmNyYUE",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-07-24T07:00:00.000Z",
+      "summary": "دواء مصري جديد لعلاج أمراض العيون البكتيرية  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYqNiv2Kcg",
+      "title": "«إيفا فارما» تبدأ تصدير أدويتها إلى السوق الكندى",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tWHlqRmtiYkJzcmluVkxIdEM5Q2RiT1B1M0Vod1pVSU9TamhYbWpzOWpEOThLRkd2R1hZdWhubE4xZTBYRGtQWUFBWUVlZXJBanpBYXhB",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-05-28T07:00:00.000Z",
+      "summary": "«إيفا فارما» تبدأ تصدير أدويتها إلى السوق الكندى  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINin2YTZhdi12LHZ",
+      "title": "\"إيفا فارما\" المصرية تستثمر 1.8 مليار جنيه في إنشاء مجمع لقاحات بيطرية",
+      "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxQNTZESFJlWlVwUHNYMUViMjhJbERqWEhYUnJCcUN5OTdBQWpvRm1WM0ZzM3YyTjREU2VucGdBY3N3YlgyZE9DSmlYQkdKdms0bldkQURRd2RtZTlvcWdkMHZzTm5ULWFBT3VyYkRsZ1JQLVVRQmhBUEo2SG5iT0JJcTFRYkFWRUs5TXprQ1RIOTBuMUZteGo2NHo4dTNrckdCV1phMk8xdXM0MUk5bVdKa25jdGJHR2g1XzdtZkVFZVpEUkhWQ3VFLTdjQjU3OGlQUndPRXpnN1pOVDVQY3N2V1dodG9YV28temJLSkRUZzNuRjJDak8ydFdMWFdwY21xb2hCS1V0S0xQYTkzM3lndGVYdkRhWnFmVHRidGVFMnZiNnRBYzlpUGV6R3RIUGNvSUcwX3gtSktFYUkwVmJDRkh0cDdCMlF2bUlUNVBmX0JVOEZHMDl3UlNrbUNISDhDSVpWUWVwUFUxTlplVk83aE9jc3JlYUdnbW9Mb2c1T3ZnWG1kN2pCLTdjSGFqM2hBY3A3OVEyY05NQlRHdXFvcklnZEZiWW5SVFlRcGVuVlRORjVaYzl6dUZvcFVQcWZjUnJYZWJlbkVBTTFuY2swa1B3NG9rTS1McTU3dFVjSEE1cjQ0VVVPUUYyalB5cEFhNV8yT29GR1hidktreXVJajhkdlJVVUtrd3RBTC0yY2gtaGdOWnd3OQ",
+      "source": "الشرق بلومبرغ",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-05-08T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" المصرية تستثمر 1.8 مليار جنيه في إنشاء مجمع لقاحات بيطرية  الشرق بلومبرغ",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2YbYtNimINmF",
+      "title": "\"إيفا فارما\" تنشئ مجمع لقاحات بيطرية بطاقة إنتاجية 1.2 مليار جرعة سنويًا",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydURVRTA3TFZ1dHpQNzREM01BTm1GT3JocHR0b3hBOFhNYl9LUWJjV09yNXI5aEJTa3JOeXh5SmlucUFKU0dqMjRGVTF5X1pMbWViWk1B",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-04-22T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" تنشئ مجمع لقاحات بيطرية بطاقة إنتاجية 1.2 مليار جرعة سنويًا  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_aG93IHBoYXJtYSBjb21wYW5pZXMgc2tpcnRlZCByZWd1",
+      "title": "How pharma companies skirted regulations to make ‘Limitless’ profit",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUpHR19IZUNWOEdwQ3JPUDV3SDFSX3p0aF9SeFRsOEhUUFp0MVBtT3JRV2V5a3dYblNjRWZSaXliVjktVElJSng2Mk8zMVR6ZjNMRXBFLV82Qlp1QjBJMW5vZlcwX3JLTjRPY1U0WWdPM3BMbWZxSEtyWF9BZk82VTY1S2hocy1Ta0pacU5vZ2J0cWNNLW1MTmlCcnREZ2gtTXFCcDlUeklGbTFoWS02QjlLSlZ6eXZPbzhkNXdR",
+      "source": "مدى مصر",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-01-09T08:00:00.000Z",
+      "summary": "How pharma companies skirted regulations to make ‘Limitless’ profit  مدى مصر",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINmE2YTYudix2KjZ",
+      "title": "\"إيفا فارما\" للعربية: بدء إنشاء 5 مصانع دواء بالسعودية مطلع 2024",
+      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQZDI1cFlUdWF3RlkyNVF6QWV4SnMzUmk1QXJoZkduTWRuRlZqZDlLY2pwc0JoaTdoZG83TGplTFRmUFhLcjBuOUtXXzhhVEtKS0U0dXZFOWhTVG9SQlUxMjlUVVVDa1hxUTgwMzRGblZXdmVwOGFnYk9fdmxCeENDbjN2QzZwZTJEcS1iXy1rMWZueERGdVJmamlVMnhJMXJab011VmxhRGpGanBwYzRsR2Uycjg1V3A0eGdJTWgxaEFCSkN4SUdKMC02RVNYNGw5R2FwVWFtZTdHX0Iya01mOXpkT1hTMjNFc2JnMjFVWkpxUFktV2I2VTE1ZlFscVFzRlcyY3BoTjJ1Wkd4a3N0MW90aXVud2hYTl9SOWVVcWdJZ25wa0g0TDAybG5jMUlzYlREODVqMXc1MHF5Zi1sZE9ybzFBc3FwakJINDFMQ0ZGVlBONzhSX3JUaVAtdlcxV0RMaDhOLUV3NE5zQkpkVXU5UldJNGZKV1FScERNc0lBQUZhRTRXeHRiTHprY0NtcDNQWkFFa1R5T185M0RxLW5na0JkYkh1cXNuNGJ0ME5maEpXbzBxeFJtZWtRa2lsblFrNHBpaGRtSm4tdjR5X0xUaVJ6ejBQVG5GYVduTlQ0MWhfbkdtNjNMTzlrZWJy0gH2A0FVX3lxTE1STWFwVFdYZ2xYLXlOcjNScHdKTjBsVGJWa1JUdW9UV3lIVzhNSFBIREwxc3Znc3RlcXpheU4xRi1EOThNTVhYYndZN3QtYmJMMzB5V3BuSmMtd1BNSFhCQXAtV0wtMDFGQkdrTkRRclQySmF2dWpGRVduUEd5bklFZ1c5cVhDV3ZMUHhiV3g0WmNXS3MyVzJqRkt6OUN4Qjg0TzFzZGlrVVd0R1lET1hOeU1WYUU2S2k5dEpScFR6Qmk3Q1dfQ2cwcFd4dW1mSW9vbXQ0c0s0T0Ntb2lMRzl5bmtVWHhMZlQ2eTcyN1FYa0wzd2lHdjA5ZDdUU1hrN0ZhbnlHemVPRWY4LWM3Z3BpQjFlSGRtcWxKQkh6R0tUMzdCYmhsUVdnaV9BaW1nazB2VVg1bHFZRUZYUWUwMlVLS0c0b1R1eDdZbW4tdWJGRzN2N0hVQ2cwZ2YxMER2cUF1NS1TN3l5WkFpUjhrdDVfcXVrUWNlRV8zUFN3R2NPRTdDdERneEFxWmZrVk9IQ2RhS29RSVNfQWFMODdEaTMtUm1RSTlFeHBMenlYUlBManNLaTZJZllESWFIcUZrYV96MFUwbzlTOFh5elRFbUtPZjliTFg5UkRLY0Z5c2VWdWpxSGl2d0U2WUE2cjQtdm5ZUE16UGc",
+      "source": "العربية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-12-13T08:00:00.000Z",
+      "summary": "\"إيفا فارما\" للعربية: بدء إنشاء 5 مصانع دواء بالسعودية مطلع 2024  العربية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSB0byBpbnZlc3Qgc2FyIDQ1MCBtbG4g",
+      "title": "EVA Pharma to invest SAR 450 mln in research, manufacturing complex: MD",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VzJMeS1rY01IYmpXV082TDFmMFhoOHRwdngzYTRYdjlOUW9GNGlUOTJnLWFQMTZ1Z19XT1VuWjd3a0drcGhsSFU5c0UtMlB0TDhoSXpUZ29WekNHNUlSQm5FR25wWGlMZ3c",
+      "source": "Argaam",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-10-04T07:00:00.000Z",
+      "summary": "EVA Pharma to invest SAR 450 mln in research, manufacturing complex: MD  Argaam",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_Itin2YnapNinINmB2KfYsdmF2KciINiq2YjZgti5INin",
+      "title": "\"إيڤا فارما\" توقع اتفاقية لإنشاء مجمع لتصنيع الأدوية في السعودية باستثمارات تتجاوز 133 مليون دولار",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TNzN4am9yT2hwWjRpanBMLUY3b2pXRTlYSlBfZzVrYjhoOWpDdnhQaGhwM24zRUZKQTg3dl8xR1QycVduRG9iVmhiRmd6ZU9N",
+      "source": "ايكونومي بلس",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-09-28T07:00:00.000Z",
+      "summary": "\"إيڤا فارما\" توقع اتفاقية لإنشاء مجمع لتصنيع الأدوية في السعودية باستثمارات تتجاوز 133 مليون دولار  ايكونومي بلس",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_bm92byBub3JkaXNrIHRhcHMgYXNwZW4gdG8gaGVscCBw",
+      "title": "Novo Nordisk taps Aspen to help produce insulin for Africa",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM2xxQ0kxdzdGbDgzOG9QMGt3UGhZSFFaZi1fV3RFNm9JN2RIWnlFaTFOY3MxbEhncV9hS3VlWHB1cmpsZXpqZTVtdWd5TWctaVQ5SWtFMHNzNlBWcEE5UmxyZVVhWndJR1k0OVlUM1BkRmN0aFRXQ3MyM2I1UUNLRTN1RkRMa0R5NllYeXpOWGdqZVdsdjlIakRpaVN5OHJNVnVyc1Fn",
+      "source": "Fierce Pharma",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-09-19T07:00:00.000Z",
+      "summary": "Novo Nordisk taps Aspen to help produce insulin for Africa  Fierce Pharma",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_ZWxpIGxpbGx5IGFuZCBjb21wYW554oCZcyBwdXNoIHRv",
+      "title": "Eli Lilly and Company’s Push Toward Accessible Insulin",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKOGVUb29tOW9IaGg0Zm51SHdweURFOFpwTTRsMU14QnliV2U2VUZUUm91QzJLZFJZQVJ0N0MxRTVuR1VwWVQzZW0wLV9OQXh0TGZEQS1DQXk",
+      "source": "The Borgen Project",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-06-14T07:00:00.000Z",
+      "summary": "Eli Lilly and Company’s Push Toward Accessible Insulin  The Borgen Project",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_ZWd5cHQgdG8gcHJvZHVjZSBpbnN1bGluIGZvciBhZnJp",
+      "title": "Egypt To Produce Insulin For Africa In New Collaboration With Eli Lilly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1gwUWlJc3U4NmlwcmNvOXozZ244MnA3dVpWaHR1eXlaMk1MR1IwV180Z0dNcUpfZ3ZCRWtBcVZGUWZra0htb0xTZzJFOW0wMElGVkNfYkFpbkl3RGtWWEJEa25PVG5MVERGR1daZEtVX3VvUDRmQkp3aHNXelVaX1NuTGFNblp2ZEYxUHJYV1h6Smo2alZUcVJMblJ4OVRTZnpVUEhOSkU",
+      "source": "Health Policy Watch",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-05-22T07:00:00.000Z",
+      "summary": "Egypt To Produce Insulin For Africa In New Collaboration With Eli Lilly  Health Policy Watch",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_2KfZhNiq2K/YsdmJ2Kgg2KfZhNi12YnZgdmJINmB2Ykg",
+      "title": "التدريب الصيفي في إيفا فارما 2025: فرصة للطلاب وتنمية المواهب",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMHYtcUFyVFpyQlhvUGd2bVg5RjNHU3JLdjlkNlk3VlAybU1UVTlyRTBBcy1aRnBWX1U5Y25CckotRGZLZXJ5alE5bmhnVkhGdkJab2VSUmJUQnc3WjRabEhiWnptOV9KWDl6WG5sVExPSktId0RUTU9DVnJCY1ZoVGkwSC1HMnhZTU9GbjNjUzZ1NE5wVUNjcExLLTVPYTEyUGxZUDdxMEZxUlRGa0ZFZEE5RnlRendyeXpnMzhYejAzNm0wZlhvTG9CN21mRHB3WGpub0dhalRLVFJONnFBQXRuLTNRUXVaZllMeEw4UF9sVUM5UHk3TTRpdF94Sk5fNVpKWmprQ0NVb0dGdmZlWUdMR1NERGFtYmtwQTFTODFpMTFydjJVeXh4OXdEWS00M1pyTUppSXk5NWdTcU1rcjlZa2F2RVptOEVTS2NxOA",
+      "source": "مجتمع المحاسبين",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-05-14T17:19:08.000Z",
+      "summary": "التدريب الصيفي في إيفا فارما 2025: فرصة للطلاب وتنمية المواهب  مجتمع المحاسبين",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.981Z"
+    },
+    {
+      "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgYW5ub3VuY2UgY29s",
+      "title": "Lilly and EVA Pharma Announce Collaboration to Enhance Sustainable Access to Affordable Insulin in Africa",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGRUZ3pGaTUxOGhUMUp0MVROY0ptUUhKU0UyMjdlRkk4bi02SG1fREFZT2pYbmtqb0xCWUZuMlkxbnI1ODJfSXl6cnc5QlByY2NyWk5ha2syQW5fSzFEY0NFenFRVzlGVnZlb25LY1dITjQtUWVZYnRvWEJMV09GY19UZXB5S3NDYmVKZjIzWlNjUmJ1RGY0M2JoaTdkZGRLOU5neGM3NExGSXdPNEpjQVZJeXgzZUdCVEgyc0VBaVp1NHM",
+      "source": "Eli Lilly",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-14T08:00:00.000Z",
+      "summary": "Lilly and EVA Pharma Announce Collaboration to Enhance Sustainable Access to Affordable Insulin in Africa  Eli Lilly",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.659Z"
+    },
+    {
+      "id": "m_ZWxpIGxpbGx5IHBhcnRuZXJzIHdpdGggZ2VuZXJpY3Mg",
+      "title": "Eli Lilly partners with generics maker Eva to boost insulin access in Africa",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmpTZXRSMkcyU2N2QXFtY2s4V3VodDgwWkc4SmMweXFyTFdrZXhFMTYxZE5fU2ExMnhlNElCMjhoTlQ0MDlpd3NFdTlKM2hFTGd4NG9VRjl6YVMtdXVLMGlNaXR4MHBRdlEtcWlnMGZTci1rNGZidm5rTHJlQWFmdnhvemZhXzdDcjR0Vmo2RkRyTWRuYkRNcnBKeTgtbklBLThNM1lEUnI5dw",
+      "source": "Fierce Pharma",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-14T08:00:00.000Z",
+      "summary": "Eli Lilly partners with generics maker Eva to boost insulin access in Africa  Fierce Pharma",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_ZWd5cHQsIHVzIHNpZ24gZGVhbCB0byBtYW51ZmFjdHVy",
+      "title": "Egypt, US sign deal to manufacture insulin for lower income countries - Health - Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeHBjeml6ZGFNQjgwOVVBYTBvcGIybTZJZXAxWERkdVhLRzduUUp5QkhRNHI3cU04dy1kRHU1dzJtMkVSWkJieHNEUzhIalkzQTN2dW5zcWt4blN4NVc3VzdDM2U0a3NJaTRzVmpfTWVUTS0yaDFQVkZRZFlXeEViUWRsaUREb3JPU25sazJscU5tV0lFTTZwdEstbGEzRk9XQ0xtMjFiY1dCSFpTUXdEQ3RHRnBzUFFaTDlKcFQyV24",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-14T08:00:00.000Z",
+      "summary": "Egypt, US sign deal to manufacture insulin for lower income countries - Health - Egypt  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_2LHYptmJ2LMg2KfZhNmI2LLYsdin2KEg2YnYtNmH2K8g",
+      "title": "رئيس الوزراء يشهد التوقيع على اتفاقية تعاون بين \"إيڤا فارما\" و'إيلي ليلي\" العالمية لتوطين صناعة الأدوية البيولوجية لمرض السكري في مصر\n \nشهد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، صباح اليوم بمقر الحكومة بالعاصمة الإدارية الجديدة، مراسم التوقيع على اتفاقية تعاون بين شركة \"إيفا فارما\" للصناعات الدوائية، وشركة \"إيلي ليلي\" العالمية للأدوية وذلك للتعاون في مجال توطين صناعة الأدوية البيولوجية لمرض السكري في مصر،  ولاستدامة إمدادات الأنسولين للبلدان ذات الدخل المنخفض والمتوسط.\n\nوحضر توقيع الاتفاقية كل من اللواء طبيب/ بهاء الدين زيدان، رئيس مجلس إدارة الهيئة المصرية للشراء الموحد والإمداد والتموين الطبي وإدارة التكنولوجيا الطبية، والدكتور تامر عصام، رئيس مجلس إدارة هيئة الدواء المصرية، السيد/ دانيال روبنستين، القائم بأعمال سفارة الولايات المتحدة الامريكية بجمهورية مصر العربية.\n\nووقع الاتفاقية كل من الدكتور رياض أرمانيوس، العضو المنتدب لشركة \" إيڤا فارما\"، والسيد أنطونيو آلاس، الرئيس والمدير العام لشركة \"إيلي ليلي\" العالمية للأدوية  لمنطقة جنوب آسيا والشرق الأوسط وتركيا وأفريقيا.\n\nوعلى هامش ا",
+      "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxNbE5kUFAwVDFBb0JCX1cwbVM3Z0NvOUJuT0tJZkRnZi16ek1wUEZ0cktPTTdhWExPS2haZGpxenpvNHl6NFhoU0VLblhUdHdHQXdGSHBlYi1PNDhNMnhXZ0o0blFuNERSd2c3SmZjOENfTDVOejAwSjNMRmlvTHZQYTNNMERzbzJodmJldE5nTzBiVDhrN1NLQnQtSUdRYnZuR0s1Mk5jRDZVbmwwaXVJdXRiU3RaODZCUUJjWExQNDJsb1VFRFNUcDVXdW8yYW5WSkxGTjRoY3U0ZTFxYTBIMFVmMklzM2szZ0J1T1BfQnA4LXpGZ1E5SWozNTJCRnZYSnVncGlLM1RYNVVVQ201VGYtb0FRcVpTVjdBc1RKWWNQX1ozSEItQTFqcW9HUGw1WXlack5qekpzakZ0Y2MzS01fWlRzUkR5X05qZ3V0WHNEZGNocVhDbnh4emdicEMzNjhobGZSX0lXa20waVFnbG5ISlJYakNuZFFaX0dQcjcwWGFXcUtJaXpVZUVvYVdaX1dudnZydHdQVzNSSUJZd1VBcTdNNHZoQnBsVTk5RlRVekZWUkdoNWpWemhTR08teExQRFZPczdHSkw1RUxUSE5tMWRzZ1dLMVdPWlN2OGE1cmFycDB2WXRJZHpqZ2diaDhHRUhSTjN3SExZRlRPMmZLcWpneTVRLUdVMTBXc3Y4T0cxYnRoUEFXNUw5bmM4d3B2T0FYdDNUUXZJemNPQXhGN1VqY1Y0enRaQjM3clgyOXg4ZEN4TWQ3UmVXVG9BV3N6MEhBT0VmTjVXazFxdnFVdTFQcXREMk5nR0VZVms5RURueTlzU0FJS2FrNmItbVhLUUpvS1pLdEFtT2plMmNsMzhnNkVBOS1N",
+      "source": "Facebook",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-14T08:00:00.000Z",
+      "summary": "رئيس الوزراء يشهد التوقيع على اتفاقية تعاون بين \"إيڤا فارما\" و'إيلي ليلي\" العالمية لتوطين صناعة الأدوية البيولوجية لمرض السكري في مصر\n \nشهد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، صباح اليوم بمقر الحكومة بالعاصمة الإدارية الجديدة، مراسم التوقيع على اتفاقية تعاون بين شركة \"إيفا فارما\" للصناعات الدوائية، وشركة \"إيلي ليل",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما",
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.609Z"
+    },
+    {
+      "id": "m_2KjYrNmI2K/ZhyDYudin2YTZhdmJ2YcuLiAiINin2YnZ",
+      "title": "بجودة عالمية.. \" إيفا فارما\" تطرح مستحضرات لعلاج حساسية الصدر والانسداد الرئوي",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83bXNyYUE4amVkMzVnelo4bE55dFpGcVFwNDBxdkM5TDZqVklJblBTdTBFeXJBMHpkY1dpU3kxSzk1WmgzbGM0Nm9VT2tMVmVleU5rUHpR",
+      "source": "بوابة الأهرام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-11T08:00:00.000Z",
+      "summary": "بجودة عالمية.. \" إيفا فارما\" تطرح مستحضرات لعلاج حساسية الصدر والانسداد الرئوي  بوابة الأهرام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.973Z"
+    },
+    {
+      "id": "m_2KjYrNmI2K/ZhyDYudin2YTZhdmJ2YcuLiDCq9in2YnZ",
+      "title": "بجودة عالمية.. «إيفا فارما» تطرح مستحضرات لعلاج حساسية الصدر والانسداد الرئوي",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zalZtd1RMVEYwNXBRT1JmUXhHQ083SjRSbHpWd1lYZjBHWVdDV3RXMmRIWGR4aF9GNmFXX3RsTEEyclVid3JmM1MyZw",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-11T08:00:00.000Z",
+      "summary": "بجودة عالمية.. «إيفا فارما» تطرح مستحضرات لعلاج حساسية الصدر والانسداد الرئوي  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.975Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBjb29wZXJhdGVzIHdpdGggZWd5cHTi",
+      "title": "EVA Pharma cooperates with Egypt’s health ministry, UNAIDS on launch of HIV awareness campaign",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSTVfSE5LR0lpMjBDamxuVUZDMGo0eHZXc1QyUlNSN1V4MXRhRHdQb0Y5M1MxNEhuaHJ2ZFlIOTdOSms3S0F3eTYyeXBVbTNYZ2o0bmZxeFI",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-05T08:00:00.000Z",
+      "summary": "EVA Pharma cooperates with Egypt’s health ministry, UNAIDS on launch of HIV awareness campaign  Ahram Online",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_2KfZhNi52LbZiCDYp9mE2YXZhtiq2K/YqCDZhCDCq9in",
+      "title": "العضو المنتدب لـ «إيفا فارما»: لا بد من وضع رؤية إستراتيجية للصناعات الدوائية",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMa19GcTBJQ1g5NWRqUWZwLVkxQVc5aGVELVFiVmhSYTdYdXB6VmlIMWlvdUZlWXpxOXNweTRDMnI0R3AxYkQ0SmN0TDdUVXFVdjdZcjV3",
+      "source": "بوابة الأهرام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-11-02T07:00:00.000Z",
+      "summary": "العضو المنتدب لـ «إيفا فارما»: لا بد من وضع رؤية إستراتيجية للصناعات الدوائية  بوابة الأهرام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2KrZgdin2LXZidmEINmF2LXYsdi5INin2YTYr9mD2KrZ",
+      "title": "تفاصيل مصرع الدكتورة سميرة عزت في حادث أسانسير مركز أبحاث تابع لشركة إيفا فارما للأدوية",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5T2pQOE5uQ0wwRkxzMVlaWEVpT1NpRjlaRnZFWHZFcHVQZVd2bVNrR2JKcVY4ZWRxdW1CVTdSb0xjLUJZeXc",
+      "source": "القاهرة 24",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-07-20T07:00:00.000Z",
+      "summary": "تفاصيل مصرع الدكتورة سميرة عزت في حادث أسانسير مركز أبحاث تابع لشركة إيفا فارما للأدوية  القاهرة 24",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2YbZgtin2KjZhyDYp9mE2LXZidin2K/ZhNmHINiq2LfY",
+      "title": "نقابة الصيادلة تطالب شركة \"إيفا فارما\" بإغلاق تطبيق بيع الأدوية لمخالفة القانون",
+      "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOSDJUUFZ1RHJCaWJZNE1qd2s1ZlRHUEE1VGpJbkkzb0hDUkRFcWl5Rk1iZ1RXaHJyWnZmcXBTaDRadFlvTHBSN2VfejcxNEdJaGFxQkNfcXJOeHI0ZTZJZlpMRzU0aU0zT0NlUU1Kb1p2eWdLSzZaZl9kdDk0d2ZjSklINjlFZEdoWmFPT3VZTllRa1hHOF9xWXhUNzU2Slpxd1ZOX1VQS3NWbGdTbDFSU29PM2NhRkJmY3dYVkcyalVlTDZEWHRnOG44em1yQTdkQUNvbUNUSUo5V3BtMmZPbWpLNkxXaHV2V1dFcy1ac1BvSDJHeFduVG42WEJwb2lsakY2dFJLc0ZkU21YamlmT29hS3ktTWJ3U25QVFdBQk1kb18xMDE3QXl5ZkRoMTRwWl9MbzNlNWVpRWwtcndGcDNJMmJvQkswZ3BTMFQzTThEOG1vMk5hOFJTdUt0OUlrc202RVNHOXNRQkhRYmxGRWNZSFFSby1zRGhfUlQ2R0U5NE5GcE5oRzNTbXZXSHFUMzdhT2c5YjYtNFFJTFlZNEdiaVJqMklqZkxRemxvVXNGWUc5dFlzQ005dmJNaXlMVWJQVGlFZ1J4am9oYjB4N1E1WWs4Nm1aQXNtSHA4b0diSWdTUndab1FMcmFfd283YkpwbHNUWWE5N3NwNm1pWkdhYVBRUdIBgARBVV95cUxQZi1JSzZ6NkZ4THBiclI5em9Sd0k5clRUdkJPWl83QUw1ZzBOTERSUkY0aUZlRkIwYkJHYXlFSk8yZS1sLXN1dDFFa05MZXMtUkQxQ3hBaFZqWVVkaGtfb0JuYzZRdHBfbmxCakUtYjdVNWxEX2l6Sk1vM2NBWTNmV1VwVDEtQUI3VXg4ZmVuanZ4UzVxd1NETVdEREt6NUhrLUoya1Z2STVfZU5ka2NURlVhTDNMYkNxMzN3TEFlZEdyRkNlT3NSQ0NGUUZHQjRwXzNHZ2RzWGFXNVRMZXZRc1ZUeVoyMWNmSWVnWUJpQ29MSGJBUXRiTm9sZHdTakkteXFoYnVLN1JZOGlCN1VWUWp6Z001dVhFTTk3REE3c2kzSi1OejlUUFRFeDBZdm53Sk41YTdGZDhpUFN3R1RYdl9zZ0dvMHBzUGFUcE5NX2ZXWEFxYlBJUjIxN1luQUVUank4MGhadHZiV1NGYVFWd1V5WHpWcHBDdzhBbG9tNUFWVndyZllKYUhidkt5OFFfMzdiOFl6dTUyNzVEeEE3VnpELUQ1QXBWZkc3WjZKazBoOVg2MENPZDExMEktZlJUVkhQaWlCZzVsbUZYVmdHUjhUTzlneWJBQnp0alc0Rk9QTW9iN2RscWJCdEw2WnBDVHBocVgzRm1oNS05MjVCaQ",
+      "source": "اليوم السابع",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-05-16T07:00:00.000Z",
+      "summary": "نقابة الصيادلة تطالب شركة \"إيفا فارما\" بإغلاق تطبيق بيع الأدوية لمخالفة القانون  اليوم السابع",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.611Z"
+    },
+    {
+      "id": "m_2KfYrdiq2LHZhdmG2Kcg2KfZhNi12YnYp9iv2YTZhy4u",
+      "title": "احترمنا الصيادلة.. إيفا فارما ترد على النقابة بإغلاق تطبيق بيع المكملات الغذائية",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxLVA1UHhzM0dHajdXWTRVTG13OWRFbjVUTnNYR0EwSFB2ZlVKdnhNSnVfTjl6VzdSRGw2TTRjYjJxazJvX0dv",
+      "source": "صدى البلد",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-05-16T07:00:00.000Z",
+      "summary": "احترمنا الصيادلة.. إيفا فارما ترد على النقابة بإغلاق تطبيق بيع المكملات الغذائية  صدى البلد",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmI2LbYrSDYrNix",
+      "title": "إيفا فارما توضح جرعات وأماكن توافر دواء مولنوبيرافير",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sODBUdnRvX0NXVnY0OXNVUDkwSVF6VnFZQklNdXNGckZKbk5zenVLRUFJQXVRZ0p3LW10VEYxamI0ZGVDSkFz",
+      "source": "صدى البلد",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-02-18T08:00:00.000Z",
+      "summary": "إيفا فارما توضح جرعات وأماكن توافر دواء مولنوبيرافير  صدى البلد",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.973Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYt9ix2K0g",
+      "title": "«إيفا فارما» تطرح «سيفوتاكسيم»: مُضاد حيوي جديد لعلاج العدوى البكتيرية",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03Q3NvYWJlQURseUNUQTNTNTNuQTF5blJYRVdvLXAzVE1xUEFEb3J3dkN1MURrSHdrLVcwX1U1bU5uRDZyUHF0N0g1SWdZNWJFeTA1dmx3",
+      "source": "بوابة الأهرام",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-02-03T08:00:00.000Z",
+      "summary": "«إيفا فارما» تطرح «سيفوتاكسيم»: مُضاد حيوي جديد لعلاج العدوى البكتيرية  بوابة الأهرام",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32LHYrSDZhdmI",
+      "title": "إيفا فارما تطرح مولنوبيرافير في مصر.. و«علمية كورونا»: سيُسرع شفاء المرضى",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51VTFkRlRxcU1BbFJRR3JKNm9DUDdpVUtBRkdPT0dPMlJCSzkybHA2RGR4UWp4RnRQeFNkbUlpdjhtSWMxYi1n",
+      "source": "صدى البلد",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-01-25T08:00:00.000Z",
+      "summary": "إيفا فارما تطرح مولنوبيرافير في مصر.. و«علمية كورونا»: سيُسرع شفاء المرضى  صدى البلد",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_ZWd5cHQgdG8gc3RhcnQgbWFudWZhY3R1cmluZyBzZWNv",
+      "title": "Egypt to start manufacturing second COVID-19 vaccine in cooperation with private sector",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HX0FsRDRZaUZONjFuZVdkUmR2cDJzT0ZicDBqVnlzUU9wZklpQlZsdTNjN3Fmd1pXRDdHbFBYdHBTUkNWVDhWTnBuU3ViTnhwYTNtZVZLell5NG9kbFFDUXhhSnJDRUg0ekpUUmNwNy04am1T",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-12-13T08:00:00.000Z",
+      "summary": "Egypt to start manufacturing second COVID-19 vaccine in cooperation with private sector  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBhaW1zIHRvIGhpcmUgbW9yZSBwcm9n",
+      "title": "Eva Pharma aims to hire more programmers: CEO",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV1ZibHE1aHJhaGozOVBIQXZYOGR0T05PTUVsemY1NUtLYXpQRWZlcG1GTUtVWk5vM0lKbTh1LTV6T01aVWRpaEY0S0lIUnUxOEYwV3BhR3M5S2s1LXlLejRqMzM1bC1GSGR3dTIxMzVudDNEZkdhSkc3QS1sVUxtcy1tT0xpSGlDbHJv",
+      "source": "Daily News Egypt",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-10-27T07:00:00.000Z",
+      "summary": "Eva Pharma aims to hire more programmers: CEO  Daily News Egypt",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2K3YqtmB2YQg",
+      "title": "\"إيفا فارما\" تحتفل بمرور 20 عامًا على طرح \"ثيوتاسيد\" في السوق الدوائي",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNYlZqUVd6bmp0MFlWMnlsZ1VQUzVMc2lRVTFnX1VieTNMZFl2aXJQTTFaWjZlN2RHeVNpVE81SGg3bG9EcUIzb21DWkJCMjNEdDZPNkFqM19QWXFBcDhFanhZV0hiOUdqMEVJMjNUUHUxRGlVeXo2S05VZmlfenhoTVdyWHRpSkhiZm1ZN19oeFJTdWhwSnpvSnNHTkxPWXdBQzhaZUhQWENzbEpUcjBpTmNPcF83cWpQNnFTcnRHWGNySG1qRlhzTl9iUld0MTVlS2JqNUtOeVl5cU9mMkZ3X3BsUVNEZlJxT01FVlJiZjV2eTVFVjVQVWFQcjFJeE8wZ2QxaXFfc01DWlJnWUd1bV93c0pkT1pZMXpabE9OWlVIYWhieHNyRmFEb0dJakpJbGFLc0laekVocW42eWtRSVhVQk91MnVUazI3Y0d4aFNUNFloOGhHNnJEN0dWd3hDbEQ1RzJNNmdQWkNpcjFua0xGZ0dFb0hISkZlZDY2LUpGU2dHY0tfV3dyZnZWVmx0OGhfWjNJbFQ1RDNUUFUwbkFpeTRzMndO0gGjA0FVX3lxTE4yak9JVDlQdUIxMkFzbl92ekFuRmhSTy1leHJZeThxVVRaRWwza3NEcVh5S3ZoRGVzdUhVSzgyQmJSMTd1Q0NrS3N0OWk2MGhZYjh3U0loZEEyd015emRlRTdqU0hKN2QtM2E4M25jaEl1cktESDRHaGdVY2gxMWotdVVWTFEza3ZreV9aV3dRekxWSWxOTjdkSG4tRmRYZmp0OFFVekVGNE5ibkktc2E2MDBpZFVfSU9GcGJRSHNsOUZ3SlFhU3d2ZmdfbmJ3dDhYbWlULU9IdWNvSTJyX0ZXM1dqWFdxNUZtUnZ1N3NiLXRuNWhKLXRyc1F2LUdmbXBRUnFOOTJhWnliRGQ3N3UxbUpmaGwtT0JrUTFZMUdCWGFNTVhmaW42V2xiZnN5Wnk3SDNKNXpQLUQtN3E5b0xScWsxcXViU3RUSWxyN1BRZFpmdDVoeUJZUFgtdmUxZkxsM29Udl9TZHZjMHRobEdmMl9jbkZ5ZGNVek1teDNGd2JSVXRBT3JseV9ZYnM4R3daTXVjS21kbHd2Q2owMEN0ZzdN",
+      "source": "اليوم السابع",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-08-19T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" تحتفل بمرور 20 عامًا على طرح \"ثيوتاسيد\" في السوق الدوائي  اليوم السابع",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYTogc3VwcG9ydGluZyBpbmRpYSBhbWlk",
+      "title": "EVA Pharma: Supporting India Amid COVID-19 Surge",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wQUlfemFrVjJnTkxpRnVuSVVscEVDWV9jZHVRZWs3Z29mVHB0Nm1xSHVHTGZCUm1RaUlMMF9ubTkwUVNuNnBoRmt1UGxGT1RSc0JMS05xOHNvS2lGYUs0STVwOTZWcGdmeDMxeThVWXNndHZoV09QSFd5X1QxSU0",
+      "source": "Macau Business",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-07-27T07:00:00.000Z",
+      "summary": "EVA Pharma: Supporting India Amid COVID-19 Surge  Macau Business",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_2YnYs9iq2K7Yr9mFINmB2YkgNTAg2K/ZiNmE2YcuLiDY",
+      "title": "يستخدم في 50 دولة.. طرح «ريمديسيفير إيفا فارما» المُستخدم في علاج مرضى كورونا لأول مرة بالصيدليات",
+      "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOR1h2VFZYODUwTzVNODNqUE1pb3gwM19ubXBuRi1uNE84aFRpeWR4UTFHOXI0a1Nnc2tZdEQ4RU9XLTkzbHMwM0x5SnFqNDZ2TVpBMTNtVmRPM0k3S1JucUd1UWMxUThKdjZpbXhTWV8tb0FpNVNXTExiTUFVZzVwWmVaa2RUX0FESVBkZkpjYjZQV2pTRTZERjJGZ0VRVGNtOEU5SVFSVHMwOU00STJVZGRLVHVhamJkOW5qRm5wVjhiNGE1eERuMHVDMHU0Njlkb1ZpSEZyQzRHMW5JWXdYMzEzel9fV3V3ZGs0UEpuY3J5TjdTdUlFZ18wa3hDRjZRN0pZQVU5RmtWMkV2aVk2aHhBelBVNjlhMWhteEp6R09HTEQ4Vzlnb2kxQ2NXNTR2N0xRd0VFV3FXeXVWc2h1dFNOTlhHR2piSi1NR0VXNTNGUkdzbUFlNUlMejVWc2JqSjdtYThwb1F5aFBiUUZXbXdqNmIwcWZ5Ylhqa1BpVXIya1lhbk9IUlF3NTVDaWYwcWhIWmhnSUxZc2tSZEljMWNleThDMlV1WUhXSlBOeEVFYnNqRjRTazhsdm00c29xWHBkUUd0eDk4R2YxOGw2UTMwWFBFVk13RXBZdkNNWXnSAdsDQVVfeXFMUENqdXRxdEdCdEdnQTZMSmhObW5XUF9xQUdUTVFWa0liVnVKS2pmUHUtbkF6MFlDOWhZOWQwdF84Znhvc0FJY3JmbFg3TEp5dG9Wdlh0T0xjbVRmaVR0Zl9sUXAtRzlxS2RDU3pVbXhuQ08tSjAwWTVsYlhjYVlZamxrYkJRcUx4RDd2S0tKWllsWTB3Tlc1OWVwMHVLQ05SNFNURWE1VjVpQ0NBYUlhTHJJcW1vZjJpbW1oWF9qWGpyX2xOLWl1Y2tKYW5kWUNCdl83QlVRUXl3Yzhldnl1ZEhZNnhTeklfYm04M3N5VWNsZk92T3Q2NEFrdnBRa0h6d3QxRmdua1A5UVBvSDFkWlE4SWVoSGhJUDZfVzJEUDZFVVZCejVvSlJ6ZDJ6NHlwY0RTSld2Z0Ezc05feDVHcVNPVWJhN1dKVTVjTW9QZmtlTmFNOWU5ak5Uc0phX2dvUEt0QldWZVpfYTdSNXJ1SzA0X253NHJqOURUUGR0T3B0WnVyX085OGs5UHJ3bFBFbDRLLWloOG04c2NCNTRCZVEtSWNrOHpWLU5WV1lIVDBzVXlKZmR6Y19zSjdERTVKNnEzZUtOdHk4RGk4U19sbjJjaTloYTFvLTRvNA",
+      "source": "اليوم السابع",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-24T07:00:00.000Z",
+      "summary": "يستخدم في 50 دولة.. طرح «ريمديسيفير إيفا فارما» المُستخدم في علاج مرضى كورونا لأول مرة بالصيدليات  اليوم السابع",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBjZW86IHdlIHdpbGwgbWFrZSBhIOKA",
+      "title": "Eva Pharma CEO: We will make a ‘100% Egyptian’ Covid vaccine",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmVhZGFGZ0dpMHlzbDlOUDYzYV9JWHJMUjRJNzl2ejBpa2c0OXR4ZUVWbEVxU0hINnJsdE9rVms5dlp5eGYxdi1KZFc4aVprODd5M3cxTnhOZEh4dVI2ellpUUxDZEJQOTlzbEJTcl9JRDhTejFHVVNva1FGYnI5dGFYa2dsMHctUFY0VG9PUl9TakFic1pHcDJudDZsS2NueFlhbzNUTmlOY3BMU1E",
+      "source": "www.thenationalnews.com",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-23T07:00:00.000Z",
+      "summary": "Eva Pharma CEO: We will make a ‘100% Egyptian’ Covid vaccine  www.thenationalnews.com",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.663Z"
+    },
+    {
+      "id": "m_ZWd5cHTigJlzIGV2YSBwaGFybWEgdG8gcHJvdmlkZSBp",
+      "title": "Egypt’s Eva Pharma to provide India with 300,000 doses of COVID-19 drug remdesivir",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFlyYTE5UFBfSTV6SlQ3QllYM0tuQlNmWTJkZnZ0Vm5NN0NBbzlrdV9ZY2dtVWw5S0ZXbWQwb1ktOTZqNkhlcGk0TzdBa041c0RGQlBXNjF1b3lRNzlyRjhBcmhnYW84Qll5Qi1pV2w5OGF5Z1p3eWpMT0RRQ3NMT1dCX084SEc1Mi1ld3laOEEwVWw3ME1CQkpKRnBhSDZQYlFTS05DZDY2RnA2T3dmWnBKNm1RTkphc2VyVkRVbk90V3dJa3duTGs2U1dJY3Zw0gHWAUFVX3lxTE8tSENQVF9LX0cwN01RN2NfbHhhVGN4cmxHTnhXSXVuNlFPazNMN0dPeGlRMjhvUWlVdllRT0hZdVM3cDIxc3hFV3J3c012T1ZmcHBJbmN0ZmlMRVZTc2tKM1A5N1RqZnZUN25CQ3JvUWs0TGsza0F0M2QwaW4wMU10eEZQODlCcFJIU01YQWxnUVFjYlNFdlM2dTVydFUwSlo3SG55cS1zbVZQblR4MTlsY25TU19qSHdycVFEbWphczV6RmJ3dWstZERHT1JsMVIxa09nVWc",
+      "source": "Al Arabiya English",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-10T07:00:00.000Z",
+      "summary": "Egypt’s Eva Pharma to provide India with 300,000 doses of COVID-19 drug remdesivir  Al Arabiya English",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIHRvIGV4cG9ydCBjb3Zp",
+      "title": "Egypt's Eva Pharma to export COVID-19 drug remdesivir to India",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGwzSkxoM2JJdWYtblNCWHpVUHAwMDB5QlYwYmZoeGNJRTZQcmo5WU1TdWM2Y21MblBoTmdhLUo3WmVxRkRreE1qS3o2a0VUeFA5dnFfejM2YTU5MGEzNTNVclZFWE9oSXNTMmJyT2NhUHd5WXEwTlZwWkU3dDBnU1RwQS1RTHVRSm82QXh3VEdCQVNYZDM4TEc5eVRBVFlwaE5mSC1WRDZXR3ZfVFJ3TlF4NEhueXdkaHlHMXlQc094TmotSEE",
+      "source": "Reuters",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-10T07:00:00.000Z",
+      "summary": "Egypt's Eva Pharma to export COVID-19 drug remdesivir to India  Reuters",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.662Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYp9mE2YXYtdix2YnZ",
+      "title": "إيفا فارما المصرية توقع اتفاقا لتصدير 300 ألف جرعة \"رمديسيفر\" إلى الهند",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qal96b2UxS1RpYXp1WmdLTHFjX3h4by15eXJ0Z2tENFZiUU1MMlNPR3dIYWtDMVVWalNUdXdqUTlSckprVXJnbW9QeVg5WTBCMnFuQ1M0SnJyYWxHNk1ZUWFINktLTWdHLWhUZ0ZB",
+      "source": "Reuters",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-10T07:00:00.000Z",
+      "summary": "إيفا فارما المصرية توقع اتفاقا لتصدير 300 ألف جرعة \"رمديسيفر\" إلى الهند  Reuters",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:32.156Z"
+    },
+    {
+      "id": "m_aG93IG9uZSBlZ3lwdGlhbiBkcnVnIG1ha2VyIGhhcyBj",
+      "title": "How one Egyptian drug maker has continued to expand in Africa during Covid-19",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjBEYXJHMGlXVVZuTmdtMk1YcmlrQm54ZlFPRDV3c2tvTlpvaFIzTU5WQlB6emxpdzI3bjlOMWJwdl90OWNnTkNOQ1hqZ3FMZzMxS0xQMHp2eHRCWlZ0TFNET1lHV19lLTJPOU14dzVqSVRoc2xqamxBbjZRUWloWnlGWEtpUVN6YVBQbm1iOVRBemRBdExXcndyYkU",
+      "source": "CNN",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-09-28T07:00:00.000Z",
+      "summary": "How one Egyptian drug maker has continued to expand in Africa during Covid-19  CNN",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.661Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpzog2YjYtdmI2YQg2LnZ",
+      "title": "ايفا فارما: وصول عقار ريمديسفير لـ\"هيئة الشراء الموحد\" و \"وزارة الصحة\"",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WOXMtNWNvTVlUMVFfdFpXMDR4MVhLUFNMMzVLeXB2OUdrNXBPeFg5REFFN0NRYV9HVGx2N3htLUxjME1FVDI0ZVE5UnlGZDF3VjZObWNn",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-09-01T07:00:00.000Z",
+      "summary": "ايفا فارما: وصول عقار ريمديسفير لـ\"هيئة الشراء الموحد\" و \"وزارة الصحة\"  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.975Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBwcm92aWRlcyBhZGVxdWF0ZSBxdWFu",
+      "title": "Eva Pharma provides adequate quantities of COVID-19 drug for Egyptian hospitals - Politics - Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MekVjX1VLUFE1aDEwM0EtMFpfSzBsbFJ4WnUyYjlzcmV2dDZiOUJFdUFYMjc2ckNDdGdZVjllSmgtZWhyYXhCVzM5bU0za1IweDlMeFI1MDU",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-28T07:00:00.000Z",
+      "summary": "Eva Pharma provides adequate quantities of COVID-19 drug for Egyptian hospitals - Politics - Egypt  Ahram Online",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGJlZ2lucyBwcm9kdWNp",
+      "title": "Egypt's Eva Pharma begins producing COVID-19 drug Remdesivir",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdl9zMHpQWnpOM1NuMWo4c18tNllSUHFad2hqaFJKMVJTSWpNN18yQWlaYlMzVTBtMnFGaXJVNHJ1VkJZaFlnSVdjUlEtYWYzel9fUlpfTnFSNGd0WHZ5STdXdnplLURVZ0cyNU1mMUxsdV9HcDlnSjFCQWR0bVpEalJTaXNpYm15YlNZMGRkTWlOMGhLMko5Rm00emdOdXdNNjFSNlVtZEk0bXBGMFFOb1o3cWZoSjZIN2tZN2l2NHZNb2hWbENua0VVZjRUSGxKNVRnVkNqSDYyQQ",
+      "source": "Reuters",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-25T07:00:00.000Z",
+      "summary": "Egypt's Eva Pharma begins producing COVID-19 drug Remdesivir  Reuters",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGJlZ2lucyBtYW51ZmFj",
+      "title": "Egypt's Eva Pharma begins manufacturing of COVID-19 drug approved by Russia - Politics - Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90U3JMX1RIb1BDZE90WmNpeUVwT3dmODRHTEp3X3l5akVPS1JadC14M0lLY3MyOXd6aHRtYUg1UVMwcDRKTkVpckFrVHZPZVRIMlRSWnpRM3E",
+      "source": "Ahram Online",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-23T07:00:00.000Z",
+      "summary": "Egypt's Eva Pharma begins manufacturing of COVID-19 drug approved by Russia - Politics - Egypt  Ahram Online",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2KjYr9inINiq",
+      "title": "\"إيفا فارما\" تبدأ تصنيع مثيل \"العلاج الروسي\" المعتمد لعلاج كورونا",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtaXRQTUhBSFlZYlFxUzFrQmVPdVg0MFJfdWdubURiUXRjclVtM2Nwdk9Ta0NoVnFOVGx6QU1iaUdPMXBEbUh5VjZpRzNGRk9tREJ1QjJ3",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-22T07:00:00.000Z",
+      "summary": "\"إيفا فارما\" تبدأ تصنيع مثيل \"العلاج الروسي\" المعتمد لعلاج كورونا  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2KjZidin2YYg2YTYtNix2YPZhyDYt9io2YnZhyDYqti5",
+      "title": "بيان لشركة طبية تعلن الحصول على رخصة تصنيع \"ريمديسيفير\" لعلاج كورونا",
+      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNaUZZczRoY2lGdG9QNlhvVElpNFFKbVh6WDdWaXlGNDZidksydm9uZEJKOHdMNzFCTzU5eUFXdFVLRzZGSUFFeGR6Sy0yTERtMWtpdUpfM1NZdUhIYmszR0hvSWVGQ0d4UF9LSUY5LUx1b1hEQldMVGVfOXdhSjFROWtxTWROT2lRd01YcXVTdl9ZOHpoVlRiT01hczZrOVNFTnVuN18zYUxvVy10cVEtd1NTTldaSFJFU2NhTWVsMHc2aTYxSDlHOW9YODhIYzE5ME5WZldyeXZkSWtlYlIzNGxLN05ZTDJELUhNcm1GSklIVGRWaUpBZHFJOGczc09PdGNkNG90WkdHWThtd0FmNnZHNmJoeF9JZWpzaU0tYlBYaHdrT2dXaFdtVEc2YWEtNFNKMlJJeWtnUHBlb21xWDcyNkJTQlJ4Y2FnbW80SUFBUjVaX2lhT1UxOTJSVVZWUGljcTl3Rll0LVZ5VFd3QTExTXhwd05CYU5YenozdDFXMHRDMjFNRm9VcmFIQ1RXT0hxLXRNMXcyMG9WOWNoTENKUUpZUERUVDdxMW5VTGhVQU5qRVFBWkY4YTJlMTROcUFZVUt3VzVvRVozMXNSMS1zNGFTcFhIZ1lQYnhKd283X1RDaXlwOHhoNVFTQ2RUWUdlVWdR0gHwA0FVX3lxTFBsWkNlZE9qR2N6SnZWYXBKZFBLYlFlRFRydzBkN1VjeXk4QVFPeGR0a3kyZ2Q5UHlOVXJiN2F0SHZuSDN0NGJDOTFnYlY0MDg5T2NMcEdTSjdxb2xLOEdGSFkzSXcxS2h3RDdndUdTUTJsVWR4akhLV1c5X2RSZk9pcm45RTIyMDFDX2FVMUpTTUlyeXJxaFpMT2s3TWNjazN4eU00Umlnb29iMmN5WXNUWWhvSHQ3MnpWRE1VdmV6RmQ0WDZzVEtXbXhYUVkxeVVkN2NyWUR3aF9SYXpsQWdHcTNkU0R6NF93SmRQWUlENkhNTnpQWG9nbW1JcmhkN2h4ODAxZ2RNLWFoVWRLN255VzA2eFBzZkJXUGRPRjc4RTh1ZjllcE5kMDZubFVPWWhxV0VqejFrdGgwZDNPQ0Nad2Q0d0tLRXFUNGRrQlNlRFZ2TjlTUmN1YmlWOWNsRy1qVjJGc2NXUDZ1aWZ6N21BNmFYUkZvek4way1tMEo1TkdFRW5tYnBBMTd6LThBUFFNVXdWc0ZNX1RlNGIwWlljbHZfN1k5aDFkNkFkQ0RHQm5IaFFGRUxiMUNqNEtFX0VacTZuME16RW45ZDVnT3QwM1lOLUFJdFBzSXdrbXRFME5CZVNReFdPbDJ1ZDJsMEM",
+      "source": "اليوم السابع",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-14T07:00:00.000Z",
+      "summary": "بيان لشركة طبية تعلن الحصول على رخصة تصنيع \"ريمديسيفير\" لعلاج كورونا  اليوم السابع",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYrdi12YQg",
+      "title": "«إيفا فارما» تحصل على رخصة من «جلياد» الأمريكية لتصنيع علاج كورونا",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43aUtuY0VwT1FSQktNel9KSWF6dm52THpOM0JONU5MVk9ZN3V6NVdvSHV1OC1ieHE3M1FPZHJwc2VzdURDVlBmbFNnSWM1ZU4yaFlId1RR",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-14T07:00:00.000Z",
+      "summary": "«إيفا فارما» تحصل على رخصة من «جلياد» الأمريكية لتصنيع علاج كورونا  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYs9iq2KvZ",
+      "title": "«إيفا فارما» تستثمر 20 مليون دولار بمصنعها بالسودان",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmYWJUbnIzTkhjeWNncHZybnZvMHlNRHJneUl0MUhtRlZfMUZONWlMTGVLWG4ycUhYZGs0d1JLN3YwNTIyOUJPdDhvYlRqSHUyWUNRT1RR",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2018-04-23T07:00:00.000Z",
+      "summary": "«إيفا فارما» تستثمر 20 مليون دولار بمصنعها بالسودان  جريدة البورصة",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_Itin2YnZgdinINmE2YXYs9iq2K3Yttix2KfYqiDYp9mE",
+      "title": "\"إيفا لمستحضرات التجميل\" تخطط لإنشاء مصنع فى السودان",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DZFlQSjFIVkVxWXhXZlR6VUF0ZDB2QU5wc1FSTXZHRUFGUW5WOUdaZVo2SERjNmRtUkE5LWUwSFpEX1VFNXpySkhiOWVxME5WVGJycg",
+      "source": "جريدة البورصة",
+      "entity": "EVA Pharma",
+      "publishedAt": "2016-12-05T08:00:00.000Z",
+      "summary": "\"إيفا لمستحضرات التجميل\" تخطط لإنشاء مصنع فى السودان  جريدة البورصة",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-27T19:46:34.240Z"
     }
   ]
 }
