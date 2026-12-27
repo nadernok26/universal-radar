@@ -483,7 +483,10 @@ function renderReports(){
       secBullets('What stood out', r.ai.stoodOut),
       secBullets('Risks to watch', r.ai.risks),
       secBullets('Suggested next steps', r.ai.nextSteps)
-    ] : [ el('p',{style:'font-size:14px;margin:2px 0 6px'}, r.summary||'') ];
+    ] : [
+      r.aiError?el('div',{class:'small',style:'color:var(--warn);margin:2px 0 6px'},'AI brief unavailable ('+r.aiError+') — showing the data summary.'):null,
+      el('p',{style:'font-size:14px;margin:2px 0 6px'}, r.summary||'')
+    ];
     return el('div',{class:'panel',style:'margin-bottom:14px'},
       el('div',{class:'ph'}, el('h2',{},fmtDT(r.createdAt)), el('span',{class:'meta'}, (r.total||0)+' new'+(r.ai?' · AI brief':''))),
       ...body,

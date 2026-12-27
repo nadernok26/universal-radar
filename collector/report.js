@@ -17,7 +17,7 @@ function readJSON(p, fb) { try { return JSON.parse(fs.readFileSync(p, 'utf8')); 
 // AI_API_KEY, and optionally AI_BASE_URL / AI_MODEL). Falls back to null if unset or on error.
 async function aiNarrative(topic, statsSummary, headlines) {
   const key = process.env.AI_API_KEY;
-  if (!key) return null;
+  if (!key) return { ok: false, error: null }; // no key = silent rule-based mode
   const base = (process.env.AI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai').replace(/\/+$/, '');
   const model = process.env.AI_MODEL || 'gemini-2.0-flash';
   const list = headlines.slice(0, 30)
@@ -30,15 +30,15 @@ async function aiNarrative(topic, statsSummary, headlines) {
       headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
       body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0.4 })
     });
-    if (!r.ok) { console.warn('AI call failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200)); return null; }
+    if (!r.ok) { const b = (await r.text()).slice(0, 160); console.warn('AI call failed: HTTP ' + r.status + ' ' + b); return { ok: false, error: 'HTTP ' + r.status + ' — ' + b.replace(/\s+/g, ' ') }; }
     const j = await r.json();
     let txt = (j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content) || '';
     txt = txt.replace(/```json/gi, '').replace(/```/g, '').trim();
     const m = txt.match(/\{[\s\S]*\}/); if (m) txt = m[0];
     const o = JSON.parse(txt);
     const arr = v => (Array.isArray(v) ? v : []).slice(0, 6).map(s => String(s).slice(0, 300)).filter(Boolean);
-    return { summary: String(o.summary || '').slice(0, 1400), stoodOut: arr(o.stood_out), risks: arr(o.risks), nextSteps: arr(o.next_steps) };
-  } catch (e) { console.warn('AI narrative error: ' + e.message); return null; }
+    return { ok: true, data: { summary: String(o.summary || '').slice(0, 1400), stoodOut: arr(o.stood_out), risks: arr(o.risks), nextSteps: arr(o.next_steps) } };
+  } catch (e) { console.warn('AI narrative error: ' + e.message); return { ok: false, error: String(e.message || 'error').slice(0, 160) }; }
 }
 function countBy(items, fn) { const m = {}; for (const i of items) { const k = fn(i) || '—'; m[k] = (m[k] || 0) + 1; } return m; }
 function topEntries(obj, n) { return Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, n); }
@@ -79,7 +79,11 @@ async function run() {
     .slice(0, 40)
     .map(i => ({ title: i.title, link: i.link, source: i.source, author: i.author || '', publishedAt: i.publishedAt, entity: i.entity || '' }));
 
-  const ai = fresh.length ? await aiNarrative(data.topic || 'the topic', summary, headlines) : null;
+  let ai = null, aiError = null;
+  if (fresh.length) {
+    const res = await aiNarrative(data.topic || 'the topic', summary, headlines);
+    if (res.ok) ai = res.data; else aiError = res.error;
+  }
 
   const report = {
     id: 'r_' + now.getTime(),
@@ -90,6 +94,7 @@ async function run() {
     total: fresh.length,
     summary,
     ai,
+    aiError,
     byOutlet: topEntries(byOutlet, 10),
     byEntity: Object.entries(byEntity).sort((a, b) => b[1] - a[1]),
     headlines
