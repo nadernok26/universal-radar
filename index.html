@@ -274,14 +274,17 @@ function fmtWhen(iso){
 }
 const PALETTE=['#4f46e5','#0ea5e9','#f59e0b','#ec4899','#10b981','#8b5cf6','#ef4444','#14b8a6'];
 
+async function fetchJSON(url){ try{ const r=await fetch(url,{cache:'no-store'}); return r.ok?await r.json():null; }catch(_){ return null; } }
 async function load(){
-  try{
-    const [c,d]=await Promise.all([
-      fetch('./config.json'+bust()).then(r=>r.ok?r.json():{}).catch(()=>({})),
-      fetch('./data/mentions.json'+bust()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))
-    ]);
-    CFG=c||{}; DATA=d||{items:[]};
-  }catch(_){}
+  // config from Pages (changes rarely)
+  CFG = (await fetchJSON('./config.json'+bust())) || CFG || {};
+  // mentions straight from the repo (raw) so freshness isn't held back by Pages' deploy cache;
+  // fall back to the Pages-served copy if raw is unavailable.
+  const rp = repoParts();
+  let d = null;
+  if(rp) d = await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/mentions.json?t=${Date.now()}`);
+  if(!d) d = await fetchJSON('./data/mentions.json'+bust());
+  if(d) DATA = d;
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
   const topic=DATA.topic||CFG.topic||'(no topic set)';
   $('sub').textContent='Monitoring: '+topic;
