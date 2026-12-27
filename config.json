@@ -1,0 +1,17 @@
+{
+  "title": "Universal Radar",
+  "topic": "EVA Pharma",
+  "keywords": ["EVA Pharma", "إيفا فارما", "ايفا فارما"],
+  "mustAlso": [],
+  "exclude": [],
+  "customFeeds": [],
+  "useGoogleNews": true,
+  "languages": [
+    { "label": "English", "hl": "en-US", "gl": "US", "ceid": "US:en" },
+    { "label": "Arabic", "hl": "ar", "gl": "EG", "ceid": "EG:ar" }
+  ],
+  "maxItems": 1500,
+  "perFeedLimit": 60,
+  "maxKeywordQueries": 10,
+  "repoUrl": ""
+}

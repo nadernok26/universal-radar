@@ -1,0 +1,13 @@
+{
+  "name": "universal-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Universal Radar — configurable, AI-free RSS media monitor",
+  "scripts": {
+    "collect": "node collector/fetch.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}
