@@ -8,9 +8,12 @@
   "competitors": [],
   "customFeeds": [],
   "useGoogleNews": true,
+  "useBingNews": true,
   "languages": [
     { "label": "English", "hl": "en-US", "gl": "US", "ceid": "US:en" },
-    { "label": "Arabic", "hl": "ar", "gl": "EG", "ceid": "EG:ar" }
+    { "label": "Arabic (Egypt)", "hl": "ar", "gl": "EG", "ceid": "EG:ar" },
+    { "label": "Arabic (Saudi)", "hl": "ar", "gl": "SA", "ceid": "SA:ar" },
+    { "label": "Arabic (UAE)", "hl": "ar", "gl": "AE", "ceid": "AE:ar" }
   ],
   "maxItems": 1500,
   "perFeedLimit": 60,

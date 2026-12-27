@@ -108,8 +108,19 @@ function googleNewsFeeds(keywords, cfg) {
     for (const kw of kws) {
       // exact phrase (quoted) by default for precision; set "exactPhrase": false for looser, higher-volume matching
       const q = encodeURIComponent(cfg.exactPhrase === false ? kw : ('"' + kw + '"'));
-      feeds.push({ name: `Google News (${lang.label}): ${kw}`, url: `https://news.google.com/rss/search?q=${q}&hl=${lang.hl}&gl=${lang.gl}&ceid=${lang.ceid}`, google: true });
+      feeds.push({ name: `Google News (${lang.label}): ${kw}`, url: `https://news.google.com/rss/search?q=${q}&hl=${lang.hl}&gl=${lang.gl}&ceid=${lang.ceid}`, prematched: true });
     }
+  }
+  return feeds;
+}
+
+function bingNewsFeeds(keywords, cfg) {
+  const feeds = [];
+  if (!cfg.useBingNews) return feeds;
+  const kws = (keywords || []).slice(0, cfg.maxKeywordQueries || 10);
+  for (const kw of kws) {
+    const q = encodeURIComponent(cfg.exactPhrase === false ? kw : ('"' + kw + '"'));
+    feeds.push({ name: `Bing News: ${kw}`, url: `https://www.bing.com/news/search?q=${q}&format=RSS`, prematched: true });
   }
   return feeds;
 }
@@ -125,7 +136,7 @@ function toRecord(item, feed, entityName, hit) {
     id,
     title: cleanTitle(item.title),
     link,
-    source: sourceOf(item, feed.name),
+    source: sourceOf(item, feed.prematched ? 'Web' : feed.name),
     author: cleanAuthor(item),
     entity: entityName,
     publishedAt: new Date(when).toISOString(),
@@ -153,7 +164,7 @@ async function run() {
   let added = 0, scanned = 0;
 
   for (const ent of entities) {
-    const feeds = googleNewsFeeds(ent.keywords, cfg).concat(ent.main ? customFeeds : []);
+    const feeds = googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(ent.main ? customFeeds : []);
     for (const feed of feeds) {
       const items = await fetchFeed(feed);
       if (!items) continue;
@@ -161,9 +172,10 @@ async function run() {
         scanned++;
         if (!passesGlobal(item, cfg)) continue;
         const hit = hitKeywords(item, ent.keywords);
-        // Google News already matched the query, so keep its items even if the short
-        // RSS snippet doesn't repeat the phrase. Custom feeds are generic, so they must mention the entity.
-        if (!feed.google && ent.keywords.length && hit.length === 0) continue;
+        // Search engines (Google/Bing News) already matched the query, so keep their items
+        // even if the short RSS snippet doesn't repeat the phrase. Custom feeds are generic,
+        // so they must mention the entity.
+        if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
         const rec = toRecord(item, feed, ent.name, hit);
         if (byId.has(rec.id)) continue;
         byId.set(rec.id, rec);
@@ -189,7 +201,7 @@ async function run() {
   console.log(`Scanned ${scanned}, added ${added} new, stored ${all.length} total.`);
 }
 
-export { norm, hitKeywords, passesGlobal, sourceOf, cleanTitle, cleanLink, entitiesOf, googleNewsFeeds };
+export { norm, hitKeywords, passesGlobal, sourceOf, cleanTitle, cleanLink, entitiesOf, googleNewsFeeds, bingNewsFeeds };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   run().catch(e => { console.error(e); process.exit(1); });
