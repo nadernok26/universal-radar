@@ -16,7 +16,7 @@ const OUT = path.join(ROOT, 'data', 'mentions.json');
 const FEEDS = path.join(ROOT, 'data', 'feeds.json');
 
 const parser = new Parser({
-  timeout: 12000,
+  timeout: 8000,
   headers: { 'User-Agent': 'UniversalRadar/1.0 (+github actions)' },
   customFields: { item: [['source', 'source'], ['dc:creator', 'creator']] }
 });
@@ -175,7 +175,7 @@ async function run() {
   console.log(`Fetching ${tasks.length} feeds…`);
 
   let added = 0, scanned = 0, ti = 0;
-  const CONC = cfg.concurrency || 16;
+  const CONC = cfg.concurrency || 40;
   async function worker() {
     while (ti < tasks.length) {
       const { ent, feed } = tasks[ti++];
