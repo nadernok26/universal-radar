@@ -107,11 +107,14 @@
         <h1 id="brand">Universal Radar</h1>
         <div class="sub" id="sub">Loading…</div>
       </div>
-      <div class="live"><span class="pulse"></span><span id="liveTxt">—</span></div>
+      <a class="btn primary sm" id="scanBtn" style="margin-left:auto" target="_blank" rel="noopener" title="Opens GitHub Actions — click Run workflow to collect now">⚡ Scan the web now</a>
+      <div class="live" style="margin-left:10px"><span class="pulse"></span><span id="liveTxt">—</span></div>
     </div>
     <nav>
       <button data-view="overview" class="active">Overview</button>
       <button data-view="mentions">Mentions</button>
+      <button data-view="reports">Reports</button>
+      <button data-view="leaderboard">Leaderboard</button>
       <button data-view="contacts">Contacts</button>
       <button data-view="occasions">Occasions</button>
       <button data-view="settings">Settings</button>
@@ -139,12 +142,47 @@
   </section>
 
   <section class="view hide" id="view-mentions">
+    <div class="seg" id="dateSeg" style="margin-bottom:12px">
+      <button data-d="1">Today</button>
+      <button data-d="2">Yesterday</button>
+      <button data-d="7">7 days</button>
+      <button data-d="30">30 days</button>
+      <button data-d="0" class="active">All</button>
+    </div>
     <div class="bar">
       <input id="search" type="search" placeholder="Filter by word, title or source…" autocomplete="off">
       <select id="entFilter"><option value="">All entities</option></select>
       <select id="srcFilter"><option value="">All sources</option></select>
     </div>
     <div id="mentions"></div>
+  </section>
+
+  <section class="view hide" id="view-reports">
+    <div class="panel">
+      <div class="ph">
+        <h2>Daily report</h2>
+        <div class="row" style="margin:0">
+          <button class="btn sm" id="repPrev">← Prev</button>
+          <select id="repDay" class="jselect"></select>
+          <button class="btn sm" id="repNext">Next →</button>
+          <button class="btn sm" id="repCopy">Copy</button>
+        </div>
+      </div>
+      <div id="report"></div>
+    </div>
+  </section>
+
+  <section class="view hide" id="view-leaderboard">
+    <div class="two">
+      <div class="panel">
+        <div class="ph"><h2>Top outlets</h2><span class="meta">by mentions</span></div>
+        <div id="lbOutlets"></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Top journalists</h2><span class="meta">by bylines found</span></div>
+        <div id="lbJournalists"></div>
+      </div>
+    </div>
   </section>
 
   <section class="view hide" id="view-contacts">
@@ -201,6 +239,7 @@
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
 let CFG = {}, DATA = { items: [] };
+let dateRange = 0, repDayKey = null;
 
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
@@ -236,7 +275,9 @@ async function load(){
   const topic=DATA.topic||CFG.topic||'(no topic set)';
   $('sub').textContent='Monitoring: '+topic;
   $('liveTxt').textContent=DATA.updatedAt?('updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
-  renderOverview(); renderMentions(); renderSettings();
+  const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
+  const sb=$('scanBtn'); if(repo){ sb.href=repo+'/actions/workflows/collect.yml'; sb.style.display=''; } else { sb.style.display='none'; }
+  renderOverview(); renderMentions(); renderReports(); renderLeaderboard(); renderSettings();
 }
 
 /* OVERVIEW */
@@ -308,20 +349,87 @@ function renderMentions(){
   srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
   const q=($('search').value||'').toLowerCase().trim();
   const list=items.filter(i=>{
+    if(!inRange(i.publishedAt,dateRange)) return false;
     if(curE&&i.entity!==curE) return false;
     if(curS&&i.source!==curS) return false;
-    if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')).toLowerCase().includes(q);
+    if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')+' '+(i.author||'')).toLowerCase().includes(q);
     return true;
   });
   const box=$('mentions');
   if(!items.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions collected yet. Once the collector runs on GitHub, matching headlines appear here automatically.')); return; }
-  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions match your filter.')); return; }
+  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions in this range or filter.')); return; }
   box.replaceChildren(...list.map(i=>el('div',{class:'card'},
     el('div',{class:'mtop'}, el('span',{class:'src'},i.source||'Web'), el('span',{class:'when'},fmtWhen(i.publishedAt))),
     el('div',{class:'mtitle'}, i.link?el('a',{href:i.link,target:'_blank',rel:'noopener'},i.title||'(untitled)'):(i.title||'(untitled)')),
+    i.author?el('div',{class:'small muted',style:'margin:-1px 0 6px'},'By '+i.author):null,
     i.summary?el('p',{class:'msum'},i.summary):null,
     el('div',{class:'chips'}, i.entity?el('span',{class:'chip ent'},i.entity):null, ...(i.matched||[]).slice(0,4).filter(m=>m!==i.entity).map(m=>el('span',{class:'chip'},m)))
   )));
+}
+function inRange(iso, d){
+  if(!d) return true;
+  const t=new Date(iso); if(isNaN(t)) return false;
+  const now=new Date();
+  const startToday=new Date(now.getFullYear(),now.getMonth(),now.getDate()).getTime();
+  const ms=t.getTime();
+  if(d===1) return ms>=startToday;
+  if(d===2) return ms>=startToday-86400000 && ms<startToday;
+  return (Date.now()-ms)<=d*86400000;
+}
+
+/* LEADERBOARD */
+function barList(box, obj, emptyMsg){
+  const arr=Object.entries(obj).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value).slice(0,15);
+  if(!arr.length){ box.replaceChildren(el('div',{class:'empty',style:'padding:24px'},emptyMsg)); return; }
+  const max=arr[0].value;
+  box.replaceChildren(...arr.map((t,i)=>el('div',{class:'lead-row'},
+    el('div',{},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'}, (i+1)+'. '+t.label),
+      el('div',{class:'lead-bar'},el('div',{class:'lead-fill',style:`width:${Math.round(100*t.value/max)}%`}))),
+    el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(t.value)))));
+}
+function renderLeaderboard(){
+  const items=DATA.items||[];
+  const byOutlet={}, byAuthor={};
+  items.forEach(i=>{ const s=i.source||'Web'; byOutlet[s]=(byOutlet[s]||0)+1; const a=(i.author||'').trim(); if(a) byAuthor[a]=(byAuthor[a]||0)+1; });
+  barList($('lbOutlets'), byOutlet, 'No mentions yet.');
+  barList($('lbJournalists'), byAuthor, 'No bylines found yet. Author names appear when a feed provides them — direct outlet RSS feeds usually do; Google News often doesn\u2019t. Add outlet feeds in config to populate this.');
+}
+
+/* REPORTS */
+function daysWithData(){
+  return Array.from(new Set((DATA.items||[]).map(i=>dayKey(i.publishedAt)).filter(Boolean))).sort().reverse();
+}
+function reportText(){
+  const items=(DATA.items||[]).filter(i=>dayKey(i.publishedAt)===repDayKey);
+  const lines=[(DATA.topic||'Radar')+' — daily report — '+repDayKey, items.length+' mentions',''];
+  items.slice(0,60).forEach(i=>lines.push('• '+(i.title||'')+' — '+(i.source||'')+(i.author?(' / '+i.author):'')+(i.link?(' ('+i.link+')'):'')));
+  return lines.join('\n');
+}
+function renderReports(){
+  const days=daysWithData();
+  const sel=$('repDay');
+  sel.replaceChildren(...days.map(d=>el('option',{value:d},d)));
+  const box=$('report');
+  if(!days.length){ box.replaceChildren(el('div',{class:'empty'},'No data yet to report on.')); repDayKey=null; return; }
+  if(!repDayKey||!days.includes(repDayKey)) repDayKey=days[0];
+  sel.value=repDayKey;
+  const items=(DATA.items||[]).filter(i=>dayKey(i.publishedAt)===repDayKey);
+  const byOutlet={}, byEnt={};
+  items.forEach(i=>{ const s=i.source||'Web'; byOutlet[s]=(byOutlet[s]||0)+1; const e=i.entity||'—'; byEnt[e]=(byEnt[e]||0)+1; });
+  const topOut=Object.entries(byOutlet).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const ents=Object.entries(byEnt).sort((a,b)=>b[1]-a[1]);
+  const dt=new Date(repDayKey).toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  box.replaceChildren(
+    el('div',{style:'font-size:13px;color:var(--muted);margin-bottom:4px'},dt),
+    el('div',{style:'font-size:26px;font-weight:750;letter-spacing:-.02em;margin-bottom:12px'},items.length+' mention'+(items.length===1?'':'s')),
+    el('div',{class:'kv',style:'margin-bottom:14px'},
+      el('b',{},'Top outlets'), el('span',{},topOut.map(([k,v])=>k+' ('+v+')').join(', ')||'—'),
+      el('b',{},'By entity'), el('span',{},ents.map(([k,v])=>k+': '+v).join(' · ')||'—')),
+    el('div',{style:'font-weight:700;font-size:13px;margin:6px 0'},'Headlines'),
+    ...items.slice(0,40).map(i=>el('div',{style:'padding:7px 0;border-top:1px solid var(--line)'},
+      el('div',{class:'small muted'},(i.source||'Web')+(i.author?(' · '+i.author):'')),
+      i.link?el('a',{href:i.link,target:'_blank',rel:'noopener',style:'font-weight:600'},i.title):el('span',{style:'font-weight:600'},i.title)))
+  );
 }
 
 /* SETTINGS */
@@ -414,13 +522,20 @@ $('occSample').addEventListener('click',()=>{ const s=[['New Year','2027-01-01']
 /* NAV */
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active')); b.classList.add('active');
-  ['overview','mentions','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
+  ['overview','mentions','reports','leaderboard','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
   if(b.dataset.view==='occasions') renderMatrix();
   if(b.dataset.view==='contacts') renderContacts();
+  if(b.dataset.view==='reports') renderReports();
+  if(b.dataset.view==='leaderboard') renderLeaderboard();
 }));
 $('search').addEventListener('input',renderMentions);
 $('entFilter').addEventListener('change',renderMentions);
 $('srcFilter').addEventListener('change',renderMentions);
+document.querySelectorAll('#dateSeg button').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('#dateSeg button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); dateRange=parseInt(b.dataset.d,10)||0; renderMentions(); }));
+$('repDay').addEventListener('change',e=>{ repDayKey=e.target.value; renderReports(); });
+$('repPrev').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>=0&&i<d.length-1){ repDayKey=d[i+1]; renderReports(); } });
+$('repNext').addEventListener('click',()=>{ const d=daysWithData(); const i=d.indexOf(repDayKey); if(i>0){ repDayKey=d[i-1]; renderReports(); } });
+$('repCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText(reportText()); $('repCopy').textContent='Copied'; setTimeout(()=>$('repCopy').textContent='Copy',1500); }catch(_){}});
 
 /* GO */
 loadContacts(); loadOcc(); renderContacts(); load();

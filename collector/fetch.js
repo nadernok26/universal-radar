@@ -78,6 +78,15 @@ function cleanTitle(title) {
   return String(title || '').replace(/\s-\s[^-]{2,60}$/, '').trim() || String(title || '');
 }
 
+function cleanAuthor(item) {
+  let a = item.creator || item.author || '';
+  if (a && typeof a === 'object') a = a.name || a._ || '';
+  a = String(a).replace(/<[^>]+>/g, '').replace(/\S+@\S+\.\S+/g, '').replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
+  // skip when the "author" is just the outlet name
+  if (/newsroom|staff|agency|reuters|afp|ap$|editor$/i.test(a) && a.split(' ').length < 2) a = '';
+  return a.slice(0, 80);
+}
+
 // Normalize competitors into {name, keywords}
 function entitiesOf(cfg) {
   const list = [{ name: cfg.topic || 'Topic', keywords: (cfg.keywords || []), main: true }];
@@ -117,6 +126,7 @@ function toRecord(item, feed, entityName, hit) {
     title: cleanTitle(item.title),
     link,
     source: sourceOf(item, feed.name),
+    author: cleanAuthor(item),
     entity: entityName,
     publishedAt: new Date(when).toISOString(),
     summary: String(item.contentSnippet || item.summary || '').slice(0, 320),
