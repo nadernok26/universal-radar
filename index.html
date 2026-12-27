@@ -6,107 +6,193 @@
 <title>Universal Radar</title>
 <style>
   :root{
-    --bg:#f6f7f9; --card:#fff; --ink:#15181d; --muted:#6b7280; --line:#e5e7eb;
-    --accent:#2563eb; --accent-soft:#eff4ff; --chip:#f1f5f9; --good:#16a34a;
-    --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.1);
+    --bg:#f4f5f8; --panel:#ffffff; --ink:#111827; --muted:#6b7280; --line:#e6e8ec;
+    --accent:#4f46e5; --accent2:#6366f1; --soft:#eef0ff; --chip:#f1f3f9;
+    --good:#16a34a; --warn:#d97706; --red:#dc2626;
+    --shadow:0 1px 2px rgba(17,24,39,.05),0 4px 16px rgba(17,24,39,.05);
+    --radius:14px;
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+  html,body{margin:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans Arabic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
-  header{background:var(--card);border-bottom:1px solid var(--line);padding:16px 20px;position:sticky;top:0;z-index:5}
-  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
-  .brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .brand h1{font-size:19px;margin:0;font-weight:700;letter-spacing:-.01em}
-  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
-  .sub{color:var(--muted);font-size:13px;margin-top:3px}
-  nav{display:flex;gap:4px;margin-top:12px}
-  nav button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:7px 12px;border-radius:8px;cursor:pointer}
-  nav button.active{background:var(--accent-soft);color:var(--accent)}
-  main{padding:22px 0 60px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{background:linear-gradient(180deg,#fff,#fcfcfe);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .head{display:flex;align-items:center;gap:14px;padding:15px 0 0}
+  .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 4px 12px rgba(79,70,229,.35)}
+  .htext h1{font-size:19px;margin:0;font-weight:750;letter-spacing:-.02em}
+  .htext .sub{color:var(--muted);font-size:12.5px;margin-top:2px}
+  .live{margin-left:auto;display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);padding:6px 11px;border-radius:999px}
+  .pulse{width:8px;height:8px;border-radius:50%;background:var(--good);animation:p 2s infinite}
+  @keyframes p{0%{box-shadow:0 0 0 0 rgba(22,163,74,.45)}70%{box-shadow:0 0 0 7px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+  nav{display:flex;gap:2px;padding:12px 0 0;overflow-x:auto}
+  nav button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:9px 14px;border-radius:9px 9px 0 0;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+  nav button:hover{color:var(--ink)}
+  nav button.active{color:var(--accent);border-bottom-color:var(--accent)}
+  main{padding:24px 0 70px}
+  section.view{animation:f .25s ease}
+  @keyframes f{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .hide{display:none !important}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+  .panel+.panel{margin-top:16px}
+  .ph{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+  .ph h2{font-size:15px;margin:0;font-weight:700;letter-spacing:-.01em}
+  .ph .meta{font-size:12.5px;color:var(--muted)}
+  .grid{display:grid;gap:16px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+  .kpi .n{font-size:28px;font-weight:760;letter-spacing:-.03em;line-height:1}
+  .kpi .l{font-size:12.5px;color:var(--muted);margin-top:6px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:720px){.two{grid-template-columns:1fr}}
   .bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-  input[type=search],input[type=text],select,textarea{font:inherit;border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 11px;color:var(--ink)}
-  input[type=search]{flex:1;min-width:180px}
-  textarea{width:100%;min-height:260px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.5}
-  .btn{border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-weight:600;font-size:14px;padding:9px 14px;border-radius:9px;cursor:pointer}
+  input[type=search],input[type=text],select,textarea{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;color:var(--ink)}
+  input[type=search]{flex:1;min-width:200px}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--soft);border-color:var(--accent)}
+  textarea{width:100%;min-height:280px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.55}
+  .btn{border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-weight:600;font-size:13.5px;padding:9px 14px;border-radius:10px;cursor:pointer;transition:.15s}
+  .btn:hover{border-color:#cfd3db;background:#fafbfc}
   .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:#4338ca}
+  .btn.sm{padding:5px 9px;font-size:12px}
   .btn:disabled{opacity:.5;cursor:default}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow);margin-bottom:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:11px;transition:.15s}
+  .card:hover{border-color:#d7dae1;box-shadow:var(--shadow)}
   .mtop{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
   .src{font-size:12px;font-weight:700;color:var(--accent)}
   .when{font-size:12px;color:var(--muted);white-space:nowrap}
-  .mtitle{font-size:15.5px;font-weight:600;margin:5px 0 4px;line-height:1.35}
-  .msum{font-size:13.5px;color:#374151;margin:0 0 8px}
+  .mtitle{font-size:15px;font-weight:650;margin:5px 0 4px;line-height:1.35}
+  .msum{font-size:13.5px;color:#374151;margin:0 0 9px}
   .chips{display:flex;gap:6px;flex-wrap:wrap}
-  .chip{background:var(--chip);color:#475569;font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:999px}
-  .empty{text-align:center;color:var(--muted);padding:48px 20px;background:var(--card);border:1px dashed var(--line);border-radius:12px}
-  .muted{color:var(--muted)}
-  .small{font-size:13px}
-  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
+  .chip{background:var(--chip);color:#475569;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px}
+  .chip.ent{background:var(--soft);color:var(--accent)}
+  .empty{text-align:center;color:var(--muted);padding:46px 20px;background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
+  .muted{color:var(--muted)} .small{font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  .tbl{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:auto}
   th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:#fafbfc;font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+  th{background:#fafbfc;font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
   tr:last-child td{border-bottom:0}
+  td [contenteditable]{min-width:60px;outline:none}
+  td [contenteditable]:focus{background:var(--soft);border-radius:4px}
   .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-  .kv{display:grid;grid-template-columns:140px 1fr;gap:6px 12px;font-size:13.5px}
+  .kv{display:grid;grid-template-columns:150px 1fr;gap:7px 12px;font-size:13.5px}
   .kv b{color:var(--muted);font-weight:600}
-  code{background:#f1f5f9;padding:2px 6px;border-radius:6px;font-size:12.5px}
-  .note{background:var(--accent-soft);border:1px solid #dbe6ff;border-radius:10px;padding:12px 14px;font-size:13.5px;margin-bottom:14px}
-  .hide{display:none}
+  code{background:#eef0f4;padding:2px 6px;border-radius:6px;font-size:12.5px}
+  .note{background:var(--soft);border:1px solid #dcdcff;border-radius:11px;padding:12px 14px;font-size:13.5px;margin-bottom:14px}
+  .seg{display:inline-flex;background:#eef0f4;border-radius:10px;padding:3px}
+  .seg button{border:0;background:transparent;font:inherit;font-weight:600;font-size:13.5px;padding:7px 14px;border-radius:8px;cursor:pointer;color:var(--muted)}
+  .seg button.active{background:#fff;color:var(--ink);box-shadow:var(--shadow)}
+  .sov-row{display:grid;grid-template-columns:120px 1fr 46px;align-items:center;gap:10px;margin:9px 0;font-size:13px}
+  .sov-track{height:18px;background:#f0f1f5;border-radius:6px;overflow:hidden}
+  .sov-fill{height:100%;border-radius:6px}
+  .lead-row{display:grid;grid-template-columns:1fr 70px;align-items:center;gap:10px;margin:7px 0;font-size:13.5px}
+  .lead-bar{height:8px;background:#f0f1f5;border-radius:5px;overflow:hidden;margin-top:3px}
+  .lead-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .cell{cursor:pointer;text-align:center;font-size:11px;font-weight:700;border-radius:6px;padding:4px 2px;user-select:none}
+  .cell.none{background:#f3f4f6;color:#9ca3af}
+  .cell.planned{background:#fef3c7;color:#92400e}
+  .cell.sent{background:#dcfce7;color:#166534}
+  svg{display:block;width:100%}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="brand"><span class="dot"></span><h1 id="title">Universal Radar</h1></div>
-    <div class="sub" id="status">Loading…</div>
+    <div class="head">
+      <div class="logo">📡</div>
+      <div class="htext">
+        <h1 id="brand">Universal Radar</h1>
+        <div class="sub" id="sub">Loading…</div>
+      </div>
+      <div class="live"><span class="pulse"></span><span id="liveTxt">—</span></div>
+    </div>
     <nav>
-      <button data-view="mentions" class="active">📡 Mentions</button>
-      <button data-view="contacts">👥 Contacts</button>
-      <button data-view="settings">⚙️ Settings</button>
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="mentions">Mentions</button>
+      <button data-view="contacts">Contacts</button>
+      <button data-view="occasions">Occasions</button>
+      <button data-view="settings">Settings</button>
     </nav>
   </div>
 </header>
 <main class="wrap">
 
-  <section id="view-mentions">
+  <section class="view" id="view-overview">
+    <div class="grid kpis" id="kpis"></div>
+    <div class="panel" style="margin-top:16px">
+      <div class="ph"><h2>Mentions over time</h2><span class="meta">last 14 days</span></div>
+      <div id="chartTime"></div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <div class="panel">
+        <div class="ph"><h2>Share of Voice</h2><span class="meta">you vs competitors</span></div>
+        <div id="sov"></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Top sources</h2><span class="meta">by mentions</span></div>
+        <div id="leaderboard"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view hide" id="view-mentions">
     <div class="bar">
       <input id="search" type="search" placeholder="Filter by word, title or source…" autocomplete="off">
+      <select id="entFilter"><option value="">All entities</option></select>
       <select id="srcFilter"><option value="">All sources</option></select>
     </div>
     <div id="mentions"></div>
   </section>
 
-  <section id="view-contacts" class="hide">
-    <div class="note">A simple, universal contact book (journalists, outlets, anyone). Stored in <b>this browser</b> only — import a CSV or add rows, and export anytime. Columns: name, outlet, country, email, phone, notes.</div>
-    <div class="row">
-      <button class="btn primary" id="cImport">↑ Import CSV</button>
-      <button class="btn" id="cAdd">+ Add row</button>
-      <button class="btn" id="cExport">↓ Export CSV</button>
-      <button class="btn" id="cTemplate">Get template</button>
-      <input id="cFile" type="file" accept=".csv,text/csv" hidden>
-      <span class="small muted" id="cNote"></span>
+  <section class="view hide" id="view-contacts">
+    <div class="row" style="justify-content:space-between">
+      <div class="seg" id="cType">
+        <button data-t="journalist" class="active">👤 Journalists</button>
+        <button data-t="journal">📰 Journals</button>
+      </div>
+      <div class="row" style="margin:0">
+        <button class="btn primary sm" id="cImport">↑ Import CSV</button>
+        <button class="btn sm" id="cAdd">+ Add</button>
+        <button class="btn sm" id="cExport">↓ Export</button>
+        <button class="btn sm" id="cTemplate">Template</button>
+        <input id="cFile" type="file" accept=".csv,text/csv" hidden>
+      </div>
     </div>
+    <div class="note">Stored in <b>this browser</b> only. Columns auto-detect from your media-DB CSV (Meltwater, Cision, Muck Rack…).</div>
+    <div class="small muted" id="cNote" style="margin-bottom:10px"></div>
     <div id="contacts"></div>
   </section>
 
-  <section id="view-settings" class="hide">
-    <div class="note">Universal Radar monitors <b>any</b> topic. It reads <code>config.json</code> from the repo. Edit that file on GitHub and the next collection run (every ~30 min, or triggered manually) picks it up — no AI, just keyword matching on real RSS feeds.</div>
-    <div class="card">
-      <div class="kv" id="cfgView"></div>
-    </div>
-    <div class="card">
-      <div class="row" style="justify-content:space-between">
-        <b>Edit configuration</b>
-        <span class="small muted">Change topic, keywords, languages or add custom feeds</span>
+  <section class="view hide" id="view-occasions">
+    <div class="panel">
+      <div class="ph"><h2>Engagement matrix</h2><span class="meta">journalists × occasions · click a cell to cycle</span></div>
+      <div class="row">
+        <input id="occName" type="text" placeholder="Occasion name (e.g. Eid al-Fitr)" style="flex:1;min-width:180px">
+        <input id="occDate" type="text" placeholder="Date (e.g. 2027-03-20)" style="width:160px">
+        <button class="btn primary sm" id="occAdd">+ Add occasion</button>
+        <button class="btn sm" id="occSample">Load sample set</button>
       </div>
+      <div class="small muted" style="margin-bottom:10px"><span class="cell none" style="padding:2px 7px">none</span> → <span class="cell planned" style="padding:2px 7px">planned</span> → <span class="cell sent" style="padding:2px 7px">sent</span></div>
+      <div id="matrix"></div>
+    </div>
+  </section>
+
+  <section class="view hide" id="view-settings">
+    <div class="note">Universal Radar watches <b>any</b> topic. It reads <code>config.json</code> from the repo. Edit it (topic, keywords, competitors, languages, custom feeds), commit, and the next run (~30 min, or manual) picks it up — no AI, just keyword matching on real RSS.</div>
+    <div class="panel"><div class="kv" id="cfgView"></div></div>
+    <div class="panel">
+      <div class="ph"><h2>Edit configuration</h2><span class="meta">topic · keywords · competitors · feeds</span></div>
       <textarea id="cfgEdit" spellcheck="false"></textarea>
       <div class="row" style="margin-top:10px">
         <button class="btn primary" id="cfgCopy">Copy JSON</button>
         <a class="btn" id="cfgEditLink" target="_blank" rel="noopener">Edit config.json on GitHub ↗</a>
-        <a class="btn" id="cfgRunLink" target="_blank" rel="noopener">Run collection now ↗</a>
+        <a class="btn" id="cfgRunLink" target="_blank" rel="noopener">Run collection ↗</a>
         <span class="small muted" id="cfgNote"></span>
       </div>
-      <div class="small muted" style="margin-top:8px">Paste the copied JSON into <code>config.json</code> on GitHub (replace the whole file), commit, then open the Actions tab and run the workflow to collect immediately.</div>
+      <div class="small muted" style="margin-top:8px">Paste the copied JSON into <code>config.json</code> on GitHub (replace the whole file), commit, then open Actions ▸ run the workflow.</div>
     </div>
   </section>
 
@@ -116,175 +202,229 @@ const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
 let CFG = {}, DATA = { items: [] };
 
-function fmtWhen(iso){
-  if(!iso) return '';
-  const d = new Date(iso); if(isNaN(d)) return '';
-  const diff = (Date.now() - d) / 1000;
-  if(diff < 3600) return Math.max(1, Math.round(diff/60)) + 'm ago';
-  if(diff < 86400) return Math.round(diff/3600) + 'h ago';
-  if(diff < 7*86400) return Math.round(diff/86400) + 'd ago';
-  return d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});
-}
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
   for(const k in (attrs||{})){
-    if(k === 'class') n.className = attrs[k];
-    else if(k === 'text') n.textContent = attrs[k];
-    else if(k.startsWith('on')) n.addEventListener(k.slice(2), attrs[k]);
-    else if(attrs[k] != null) n.setAttribute(k, attrs[k]);
+    if(k==='class') n.className=attrs[k];
+    else if(k==='html') n.innerHTML=attrs[k];
+    else if(k.startsWith('on')) n.addEventListener(k.slice(2),attrs[k]);
+    else if(attrs[k]!=null) n.setAttribute(k,attrs[k]);
   }
-  for(const c of kids){ if(c==null) continue; n.append(c.nodeType ? c : document.createTextNode(c)); }
+  for(const c of kids){ if(c==null||c===false) continue; n.append(c.nodeType?c:document.createTextNode(c)); }
   return n;
 }
+function fmtWhen(iso){
+  if(!iso) return '';
+  const d=new Date(iso); if(isNaN(d)) return '';
+  const s=(Date.now()-d)/1000;
+  if(s<3600) return Math.max(1,Math.round(s/60))+'m ago';
+  if(s<86400) return Math.round(s/3600)+'h ago';
+  if(s<7*86400) return Math.round(s/86400)+'d ago';
+  return d.toLocaleDateString(undefined,{year:'numeric',month:'short',day:'numeric'});
+}
+const PALETTE=['#4f46e5','#0ea5e9','#f59e0b','#ec4899','#10b981','#8b5cf6','#ef4444','#14b8a6'];
 
-/* ---------- load ---------- */
 async function load(){
   try{
-    const [c, d] = await Promise.all([
-      fetch('./config.json' + bust()).then(r=>r.ok?r.json():{}).catch(()=>({})),
-      fetch('./data/mentions.json' + bust()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))
+    const [c,d]=await Promise.all([
+      fetch('./config.json'+bust()).then(r=>r.ok?r.json():{}).catch(()=>({})),
+      fetch('./data/mentions.json'+bust()).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]}))
     ]);
-    CFG = c || {}; DATA = d || {items:[]};
-  }catch(_){ }
-  $('title').textContent = (DATA.title || CFG.title || 'Universal Radar');
-  const topic = DATA.topic || CFG.topic || '(no topic set)';
-  const upd = DATA.updatedAt ? ('updated ' + fmtWhen(DATA.updatedAt)) : 'no collection run yet';
-  $('status').textContent = 'Topic: ' + topic + '  ·  ' + (DATA.total || (DATA.items||[]).length) + ' mentions  ·  ' + upd;
-  renderMentions(); renderSettings();
+    CFG=c||{}; DATA=d||{items:[]};
+  }catch(_){}
+  $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
+  const topic=DATA.topic||CFG.topic||'(no topic set)';
+  $('sub').textContent='Monitoring: '+topic;
+  $('liveTxt').textContent=DATA.updatedAt?('updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
+  renderOverview(); renderMentions(); renderSettings();
 }
 
-/* ---------- mentions ---------- */
+/* OVERVIEW */
+function dayKey(iso){ const d=new Date(iso); return isNaN(d)?null:d.toISOString().slice(0,10); }
+function renderOverview(){
+  const items=DATA.items||[];
+  const sources=new Set(items.map(i=>i.source).filter(Boolean));
+  const ents=new Set(items.map(i=>i.entity).filter(Boolean));
+  const last24=items.filter(i=>(Date.now()-new Date(i.publishedAt))<86400000).length;
+  const kpis=[['Total mentions',items.length],['Last 24h',last24],['Sources',sources.size],['Entities tracked',ents.size||(CFG.topic?1:0)]];
+  $('kpis').replaceChildren(...kpis.map(([l,n])=>el('div',{class:'kpi'},el('div',{class:'n'},String(n)),el('div',{class:'l'},l))));
+  const days=[]; for(let i=13;i>=0;i--){ days.push(new Date(Date.now()-i*86400000).toISOString().slice(0,10)); }
+  const counts=days.map(dk=>items.filter(i=>dayKey(i.publishedAt)===dk).length);
+  $('chartTime').replaceChildren(lineChart(days,counts));
+  const order=(DATA.entities&&DATA.entities.length)?DATA.entities:Array.from(ents);
+  const sov=order.map(e=>({label:e,value:items.filter(i=>i.entity===e).length})).filter(x=>x.value>0).sort((a,b)=>b.value-a.value);
+  const sovBox=$('sov');
+  if(!sov.length){ sovBox.replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No data yet. Add competitors in Settings to compare.')); }
+  else{
+    const tot=sov.reduce((a,b)=>a+b.value,0);
+    sovBox.replaceChildren(...sov.map((s,i)=>{ const pct=Math.round(100*s.value/tot);
+      return el('div',{class:'sov-row'},
+        el('span',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},s.label),
+        el('div',{class:'sov-track'},el('div',{class:'sov-fill',style:`width:${pct}%;background:${PALETTE[i%PALETTE.length]}`})),
+        el('span',{class:'muted',style:'text-align:right'},pct+'%')); }));
+  }
+  const sc={}; items.forEach(i=>{ const s=i.source||'Web'; sc[s]=(sc[s]||0)+1; });
+  const top=Object.entries(sc).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value).slice(0,8);
+  const lb=$('leaderboard');
+  if(!top.length){ lb.replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No mentions yet.')); }
+  else{ const max=top[0].value;
+    lb.replaceChildren(...top.map(t=>el('div',{class:'lead-row'},
+      el('div',{},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},t.label),
+        el('div',{class:'lead-bar'},el('div',{class:'lead-fill',style:`width:${Math.round(100*t.value/max)}%`}))),
+      el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(t.value))))); }
+}
+function lineChart(labels,values){
+  const W=900,H=220,pad={l:34,r:14,t:14,b:26};
+  const max=Math.max(4,...values), n=values.length;
+  const x=i=>pad.l+(i*(W-pad.l-pad.r)/(n-1));
+  const y=v=>H-pad.b-(v*(H-pad.t-pad.b)/max);
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg'); svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('role','img');
+  const mk=(t,a)=>{ const e=document.createElementNS(ns,t); for(const k in a) e.setAttribute(k,a[k]); return e; };
+  for(let g=0;g<=2;g++){ const v=Math.round(max*g/2); const yy=y(v);
+    svg.append(mk('line',{x1:pad.l,y1:yy,x2:W-pad.r,y2:yy,stroke:'#eef0f4','stroke-width':1}));
+    const tl=mk('text',{x:pad.l-6,y:yy+4,'text-anchor':'end','font-size':11,fill:'#9ca3af'}); tl.textContent=v; svg.append(tl); }
+  let dP='';
+  values.forEach((v,i)=>{ dP+=(i?'L':'M')+x(i)+' '+y(v)+' '; });
+  const dA=dP+`L${x(n-1)} ${H-pad.b} L${x(0)} ${H-pad.b} Z`;
+  const grad=mk('linearGradient',{id:'g1',x1:0,y1:0,x2:0,y2:1});
+  grad.append(mk('stop',{offset:'0%','stop-color':'#4f46e5','stop-opacity':.22}));
+  grad.append(mk('stop',{offset:'100%','stop-color':'#4f46e5','stop-opacity':0}));
+  svg.append(grad); svg.append(mk('path',{d:dA,fill:'url(#g1)'}));
+  svg.append(mk('path',{d:dP,fill:'none',stroke:'#4f46e5','stroke-width':2.2,'stroke-linejoin':'round'}));
+  values.forEach((v,i)=>{ if(v>0) svg.append(mk('circle',{cx:x(i),cy:y(v),r:2.6,fill:'#4f46e5'})); });
+  labels.forEach((lb,i)=>{ if(i%3!==0&&i!==n-1) return; const t=mk('text',{x:x(i),y:H-8,'text-anchor':'middle','font-size':10.5,fill:'#9ca3af'}); t.textContent=lb.slice(5); svg.append(t); });
+  return svg;
+}
+
+/* MENTIONS */
 function renderMentions(){
-  const items = DATA.items || [];
-  const sel = $('srcFilter'); const cur = sel.value;
-  const sources = Array.from(new Set(items.map(i=>i.source).filter(Boolean))).sort();
-  sel.replaceChildren(el('option',{value:''},'All sources'), ...sources.map(s=>el('option',{value:s},s)));
-  sel.value = cur;
-  const q = ($('search').value||'').toLowerCase().trim();
-  const src = sel.value;
-  const list = items.filter(i=>{
-    if(src && i.source !== src) return false;
-    if(!q) return true;
-    return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')).toLowerCase().includes(q);
+  const items=DATA.items||[];
+  const entSel=$('entFilter'), srcSel=$('srcFilter');
+  const curE=entSel.value, curS=srcSel.value;
+  const ents=Array.from(new Set(items.map(i=>i.entity).filter(Boolean)));
+  const srcs=Array.from(new Set(items.map(i=>i.source).filter(Boolean))).sort();
+  entSel.replaceChildren(el('option',{value:''},'All entities'),...ents.map(e=>el('option',{value:e},e))); entSel.value=curE;
+  srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
+  const q=($('search').value||'').toLowerCase().trim();
+  const list=items.filter(i=>{
+    if(curE&&i.entity!==curE) return false;
+    if(curS&&i.source!==curS) return false;
+    if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')).toLowerCase().includes(q);
+    return true;
   });
-  const box = $('mentions');
-  if(!items.length){
-    box.replaceChildren(el('div',{class:'empty'}, 'No mentions collected yet. Once the collector runs on GitHub, matching headlines appear here automatically.'));
-    return;
-  }
+  const box=$('mentions');
+  if(!items.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions collected yet. Once the collector runs on GitHub, matching headlines appear here automatically.')); return; }
   if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions match your filter.')); return; }
-  box.replaceChildren(...list.map(i=>{
-    const chips = (i.matched||[]).slice(0,6).map(m=>el('span',{class:'chip'}, m));
-    return el('div',{class:'card'},
-      el('div',{class:'mtop'},
-        el('span',{class:'src'}, (i.source||'Web') + (i.country?(' · '+i.country):'')),
-        el('span',{class:'when'}, fmtWhen(i.publishedAt))
-      ),
-      el('div',{class:'mtitle'}, i.link ? el('a',{href:i.link,target:'_blank',rel:'noopener'}, i.title||'(untitled)') : (i.title||'(untitled)')),
-      i.summary ? el('p',{class:'msum'}, i.summary) : null,
-      chips.length ? el('div',{class:'chips'}, ...chips) : null
-    );
-  }));
+  box.replaceChildren(...list.map(i=>el('div',{class:'card'},
+    el('div',{class:'mtop'}, el('span',{class:'src'},i.source||'Web'), el('span',{class:'when'},fmtWhen(i.publishedAt))),
+    el('div',{class:'mtitle'}, i.link?el('a',{href:i.link,target:'_blank',rel:'noopener'},i.title||'(untitled)'):(i.title||'(untitled)')),
+    i.summary?el('p',{class:'msum'},i.summary):null,
+    el('div',{class:'chips'}, i.entity?el('span',{class:'chip ent'},i.entity):null, ...(i.matched||[]).slice(0,4).filter(m=>m!==i.entity).map(m=>el('span',{class:'chip'},m)))
+  )));
 }
 
-/* ---------- settings ---------- */
+/* SETTINGS */
 function renderSettings(){
-  const v = $('cfgView');
-  const rows = [
-    ['Topic', CFG.topic || '—'],
-    ['Keywords', (CFG.keywords||[]).join(', ') || '—'],
-    ['Must also mention', (CFG.mustAlso||[]).join(', ') || '—'],
-    ['Exclude', (CFG.exclude||[]).join(', ') || '—'],
-    ['Google News', CFG.useGoogleNews ? 'on' : 'off'],
-    ['Languages', (CFG.languages||[]).map(l=>l.label||l.hl).join(', ') || '—'],
-    ['Custom feeds', (CFG.customFeeds||[]).length ? (CFG.customFeeds.length + ' feed(s)') : 'none']
+  const rows=[
+    ['Topic',CFG.topic||'—'],
+    ['Keywords',(CFG.keywords||[]).join(', ')||'—'],
+    ['Competitors',(CFG.competitors||[]).map(c=>typeof c==='string'?c:c.name).join(', ')||'none'],
+    ['Must also mention',(CFG.mustAlso||[]).join(', ')||'—'],
+    ['Exclude',(CFG.exclude||[]).join(', ')||'—'],
+    ['Google News',CFG.useGoogleNews?'on':'off'],
+    ['Languages',(CFG.languages||[]).map(l=>l.label||l.hl).join(', ')||'—'],
+    ['Custom feeds',(CFG.customFeeds||[]).length?((CFG.customFeeds||[]).length+' feed(s)'):'none']
   ];
-  v.replaceChildren(...rows.flatMap(([k,val])=>[el('b',{},k), el('span',{}, val)]));
-  $('cfgEdit').value = JSON.stringify(CFG, null, 2);
-  const repo = (CFG.repoUrl||'').replace(/\/+$/,'');
-  const editLink = $('cfgEditLink'), runLink = $('cfgRunLink');
-  if(repo){
-    editLink.href = repo + '/edit/main/config.json'; editLink.classList.remove('hide');
-    runLink.href = repo + '/actions'; runLink.classList.remove('hide');
-  } else {
-    editLink.classList.add('hide'); runLink.classList.add('hide');
-  }
+  $('cfgView').replaceChildren(...rows.flatMap(([k,v])=>[el('b',{},k),el('span',{},v)]));
+  $('cfgEdit').value=JSON.stringify(CFG,null,2);
+  const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
+  const eL=$('cfgEditLink'),rL=$('cfgRunLink');
+  if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
+  else{ eL.classList.add('hide'); rL.classList.add('hide'); }
 }
-$('cfgCopy').addEventListener('click', async ()=>{
-  try{ await navigator.clipboard.writeText($('cfgEdit').value); $('cfgNote').textContent='Copied — now paste into config.json on GitHub.'; }
-  catch(_){ $('cfgEdit').select(); $('cfgNote').textContent='Select-all + copy the box above.'; }
-});
+$('cfgCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText($('cfgEdit').value); $('cfgNote').textContent='Copied — paste into config.json on GitHub.'; }catch(_){ $('cfgEdit').select(); $('cfgNote').textContent='Select-all + copy the box.'; }});
 
-/* ---------- contacts (localStorage) ---------- */
-const CKEY = 'ur_contacts_v1';
-const COLS = ['name','outlet','country','email','phone','notes'];
-let CONTACTS = [];
-function loadContacts(){ try{ CONTACTS = JSON.parse(localStorage.getItem(CKEY)||'[]'); }catch(_){ CONTACTS=[]; } }
-function saveContacts(){ try{ localStorage.setItem(CKEY, JSON.stringify(CONTACTS)); }catch(_){ } }
+/* CONTACTS */
+const CKEY='ur_contacts_v2';
+const COLS=['name','outlet','country','email','phone','notes'];
+let CONTACTS=[], cType='journalist';
+function loadContacts(){ try{ CONTACTS=JSON.parse(localStorage.getItem(CKEY)||'[]'); }catch(_){ CONTACTS=[]; } CONTACTS.forEach(c=>{ if(!c.id) c.id='c_'+Math.random().toString(36).slice(2,9); if(!c.type) c.type='journalist'; }); }
+function saveContacts(){ try{ localStorage.setItem(CKEY,JSON.stringify(CONTACTS)); }catch(_){} }
 function renderContacts(){
-  const box = $('contacts');
-  if(!CONTACTS.length){ box.replaceChildren(el('div',{class:'empty'},'No contacts yet — import a CSV or add a row.')); return; }
-  const head = el('tr',{}, ...COLS.map(c=>el('th',{}, c)), el('th',{},''));
-  const rows = CONTACTS.map((r,idx)=>el('tr',{},
-    ...COLS.map(c=>el('td',{},
-      el('div',{contenteditable:'true', style:'min-width:70px;outline:none',
-        oninput:(e)=>{ CONTACTS[idx][c]=e.target.textContent; saveContacts(); }}, r[c]||'')
-    )),
-    el('td',{}, el('button',{class:'btn', style:'padding:4px 8px', onclick:()=>{ CONTACTS.splice(idx,1); saveContacts(); renderContacts(); }}, '✕'))
-  ));
-  const t = el('table',{}, el('thead',{}, head), el('tbody',{}, ...rows));
-  box.replaceChildren(t);
+  const box=$('contacts');
+  const list=CONTACTS.filter(c=>c.type===cType);
+  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No '+(cType==='journal'?'journals':'journalists')+' yet — import a CSV or add one.')); return; }
+  const head=el('tr',{},...COLS.map(c=>el('th',{},c==='outlet'&&cType==='journal'?'outlet / website':c)),el('th',{},''));
+  const rows=list.map(r=>{ const idx=CONTACTS.indexOf(r); return el('tr',{},
+    ...COLS.map(c=>el('td',{},el('div',{contenteditable:'true',oninput:e=>{ CONTACTS[idx][c]=e.target.textContent; saveContacts(); }},r[c]||''))),
+    el('td',{},el('button',{class:'btn sm',onclick:()=>{ CONTACTS.splice(idx,1); saveContacts(); renderContacts(); renderMatrix(); }},'✕'))); });
+  box.replaceChildren(el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...rows))));
 }
 function parseCSV(text){
-  const rows=[]; let i=0,f='',row=[],q=false;
-  text=text.replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+  const rows=[];let i=0,f='',row=[],q=false; text=text.replace(/\r\n/g,'\n').replace(/\r/g,'\n');
   while(i<text.length){ const ch=text[i];
     if(q){ if(ch==='"'){ if(text[i+1]==='"'){f+='"';i++;} else q=false; } else f+=ch; }
     else{ if(ch==='"') q=true; else if(ch===','){row.push(f);f='';} else if(ch==='\n'){row.push(f);rows.push(row);row=[];f='';} else f+=ch; }
-    i++;
-  }
+    i++; }
   if(f.length||row.length){ row.push(f); rows.push(row); }
   return rows.filter(r=>r.some(c=>c.trim()!==''));
 }
 function importCSV(text){
-  const rows = parseCSV(text); if(!rows.length){ $('cNote').textContent='Empty file.'; return; }
-  const header = rows[0].map(h=>h.toLowerCase().trim());
-  const map = {}; COLS.forEach(c=>{ const al={name:['name','journalist','full name','contact'],outlet:['outlet','publication','media outlet','website','journal','source'],country:['country'],email:['email','e-mail','email address'],phone:['phone','mobile','tel','telephone'],notes:['notes','beat','note','description']}; map[c]=header.findIndex(h=>al[c].includes(h)); });
+  const rows=parseCSV(text); if(!rows.length){ $('cNote').textContent='Empty file.'; return; }
+  const header=rows[0].map(h=>h.toLowerCase().trim());
+  const al={name:['name','journalist','full name','contact'],outlet:['outlet','publication','media outlet','website','journal','source'],country:['country'],email:['email','e-mail','email address'],phone:['phone','mobile','tel','telephone'],notes:['notes','beat','note','description']};
+  const map={}; COLS.forEach(c=>map[c]=header.findIndex(h=>al[c].includes(h)));
   let added=0;
-  for(let r=1;r<rows.length;r++){ const row=rows[r]; const o={};
-    COLS.forEach(c=>{ o[c]= map[c]>=0 ? (row[map[c]]||'').trim() : ''; });
-    if(!o.name && !o.outlet && !o.email) continue;
-    CONTACTS.push(o); added++;
-  }
-  saveContacts(); renderContacts(); $('cNote').textContent='Imported '+added+' contact'+(added===1?'':'s')+'.';
+  for(let r=1;r<rows.length;r++){ const row=rows[r]; const o={id:'c_'+Math.random().toString(36).slice(2,9),type:cType};
+    COLS.forEach(c=>o[c]=map[c]>=0?(row[map[c]]||'').trim():''); if(!o.name&&!o.outlet&&!o.email) continue; CONTACTS.push(o); added++; }
+  saveContacts(); renderContacts(); renderMatrix(); $('cNote').textContent='Imported '+added+' '+(cType==='journal'?'journal':'journalist')+(added===1?'':'s')+'.';
 }
-function toCSV(rows){
-  const esc=v=>{ v=(v==null?'':String(v)); return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; };
-  return [COLS.join(','), ...rows.map(r=>COLS.map(c=>esc(r[c])).join(','))].join('\n');
-}
-function download(name, text){
-  const b=new Blob([text],{type:'text/csv'}); const u=URL.createObjectURL(b);
-  const a=el('a',{href:u,download:name}); document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(u);
-}
+function toCSV(rows){ const esc=v=>{ v=(v==null?'':String(v)); return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }; return [COLS.join(','),...rows.map(r=>COLS.map(c=>esc(r[c])).join(','))].join('\n'); }
+function download(name,text){ const b=new Blob([text],{type:'text/csv'}); const u=URL.createObjectURL(b); const a=el('a',{href:u,download:name}); document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(u); }
+document.querySelectorAll('#cType button').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('#cType button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); cType=b.dataset.t; renderContacts(); }));
 $('cImport').addEventListener('click',()=>$('cFile').click());
 $('cFile').addEventListener('change',e=>{ const f=e.target.files&&e.target.files[0]; if(f) f.text().then(importCSV); e.target.value=''; });
-$('cAdd').addEventListener('click',()=>{ CONTACTS.unshift({name:'',outlet:'',country:'',email:'',phone:'',notes:''}); saveContacts(); renderContacts(); });
-$('cExport').addEventListener('click',()=>{ download('universal-radar-contacts.csv', toCSV(CONTACTS)); });
-$('cTemplate').addEventListener('click',()=>{ download('contacts-template.csv', toCSV([{name:'Jane Doe',outlet:'Example Daily',country:'Egypt',email:'',phone:'',notes:'Health reporter'}])); });
+$('cAdd').addEventListener('click',()=>{ CONTACTS.unshift({id:'c_'+Math.random().toString(36).slice(2,9),type:cType,name:'',outlet:'',country:'',email:'',phone:'',notes:''}); saveContacts(); renderContacts(); renderMatrix(); });
+$('cExport').addEventListener('click',()=>download('universal-radar-'+cType+'s.csv',toCSV(CONTACTS.filter(c=>c.type===cType))));
+$('cTemplate').addEventListener('click',()=>download('contacts-template.csv',toCSV([{name:'Jane Doe',outlet:'Example Daily',country:'Egypt',email:'',phone:'',notes:'Health reporter'}])));
 
-/* ---------- nav ---------- */
+/* OCCASIONS */
+const OKEY='ur_occasions_v1', PKEY='ur_plan_v1';
+let OCC=[], PLAN={};
+function loadOcc(){ try{ OCC=JSON.parse(localStorage.getItem(OKEY)||'[]'); }catch(_){ OCC=[]; } try{ PLAN=JSON.parse(localStorage.getItem(PKEY)||'{}'); }catch(_){ PLAN={}; } }
+function saveOcc(){ try{ localStorage.setItem(OKEY,JSON.stringify(OCC)); localStorage.setItem(PKEY,JSON.stringify(PLAN)); }catch(_){} }
+const STATES=['none','planned','sent'];
+function renderMatrix(){
+  const box=$('matrix');
+  const people=CONTACTS.filter(c=>c.type==='journalist');
+  if(!OCC.length){ box.replaceChildren(el('div',{class:'empty'},'No occasions yet — add one above or load the sample set.')); return; }
+  if(!people.length){ box.replaceChildren(el('div',{class:'empty'},'Add journalists in Contacts to plan engagement.')); return; }
+  const head=el('tr',{},el('th',{style:'min-width:150px'},'Journalist'),...OCC.map(o=>el('th',{style:'text-align:center'},
+    el('div',{},o.name), o.date?el('div',{class:'muted',style:'font-weight:400;text-transform:none'},o.date):null,
+    el('button',{class:'btn sm',style:'margin-top:4px;padding:1px 6px',onclick:()=>{ OCC=OCC.filter(x=>x.id!==o.id); saveOcc(); renderMatrix(); }},'✕'))));
+  const rows=people.map(p=>el('tr',{},el('td',{style:'font-weight:600'},p.name||'(unnamed)'),
+    ...OCC.map(o=>{ const key=p.id+'|'+o.id; const st=PLAN[key]||'none'; return el('td',{style:'padding:5px'},
+      el('div',{class:'cell '+st,onclick:()=>{ const ni=(STATES.indexOf(st)+1)%3; if(STATES[ni]==='none') delete PLAN[key]; else PLAN[key]=STATES[ni]; saveOcc(); renderMatrix(); }}, st==='none'?'·':st)); })));
+  box.replaceChildren(el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...rows))));
+}
+$('occAdd').addEventListener('click',()=>{ const name=$('occName').value.trim(); if(!name) return; OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name,date:$('occDate').value.trim()}); $('occName').value='';$('occDate').value=''; saveOcc(); renderMatrix(); });
+$('occSample').addEventListener('click',()=>{ const s=[['New Year','2027-01-01'],['Ramadan','2027-02'],['Eid al-Fitr','2027-03-20'],['Eid al-Adha','2027-05-27'],['Coptic Christmas','2027-01-07']]; s.forEach(([n,d])=>{ if(!OCC.some(o=>o.name===n)) OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name:n,date:d}); }); saveOcc(); renderMatrix(); });
+
+/* NAV */
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
-  b.classList.add('active');
-  ['mentions','contacts','settings'].forEach(v=>$('view-'+v).classList.toggle('hide', v!==b.dataset.view));
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+  ['overview','mentions','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
+  if(b.dataset.view==='occasions') renderMatrix();
+  if(b.dataset.view==='contacts') renderContacts();
 }));
-$('search').addEventListener('input', renderMentions);
-$('srcFilter').addEventListener('change', renderMentions);
+$('search').addEventListener('input',renderMentions);
+$('entFilter').addEventListener('change',renderMentions);
+$('srcFilter').addEventListener('change',renderMentions);
 
-/* ---------- go ---------- */
-loadContacts(); renderContacts(); load();
-setInterval(load, 5*60*1000); // refresh mentions every 5 min while open
-
+/* GO */
+loadContacts(); loadOcc(); renderContacts(); load();
+setInterval(load,5*60*1000);
 </script>
 </body>
 </html>
