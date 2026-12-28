@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T16:42:25.925Z",
-  "total": 989,
+  "updatedAt": "2026-12-28T17:26:11.338Z",
+  "total": 991,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -10571,6 +10571,20 @@
       "collectedAt": "2026-12-28T11:41:32.408Z"
     },
     {
+      "id": "m_cGFjdCBpbmtlZCB0byBtYW51ZmFjdHVyZSB0eXBlIDIg",
+      "title": "Pact inked to manufacture type 2 diabetes medications in Saudi Arabia",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEkyUDFOSmZpZWVDVGNEbnVHMjVIYjlibFFmU2t2Zm1PbnRNY2tIUEFsQ2dsQjlvSmRZREY3TVhIb1NFTmxCWnNWNUp3WnZyRDNjWXZFSUdOcEFTZVVscHExQXpzV1FQc0pqYXZzLTZjR3I1cEZBS2h4Ql9aSFVWNlNTT2l4SnplZEhSS09FZ3J4TUxnUi1NZnBtOE1qdHUyakFENHRxak55QXRrUzZ6eVY2RUVUY2hJMkxXWXNqZm44cVk",
+      "source": "Saudi Gazette",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2023-11-19T08:00:00.000Z",
+      "summary": "Pact inked to manufacture type 2 diabetes medications in Saudi Arabia  Saudi Gazette",
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2026-12-28T17:26:11.090Z"
+    },
+    {
       "id": "m_cmFtZWRhIGdyb3VwIHJlcG9ydHMgNDMlIHJldmVudWUg",
       "title": "Rameda Group reports 43% revenue growth in Q3 2023",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb7ce046b1aeb8a1407689ef6e&url=https%3A%2F%2Fwww.dailynewsegypt.com%2F2023%2F11%2F15%2Frameda-group-reports-43-revenue-growth-in-q3-2023%2F&c=10602444677459905888&mkt=en-us",
@@ -13717,6 +13731,20 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_aW50ZWdyYXRlZCBwaGFybWEgcGFydG5lcnMgd2l0aCBz",
+      "title": "Integrated Pharma partners with Saudi SPIMACO. The deal will help IPS penetrate more markets",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMWd6RjkyR180a1ZLYmQ5U2xHd3BSbV9EUnh4Nm9LeFJPZ3VlVmQyRnhPdEpQSGdMNVM1OTlVN2VJVXBWMEhpM2N3bEgwNWlBUUdqaWQ5TG5PNkhCS1lhalNDcTlJTVYtb3hzb0tTY0ZPcnBhR0xaNXZjdw",
+      "source": "Businessnews.com.lb",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2016-01-25T08:00:00.000Z",
+      "summary": "Integrated Pharma partners with Saudi SPIMACO. The deal will help IPS penetrate more markets  Businessnews.com.lb",
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-28T17:26:11.090Z"
     },
     {
       "id": "m_cGhhcmNvIHBoYXJtYWNldXRpY2FscyBpbmMuIHJlcG9y",
