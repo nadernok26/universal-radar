@@ -242,17 +242,6 @@
       <div id="trSov"></div>
       <div class="legend" id="trSovLeg"></div>
     </div>
-    <div class="two" style="margin-top:14px">
-      <div class="panel">
-        <div class="ph"><h2>Brand volume</h2><span class="meta">mentions per day</span></div>
-        <div id="trVol"></div>
-      </div>
-      <div class="panel">
-        <div class="ph"><h2>Sentiment over time</h2><span class="meta">tone per day</span></div>
-        <div id="trSent"></div>
-        <div class="legend"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
-      </div>
-    </div>
     <div class="two3" style="margin-top:14px">
       <div class="panel">
         <div class="ph"><h2>⚠️ Active risks</h2><span class="meta">risk signals · last 14 days</span></div>
@@ -882,16 +871,6 @@ function renderTrends(){
   if(!series.length){ $('trSov').replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No dated mentions yet.')); $('trSovLeg').replaceChildren(); }
   else{ $('trSov').replaceChildren(multiLineChart(labels,series,{h:250}));
     $('trSovLeg').replaceChildren(...series.map(s=>el('span',{},el('i',{style:'background:'+s.color}),s.name))); }
-  // brand volume
-  const eva=topic?items.filter(i=>i.entity===topic):items;
-  $('trVol').replaceChildren(multiLineChart(labels,[{name:'volume',color:'#4338ca',fill:true,values:buckets.map(b=>countIn(eva,b))}]));
-  // sentiment over time (brand)
-  const evaP=eva.filter(i=>sentOf(i)==='positive'), evaU=eva.filter(i=>sentOf(i)==='neutral'), evaN=eva.filter(i=>sentOf(i)==='negative');
-  $('trSent').replaceChildren(multiLineChart(labels,[
-    {name:'positive',color:'#15803d',values:buckets.map(b=>countIn(evaP,b))},
-    {name:'neutral',color:'#94a3b8',values:buckets.map(b=>countIn(evaU,b))},
-    {name:'negative',color:'#b91c1c',values:buckets.map(b=>countIn(evaN,b))}
-  ]));
 }
 
 /* ---------- LEADERBOARD / INFLUENCE ---------- */
