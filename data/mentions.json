@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T15:46:55.013Z",
-  "total": 984,
+  "updatedAt": "2026-12-28T16:33:55.919Z",
+  "total": 988,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -3230,6 +3230,20 @@
         "Rameda"
       ],
       "collectedAt": "2026-12-28T11:41:32.094Z"
+    },
+    {
+      "id": "m_2KfZhdmJ2LEg2LnYstmF2Ykg2YXYrNin2YfYryDZidiz",
+      "title": "أمير عزمي مجاهد يستقر على تشكيل جهازه الفني المعاون في فاركو",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXX0dfNmp1TVQ1d3U3cXpGR24xSEhac3E5NEhoeHAyQWJmUFJEN0RjelhlQTR2VmNrRC0ybHEwM2pGS2xKaEg5Qkh4R3ZFRlJ4eGQzR1dR",
+      "source": "بوابة الأهرام",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "summary": "أمير عزمي مجاهد يستقر على تشكيل جهازه الفني المعاون في فاركو  بوابة الأهرام",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T16:33:55.875Z"
     },
     {
       "id": "m_Itix2KfZhdmJ2K/YpyIg2KrZgtix2LEg2KfZhNin2LPY",
@@ -9870,6 +9884,20 @@
       "collectedAt": "2026-12-28T11:41:32.071Z"
     },
     {
+      "id": "m_2YbYp9iv2Ykg2LLYryDYttivINmB2KfYsdmD2Ygg2KfZ",
+      "title": "نادي زد ضد فاركو النتيجة المباشرة, المواجهات المباشرة والتشكيلات",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qUHROaF9nOTZaWGc4MDlGSEhESEpWaVA3SEJOSjhDZmp6cWlXMjhkdTJSZkw2NmJUMlFleV9WaXlSd21fRkZsblpXcnBycnR5dFZIX2dlWEhRWG1EcU5DWmlQbnBJTzJLRlVqVVJnM1FRQjJiUWlKNlVn",
+      "source": "Sofascore",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2024-07-16T19:24:11.000Z",
+      "summary": "نادي زد ضد فاركو النتيجة المباشرة, المواجهات المباشرة والتشكيلات  Sofascore",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T16:33:55.476Z"
+    },
+    {
       "id": "m_YWwgYWhseSBmYyAtIHBoYXJjbyBmYywgMjgvMDYvMjAy",
       "title": "Al Ahly FC - Pharco FC, 28/06/2024 - Egyptian Premier League - Match sheet",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN2R0aEE0SGpDNjZrbTBvRmw0NFBGWHZMQTZldV9hUTZoaXpRTjFZYm9DY2pvYnQwY2Z1eWw2YW52Z0tkaFNYMndCUl9ZWm5OaUt1ZGpTcE9HTFRyMTh5eElmWU1NRklRbTZDdTM4NVdwdjBhanFTa3JPcjlMbVd6RHJCMA",
@@ -11625,6 +11653,21 @@
       "collectedAt": "2026-12-27T19:46:33.610Z"
     },
     {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyA6IDUg2LTYsdmD2KfY",
+      "title": "إيفا فارما : 5 شركات مصرية تنتج دواء مولنوبيرافير لعلاج كورونا |فيديو",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55Z3dia196Z2ZzclI3TlA0NjJTZjUwWFhjR3dmM1JFdVdwbGt3UTc2TjFFcy1oTzBlcGJva2tqNklyTm56b2xZ",
+      "source": "صدى البلد",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-01-28T08:00:00.000Z",
+      "summary": "إيفا فارما : 5 شركات مصرية تنتج دواء مولنوبيرافير لعلاج كورونا |فيديو  صدى البلد",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T16:32:45.020Z"
+    },
+    {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32LHYrSDZhdmI",
       "title": "إيفا فارما تطرح مولنوبيرافير في مصر.. و«علمية كورونا»: سيُسرع شفاء المرضى",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51VTFkRlRxcU1BbFJRR3JKNm9DUDdpVUtBRkdPT0dPMlJCSzkybHA2RGR4UWp4RnRQeFNkbUlpdjhtSWMxYi1n",
@@ -13367,6 +13410,20 @@
         "تىفا"
       ],
       "collectedAt": "2026-12-28T11:41:31.917Z"
+    },
+    {
+      "id": "m_Itin2YTYp9mC2KrYtdin2K/ZiSDYp9mE2LnYp9mE2YXZ",
+      "title": "\"الاقتصادى العالمى\" يختار \"ارمانيوس\" ضمن أبرز 100 قيادة عالمية تحت سن الـ40",
+      "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPLVpHNWNoS3JPZnVsWHpoZzV2RFdWZGU2bXluYzdGMnJuZFRTOHdnR09TY2N0dXBRWnJKWm9KekVZMThlVnFxeGJ4S29MZko5Mmd6RTQyMVFQemhtZW10aTk1SWsxMDBBb08wWGY1d3ZSUnVfZ0hBOEc2TC1nSDNZQ3pjbUtNei03QnRSM011R0Y3UVNNaHN3WktjcGZhRjBzTU1feTBkcnZkUHlGNFVkWHdmR0VKU01Id2NpUzlqZl8zcTNlVVl4RVkwNk5FX3RUYjloc2wzU3RXbTdfaU9SbGZ2T05ZVjJUdEh6RTI0MnJVb1M2YVJuSFNvbTVzajBPT1BiNC1yZXhSZFEwZkxySzB1NHFISDNCbE0xdUV6S3J4c0xUWk1qY01VWVladl9FQ2x3Sl9ZYm15VlVtLW93cnhCNHBJTkZBZEx1NFRJanM4N1RFS1VqRUJCZ09SRXlqY2tNMU9OZlhINU1hZmc0U0R6bU84ckZMTEtma3B6Z2puTzlXcHJrWE1Kemt1dWdoRFZyWGdQWkd1YXVoQXMzc295c1o3Y0V2ZndadHI2cU41ZTdvMUlMYldKRmR6SnlvSlBzcWJUQnVyVUtGa3Iya3AzUXAwUXFIWG5kS2xfcXVSSVI4aFctaGZmMGVjM2xCRkNtMzVBV1dNZ9IB9ANBVV95cUxPdlVMS2p2WGRGVjRDbGlCSjlUYktBczVzVnVnM18wejF2X1k2Mm5oSlV2QXV1T1F1NVFMNW5hQUZqY2dldXhEZkFsSEZFVFpYN0prNnNqT2VkRl9Hb0d6UFdoOTVhTk51VnVnT19FTXIzUkhxa3Uydk55d2pBZEJJR1FuYUpkVlY5X0VuNnpTTmZtYm83SHhpeThVdTN1LWl2STZoSHRiS2w0SzBIdjhJWTNPSHUwNEhoZjNGNU5WODFza1Q5NjBqbzZlQVI0Zjl1TVBpVEhsMTZmWnltTHZfbDlCWnlVWFpidENlQVBjRkhIZUcxbXpxMDVFQjlzQ2stdnZxX0E3akkzMUU3ZFF0QWVHR2F3cktlQ0ZGM0FIZ25DREhjUi05TlFtLU05SFJJRnF1ODhyeHM5ZTdTTHBkVkVIY1h6RU4zTHFpX3pwM1MyNjlqZ1JKOWNyOEZxMXA3MDM4bFEtZEVzU3k2a0FOMUhXdjU1VTNnYm1fWWVqWXhQeUVtSWNMOVJPeVZrOGNNZldjR2huQ3RmbGdOUVRQUTZCaUI2NHNhRWg0ay1vU3p0eXpadGFTYUY3WjV5MWluRGZrSFlrdkY4OVAxRWpfMVU4Y3pWd01nR1dnbXIxV1MxenREOFlpakx2WlRVQXlLdUgwcg",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2018-05-10T07:00:00.000Z",
+      "summary": "\"الاقتصادى العالمى\" يختار \"ارمانيوس\" ضمن أبرز 100 قيادة عالمية تحت سن الـ40  اليوم السابع",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T16:32:45.020Z"
     },
     {
       "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYs9iq2KvZ",
