@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T20:38:26.292Z",
-  "total": 1027,
+  "updatedAt": "2026-12-28T20:46:35.251Z",
+  "total": 1029,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -588,7 +588,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.085Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -3487,7 +3487,7 @@
       ],
       "collectedAt": "2026-12-28T10:17:33.863Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 4,
       "risk": [],
       "themes": []
     },
@@ -3655,7 +3655,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -3916,7 +3916,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Leadership & people",
@@ -4345,7 +4345,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -4480,7 +4480,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.085Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -4628,7 +4628,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.818Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -4646,7 +4646,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -5007,7 +5007,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.987Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -5025,7 +5025,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Product & launches"
@@ -5176,7 +5176,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -5344,7 +5344,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "R&D & clinical"
@@ -5704,7 +5704,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.406Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -6775,7 +6775,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -6891,7 +6891,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.086Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -6927,7 +6927,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "negative",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -7037,7 +7037,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -7073,7 +7073,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.978Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Pricing & access"
@@ -7149,7 +7149,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.031Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Financial"
@@ -7923,7 +7923,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.250Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Partnerships & deals"
@@ -8435,7 +8435,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.203Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -8781,6 +8781,28 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YTYp9mJ2YUg2qTYs9iqINiq2LnYqtiy2YUg2KfZhti0",
+      "title": "لايم ڤست تعتزم إنشاء مصنع أدوية في السعودية باستثمارات 70 مليون دولار",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQM0FEYzZ4Ul84MVM3WHlSWWlMcWlzampkU05jajlJNEduQlBCU24wcU5PUzdtakZNMXJ1ZWYyeVR1WG9wOXBlSHpPVFc2QWhmZ01JRUxnRXBRQ3ozanlBc2o1TUc1Uk1zWm9SVHVtelZkYU9YbnV4X21OQi1oQTZhY3dCaWJoWFBBQWR6RDB4Rnh3OUF6aV9fNnhCdWk5amFWNk1ON0lITDlfMklNYU43a016aVlsdEJyVnJJZXlxaDVYNFZ2NU1XeW9vYW5GbEFpZ25xTlRtT09zR1FCN01jVEdLZDAzT1JSenkwUV9kMlVRM1dDUG5semdWU05VcXR2OXQ2VmVGRmZzN0ozRU9hdXpXbENpZnVuWmo0NGY5Y21XSUd4ODdvNkMwWWhuSjRVVS01cFB0NExkX3hmYUxySnhQRDBzU3NHQ1BSRUdDMWQ2YWdYM0E",
+      "source": "جريدة حابي",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-06-10T07:00:00.000Z",
+      "summary": "لايم ڤست تعتزم إنشاء مصنع أدوية في السعودية باستثمارات 70 مليون دولار  جريدة حابي",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "Financial",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2026-12-28T20:46:34.974Z"
     },
     {
       "id": "m_2KrZiNi32YnZhiDYtdmG2KfYudmHINin2YTYr9mI2KfY",
@@ -9131,7 +9153,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:33.607Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Exports & expansion",
@@ -10288,7 +10310,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.251Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -11188,7 +11210,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:31.659Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Leadership & people"
@@ -11360,7 +11382,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.808Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -11470,7 +11492,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.987Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -12095,7 +12117,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.038Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "R&D & clinical"
@@ -12527,7 +12549,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.955Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Exports & expansion"
@@ -12798,7 +12820,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:31.662Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -12853,7 +12875,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.988Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -13503,7 +13525,7 @@
       ],
       "collectedAt": "2026-12-28T10:28:09.389Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 4,
       "risk": [],
       "themes": []
     },
@@ -14303,7 +14325,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.918Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Product & launches"
@@ -14672,7 +14694,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.056Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -14954,7 +14976,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:33.609Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -14972,7 +14994,7 @@
       ],
       "collectedAt": "2026-12-27T20:54:57.849Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Financial"
@@ -15436,7 +15458,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:31.662Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -15576,7 +15598,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.917Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -15692,7 +15714,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.001Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -15819,7 +15841,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.423Z",
       "sentiment": "positive",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Leadership & people"
@@ -16032,7 +16054,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:31.662Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -16309,7 +16331,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:33.974Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -16655,7 +16677,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.856Z",
       "sentiment": "positive",
-      "reach": 4,
+      "reach": 5,
       "risk": [],
       "themes": [
         "Product & launches",
@@ -16948,7 +16970,7 @@
       ],
       "collectedAt": "2026-12-27T20:54:57.461Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [
         "Regulatory"
       ],
@@ -16968,7 +16990,7 @@
       ],
       "collectedAt": "2026-12-27T19:46:33.610Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": [
         "Product & launches"
@@ -17596,6 +17618,26 @@
       "themes": []
     },
     {
+      "id": "m_2KfZhNmF2K3Zg9mF2Ycg2KfZhNis2YbYp9im2YnZhyDZ",
+      "title": "المحكمة الجنائية في ليون تنظر في قضية ناشطة تدعو إلى مقاطعة منتجات شركة \"تيفا\" الإسرائيلية",
+      "link": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxQNm1uNTI1YTBiZXNaY3BTZ1d2LXN0b1B5NjdLY1VISURhSWQ5TW5zaFVTT1RlZDZVeXY5TU1Fa1ltZDZ4QkJWTDBqN2szRlFDaF9uQ0o0M3RSUUJDZWpoZkIxdmpBNzB0cjhPcWFDRlpIbm9ULTM1Rmh3bjZELXdjZ3d1Z0JmOVNPMVZBaXp5VG51d28tQi0yWS0yOHRGLTdPMWlvSGJydEZ2R3ZTQ0FnZHk2ajduYWV0NUZCcVVUWXBZZVhhbjVHNEhLdHIzT3lFTVZORGg5MFNqVlY5dXBCOWp2N0VoMUFuMEQxcjJoY3lYX3Azc0t0N3VMdGI2blEzdDRLYmFaaXNKRXVONGhDY1E5Z1BGdm9KeWY0d3d3RGRTLW9lb3F6ZmNGUmhYODFxeXFHdUY5eVRQMkFXTGtCbkY5WmtOcW1tR0VFYTNyWnE4ajlIWU54dlBBd0M3QVlxTm4teV9JZ01fV29ZYVZxMzFzRTk0NFBvazU3dnVKcDNXYlhtYTltSEJjM29RTnE0LUZqOVNadE5TYnFhSDdzcmxjZGIyeVl2YXVtaGZmeVZwYzYteGU0NGtmWHdXdEQ4YU4yT2M5X1U5TnJXQkRIR0xoY3pELU1iTzdPUGZBT2JOdjJIdkJPY1pyZUlBX2tUejRsRlVNcEZNRE5RRHF5R2c3RG5YdlpfZUZQaHVZeHE2eE1CMnM3OXFVRWNEQTd5d3JBT1FHZ1dHcWdIbEVITERsX3NNejhfaEtoaG5yZG5IWVVENGtRQXF1dlp6UVcwTVZIQjVFRHhtS21Ma2IzQXA5UVpJX1BUbzRoUDktNUE5RUh1NS02UWRXbG1HSmY3c0hqcEVudnRLNTFpRXY4dFlZVG1LaVd4N016M1lmb1FnYTN1ck9sS3NoR1hSUkI5NG9SRHl3U285RVVZY2JrX0E5bFJldmVDSF8zZlBjN083Q1laODlzVjdn",
+      "source": "France 24",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2021-03-16T07:00:00.000Z",
+      "summary": "المحكمة الجنائية في ليون تنظر في قضية ناشطة تدعو إلى مقاطعة منتجات شركة \"تيفا\" الإسرائيلية  France 24",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [
+        "Legal"
+      ],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-28T20:46:34.775Z"
+    },
+    {
       "id": "m_wqvYp9mE2YXZh9mGINin2YTYtdit2YnZh8K7INiq2LnZ",
       "title": "«المهن الصحية» تعلن عن سحب وتعليق تسجيل مستحضر دوائي «Proton E.C.Tab» من إنتاج شركة «SPIMACO»",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2c2lhNGVDeUg1N3VadnppeEtreW5SMkJNYmdnNS1CVjRyV1RlWDR5dGJ5LVRHMmlJVDQyN0Y1VGZscTk3dXQ2eVNxcEtHTlRvZ0pZR1N1WkdpZTZNSEJIdnl30gFoQVVfeXFMTjV1bDlpTVBmZzk4akRBM1pTb19KanhYeEpfc3c0bnNuejFsSUc5aUNoZW5oeUpZV0VEaXpnWnZWbWc4ZXRTamVXRTc1NHZSUG03RU43dVJVenFyVGRnaFY4ZW5OOTM3T0k",
@@ -17842,7 +17884,7 @@
       ],
       "collectedAt": "2026-12-28T10:16:18.144Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 3,
       "risk": [],
       "themes": []
     },
@@ -18953,7 +18995,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.251Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -19410,7 +19452,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:31.943Z",
       "sentiment": "neutral",
-      "reach": 4,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
