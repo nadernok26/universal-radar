@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T18:34:51.231Z",
-  "total": 1017,
+  "updatedAt": "2026-12-28T18:39:58.176Z",
+  "total": 1019,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -793,6 +793,20 @@
       "collectedAt": "2026-12-28T11:41:32.071Z"
     },
     {
+      "id": "m_2KrYrdiw2YnYsSDYsdiz2YXZiSDZhdmGIDcg2KfYr9mI",
+      "title": "تحذير رسمي من 7 أدوية مغشوشة وغير مسجلة.. تعرف عليها",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32acb6c04e470cacd059103ce64e10&url=https%3A%2F%2Fwww.masrawy.com%2Fnews%2Fnews_egypt%2Fdetails%2F2026%2F12%2F24%2F3098619%2F%25D8%25AA%25D8%25AD%25D8%25B0%25D9%258A%25D8%25B1-%25D8%25B1%25D8%25B3%25D9%2585%25D9%258A-%25D9%2585%25D9%2586-7-%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D9%2585%25D8%25BA%25D8%25B4%25D9%2588%25D8%25B4%25D8%25A9-%25D9%2588%25D8%25BA%25D9%258A%25D8%25B1-%25D9%2585%25D8%25B3%25D8%25AC%25D9%2584%25D8%25A9-%25D8%25AA%25D8%25B9%25D8%25B1%25D9%2581-%25D8%25B9%25D9%2584%25D9%258A%25D9%2587%25D8%25A7&c=955321625066124748&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-24T01:57:00.000Z",
+      "summary": "أصدرت هيئة الدواء المصرية عددا من التحذيرات خلال شهر ديسمبر الجاري بشأن تداول مستحضرات دوائية وعبوات مجهولة المصدر وغير مسجلة | مصراوي ...",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T18:38:46.790Z"
+    },
+    {
       "id": "m_Itiz2KjZidmF2KfZg9mIIiDYqtiu2YHYtiDZgtmJ2YXZ",
       "title": "\"سبيماكو\" تخفض قيمة الاستحواذ على 12% إضافية من \"عناية\" إلى 11.68 مليون دولار",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aec51fa495cab78a397aa501bcc&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fcompanies%2F2026%2F12%2F24%2F%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D8%25AA%25D8%25AE%25D9%2581%25D8%25B6-%25D9%2582%25D9%258A%25D9%2585%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AD%25D9%2588%25D8%25A7%25D8%25B0-%25D8%25B9%25D9%2584%25D9%2589-12-%25D8%25A7%25D8%25B6%25D8%25A7%25D9%2581%25D9%258A%25D8%25A9-%25D9%2585%25D9%2586-%25D8%25B9%25D9%2586%25D8%25A7%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2589-1168-%25D9%2585%25D9%2584%25D9%258A%25D9%2588%25D9%2586-%25D8%25AF%25D9%2588%25D9%2584%25D8%25A7%25D8%25B1&c=17339880635016384522&mkt=en-us",
@@ -875,6 +889,20 @@
         "gennvax"
       ],
       "collectedAt": "2026-12-28T13:57:06.919Z"
+    },
+    {
+      "id": "m_2K7Yp9mF2KfYqiDYp9mE2K/ZiNin2KEuLiDZhdi52LHZ",
+      "title": "خامات الدواء.. معركة مصر للاستقلال الصناعى",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32acb6c04e470cacd059103ce64e10&url=https%3A%2F%2Falborsaanews.com%2F2026%2F12%2F23%2F2015647&c=2736095680064779669&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-23T12:46:00.000Z",
+      "summary": "بين فاتورة استيراد تتجاوز مليارى دولار، ومصانع قد يستغرق استرداد رأسمالها 8 سنوات، تخوض مصر اختباراً صعباً لتوطين خامات الدواء؛ حيث تتطلع إلى تصنيع 50 مادة فعالة، تمثل 78% من الوارد بحلول 2030.",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T18:38:46.790Z"
     },
     {
       "id": "m_cHlyYW1pZHMgZmMgdnMgcGhhcmNvIGZjIGxpdmUgc2Nv",
@@ -6340,10 +6368,10 @@
     {
       "id": "m_2KrZiNi32YnZhiDYtdmG2KfYudmHINin2YTYr9mI2KfY",
       "title": "توطين صناعة الدواء.. أولوية حكومية \n\nشاهد هذا الفيديو من داخل مصنع \"جلوبال أدفانسد للأدوية\" بمدينة ٦ أكتوبر، وجولة لرئيس مجلس الوزراء لمتابعة أنشطة الاستثمارات الدوائية لتوطين الصناعة وتقليل الاعتماد على استيراد الأدوية.\n\n#المركز_الإعلامي_لمجلس_الوزراء \n#رئاسة_مجلس_الوزراء",
-      "link": "https://news.google.com/rss/articles/CBMinAVBVV95cUxQNzdYX25NYjZtR05hd1NldDh4WExySkVvNm5TMFNrdzdNWUJLQnpLR3prdWZNUFdnWWh5WFNVYTBxOHRHdzBnTG9hTWRVSkZ4a0drc3FjUlJSemNBQmVCVjctalhiWjhQWEw3SjR1T2I1TzVpN0o5TWM3dWM5ejVTOEkzVmdOeDZrRnNaZnZ0ejhvNlpNMmxiX0xKMFYtZGpEUHNTR1FKby0yeUZ3V0FRNjhMZ1E3YVBRaEVJOHB0RnFabHZSQmlTQWNhWmlmbVRGMWVNT0RXcHNtRWQ3d0pUTFA0V29fREtlanVZbzRBRXBDT2c1T1JCUE9HdTRTUUotcnQ0U3dmSndaeDRWWjhWcGhPaGpobm8zNkhyMzlUY085dWYyWnBZbkV3aThJRGFfZS1YUUZLQVZOSW5CQ0NMaV82Rnp0U254YjRxckhLcmR5NXBpR0owRmVpVkM1YjdQWmhNeTVXcDBuTmYzTjRHZlpzNDViVUNEczhVNFZON2pwVVM1Vm5hQ1BEVDl1cEJlSEUwWDNfSTVXV18xUm9xRDFuNFlnR28wa01kam9KSV9XMmhxSjNyY1R2WmpoU094YUJIbE56SkRvR3BHOXB3aU5ZcjZCQ0JCRU95YWlqSHlDQXdGV2lYTlRNU2xZREZQR29Lb0VNRXhkbkxYdmxKUVN5ekM1MWFGbVI3dW5nbEljdGRwcjZrQUlfY1B6VXUtMGwwZFdfUWNzN3ZVZG9XeHVMb3hfeThqVll4SzJJWkhja2J5dUJrNGlTSW1Hbl8tVmplOEtPVi1lYjVMN1BNTElIQ3FzOFB5ckpUOGoxVV81MjVnZ0FJS2VUeUh4U2RWNjUwYmxrUnZvazlDUDlaXzhpSE5oZ2VsVnRsVg",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32acb6c04e470cacd059103ce64e10&url=https%3A%2F%2Fwww.almasryalyoum.com%2Fnews%2Fdetails%2F4419057&c=3748283812002795836&mkt=en-us",
       "source": "Facebook",
       "author": "",
-      "entity": "Global Napi",
+      "entity": "EVA Pharma",
       "publishedAt": "2026-06-08T07:00:00.000Z",
       "summary": "توطين صناعة الدواء.. أولوية حكومية \n\nشاهد هذا الفيديو من داخل مصنع \"جلوبال أدفانسد للأدوية\" بمدينة ٦ أكتوبر، وجولة لرئيس مجلس الوزراء لمتابعة أنشطة الاستثمارات الدوائية لتوطين الصناعة وتقليل الاعتماد على استيراد الأدوية.\n\n#المركز_الإعلامي_لمجلس_الوزراء \n#رئاسة_مجلس_الوزراء  Facebook",
       "matched": [
