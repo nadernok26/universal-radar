@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T04:58:55.664Z",
-  "total": 189,
+  "updatedAt": "2026-12-28T05:57:10.208Z",
+  "total": 191,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -1127,6 +1127,21 @@
       "collectedAt": "2026-12-27T20:44:09.329Z"
     },
     {
+      "id": "m_ZXZhIHBoYXJtYSAmIHBvcnRvbiBhZHZhbmNlZCBzb2x1",
+      "title": "EVA Pharma & Porton Advanced Solutions ink MoU to expand CAR T-cell therapy access in Middle East and Africa",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f9ef07be4328a202393c4db060af&url=https%3A%2F%2Fwww.pharmabiz.com%2FNewsDetails.aspx%3Faid%3D178766%26sid%3D2&c=459276203783328142&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-06-27T08:59:00.000Z",
+      "summary": "EVA Pharma, one of the leading pharmaceutical companies driving healthcare innovation and access across the Middle East and Africa, and Porton Advanced Solutions, a global leading cell and gene ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T05:55:59.851Z"
+    },
+    {
       "id": "m_cG9ydG9uIGFkdmFuY2VkIGFuZCBldmEgcGhhcm1hIGNv",
       "title": "Porton Advanced and EVA Pharma collaborate for CAR T-cell therapies",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b317899112b4ea38174b8d545473eda&url=https%3A%2F%2Ffinance.yahoo.com%2Fnews%2Fporton-advanced-eva-pharma-collaborate-093959184.html&c=1766077055676627824&mkt=en-us",
@@ -1155,6 +1170,21 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T20:44:09.329Z"
+    },
+    {
+      "id": "m_cG9ydG9uIGFkdmFuY2VkIGFuZCBldmEgcGhhcm1hIHNp",
+      "title": "Porton Advanced and EVA Pharma Sign MOU to Expand CAR T-Cell Therapy Access in The Middle East and Africa",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f9ef07be4328a202393c4db060af&url=https%3A%2F%2Fwww.prnewswire.com%2Fnews-releases%2Fporton-advanced-and-eva-pharma-sign-mou-to-expand-car-t-cell-therapy-access-in-the-middle-east-and-africa-302491979.html&c=3092341852945012842&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-06-26T07:01:00.000Z",
+      "summary": "EVA Pharma is one of the fastest-growing healthcare companies in the Middle East and Africa, with an extensive pan-African presence, while operating in more than 70 countries worldwide. For more ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T05:55:59.850Z"
     },
     {
       "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2LPYqtmH2K/Z",
