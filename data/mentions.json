@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T07:07:34.500Z",
-  "total": 191,
+  "updatedAt": "2026-12-28T08:41:55.511Z",
+  "total": 192,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -1530,6 +1530,20 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_cGF0aGJyZWFraW5nIGhpdiBkcnVn4oCZcyBnZW5lcmlj",
+      "title": "Pathbreaking HIV drug’s generic version to be made in India",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXRDNWZRQlViZnNteXQyWGdsR1o4R01mWXluUGhKTUVCUnZ4VlRZNkdxMHp5VnVpWUhDbzZOQy1QVl96SGFFUVhBV2ZXOFA5aXlCaFBWdWxxNHJDQjBCUzVnZHkzcnI3NFJGUGZ4eWZ5VkdwdFFiV1BNWVA4M1AzeFFqRmt0aFhaWTlYRw",
+      "source": "Asia News Network",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-14T07:00:00.000Z",
+      "summary": "Pathbreaking HIV drug’s generic version to be made in India  Asia News Network",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T08:40:55.906Z"
     },
     {
       "id": "m_ZXZhIHBoYXJtYSwgZ2lsZWFkIHNpZ24gZGVhbCB0byBi",
