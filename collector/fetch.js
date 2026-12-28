@@ -212,6 +212,8 @@ function withTimeout(p, ms) {
   return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('hard timeout')), ms))]);
 }
 function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+// ALERT_EMAIL may be a single address or a comma-separated list; returns an array.
+function recipients() { return (process.env.ALERT_EMAIL || '').split(',').map(s => s.trim()).filter(Boolean); }
 
 // Crisis alert via Telegram (secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID).
 async function sendTelegram(items, cfg) {
@@ -231,8 +233,8 @@ async function sendTelegram(items, cfg) {
 
 // Crisis alert via email using Resend (secrets RESEND_API_KEY + ALERT_EMAIL; optional ALERT_FROM).
 async function sendEmailAlert(items, cfg) {
-  const key = process.env.RESEND_API_KEY, to = process.env.ALERT_EMAIL;
-  if (!key || !to) return false;
+  const key = process.env.RESEND_API_KEY, to = recipients();
+  if (!key || !to.length) return false;
   const from = process.env.ALERT_FROM || 'Universal Radar <onboarding@resend.dev>';
   const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
   const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
@@ -248,8 +250,8 @@ async function sendEmailAlert(items, cfg) {
 
 // Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
 async function sendAgentMail(items, cfg) {
-  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID, to = process.env.ALERT_EMAIL;
-  if (!key || !inbox || !to) return false;
+  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID, to = recipients();
+  if (!key || !inbox || !to.length) return false;
   const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
   const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
   const text = items.slice(0, 15).map(i => `- ${i.title} (${i.source || 'Web'})${i.author ? ' · ' + i.author : ''}\n  ${i.link || ''}`).join('\n');
