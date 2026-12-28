@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T19:41:30.960Z",
-  "total": 1022,
+  "updatedAt": "2026-12-28T19:50:40.415Z",
+  "total": 1023,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -8756,6 +8756,23 @@
       "collectedAt": "2026-12-28T15:41:30.951Z",
       "sentiment": "positive",
       "reach": 1
+    },
+    {
+      "id": "m_cmFzaGEgYWJvZWxoYXNzYW46IHByb3VkbHkgbGVhcm5p",
+      "title": "Rasha Aboelhassan: Proudly Learning the History of EVA Pharma with Riad Armanious",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BYUFLZllyOU9wS0R6TldCTGRKRTUybW4xX0o3R1VyWmNSbXJKQ21yajJLU1pDMWhVdTdHYkFuRWlxS1Jnb0J4T2xoZEpHZUNlc1ZjeU92V0FXeVZUTTV5U2xCNA",
+      "source": "Oncodaily",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-05T08:00:00.000Z",
+      "summary": "Rasha Aboelhassan: Proudly Learning the History of EVA Pharma with Riad Armanious  Oncodaily",
+      "sentiment": "neutral",
+      "reach": 1,
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T19:49:28.978Z"
     },
     {
       "id": "m_2YHYp9ix2YPZiCAyIC0gMCDYqtmE2YnZgdmI2YbYp9iq",
