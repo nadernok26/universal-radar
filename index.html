@@ -440,14 +440,23 @@ let fromDate = '', toDate = '', mentionsInit = false;
 let curEntity = '';
 let dashFrom = '', dashTo = '';
 let ovChart = { labels: [], series: [] }, trChart = { labels: [], series: [] };
-function dashRange(){
+// Build buckets covering the WHOLE selected period; switch day→week→month so it stays legible.
+function periodBuckets(){
   let start=dashFrom, end=dashTo;
   if(!start||!end){ end=todayKey(); start=new Date(Date.now()-29*86400000).toISOString().slice(0,10); }
   if(start>end){ const t=start; start=end; end=t; }
-  const days=[]; const sD=new Date(start+'T00:00:00Z'), eD=new Date(end+'T00:00:00Z');
-  for(let d=new Date(sD); d<=eD && days.length<400; d.setUTCDate(d.getUTCDate()+1)) days.push(d.toISOString().slice(0,10));
-  return days.length>120 ? days.slice(days.length-120) : days;
+  const sD=new Date(start+'T00:00:00Z'), eD=new Date(end+'T00:00:00Z');
+  const totalDays=Math.round((eD-sD)/86400000)+1;
+  const step = totalDays<=92 ? 1 : totalDays<=400 ? 7 : 30;   // day / week / month
+  const endMs=eD.getTime()+86400000;
+  const buckets=[];
+  for(let d=new Date(sD); d.getTime()<endMs && buckets.length<260; d.setUTCDate(d.getUTCDate()+step)){
+    const bs=d.getTime(), be=Math.min(bs+step*86400000, endMs);
+    buckets.push({ key:new Date(bs).toISOString().slice(0,10), start:bs, end:be });
+  }
+  return { buckets, step };
 }
+function countIn(items,b){ return items.filter(i=>{ const t=new Date(i.publishedAt).getTime(); return t>=b.start && t<b.end; }).length; }
 function slug(s){ return String(s||'radar').replace(/[^a-z0-9]+/gi,'-').toLowerCase().replace(/^-|-$/g,''); }
 function rangeDays(n){
   if(n>0) return lastNDays(n);
@@ -569,10 +578,10 @@ function renderOverview(){
   const items=DATA.items||[];
   const topic=DATA.topic||CFG.topic||'';
   const eva = topic ? items.filter(i=>i.entity===topic) : items;
-  const days=dashRange();
-  const counts=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk).length);
-  ovChart={labels:days, series:[{name:(topic||'Brand')+' mentions',color:'#4338ca',values:counts}]};
-  $('chartTime').replaceChildren(lineChart(days,counts));
+  const {buckets}=periodBuckets(); const labels=buckets.map(b=>b.key);
+  const counts=buckets.map(b=>countIn(eva,b));
+  ovChart={labels, series:[{name:(topic||'Brand')+' mentions',color:'#4338ca',values:counts}]};
+  $('chartTime').replaceChildren(lineChart(labels,counts));
   renderSentBreak(eva);
   // SoV
   const order=entityOrder(items);
@@ -857,28 +866,25 @@ function lastNDays(n){ const days=[]; for(let i=n-1;i>=0;i--) days.push(new Date
 function renderTrends(){
   const items=DATA.items||[];
   const topic=DATA.topic||CFG.topic||'';
-  const days=dashRange();
+  const {buckets}=periodBuckets(); const labels=buckets.map(b=>b.key);
   // SoV over time: top entities by total
   const order=entityOrder(items);
   const totals={}; items.forEach(i=>{ totals[i.entity]=(totals[i.entity]||0)+1; });
   const top=order.filter(e=>totals[e]).slice(0,6);
-  const series=top.map((e,idx)=>({name:e,color:PALETTE[idx%PALETTE.length],
-    values:days.map(dk=>items.filter(i=>i.entity===e && dayKey(i.publishedAt)===dk).length)}));
-  trChart={labels:days, series};
+  const series=top.map((e,idx)=>{ const ei=items.filter(i=>i.entity===e); return {name:e,color:PALETTE[idx%PALETTE.length], values:buckets.map(b=>countIn(ei,b))}; });
+  trChart={labels, series};
   if(!series.length){ $('trSov').replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No dated mentions yet.')); $('trSovLeg').replaceChildren(); }
-  else{ $('trSov').replaceChildren(multiLineChart(days,series,{h:250}));
+  else{ $('trSov').replaceChildren(multiLineChart(labels,series,{h:250}));
     $('trSovLeg').replaceChildren(...series.map(s=>el('span',{},el('i',{style:'background:'+s.color}),s.name))); }
   // brand volume
   const eva=topic?items.filter(i=>i.entity===topic):items;
-  $('trVol').replaceChildren(multiLineChart(days,[{name:'volume',color:'#4338ca',fill:true,values:days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk).length)}]));
+  $('trVol').replaceChildren(multiLineChart(labels,[{name:'volume',color:'#4338ca',fill:true,values:buckets.map(b=>countIn(eva,b))}]));
   // sentiment over time (brand)
-  const sPos=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk && sentOf(i)==='positive').length);
-  const sNeu=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk && sentOf(i)==='neutral').length);
-  const sNeg=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk && sentOf(i)==='negative').length);
-  $('trSent').replaceChildren(multiLineChart(days,[
-    {name:'positive',color:'#15803d',values:sPos},
-    {name:'neutral',color:'#94a3b8',values:sNeu},
-    {name:'negative',color:'#b91c1c',values:sNeg}
+  const evaP=eva.filter(i=>sentOf(i)==='positive'), evaU=eva.filter(i=>sentOf(i)==='neutral'), evaN=eva.filter(i=>sentOf(i)==='negative');
+  $('trSent').replaceChildren(multiLineChart(labels,[
+    {name:'positive',color:'#15803d',values:buckets.map(b=>countIn(evaP,b))},
+    {name:'neutral',color:'#94a3b8',values:buckets.map(b=>countIn(evaU,b))},
+    {name:'negative',color:'#b91c1c',values:buckets.map(b=>countIn(evaN,b))}
   ]));
 }
 
