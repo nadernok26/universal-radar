@@ -63,9 +63,18 @@
   .kpis{grid-template-columns:repeat(6,1fr)}
   @media(max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}}
-  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px 16px;transition:transform .12s,box-shadow .12s}
+  .kpi{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px 16px;transition:transform .12s,box-shadow .12s}
   .kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(15,23,42,.08)}
   .kpi .n{font-size:25px;font-weight:720;letter-spacing:-.03em;line-height:1}
+  .kpi .kx{position:absolute;top:8px;right:8px;display:none;gap:4px}
+  .kpi:hover .kx{display:flex}
+  .kpi .kx button{border:1px solid var(--line);background:#fff;border-radius:6px;font-size:10px;font-weight:700;padding:2px 6px;cursor:pointer;color:var(--muted);line-height:1.4}
+  .kpi .kx button:hover{color:var(--ink);border-color:#cbd5e1}
+  .phtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .seg.sm{padding:2px}
+  .seg.sm button{padding:4px 9px;font-size:12px}
+  .btn.xs{padding:4px 9px;font-size:11.5px}
+  .brandseg{flex-wrap:wrap}
   .kpi .l{font-size:11px;color:var(--muted);margin-top:6px;font-weight:650;text-transform:uppercase;letter-spacing:.03em}
   .kpi .d{font-size:11px;font-weight:650;margin-top:3px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
@@ -152,9 +161,13 @@
   details.adv[open]>summary::before{content:'▾ '}
   details.adv .advbody{padding:0 16px 16px}
   @media print{
-    .side,.topline,.bar,.scan,.live,.note,#view-settings,#view-contacts,#view-occasions,.exp,.btn{display:none !important}
+    .side,.topline,.bar,.scan,.live,.note,#view-settings,#view-contacts,#view-occasions,.exp,.btn,.phtools,.kx{display:none !important}
     body{background:#fff} .panel{box-shadow:none;border-color:#ccc;break-inside:avoid} .content{padding:0}
     .view.hide{display:none !important}
+    body.printing-one *{visibility:hidden !important}
+    body.printing-one .printing-target,body.printing-one .printing-target *{visibility:visible !important}
+    body.printing-one .printing-target{position:absolute;left:0;top:0;width:100%;box-shadow:none}
+    body.printing-one .printing-target .kx,body.printing-one .printing-target .phtools{display:none !important}
   }
 </style>
 </head>
@@ -184,8 +197,16 @@
   <section class="view" id="view-overview">
     <div class="grid kpis" id="kpis"></div>
     <div class="two3" style="margin-top:13px">
-      <div class="panel">
-        <div class="ph"><h2>Mentions over time</h2><span class="meta" id="ovTimeMeta">last 14 days</span></div>
+      <div class="panel" id="ovTimePanel">
+        <div class="ph"><h2>Mentions over time</h2>
+          <div class="phtools">
+            <div class="seg sm" id="ovRange">
+              <button data-d="7">7d</button><button data-d="14" class="active">14d</button><button data-d="30">30d</button><button data-d="90">90d</button><button data-d="0">All</button>
+            </div>
+            <button class="btn xs" id="ovCsv" title="Export the chart data as CSV">↓ CSV</button>
+            <button class="btn xs" id="ovPdf" title="Print or save the chart as PDF">↓ PDF</button>
+          </div>
+        </div>
         <div id="chartTime"></div>
       </div>
       <div class="panel">
@@ -206,9 +227,9 @@
   </section>
 
   <section class="view hide" id="view-mentions">
+    <div class="seg brandseg" id="brandChips" style="margin-bottom:12px"></div>
     <div class="bar">
       <input id="search" type="search" placeholder="Filter by word, title or source…" autocomplete="off">
-      <select id="entFilter"><option value="">All entities</option></select>
       <select id="srcFilter"><option value="">All sources</option></select>
       <select id="sentFilter"><option value="">All tones</option><option value="positive">Positive</option><option value="neutral">Neutral</option><option value="negative">Negative</option></select>
     </div>
@@ -232,8 +253,16 @@
   </section>
 
   <section class="view hide" id="view-trends">
-    <div class="panel">
-      <div class="ph"><h2>Share of Voice over time</h2><span class="meta">daily mentions · you vs competitors</span></div>
+    <div class="panel" id="trSovPanel">
+      <div class="ph"><h2>Share of Voice over time</h2>
+        <div class="phtools">
+          <div class="seg sm" id="trRange">
+            <button data-d="7">7d</button><button data-d="14">14d</button><button data-d="30" class="active">30d</button><button data-d="90">90d</button><button data-d="0">All</button>
+          </div>
+          <button class="btn xs" id="trCsv" title="Export the chart data as CSV">↓ CSV</button>
+          <button class="btn xs" id="trPdf" title="Print or save the chart as PDF">↓ PDF</button>
+        </div>
+      </div>
       <div id="trSov"></div>
       <div class="legend" id="trSovLeg"></div>
     </div>
@@ -401,6 +430,31 @@ const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
 let CFG = {}, DATA = { items: [] }, REPORTS = { reports: [] }, HEALTH = {};
 let fromDate = '', toDate = '', mentionsInit = false;
+let ovDays = 14, trDays = 30, curEntity = '';
+let ovChart = { labels: [], series: [] }, trChart = { labels: [], series: [] };
+function slug(s){ return String(s||'radar').replace(/[^a-z0-9]+/gi,'-').toLowerCase().replace(/^-|-$/g,''); }
+function rangeDays(n){
+  if(n>0) return lastNDays(n);
+  const items=DATA.items||[]; const keys=items.map(i=>dayKey(i.publishedAt)).filter(Boolean).sort();
+  if(!keys.length) return lastNDays(14);
+  const start=new Date(keys[0]+'T00:00:00Z'), end=new Date(todayKey()+'T00:00:00Z'); let days=[];
+  for(let d=new Date(start); d<=end && days.length<400; d.setUTCDate(d.getUTCDate()+1)) days.push(d.toISOString().slice(0,10));
+  if(days.length>120) days=days.slice(days.length-120);
+  return days;
+}
+function exportSeriesCSV(name, labels, series){
+  const cols=['date', ...series.map(s=>s.name||'mentions')];
+  const lines=[cols.join(',')];
+  labels.forEach((l,i)=>lines.push([l, ...series.map(s=>s.values[i]||0)].map(csvCell).join(',')));
+  downloadBlob(slug(name)+'.csv', '\ufeff'+lines.join('\n'), 'text/csv');
+}
+function printNode(node){
+  if(!node) return;
+  document.querySelectorAll('.printing-target').forEach(n=>n.classList.remove('printing-target'));
+  node.classList.add('printing-target'); document.body.classList.add('printing-one');
+  const done=()=>{ document.body.classList.remove('printing-one'); node.classList.remove('printing-target'); window.removeEventListener('afterprint',done); };
+  window.addEventListener('afterprint',done); setTimeout(()=>{ try{window.print();}finally{ setTimeout(done,800); } },60);
+}
 
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
@@ -511,11 +565,15 @@ function renderOverview(){
   ];
   const accents=['#4338ca','#0ea5e9','#6366f1','#14b8a6','#8b5cf6', net>5?'#15803d':net<-5?'#b91c1c':'#64748b'];
   $('kpis').replaceChildren(...kpis.map(([l,n,d,col],i)=>el('div',{class:'kpi',style:'border-left:4px solid '+accents[i]},
+    el('div',{class:'kx'},
+      el('button',{title:'Export this KPI as CSV',onclick:()=>downloadBlob('kpi-'+slug(l)+'.csv','\ufeff'+'metric,value\n'+csvCell(l)+','+csvCell(n)+(d?('\n'+csvCell(l+' detail')+','+csvCell(d)):''),'text/csv')},'CSV'),
+      el('button',{title:'Print / save this KPI as PDF',onclick:e=>printNode(e.target.closest('.kpi'))},'PDF')),
     el('div',{class:'n',style:col?('color:'+col):''},String(n)),
     el('div',{class:'l'},l),
     d?el('div',{class:'d',style:'color:'+(col||'var(--muted)')},d):null)));
-  const days=[]; for(let i=13;i>=0;i--){ days.push(new Date(Date.now()-i*86400000).toISOString().slice(0,10)); }
+  const days=rangeDays(ovDays);
   const counts=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk).length);
+  ovChart={labels:days, series:[{name:(topic||'Brand')+' mentions',color:'#4338ca',values:counts}]};
   $('chartTime').replaceChildren(lineChart(days,counts));
   renderSentBreak(eva);
   // SoV
@@ -628,7 +686,7 @@ function multiLineChart(labels,series,opts){
 /* ---------- MENTIONS ---------- */
 function filteredMentions(){
   const items=DATA.items||[];
-  const curE=$('entFilter').value, curS=$('srcFilter').value, curT=$('sentFilter').value;
+  const curE=curEntity, curS=$('srcFilter').value, curT=$('sentFilter').value;
   const q=($('search').value||'').toLowerCase().trim();
   return items.filter(i=>{
     if(!inRange(i.publishedAt)) return false;
@@ -640,19 +698,24 @@ function filteredMentions(){
   });
 }
 function reachDots(r){ r=Math.max(1,Math.min(5,r||1)); const w=el('span',{class:'reach',title:'Reach weight '+r}); for(let k=1;k<=5;k++) w.append(el('i',{class:k<=r?'on':''})); return w; }
+function renderBrandChips(){
+  const box=$('brandChips'); if(!box) return;
+  const items=DATA.items||[];
+  const ents=entityOrder(items);
+  const opts=[['','All brands'], ...ents.map(e=>[e,e])];
+  box.replaceChildren(...opts.map(([val,label])=>{
+    const cnt = val ? items.filter(i=>i.entity===val).length : items.length;
+    return el('button',{class:(curEntity===val?'active':''), onclick:()=>{ curEntity=val; renderMentions(); }}, label+' ('+cnt+')');
+  }));
+}
 function renderMentions(){
   const items=DATA.items||[];
-  const entSel=$('entFilter'), srcSel=$('srcFilter');
-  let curE=entSel.value; const curS=srcSel.value;
-  const topic=DATA.topic||CFG.topic||'';
-  const ents=Array.from(new Set(items.map(i=>i.entity).filter(Boolean)));
+  const srcSel=$('srcFilter'); const curS=srcSel.value;
   const srcs=Array.from(new Set(items.map(i=>i.source).filter(Boolean))).sort();
-  entSel.replaceChildren(el('option',{value:''},'All entities'),...ents.map(e=>el('option',{value:e},e)));
-  if(!mentionsInit && topic && ents.includes(topic)){ curE=topic; mentionsInit=true; }
-  entSel.value=curE;
   srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
+  renderBrandChips();
   const list=filteredMentions();
-  const filtered = curE||curS||$('sentFilter').value||($('search').value||'').trim()||fromDate||toDate;
+  const filtered = curEntity||curS||$('sentFilter').value||($('search').value||'').trim()||fromDate||toDate;
   $('mCount').textContent = list.length + (list.length===1?' mention':' mentions') + (filtered?' (filtered)':'');
   const bk = dayBuckets(list);
   $('mChart').replaceChildren(bk.days.length ? lineChart(bk.days, bk.counts) : el('div',{class:'muted small',style:'padding:14px 0'},'No dated mentions to chart.'));
@@ -698,13 +761,14 @@ function lastNDays(n){ const days=[]; for(let i=n-1;i>=0;i--) days.push(new Date
 function renderTrends(){
   const items=DATA.items||[];
   const topic=DATA.topic||CFG.topic||'';
-  const days=lastNDays(30);
+  const days=rangeDays(trDays);
   // SoV over time: top entities by total
   const order=entityOrder(items);
   const totals={}; items.forEach(i=>{ totals[i.entity]=(totals[i.entity]||0)+1; });
   const top=order.filter(e=>totals[e]).slice(0,6);
   const series=top.map((e,idx)=>({name:e,color:PALETTE[idx%PALETTE.length],
     values:days.map(dk=>items.filter(i=>i.entity===e && dayKey(i.publishedAt)===dk).length)}));
+  trChart={labels:days, series};
   if(!series.length){ $('trSov').replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No dated mentions yet.')); $('trSovLeg').replaceChildren(); }
   else{ $('trSov').replaceChildren(multiLineChart(days,series,{h:250}));
     $('trSovLeg').replaceChildren(...series.map(s=>el('span',{},el('i',{style:'background:'+s.color}),s.name))); }
@@ -1043,7 +1107,6 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
   if(b.dataset.view==='leaderboard') renderLeaderboard();
 }));
 $('search').addEventListener('input',renderMentions);
-$('entFilter').addEventListener('change',renderMentions);
 $('srcFilter').addEventListener('change',renderMentions);
 $('sentFilter').addEventListener('change',renderMentions);
 $('fFrom').addEventListener('change',e=>{ fromDate=e.target.value; renderMentions(); });
@@ -1053,6 +1116,15 @@ document.querySelectorAll('[data-days]').forEach(b=>b.addEventListener('click',(
 $('mExport').addEventListener('click',exportMentionsCSV);
 $('lbExport').addEventListener('click',exportLeaderboardCSV);
 $('lbPrint').addEventListener('click',()=>window.print());
+// timeframe menus + chart exports
+function wireRange(segId, set){ document.querySelectorAll('#'+segId+' button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#'+segId+' button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); set(parseInt(b.dataset.d,10)); })); }
+wireRange('ovRange', d=>{ ovDays=d; renderOverview(); });
+wireRange('trRange', d=>{ trDays=d; renderTrends(); });
+$('ovCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-mentions-over-time', ovChart.labels, ovChart.series));
+$('ovPdf').addEventListener('click',()=>printNode($('ovTimePanel')));
+$('trCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-share-of-voice-over-time', trChart.labels, trChart.series));
+$('trPdf').addEventListener('click',()=>printNode($('trSovPanel')));
 
 /* ---------- SCAN NOW ---------- */
 const GHKEY='ur_gh_token';
