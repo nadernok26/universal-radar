@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T20:46:35.251Z",
-  "total": 1029,
+  "updatedAt": "2026-12-28T21:13:06.370Z",
+  "total": 1035,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -3435,6 +3435,28 @@
       ]
     },
     {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmI2YLYuSDYp9iq",
+      "title": "إيفا فارما توقع اتفاقية مع جلياد لتوسيع إتاحة علاجات الإيبولا في أفريقيا",
+      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPcjBVLVFobzVDektyVlcyVFU5MTBTdkxvMjJEbUR4cGExMldHNDBWNWZaaFcxMHN2dUxycFk2OEFIZUpGalJYMXF5SEhmOEl1a0RBZktfbHUwMjRpbzNMWlpFWHpEN2JkUHQ5Nl9GRnNSWURQT0pYN3pqdm03MzVFYWg0ZTU5Z1I3MHRyUm51a3RfZjF5YmY4UVJ4eTV5b3dsTEpxc3JaamQ3QXNLYzJKVjRoekpzUzdvbjdMZ3dXRk5lNGdMSzRXQ0JORVFPZkhBZUpJUWxURkVscW5UWm51N2M5bFJJU0FIcktUZjEyRTRyYTZEdDJwNFQtbnBhUXctb1czSFdqQ0dFMmNDRENkREJ1U3Y5NUNBdjRHV1R2bHlUaVlQMVE0NkVtWlo5TF9TVExpVW1aMW5EcDhzcXk4QVRBeW9pejEzc1JrZDlJdlBfcGNiSEs4X1BrT3ZtRkoxOUhOVVhySHVRdG1SWmlfaVAwcnNjaGhiSlhGNTRR",
+      "source": "بوابة بلوم",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-27T08:50:14.000Z",
+      "summary": "إيفا فارما توقع اتفاقية مع جلياد لتوسيع إتاحة علاجات الإيبولا في أفريقيا  بوابة بلوم",
+      "sentiment": "positive",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "Pricing & access",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T21:12:08.057Z"
+    },
+    {
       "id": "m_2K3YsdizINin2YTYrdiv2YjYryDZidmI2KfYrNmHINmB",
       "title": "حرس الحدود يواجه فاركو في قمة لقاءات الجولة الـ14 بدوري المحترفين",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4YTU4NTZDWERJSjJGTktPWU9rT3U4azBYUXBNbnlralVpOXMtOFgwal8xLThFVmFnazFqR1kxRVRYeHdlQkJSYm01VUVaVzF2VkM5Q3BWMGtNTDZqNHFr",
@@ -4953,6 +4975,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2K/ZiNix2Ykg2KfZhNmF2K3Yqtix2YHZidmGIC0g2YXY",
+      "title": "دوري المحترفين - مسار يتصدر برباعية في فاركو.. والإسماعيلي يخسر أمام لافيينا",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4WHhPNEZSU2ZzQmhsd3dwSXRqWThvNlEwZkRUSEVNWVFFcGFleTRLU0prUzZydDdUaEZ6dU5ELVZubXlLRWVUV3lPb1Fvc2Z50gHUBEFVX3lxTFBabGhCZkcwQnBoemgyQXU5ZjhVeEY0YWI0NEFHLTJ0b0JUNXl6NE1RMGZmZU9mQmdCS0ZzeUFKVlk2UHdDZlJlNzFwNVBVRzFQbW5kMUV0bXFDUnh4ZlREN0lnWmlDUFRHdS00OGotM3M4TGlXZWkwMVk1N2N6VWpack9YY2E1cDJDOG0wTUU0WHJpTmVOOTF2cmVXSy1hZi13TlU2NjFDY3J3VWh3cERtQmZycVczZlNid1JBTTZpT0FFSVdSUnUwUVBMOGt1bkdONFQxN2dBRlNhS2p2YXFqbm4tdUprNTFhdGNNM241dmVmMk9BRWJILW5LRVVvVnJRWTNZZ3BTVllUYzdhcGpoNlVyOF9Lcmh2ZlhvWHJiQ3pIcXhHVzY2RjdVOE9vanZrdmFhWDhmV1RNbXhqSjRUODhaMVo5TUkwME1vS0MybmVZNC1qT05NQ0gzZVk2cC1FOWUxeHhTU0JkaV9CbjAybm5yZktCZ2hIZnF0YmlxS0pad21Sdklhb1VOS1lUUGY0MWNWUEZjenhra3BVRFpSTkp6V0xZVWJodEU1eDlWWm0zcHZFdjVIM0ctb0VKVUdPaDJyX1BOWmxjeGZZOWlSUVNodUVEcmVGWVpDTUZSTnV1b0J0ZUFVS3l2cFB1b3ZyV3ltaEYzVW8xS29IaXRiS0RyYi1HRmFJNFJpQnRweDdOUWtPMUlyZjA0cFUtX01ZMHJMS0loQ25Ca0dIblBFMHBZSlpLTU1jRmZ2VGdpNHlQaWd5N0JFcXExVWZpSjF3MGtX",
+      "source": "FilGoal",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "summary": "دوري المحترفين - مسار يتصدر برباعية في فاركو.. والإسماعيلي يخسر أمام لافيينا  FilGoal",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T21:13:06.231Z"
     },
     {
       "id": "m_2YHYp9ix2YPZiCDZiNin2YTYp9mF2YnYr9inINiq2YjZ",
@@ -7306,6 +7346,24 @@
       "themes": []
     },
     {
+      "id": "m_2LLZidiq2Kcg2YHYp9ix2YXYpyDYqtiz2KrZh9iv2YEg",
+      "title": "زيتا فارما تستهدف دخول أكبر 5 شركات دواء في مصر بعد الوصول للمركز 29",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MREp3Unk4ZzJnWDIzM3pXSHJ1ZC1qRGliSkszOHNXQVZwNUtfRmlpNmZKaXhSRVlqYnpuenI3RWVJRDF2YUduZWppdWFXLWtLcTd2V2tLUFZzdWktMHY5Zkt6c2FFTnkyRmcxTzZFNzdLMVlRQW5NX1drWQ",
+      "source": "Dawaa News MENA",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-11T07:00:00.000Z",
+      "summary": "زيتا فارما تستهدف دخول أكبر 5 شركات دواء في مصر بعد الوصول للمركز 29  Dawaa News MENA",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T21:12:07.820Z"
+    },
+    {
       "id": "m_2LrZidixINmF2LfYp9io2YIg2YTZhNmF2YjYp9i12YHY",
       "title": "غير مطابق للمواصفات.. هيئة الدواء تسحب تشغيلة من سيمباتكس 20 مجم",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLZ2R1ekJEOUFTdl9lVXM1WWhqMUF1UFBPeTJRZVlMN2puOXV1a2RpdjBhY0Z6cW8xVlRiaFd0eDllUld3Q3c",
@@ -8340,6 +8398,28 @@
         "R&D & clinical",
         "Financial"
       ]
+    },
+    {
+      "id": "m_2YLYsdmHINiq2YHZiNiyINio2KrZhtmB2YnYsCDYp9mE",
+      "title": "قرة تفوز بتنفيذ الأعمال المتكاملة لمصنع GennVax Egypt باستثمارات 470.7 مليون جنيه",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYnU5c2FMSDBkQ1Ryc2lpRlhTZlF4TkVDNVJNajdPc0g5ZGFaVm5zcE9LeUs1a1dmYnNxOHFWTVJDb05wTVpiWEN2cUhmQ1RZSnJYSmswZEhKeHBZU0ZYd1JpWm9kdV9qRE1tSmpGOFJ3bHhwekJxSkQyZUpFN3hackJDVVRqNFY2NHUzX1paT0xnYldkN2o0ZS0zLXBJSHYzUFE5YjFzdUVtc25yci1JdllGZEduU3pwYnZUejVad0xrMHFqYTNzbEpYWGp0VlJpZERja0J6X19ERzNiNzJVSnZHbGY4dEJ5ajZkZVRRLWFJTGJQZzVYS1hvaVRkN1pUcE9aOEw3VEVEME9QUTRsQmpabEYyWUtmS2hxbFB5cEJXLWlyS0o2dy1vTHppaG5LaFdGOGdaY2xXbW51VmdDVUd5VWdxMHZnOEdKMEtpY3J6RHM",
+      "source": "جريدة حابي",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-06-28T07:00:00.000Z",
+      "summary": "قرة تفوز بتنفيذ الأعمال المتكاملة لمصنع GennVax Egypt باستثمارات 470.7 مليون جنيه  جريدة حابي",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "Financial",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "gennvax"
+      ],
+      "collectedAt": "2026-12-28T21:13:06.008Z"
     },
     {
       "id": "m_c3BpbWFjbyBhbmQgZ2VuZXRpeCBiaW90aGVyYXBldXRp",
@@ -13299,6 +13379,26 @@
       ]
     },
     {
+      "id": "m_2KfZhNiv2YjYp9im2YnZhyDYqtmF2K/YryDZhdmI2LnY",
+      "title": "الدوائية تمدد موعد النظر في الاستحواذ على حصة من أوزموفارم والتخارج من سبيماكو مصر",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xMDFCRllCdXl0TS00Z3NxOVo3cHl3bGpheWh0S202R0lKRHRuNlFjVDRqRUpyOE9fOFBqQlNZQnpLa2xmT2o2QjVqLWV1U2FOVDFTVmlQM3hqRE5WWV9qNEJmLVdocTFHUnc",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2024-11-14T08:00:00.000Z",
+      "summary": "الدوائية تمدد موعد النظر في الاستحواذ على حصة من أوزموفارم والتخارج من سبيماكو مصر  Argaam",
+      "sentiment": "neutral",
+      "reach": 3,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-28T21:13:06.364Z"
+    },
+    {
       "id": "m_ZGV1eGnDqG1lIGNvbmbDqXJlbmNlIG1vbmRpYWxlIHN1",
       "title": "Deuxième Conférence mondiale sur la population, la santé et le développement humain au Caire (Egypte) : Le ministre Garba Hakimi effectue des visites et échange avec son homologue égyptien – Le Sahel",
       "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPQUQydFM0MF9ENmhjM0xMNGpUMHhrWDdfc2t5R1JWUWRHNFhVWm10LVN1SlEycTFuYk1oTHpvWjRlR293LXdfR3dOaFJNZ21yV01YUTZuRUtHTm80X1oyXzlfdEQ4ZVRxV0tZYTA2VVdqWXVlZkF2WUtoOGlKZUo1anZRYWVhOGhMeHRDaU5RaFhKcENqQTd4aGIzQkplb05qMFJrend0NlllSTA5TTZETjdubVJya2dERFlVV0Q5T24zdGZySmpZSHNQekYwS25lN2hSVGZiS2xuS0VyMzFIYy0zaTRaU252M2l5SlpKZUpZR2toZUhnMG9ORnk0U1NmQ0t6cml4eDA1MnF2cmtuaXRxUUhBZU00OFdQUW5keElQNlFHTDFPRXpxT3M4bV9lUHc",
@@ -15078,6 +15178,26 @@
       "themes": [
         "Financial"
       ]
+    },
+    {
+      "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2YjZgti5INin2KrZ",
+      "title": "\"الدوائية\" توقع اتفاقيات للاستحواذ على 68% من رأسمال \"أوزموفارم\" بـ 16.1 مليون ريال .. والتخارج من حصة 76.4% في \"سبيماكو مصر\"",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdW80TTVnbF9Wa3g2akpweUdtaUU1V2ZFbmZkU09kMk40Uk1iODQ0bzlLREhDQy01TlRQZWtabWs5QzQyNF9jbFNJel9TQkhWUEs5ZEY2UGk4NjdYTjRjSGctdEJrOUpSZEFTdVVxQ0lWdk1sa3B3SS14RWpTeHIyS3FocjEzS1lwV2V3RkZDTVVqRTBiRG9xNEotNWdSblkxQzN0RDJUVlFITWZ6VnVCanFNclZBcTJoU2RVS3NjbE5BNHhRZkVZNnUxQXhVcGhEalFPdG5SOUYtb0xFMkdNekFKY09uc0RKR0xOdXRfYzVRV1o3YVpfcG5VN25FZmVWZTNVVldNRmZScU5yRW1oZ3dWMA",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2023-11-14T08:00:00.000Z",
+      "summary": "\"الدوائية\" توقع اتفاقيات للاستحواذ على 68% من رأسمال \"أوزموفارم\" بـ 16.1 مليون ريال .. والتخارج من حصة 76.4% في \"سبيماكو مصر\"  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-28T21:13:06.343Z"
     },
     {
       "id": "m_Itiz2KjZidmF2KfZg9mIINin2YTYr9mI2KfYptmJ2Yci",
