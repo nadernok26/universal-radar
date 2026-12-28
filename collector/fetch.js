@@ -229,7 +229,17 @@ async function run() {
           // if the snippet doesn't repeat the phrase. Custom/discovered feeds must mention the entity.
           if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
           const rec = toRecord(item, feed, ent.name, hit);
-          if (byId.has(rec.id)) continue;
+          const existing = byId.get(rec.id);
+          if (existing) {
+            // Same article from another source: enrich a missing byline (and adopt the
+            // outlet's own name) from a copy that carries one — e.g. the outlet's RSS feed
+            // over the bare search-engine result.
+            if (!existing.author && rec.author) {
+              existing.author = rec.author;
+              if (!feed.prematched && rec.source) existing.source = rec.source;
+            }
+            continue;
+          }
           byId.set(rec.id, rec);
           added++;
         } catch (_) { /* skip any malformed item — never let it kill the run */ }
