@@ -272,10 +272,10 @@ async function ensureSenderName(cfg) {
   try {
     const pr = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}`, {
       method: 'PATCH', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ display_name: `${senderName} <${inbox}>` })
+      body: JSON.stringify({ display_name: senderName })
     }), 6000);
     if (pr.ok) console.log('Sender display name set to "' + senderName + '".');
-    else console.warn('Set display name failed: HTTP ' + pr.status + ' (key may lack inbox-write permission) ' + (await pr.text()).slice(0, 120));
+    else console.warn('Set display name failed: HTTP ' + pr.status + ' :: ' + (await pr.text()).slice(0, 400));
   } catch (e) { console.warn('Set display name error: ' + e.message); }
 }
 
