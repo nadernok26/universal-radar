@@ -238,6 +238,13 @@ async function run() {
               existing.author = rec.author;
               if (!feed.prematched && rec.source) existing.source = rec.source;
             }
+            // Prefer a real publisher URL over a Google News redirect link (which can hit
+            // Google's "automated queries" wall). Bing and direct feeds give real URLs.
+            const isGoogle = u => /news\.google\.com/.test(u || '');
+            if (isGoogle(existing.link) && rec.link && !isGoogle(rec.link)) {
+              existing.link = rec.link;
+              if (!feed.prematched && rec.source) existing.source = rec.source;
+            }
             continue;
           }
           byId.set(rec.id, rec);

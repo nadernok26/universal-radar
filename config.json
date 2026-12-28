@@ -8,6 +8,9 @@
   "competitors": [],
   "customFeeds": [
     { "name": "Youm7", "url": "https://www.youm7.com/rss/SectionRss?SectionID=89", "country": "Egypt" },
+    { "name": "Al-Masry Al-Youm", "url": "https://www.almasryalyoum.com/rss/rssfeeds", "country": "Egypt" },
+    { "name": "Masrawy", "url": "https://www.masrawy.com/rss/feed/25/", "country": "Egypt" },
+    { "name": "Masrawy - Articles", "url": "https://www.masrawy.com/rss/feed/211/", "country": "Egypt" },
     { "name": "Mada Masr", "url": "https://www.madamasr.com/en/feed/", "country": "Egypt" },
     { "name": "Egypt Independent", "url": "https://egyptindependent.com/feed/", "country": "Egypt" },
     { "name": "Daily News Egypt", "url": "https://www.dailynewsegypt.com/feed/", "country": "Egypt" },
