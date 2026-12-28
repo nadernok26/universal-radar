@@ -16,7 +16,7 @@ const FEEDS = path.join(ROOT, 'data', 'feeds.json');
 const REPORT = path.join(ROOT, 'data', 'feed-discovery.json');
 const CSV = path.join(ROOT, 'data', 'feed-discovery.csv');
 
-const UA = 'Mozilla/5.0 (compatible; UniversalRadar/1.0; +github-actions)';
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
 const CONCURRENCY = 14;
 const TIMEOUT = 12000;
 const CANDIDATES = ['/feed/', '/feed', '/rss', '/rss.xml', '/index.xml', '/atom.xml', '/feed/rss/', '/?feed=rss2', '/feeds/posts/default?alt=rss', '/en/rss', '/rss/all.xml'];
