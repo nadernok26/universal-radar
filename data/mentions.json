@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T22:00:36.165Z",
-  "total": 1038,
+  "updatedAt": "2026-12-28T22:06:54.525Z",
+  "total": 1040,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -19607,6 +19607,26 @@
       "themes": []
     },
     {
+      "id": "m_d2h5IHRldmEgcGhhcm1hY2V1dGljYWxzICh0ZXZhKSBz",
+      "title": "Why Teva Pharmaceuticals (TEVA) Stock Is Surging Today",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32dd7db389400e839b985405120ea7&url=https%3A%2F%2Fwww.thestreet.com%2Fmarkets%2Fwhy-teva-pharmaceuticals-teva-stock-is-gaining-today-13638060&c=3879899753040081930&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2016-07-13T06:32:00.000Z",
+      "summary": "Teva Pharmaceuticals (TEVA) stock is advancing after upping its outlook and noting that the Allergan (AGN) deal should close any day.",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T22:06:53.517Z"
+    },
+    {
       "id": "m_2KfYudmE2KfZhdmJ2YfYjCDYqtmJ2YHYpw==",
       "title": "اعلاميه، تيفا",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaDJCbXRWM3VGSVN5eFpRWU1vSUFzRWdpOVVmbUFVUEYwUUE5bTJhbTlKamEzUzF5djVzWGdmX3pIbmVxd1VNTnFqV2lNLXFDeEpWMHRXZG9QZE1JV2pabDdvdk9GUGZ1N2ZMbEFVcmMtWlB0dm5CRmJuU1MxVnFUYU5NaGw0MHp5Sk1nR2YxcGpndVhLdjUxb2FqZ1Rla1Mta0E",
@@ -19931,6 +19951,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbCBhZ3JlZXMgdG8gYWNx",
+      "title": "Teva Pharmaceutical Agrees to Acquire Sicor for $3.4 Billion",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32dd7db389400e839b985405120ea7&url=https%3A%2F%2Fwww.thestreet.com%2Ftechnology%2Fteva-pharmaceutical-agrees-to-acquire-sicor-for-34-billion-10123936&c=13893114588628408048&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2003-10-31T13:39:00.000Z",
+      "summary": "The news pushed shares of Irvine, Calif.-based Sicor up $1.94, or nearly 8%, to $26.91, while Teva lost 51 cents, or less than 1%, to $57.71.",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T22:06:53.514Z"
     }
   ]
 }
