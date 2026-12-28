@@ -176,10 +176,8 @@
   <aside class="side">
     <div class="brand"><div class="logo">📡</div><h1 id="brand">Universal Radar</h1></div>
     <nav>
-      <button data-view="overview" class="active"><span class="ic">▣</span>Overview</button>
+      <button data-view="overview" class="active"><span class="ic">▣</span>Dashboard</button>
       <button data-view="mentions"><span class="ic">📰</span>Mentions</button>
-      <button data-view="trends"><span class="ic">📈</span>Trends</button>
-      <button data-view="leaderboard"><span class="ic">🏆</span>Influence</button>
       <button data-view="reports"><span class="ic">📋</span>Reports</button>
       <button data-view="contacts"><span class="ic">👥</span>Contacts</button>
       <button data-view="occasions"><span class="ic">📅</span>Occasions</button>
@@ -191,7 +189,7 @@
     </div>
   </aside>
   <main class="content">
-    <div class="topline"><h2 id="secTitle">Overview</h2><span class="upd" id="liveTxt">—</span></div>
+    <div class="topline"><h2 id="secTitle">Dashboard</h2><span class="upd" id="liveTxt">—</span></div>
 
 
   <section class="view" id="view-overview">
@@ -224,6 +222,30 @@
         <div id="leaderboard"></div>
       </div>
     </div>
+    <div class="panel" id="trSovPanel" style="margin-top:13px">
+      <div class="ph"><h2>Share of Voice over time</h2>
+        <div class="phtools">
+          <div class="seg sm" id="trRange">
+            <button data-d="7">7d</button><button data-d="14">14d</button><button data-d="30" class="active">30d</button><button data-d="90">90d</button><button data-d="0">All</button>
+          </div>
+          <button class="btn xs" id="trCsv" title="Export the chart data as CSV">↓ CSV</button>
+          <button class="btn xs" id="trPdf" title="Print or save the chart as PDF">↓ PDF</button>
+        </div>
+      </div>
+      <div id="trSov"></div>
+      <div class="legend" id="trSovLeg"></div>
+    </div>
+    <div class="two" style="margin-top:13px">
+      <div class="panel">
+        <div class="ph"><h2>Brand volume</h2><span class="meta">mentions per day</span></div>
+        <div id="trVol"></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Sentiment over time</h2><span class="meta">brand tone per day</span></div>
+        <div id="trSent"></div>
+        <div class="legend"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
+      </div>
+    </div>
   </section>
 
   <section class="view hide" id="view-mentions">
@@ -252,56 +274,26 @@
     <div id="mentions"></div>
   </section>
 
-  <section class="view hide" id="view-trends">
-    <div class="panel" id="trSovPanel">
-      <div class="ph"><h2>Share of Voice over time</h2>
-        <div class="phtools">
-          <div class="seg sm" id="trRange">
-            <button data-d="7">7d</button><button data-d="14">14d</button><button data-d="30" class="active">30d</button><button data-d="90">90d</button><button data-d="0">All</button>
-          </div>
-          <button class="btn xs" id="trCsv" title="Export the chart data as CSV">↓ CSV</button>
-          <button class="btn xs" id="trPdf" title="Print or save the chart as PDF">↓ PDF</button>
-        </div>
-      </div>
-      <div id="trSov"></div>
-      <div class="legend" id="trSovLeg"></div>
-    </div>
-    <div class="two" style="margin-top:13px">
-      <div class="panel">
-        <div class="ph"><h2>Brand volume</h2><span class="meta">mentions per day</span></div>
-        <div id="trVol"></div>
-      </div>
-      <div class="panel">
-        <div class="ph"><h2>Sentiment over time</h2><span class="meta">brand tone per day</span></div>
-        <div id="trSent"></div>
-        <div class="legend"><span><i style="background:var(--pos)"></i>Positive</span><span><i style="background:var(--neu)"></i>Neutral</span><span><i style="background:var(--neg)"></i>Negative</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="view hide" id="view-leaderboard">
-    <div class="bar" style="justify-content:flex-end">
-      <button class="btn sm exp" id="lbExport" type="button">↓ Export CSV</button>
-      <button class="btn sm exp" id="lbPrint" type="button">🖨 Print / PDF</button>
-    </div>
-    <div class="panel">
-      <div class="ph"><h2>Influence leaderboard</h2><span class="meta">outlets weighted by reach × mentions</span></div>
-      <div id="lbInfluence"></div>
-    </div>
-    <div class="two" style="margin-top:13px">
-      <div class="panel">
-        <div class="ph"><h2>Top outlets</h2><span class="meta">by mentions</span></div>
-        <div id="lbOutlets"></div>
-      </div>
-      <div class="panel">
-        <div class="ph"><h2>Top journalists</h2><span class="meta">by bylines found</span></div>
-        <div id="lbJournalists"></div>
-      </div>
-    </div>
-  </section>
-
   <section class="view hide" id="view-reports">
-    <div class="note">Automated summaries generated <b>3× daily</b> (08:00, 14:00, 20:00 Cairo). Each report covers everything collected since the previous one — a snapshot of new coverage with the key headlines.</div>
+    <div class="panel" id="rpBuilder" style="margin-bottom:16px">
+      <div class="ph"><h2>Build a report</h2><span class="meta">instant snapshot from live data — pick a brand &amp; period</span></div>
+      <div class="row" style="margin-bottom:0">
+        <select id="rpBrand"></select>
+        <div class="seg sm" id="rpRange">
+          <button data-d="7">7 days</button><button data-d="30" class="active">30 days</button><button data-d="90">90 days</button><button data-d="0">All</button>
+        </div>
+        <button class="btn primary sm" id="rpBuild">⚡ Generate</button>
+        <span style="flex:1"></span>
+        <button class="btn sm" id="rpMd" disabled>↓ Markdown</button>
+        <button class="btn sm" id="rpCsv" disabled>↓ CSV</button>
+        <button class="btn sm" id="rpPdf" disabled>↓ PDF</button>
+      </div>
+      <div id="rpOut" style="margin-top:14px"></div>
+    </div>
+    <div class="ph" style="margin:4px 2px 10px"><h2 style="font-size:14px">Scheduled reports</h2>
+      <div class="phtools"><input id="repSearch" type="search" placeholder="Search reports…" style="min-width:180px;padding:6px 10px"><button class="btn xs" id="repGen" title="Generate a scheduled report now">⚡ Generate now</button></div>
+    </div>
+    <div class="note">Generated automatically <b>3× daily</b> (08:00, 14:00, 20:00 Cairo). Each covers everything collected since the previous one.</div>
     <div id="reportsList"></div>
   </section>
 
@@ -390,21 +382,6 @@
         <button class="btn sm" id="kwRescan">↻ Save &amp; scan</button>
         <span class="small muted" id="kwNote"></span>
       </div>
-    </div>
-    <div class="panel" style="margin-bottom:14px">
-      <div class="ph"><h2>Custom RSS feeds</h2><span class="meta">direct outlet feeds to watch</span></div>
-      <div id="feedList" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;max-height:220px;overflow:auto"></div>
-      <div class="row" style="margin-bottom:6px">
-        <input id="feedName" type="text" placeholder="Outlet name (optional)" style="flex:1;min-width:150px">
-        <input id="feedUrl" type="text" placeholder="https://… RSS or Atom feed URL" style="flex:1.6;min-width:220px">
-        <button class="btn primary sm" id="feedAdd">+ Add</button>
-      </div>
-      <div class="row" style="margin:8px 0 0">
-        <button class="btn primary sm" id="feedSave">💾 Save to GitHub</button>
-        <button class="btn sm" id="feedRescan">↻ Save &amp; scan</button>
-        <span class="small muted" id="feedNote"></span>
-      </div>
-      <div class="small muted" style="margin-top:8px">Tip: paste the outlet's RSS/Atom link (often at <code>/rss</code>, <code>/feed</code> or linked in the page's <code>&lt;head&gt;</code>). Dead feeds are skipped automatically and shown in Feed health.</div>
     </div>
     <details class="adv">
       <summary>Advanced — raw configuration &amp; monitoring summary</summary>
@@ -528,7 +505,7 @@ async function load(){
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
   $('liveTxt').textContent=DATA.updatedAt?('Updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
   const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
-  renderOverview(); renderMentions(); renderTrends(); renderReports(); renderLeaderboard(); renderSettings(); renderHealth();
+  renderOverview(); renderMentions(); renderTrends(); renderRpBrand(); renderReports($('repSearch')?$('repSearch').value:''); renderSettings(); renderHealth();
 }
 
 /* ---------- shared helpers ---------- */
@@ -830,10 +807,68 @@ function downloadReport(r){
 function secBullets(title,arr){ return (arr&&arr.length)?el('div',{style:'margin-top:10px'},
   el('div',{style:'font-weight:700;font-size:13px;margin-bottom:4px'},title),
   el('ul',{style:'margin:0;padding-left:18px'}, ...arr.map(x=>el('li',{style:'font-size:13px;margin:3px 0'},x)))):null; }
-function renderReports(){
+/* ---- instant report builder (client-side, from live mentions) ---- */
+let LAST_RP=null, rpDays=30;
+function renderRpBrand(){
+  const sel=$('rpBrand'); if(!sel) return; const cur=sel.value;
+  const ents=entityOrder(DATA.items||[]);
+  sel.replaceChildren(el('option',{value:''},'All brands'), ...ents.map(e=>el('option',{value:e},e)));
+  sel.value=cur;
+}
+function buildReport(brand, days){
+  const items=DATA.items||[];
+  const since = days>0 ? Date.now()-days*86400000 : 0;
+  const scope = items.filter(i=> (!brand||i.entity===brand) && new Date(i.publishedAt).getTime()>=since)
+                     .sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
+  const sc=sentCounts(scope);
+  const byOutlet={}, byAuthor={}; scope.forEach(i=>{ const s=i.source||'Web'; byOutlet[s]=(byOutlet[s]||0)+1; const a=(i.author||'').trim(); if(a) byAuthor[a]=(byAuthor[a]||0)+1; });
+  return {
+    brand: brand||'All brands', days, generatedAt:new Date().toISOString(),
+    total: scope.length, sc,
+    topOutlets: Object.entries(byOutlet).sort((a,b)=>b[1]-a[1]).slice(0,8),
+    topJournalists: Object.entries(byAuthor).sort((a,b)=>b[1]-a[1]).slice(0,6),
+    headlines: scope.slice(0,25), scope
+  };
+}
+function periodLabel(days){ return days>0?('last '+days+' days'):'all time'; }
+function renderBuiltReport(r){
+  const box=$('rpOut'); const tot=r.total||0;
+  if(!tot){ box.replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No mentions for '+r.brand+' in '+periodLabel(r.days)+'.')); return; }
+  const net = Math.round(100*(r.sc.positive-r.sc.negative)/tot);
+  const kpi=(l,n,col)=>el('div',{class:'kpi',style:'padding:12px 14px'+(col?';border-left:4px solid '+col:'')},el('div',{class:'n',style:'font-size:21px'+(col?';color:'+col:'')},String(n)),el('div',{class:'l'},l));
+  const sentRow=['positive','neutral','negative'].map(k=>{const c=k==='positive'?'var(--pos)':k==='negative'?'var(--neg)':'var(--neu)';const pct=tot?Math.round(100*r.sc[k]/tot):0;
+    return el('div',{class:'sov-row',style:'grid-template-columns:80px 1fr 70px'},el('span',{style:'font-weight:600;color:'+c},SENT_LABEL[k]),el('div',{class:'sov-track'},el('div',{class:'sov-fill',style:`width:${pct}%;background:${c}`})),el('span',{class:'muted',style:'text-align:right'},r.sc[k]+' · '+pct+'%'));});
+  const outlets=r.topOutlets.length?el('div',{},...r.topOutlets.map(([n,c])=>el('div',{class:'lead-row'},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},n),el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(c))))):el('div',{class:'small muted'},'—');
+  const heads=el('div',{},...r.headlines.slice(0,12).map(h=>el('div',{style:'padding:7px 0;border-top:1px solid var(--line)'},
+    el('div',{class:'small muted'},(h.source||'Web')+(h.author?(' · '+h.author):'')+' · '+fmtDate(h.publishedAt)+' · '+SENT_LABEL[sentOf(h)]),
+    h.link?el('a',{href:h.link,target:'_blank',rel:'noopener',style:'font-weight:600'},h.title):el('span',{style:'font-weight:600'},h.title))));
+  box.replaceChildren(
+    el('div',{style:'font-weight:700;font-size:15px;margin-bottom:3px'}, r.brand+' — '+periodLabel(r.days)),
+    el('div',{class:'small muted',style:'margin-bottom:12px'},'Generated '+fmtDT(r.generatedAt)),
+    el('div',{class:'grid',style:'grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px'},
+      kpi('Mentions',tot,'#4338ca'), kpi('Positive',r.sc.positive,'var(--pos)'), kpi('Negative',r.sc.negative,'var(--neg)'), kpi('Net tone',(net>0?'+':'')+net+'%', net>5?'var(--pos)':net<-5?'var(--neg)':'var(--muted)')),
+    el('div',{class:'two',style:'gap:16px'},
+      el('div',{}, el('div',{style:'font-weight:700;font-size:12px;text-transform:uppercase;color:#334155;margin-bottom:8px'},'Sentiment'), ...sentRow),
+      el('div',{}, el('div',{style:'font-weight:700;font-size:12px;text-transform:uppercase;color:#334155;margin-bottom:8px'},'Top outlets'), outlets)),
+    el('div',{style:'font-weight:700;font-size:12px;text-transform:uppercase;color:#334155;margin:16px 0 2px'},'Headlines'), heads
+  );
+}
+function builtReportMD(r){
+  const net=r.total?Math.round(100*(r.sc.positive-r.sc.negative)/r.total):0;
+  const L=['# '+r.brand+' — report ('+periodLabel(r.days)+')','Generated '+fmtDT(r.generatedAt),'',
+    '## Overview','- Mentions: '+r.total,'- Positive: '+r.sc.positive+'  ·  Neutral: '+r.sc.neutral+'  ·  Negative: '+r.sc.negative,'- Net tone: '+(net>0?'+':'')+net+'%','',
+    '## Top outlets', ...r.topOutlets.map(([n,c])=>'- '+n+' ('+c+')'),''];
+  if(r.topJournalists.length){ L.push('## Top journalists'); r.topJournalists.forEach(([n,c])=>L.push('- '+n+' ('+c+')')); L.push(''); }
+  L.push('## Headlines');
+  r.headlines.forEach(h=>L.push('- '+(h.title||'')+' — '+(h.source||'Web')+(h.author?(' / '+h.author):'')+' ['+SENT_LABEL[sentOf(h)]+']'+(h.link?(' ('+h.link+')'):'')));
+  return L.join('\n');
+}
+function renderReports(filter){
   const box=$('reportsList');
-  const reps=(REPORTS&&REPORTS.reports)||[];
-  if(!reps.length){ box.replaceChildren(el('div',{class:'empty'},'No reports yet. They generate automatically at 08:00, 14:00 and 20:00 — or run the “Daily reports” workflow in the Actions tab to make one now.')); return; }
+  let reps=(REPORTS&&REPORTS.reports)||[];
+  const q=(filter||'').toLowerCase().trim();
+  if(q) reps=reps.filter(r=>JSON.stringify(r).toLowerCase().includes(q));
+  if(!reps.length){ box.replaceChildren(el('div',{class:'empty'},q?'No reports match “'+filter+'”.':'No scheduled reports yet. They generate automatically at 08:00, 14:00 and 20:00 — or click “Generate now”.')); return; }
   box.replaceChildren(...reps.map(r=>{
     const outlets=(r.byOutlet||[]).map(([n,c])=>n+' ('+c+')').join(', ')||'—';
     const ents=(r.byEntity||[]).map(([n,c])=>n+': '+c).join(' · ')||'—';
@@ -859,7 +894,8 @@ function renderReports(){
       srcDet,
       el('div',{class:'row',style:'margin-top:12px;margin-bottom:0'},
         el('button',{class:'btn sm',onclick:()=>copyReport(r)},'Copy'),
-        el('button',{class:'btn sm',onclick:()=>downloadReport(r)},'↓ Download'))
+        el('button',{class:'btn sm',onclick:()=>downloadReport(r)},'↓ Markdown'),
+        el('button',{class:'btn sm',onclick:e=>printNode(e.target.closest('.panel'))},'↓ PDF'))
     );
   }));
 }
@@ -882,7 +918,7 @@ function renderSettings(){
   const eL=$('cfgEditLink'),rL=$('cfgRunLink');
   if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
   else{ eL.classList.add('hide'); rL.classList.add('hide'); }
-  renderCompetitors(); renderKeywords(); renderFeeds(); renderSrcToggles();
+  renderCompetitors(); renderKeywords(); renderSrcToggles();
 }
 /* ---- source toggles ---- */
 const SOURCE_FLAGS=[['useGoogleNews','Google News'],['useBingNews','Bing News'],['useReddit','Reddit'],['useYouTube','YouTube (needs API key)']];
@@ -1001,10 +1037,6 @@ $('kwAdd').addEventListener('click',addKeyword);
 $('kwInput').addEventListener('keydown',e=>{ if(e.key==='Enter') addKeyword(); });
 $('kwSave').addEventListener('click',()=>saveConfigToGitHub(false,'kwNote'));
 $('kwRescan').addEventListener('click',()=>saveConfigToGitHub(true,'kwNote'));
-$('feedAdd').addEventListener('click',addFeed);
-$('feedUrl').addEventListener('keydown',e=>{ if(e.key==='Enter') addFeed(); });
-$('feedSave').addEventListener('click',()=>saveConfigToGitHub(false,'feedNote'));
-$('feedRescan').addEventListener('click',()=>saveConfigToGitHub(true,'feedNote'));
 $('srcSave').addEventListener('click',()=>saveConfigToGitHub(false,'srcNote'));
 $('srcRescan').addEventListener('click',()=>saveConfigToGitHub(true,'srcNote'));
 
@@ -1099,12 +1131,11 @@ const SEC_TITLE={overview:'Overview',mentions:'Mentions',trends:'Trends',leaderb
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active')); b.classList.add('active');
   const v0=b.dataset.view; const st=$('secTitle'); if(st) st.textContent=SEC_TITLE[v0]||'';
-  ['overview','mentions','trends','leaderboard','reports','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
+  ['overview','mentions','reports','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
   if(b.dataset.view==='occasions') renderMatrix();
   if(b.dataset.view==='contacts') renderContacts();
   if(b.dataset.view==='reports') renderReports();
   if(b.dataset.view==='trends') renderTrends();
-  if(b.dataset.view==='leaderboard') renderLeaderboard();
 }));
 $('search').addEventListener('input',renderMentions);
 $('srcFilter').addEventListener('change',renderMentions);
@@ -1114,8 +1145,6 @@ $('fTo').addEventListener('change',e=>{ toDate=e.target.value; renderMentions();
 $('fClear').addEventListener('click',()=>{ fromDate=''; toDate=''; $('fFrom').value=''; $('fTo').value=''; renderMentions(); });
 document.querySelectorAll('[data-days]').forEach(b=>b.addEventListener('click',()=>{ const d=parseInt(b.dataset.days,10)||7; toDate=todayKey(); fromDate=new Date(Date.now()-(d-1)*86400000).toISOString().slice(0,10); $('fFrom').value=fromDate; $('fTo').value=toDate; renderMentions(); }));
 $('mExport').addEventListener('click',exportMentionsCSV);
-$('lbExport').addEventListener('click',exportLeaderboardCSV);
-$('lbPrint').addEventListener('click',()=>window.print());
 // timeframe menus + chart exports
 function wireRange(segId, set){ document.querySelectorAll('#'+segId+' button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('#'+segId+' button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); set(parseInt(b.dataset.d,10)); })); }
@@ -1125,6 +1154,24 @@ $('ovCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-
 $('ovPdf').addEventListener('click',()=>printNode($('ovTimePanel')));
 $('trCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-share-of-voice-over-time', trChart.labels, trChart.series));
 $('trPdf').addEventListener('click',()=>printNode($('trSovPanel')));
+// report builder
+wireRange('rpRange', d=>{ rpDays=d; });
+$('rpBuild').addEventListener('click',()=>{ LAST_RP=buildReport($('rpBrand').value, rpDays); renderBuiltReport(LAST_RP);
+  ['rpMd','rpCsv','rpPdf'].forEach(id=>$(id).disabled = !(LAST_RP&&LAST_RP.total)); });
+$('rpMd').addEventListener('click',()=>{ if(LAST_RP) downloadBlob(slug(LAST_RP.brand+'-report'),builtReportMD(LAST_RP),'text/markdown'); });
+$('rpCsv').addEventListener('click',()=>{ if(!LAST_RP) return; const cols=['publishedAt','entity','source','author','sentiment','reach','title','link'];
+  const lines=[cols.join(',')]; LAST_RP.scope.forEach(i=>lines.push(cols.map(c=>c==='sentiment'?csvCell(sentOf(i)):c==='reach'?csvCell(reachOf(i)):csvCell(i[c])).join(','))); downloadBlob(slug(LAST_RP.brand+'-report')+'.csv','\ufeff'+lines.join('\n'),'text/csv'); });
+$('rpPdf').addEventListener('click',()=>printNode($('rpBuilder')));
+$('repSearch').addEventListener('input',e=>renderReports(e.target.value));
+$('repGen').addEventListener('click',async()=>{
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
+  if(!rp) return;
+  if(!tok){ window.open((CFG.repoUrl||'').replace(/\/+$/,'')+'/actions/workflows/report.yml','_blank','noopener'); return; }
+  const btn=$('repGen'); const t=btn.textContent; btn.textContent='Starting…';
+  try{ const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/report.yml/dispatches`,{method:'POST',headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
+    btn.textContent = r.status===204?'✓ Started':t; setTimeout(()=>btn.textContent=t,3000);
+  }catch(_){ btn.textContent=t; }
+});
 
 /* ---------- SCAN NOW ---------- */
 const GHKEY='ur_gh_token';
