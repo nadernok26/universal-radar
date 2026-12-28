@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T10:17:34.021Z",
-  "total": 246,
+  "updatedAt": "2026-12-28T10:28:10.958Z",
+  "total": 261,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -510,6 +510,20 @@
       "collectedAt": "2026-12-27T19:46:32.979Z"
     },
     {
+      "id": "m_ZWd5cHQgbWFya3Mgd29ybGQgYWx6aGVpbWVy4oCZcyBk",
+      "title": "Egypt marks World Alzheimer’s Day with 15,250 medical services - Health - Life & Style",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1VnlpdHg0c2owVmNGWlp3T2ZUdklOMURpdUN1R1pPSFhGeWtQSmhwNGQyS3lIYjN4cHVGOHpsODM3MlNvcXo5SWdTdmRtcWpXMVhiUEQ0WkM",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-20T07:00:00.000Z",
+      "summary": "Egypt marks World Alzheimer’s Day with 15,250 medical services - Health - Life & Style  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
+    },
+    {
       "id": "m_I9in2YnapNinX9mB2KfYsdmF2Kc=",
       "title": "#إيڤا_فارما",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fx.com%2Fhashtag%2F%D8%A5%D9%8A%DA%A4%D8%A7_%D9%81%D8%A7%D8%B1%D9%85%D8%A7&c=12303410268252902201&mkt=en-ca",
@@ -748,6 +762,20 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_ZWd5cHTigJlzIGxvY2FsbHkgcHJvZHVjZWQgaW5zdWxp",
+      "title": "Egypt’s locally produced insulin exceeds domestic demand: Health minister - Health - Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBubFM4VFphbV90VHdKREUzbmhKQl9nOWRWNHA2YzlTQ005VlFVdVEwVU56NHcxVW5yTW9kaEE2aV83LUhtaWt0cEQwOHlQYmpNcGlaU3FhY0U",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-10T07:00:00.000Z",
+      "summary": "Egypt’s locally produced insulin exceeds domestic demand: Health minister - Health - Egypt  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.151Z"
     },
     {
       "id": "m_2KfYs9mH2YUg2KfZhNin2K/ZiNmJ2Ycg2KrZgtmI2K8g",
@@ -1123,6 +1151,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.661Z"
+    },
+    {
+      "id": "m_ZWd5cHQtZXUgaW52ZXN0bWVudCBjb25mZXJlbmNlIDIw",
+      "title": "Egypt-EU Investment Conference 2024",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQmVPZHNjUzhWc0tKQUlnY0JmR2lLdDVnb0ljUU1taXdiaHNLc2FibWFxMEVjeUpWa3p6MkdnWENFM2otLWZQY1lPUXFLU3hFVzdtZ3hnbTcyM2s2VEJwQVR6eHhEX1dwZUFjQWxFUXJ6b1RFdF9ILUJMYjhQVkhvRUFaNUg",
+      "source": "الهيئة العامة للاستعلامات",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-05T08:04:00.000Z",
+      "summary": "Egypt-EU Investment Conference 2024  الهيئة العامة للاستعلامات",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.152Z"
     },
     {
       "id": "m_ZXZhIHBoYXJtYSBsYXVuY2hlcyBvbmNvbG9neSBhcm0g",
@@ -1894,6 +1936,20 @@
       "collectedAt": "2026-12-27T20:44:09.746Z"
     },
     {
+      "id": "m_dmFjY2luZSBhbWJpdGlvbnMgLSBlZ3lwdCAtIGFsLWFo",
+      "title": "Vaccine ambitions - Egypt - Al-Ahram Weekly",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXhud0tkbHB5ZXlsYTFFdWdPSkxqdjJUckl3S1BFcE1HWm5JT0FnVzVndlFCbUl0bWxBdXBOaDlCMlZoY3dOVWdZUEo1VXpudUpKb1pqcDZuNDAwRGthMHI4ZDNHRDNWczZyNjB0WmlSdFh1Mzh0WkVON3FzbHZOZE9MVEpaaHd6Z1hNX2U2RDU3Wkh0dmI1YWU4U3Uta2xv",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-03T08:00:00.000Z",
+      "summary": "Vaccine ambitions - Egypt - Al-Ahram Weekly  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
+    },
+    {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnYryDYqti5",
       "title": "إيفا فارما تعيد تعريف الرعاية الصحية في نيجيريا بإطلاق مجموعة منتجات مبتكرة لإدارة الأمراض المزمنة",
       "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxPenJYWDdIREtGUXFZTGVrX1pBVVg0WVpqLVQ5XzBuSUVodlJaR2lXMU80aHI2Y2U1eVJ1a1E2SV84b1JrRUtsRTFEaTRHR1dEUnVkYkp0aWFWcWlBSkVQdlU4X2hwU1dnSmpNSE4yeS15UFlieURqV29zYUYzWFprdWZVdFNhYzRDLVFNVURLWTl4TUFMQmlWb29yOFlWanFyak1VX1IxNmpZYWhBeEdfMFIwNHNyaWtXSm9vS25nY3JvSGtJcWZoS3hHTG5MYXFCQnA5YUNSQUlfZ1IwWmMwaVBjWEdTZGZqTE9QZjZZQUh1SlY1cGpTWEJpcGo1dzlHNW1KOGpfSktUMDFIdzc0cGxuMEhGcENnT1p0ZVlMNjBrODFzeGNEOEI0X2ZTNHlSRnpiOVNZR1pOemIwRzVudVl0cHduS1A3MlFIQ0h5dnhweV85bE9GVEZDZFJMR1FuTWlWNUhXMFNCdFcwdXZDaUY3b0pyZllKZHlJVzFQTGxPQklDWWRPQi05b3g4d2dtbmVkWFU1SWtBS2twNTMwdWZVVVFCdGFuaE83T1ZlMXBnVndXUkZLYm0tZVJkSjJsTnJ4QlVsQkZxcG1neFBfV0p5NWtzdExLMEU1bkhPc0VqX0pRMFVaMklseXd1V0oyNnk3R3g0RWNudjZpODBMNGlyR0hiWDJlMnFsNnppancyTE1wRGJPWnhsbTJTM2FuUklBVXlFSHF0Uy1EajM2enkxNkUwUVpTMk1aWXhTUHc5bFAySm1ETTZhaVVnZTNGMWwwZ1lteS1uQnVjRHNra1gyNDE3TjBhT05sRmFPV0FXRVpvcWR6dkd1UWxuQ215cTE3STdfYjFXTjN4R194Zm1MQkx3ZUkwR284UXUwWnNwbXA1aFZMX2xaVUJ5OVRwdkstNG1DWnhtUHR5dTVXV2NxSHNCRTFlUVd5UTRLTjh0S0lUQzR1NTQzYkZOVDhmaUpyazF3V0ZERm5yTHc",
@@ -2032,6 +2088,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-28T08:46:54.190Z"
+    },
+    {
+      "id": "m_ZHIgcmVkZHkncywgaGV0ZXJvIGluayByb3lhbHR5LWZy",
+      "title": "Dr Reddy's, Hetero ink royalty-free voluntary licencing pacts with Gilead Sciences for HIV drug Lenacapav",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSGhSNGF0Vk1OU3NxQmN3TEhtbE8wNWtnWlMxNVhJNjhCdFF3ZFNGY1RRMGFCWW5TMmQxTm51V2Y5eFNiWHgzU0hxd0gzUkZYQWFsN1VsUlRPd3NmYW9pN2M4Q1pQOWY4NmJhZHVfY1ZnZGhuQk9qVDFSb0w2MXRnWXZjcHJMN3RCaDh1YTFKZmRBVTgxYTczaXVvWW9TczdpRW9MX25xcjhEOE9MVDVsdXV0ek94UUM5aVdURHdiMm52QWs3Rl84Tjl6Z3hEOVQ3Y1hQSnlvVDZaVUxSSjV6NVVkR1MtaThfdlhvXzY3ZmhJUktrNk9Vejh2RTZOR1NIejNWNURRN2tMS1ZsbER6VFNwTndTbVN4Q0xR0gGgAkFVX3lxTE01Z2dTSlpabHZUdTVqSjdVbjcxR2FjdVVxdTJNTnRrYzhtQ1NMSFdkRFZsNEx1al9QdzhYMnMzX2s5RGRCNF8zQjJmM1dxV1BMMUIwZ3lYSnRtZTVScjVEVWlWSDNtbGxJVl9JMENReEo2MHlhWEdhTGRma3NySWlUdW1mWXNiSzVvVEZiN3kyMVhpeWYtcVBIamtPcUpQMV93eW90Vzdid0pEUVhfRTM5cnZPSjR1MmdnTTI1NHEwdnpuQUVZZWpXYW1xTFFUbmVKSXZEekgxc2Y4cnpDTHZVSUtXeFlDa1FrYk1YN1dIVUMxdHhWd0E0eUFybmp6Q1RvTlVZcENfbktURW9qT3lKbVZqdDlsdU42bVNleTIxMw",
+      "source": "The Times of India",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-02T07:00:00.000Z",
+      "summary": "Dr Reddy's, Hetero ink royalty-free voluntary licencing pacts with Gilead Sciences for HIV drug Lenacapav  The Times of India",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.389Z"
     },
     {
       "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDYqtio2KfYtNixINiq",
@@ -2416,6 +2486,20 @@
       "collectedAt": "2026-12-27T20:54:57.849Z"
     },
     {
+      "id": "m_dW5wcmVjZWRlbnRlZCBzdXBwb3J0IGZvciB0aGUgc2Np",
+      "title": "Unprecedented support for the scientific research file",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHE2S1hDM2VLOFFvUVlrZFlPTUJ1ODNQRW1tNG9Yb1Jza2dac003Q09pREtOODZfTjlBVmY1ZXBxVVI5M2c5N19ObjlRYVl3N2NrdG5Td0VOd3JoaU5VY0I4TnEwNy04ZUdZZDVIbUdkTnIyc0lVQk5uVXJPZkVHS0dWY1Z2MzlYeDVUN0FvMjZhR2Z4QnFhSFQ3OGNQOHBwWldj",
+      "source": "الهيئة العامة للاستعلامات",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-11-03T07:00:00.000Z",
+      "summary": "Unprecedented support for the scientific research file  الهيئة العامة للاستعلامات",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.151Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSB0byBpbnZlc3Qgc2FyIDQ1MCBtbG4g",
       "title": "EVA Pharma to invest SAR 450 mln in research, manufacturing complex: MD",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91VzJMeS1rY01IYmpXV082TDFmMFhoOHRwdngzYTRYdjlOUW9GNGlUOTJnLWFQMTZ1Z19XT1VuWjd3a0drcGhsSFU5c0UtMlB0TDhoSXpUZ29WekNHNUlSQm5FR25wWGlMZ3c",
@@ -2460,6 +2544,20 @@
       "collectedAt": "2026-12-27T20:44:10.152Z"
     },
     {
+      "id": "m_2YXYr9mGINiq2YjZgti5INin2KrZgdin2YLZidmHINmE",
+      "title": "مدن توقع اتفاقية لإنشاء مجمعٍ صناعيٍ للأدوية والأبحاث في سدير بقيمة 500 مليون ريال",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32397b0f934a60b3922531a76b6208&url=https%3A%2F%2Fwww.argaam.com%2Far%2Farticle%2Farticledetail%2Fid%2F1673431&c=10901291544531722683&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-09-28T23:24:00.000Z",
+      "summary": "وقَّعت الهيئة السعودية للمدن الصناعية مدن اتفاقية إنشاء مجمع صناعي متطور ومتكامل للأبحاث والتصنيع الدوائي، باستثمارات حجمها 500 مليون ريال ...",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:27:07.472Z"
+    },
+    {
       "id": "m_Itin2YnapNinINmB2KfYsdmF2KciINiq2YjZgti5INin",
       "title": "\"إيڤا فارما\" توقع اتفاقية لإنشاء مجمع لتصنيع الأدوية في السعودية باستثمارات تتجاوز 133 مليون دولار",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TNzN4am9yT2hwWjRpanBMLUY3b2pXRTlYSlBfZzVrYjhoOWpDdnhQaGhwM24zRUZKQTg3dl8xR1QycVduRG9iVmhiRmd6ZU9N",
@@ -2487,6 +2585,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-28T00:48:35.488Z"
+    },
+    {
+      "id": "m_ItmF2K/ZhiIg2KfZhNiz2LnZiNiv2YnZhyDYqti52YTZ",
+      "title": "\"مدن\" السعودية تعلن إنشاء مجمع صناعي للأدوية في سدير",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32397b0f934a60b3922531a76b6208&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fcompanies%2F2023%2F09%2F28%2F-%25D9%2585%25D8%25AF%25D9%2586-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AA%25D9%2588%25D9%2582%25D8%25B9-%25D8%25A7%25D8%25AA%25D9%2581%25D8%25A7%25D9%2582%25D9%258A%25D8%25A9-%25D9%2584%25D8%25A7%25D9%2586%25D8%25B4%25D8%25A7%25D8%25A1-%25D9%2585%25D8%25AC%25D9%2585%25D8%25B9%25D9%258D-%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D9%258A-%25D9%2584%25D9%2584%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D9%2588%25D8%25A7%25D9%2584%25D8%25A3%25D8%25A8%25D8%25AD%25D8%25A7%25D8%25AB-%25D9%2581%25D9%258A-%25D8%25B3%25D8%25AF%25D9%258A%25D8%25B1&c=1770597903167338311&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-09-27T19:16:00.000Z",
+      "summary": "وقَّعت الهيئة السعودية للمدن الصناعية \"مدن\" اتفاقية إنشاء مجمع صناعي متطور ومتكامل للأبحاث والتصنيع الدوائي، باستثمارات حجمها 500 مليون ريال ...",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:27:07.472Z"
     },
     {
       "id": "m_bm92byBub3JkaXNrIHRhcHMgYXNwZW4gdG8gaGVscCBw",
@@ -2570,6 +2682,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.981Z"
+    },
+    {
+      "id": "m_ZWd5cHQgZGlzY3Vzc2luZyAkODAgbWxuIHBoYXJtYWNl",
+      "title": "Egypt discussing $80 mln pharmaceutical raw materials project with Indian investors - Economy - Business",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTlcwVmR0UHdwb1ZGb1c0Rk5ydGpzLWozZExnbXJ3TEJzbW5yNnczWmpnb3ZWN1dNMDliTi1ENHB3VVUzNUlMZVFibGpVdmd1UWxEbVBlV2RHTzNOMEpxQVRKM1JWNkVzMmZSTHdWUkxRZGR4QklzU2dhdnhGLVZDd21Na1VDNmI1QU1MN3JhTXZybmJlLXdvQy01RU1ONkIta1NIUjZNNy01MmZQVXNTNkVlTUxoMlgzaF90emdBNzBJVE0",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-04-26T07:00:00.000Z",
+      "summary": "Egypt discussing $80 mln pharmaceutical raw materials project with Indian investors - Economy - Business  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
     },
     {
       "id": "m_MzAwINmF2YbYqtisINiq2LrYstmIINin2YjYsdmI2KjY",
@@ -3026,6 +3152,20 @@
       "collectedAt": "2026-12-27T20:54:57.460Z"
     },
     {
+      "id": "m_ZWd5cHQgY29tcGxldGVzIHByZS1jbGluaWNhbCB0cmlh",
+      "title": "Egypt completes pre-clinical trials of 3 COVID-19 vaccines; results 'very promising': Minister",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JZEVpM0dCb2R6UjByc3k5WTRzRElFRjlTLWdrb2Foc3czbC1EdzNtYXFrQ3U0TnVocEl6R3B3UGw1ZFJySk05NHB4YVR3QThWMm5kQm1nR1ZERFVEaERZSU5tM056YWFOSl9JdjY0dDJxU3Jr",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-01T07:00:00.000Z",
+      "summary": "Egypt completes pre-clinical trials of 3 COVID-19 vaccines; results 'very promising': Minister  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
+    },
+    {
       "id": "m_ZWd5cHQncyBkcnVnbWFrZXIgZXZhIHBoYXJtYSB0byBt",
       "title": "Egypt's drugmaker EVA Pharma to manufacture coronavirus vaccine: Cabinet",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XTXZZNW5relM4eUg1bDRKWXIySVJzVmxfU2s5U1pTOGxTaVlpRVV1a1ZkdDdVNjBaZ3prS1dzTUVfWUNXMmdKVktkQlRKQUJQNTJzYzNiekp2bVFCb29iYWFjbFRJTTdOd01zMm9odzNsNkVZ",
@@ -3127,6 +3267,34 @@
       "collectedAt": "2026-12-28T10:16:18.228Z"
     },
     {
+      "id": "m_YWhyYW0gb25saW5l",
+      "title": "Ahram online",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdkRSbkllbUd1aG1MVW0wQi1EZHZVN3pNd0xreWVKX3hJUjVCVW84TWphNjVvRXE1LUR4SVBMcVpMSXRpbl9ybTR3NU1FUW5XQkNickhrNFozQkhJX0xpZGJwNEtHdW5aRUJwNU9VZXlQajBjbG1jYTJ0NWNYa0JRRG56OHNuQnM",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-03-25T18:54:56.000Z",
+      "summary": "Ahram online  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
+    },
+    {
+      "id": "m_bW9oYW1lZCBzb2xpbWFuJ3MgYXJ0aWNsZXM=",
+      "title": "Mohamed Soliman's Articles",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LWEw4OXRLZUlXTjlfeFZrOGdvZ25KNDRLaTFhTTJuQ0tuTW05MkNfdmVzc1oxa2o2WEVZaTZlMjFaR1o4MnlvN1QySGJtQlE3VS1kUUszVjlmTy0tai1tRkxiRC1ralhmRXVzdDNSaWlPdVQxLUlNb08tNC0",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-03-09T20:29:36.000Z",
+      "summary": "Mohamed Soliman's Articles  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSBiZWNvbWVzIG9mZmljaWFsIGRpc3Ry",
       "title": "EVA Pharma becomes official distributor for Eli Lilly in Egypt",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGFvdGYyWlppaWZIV2ZlLUpkdy1FaHRrOGgyalhtak5zMEhyOHNxbk94NlQ1S3hEdm9XR3d1cjZ1WWI0T0dOZ1I2OGVnWndxc3pvX2dxOEdJUVRDSTEtMlFHeEoxSTFjbFl2bzQtWlFvSGwwT2RtQnp6YXZnOGFjZXZsanlUeVVWZGR1b3RvYmFTYXBTSHBPaFJuTDdqTmFiVER3",
@@ -3197,6 +3365,20 @@
       "collectedAt": "2026-12-27T19:46:33.975Z"
     },
     {
+      "id": "m_cnVzc2lhIHdpbGxpbmcgdG8gY29vcGVyYXRlIHdpdGgg",
+      "title": "Russia willing to cooperate with Egypt to produce coronavirus vaccine, ambassador tells MENA",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00Rm44cmNkREVLQjc2Q0NOcHRpTmxleU1adDc1YzIyZ0d0RFRKSzVuYjdfQjVFal9DU0VYS0dtWnBjVVpWbFhULWRxb2pCQWtxNVZTMm1IdVpmcTkwTnFyUDJPUzJmV3k2TDhwckNKOFVxejFB",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-08-19T07:00:00.000Z",
+      "summary": "Russia willing to cooperate with Egypt to produce coronavirus vaccine, ambassador tells MENA  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.151Z"
+    },
+    {
       "id": "m_c2F1ZGkgbGFuZCBib3JkZXJzIHJlb3BlbiBhcyByZXN0",
       "title": "Saudi land borders reopen as restrictions ease",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPNVdiSEdYdVpreDN5ODROS0N0NHJkREQtWU9zeUl0bElOWmV1NmxqeVI0b2lkUFhXUk9EOEVvV1VNeW93Qk5zaURUVEhNZnd5N3Q1S0Fzem1LMHIxX1paLUMwU2FFdTF6VXVNd0tIWEtvVXJXNERfMw",
@@ -3223,6 +3405,20 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_ZWd5cHQgYXNwaXJlcyB0byBoYXZlIHdvcmxkJ3MgZmlm",
+      "title": "Egypt aspires to have world's fifth largest medicine, vaccine storage capacity",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rOHYyUGVxaUlwd2tlT1V2RkYwOXJKTzUtamhuT19nYWNlUXhRcjNROWZiWWJQNTByUzFYTjFrNmc5RmRZSXRSbDljcXVvQXUyRllNenIwU255R1J3cDZfbUFmZzhsWFhZTlI2Y3pjZmF5Vjdz",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-08T07:00:00.000Z",
+      "summary": "Egypt aspires to have world's fifth largest medicine, vaccine storage capacity  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
     },
     {
       "id": "m_Y29yb25hLW1lZGlrYW1lbnQ6IHNwYWhuIGJlc3RlaHQg",
@@ -3335,6 +3531,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.660Z"
+    },
+    {
+      "id": "m_Z2lsZWFkJ3MgcmVtZGVzaXZpciBzZXQgdG8gYmVjb21l",
+      "title": "Gilead's remdesivir set to become Europe's first COVID-19 therapy",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OUEtsZWZqb3p0TlBJUEFGOGFOLUZQQjd6ekNQaGFHVnJGeDdfOFJwVjdWMS1Fb3VBN0lSSWxQUXMxa0lsRVhWcl9reFREVmFvRUhFdzltWV9iMmw3SE9zbDlibHVVaWNHZWpvS2FGUGZJN3Yt",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-25T07:00:00.000Z",
+      "summary": "Gilead's remdesivir set to become Europe's first COVID-19 therapy  Ahram Online",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:28:09.150Z"
     },
     {
       "id": "m_2YXZgtin2KjZhNmHLdin2YnZgdinINmB2KfYsdmF2Kcg",
