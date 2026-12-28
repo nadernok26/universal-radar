@@ -1,6 +1,95 @@
 {
-  "updatedAt": "2026-12-27T22:22:04.695Z",
+  "updatedAt": "2026-12-28T06:48:00.880Z",
   "reports": [
+    {
+      "id": "r_1798440480880",
+      "createdAt": "2026-12-28T06:48:00.880Z",
+      "fromISO": "2026-12-27T22:22:04.695Z",
+      "toISO": "2026-12-28T06:48:00.880Z",
+      "topic": "EVA Pharma",
+      "total": 7,
+      "summary": "7 new mentions of EVA Pharma were collected across 3 outlets. Coverage was led by Web (5), بوابة أخبار اليوم الإلكترونية (1), CNN الاقتصادية (1).",
+      "ai": null,
+      "aiError": "HTTP 404 — [{ \"error\": { \"code\": 404, \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-fla",
+      "byOutlet": [
+        [
+          "Web",
+          5
+        ],
+        [
+          "بوابة أخبار اليوم الإلكترونية",
+          1
+        ],
+        [
+          "CNN الاقتصادية",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "EVA Pharma",
+          7
+        ]
+      ],
+      "headlines": [
+        {
+          "title": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي",
+          "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNT0w5Zmw5V0xnaXhCRWEzcHkwQkwwem5pb2ppTDJYbDB5OGU2SGJVUTBfZWZBLVZEY2ptcDVQWm1NS2xOWkFuV2xlcVBFRlZLUmVlbDJBU2ZQcUNEMUJKTk9jVjV0SWxJVUxZMUpvTmR5SGR0TFh5cHJqclZQeUpJNzJtTGt6VFVTaHFGN20zRjR2Zm44VnF0NjlnTzE1TWJQRk5BRmhwQkR3RzlseEhNLUh0U3Q4ZFliQWt2dDhsTzZvckFrM2VZZFFpd195a09lVlh0a01ldHZ0Y0VGWHhDR0RQQ21NbHZVODFzc2VFdjJZVWYtMHV5SzdsOXc2Z1RyUG05eVdLUC1qVUlBUjJBNF90TGFlSEY4Z0RoWmg4cmVxbXZhTG5MTmNXYXFrejhRbU5xZGMwTEc5ajdsMWJVMl9WNVMyZE9GZ1hVdm9QRTR0ZTR5dXhfVFJMaldVNEVrOWVJYnpnQUpVWkozdWY0R2pSVWdwSUllaE82ZmVUZw",
+          "source": "بوابة أخبار اليوم الإلكترونية",
+          "author": "",
+          "publishedAt": "2026-12-14T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "الصحة: إطلاق «إيڤا فارما للأورام» خطوة استراتيجية لتوطين صناعة علاجات السرطان في مصر",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31cde585ce4decaf79eaf5e0b2a299&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25A7%25D9%2584%25D8%25B5%25D8%25AD%25D8%25A9-%25D8%25A5%25D8%25B7%25D9%2584%25D8%25A7%25D9%2582-%25D8%25A5%25D9%258A%25DA%25A4%25D8%25A7-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D9%2584%25D8%25A3%25D9%2588%25D8%25B1%25D8%25A7%25D9%2585-%25D8%25AE%25D8%25B7%25D9%2588%25D8%25A9-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25B1%25D8%25A7%25D8%25AA%25D9%258A%25D8%25AC%25D9%258A%25D8%25A9-%25D9%2584%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D8%25A9-%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC%25D8%25A7%25D8%25AA-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B1%25D8%25B7%25D8%25A7%25D9%2586-%25D9%2581%25D9%258A-%25D9%2585%25D8%25B5%25D8%25B1%2Far-AA1PNqA3&c=16791109317268868304&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2025-11-05T02:06:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "EVA Pharma & Porton Advanced Solutions ink MoU to expand CAR T-cell therapy access in Middle East and Africa",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f9ef07be4328a202393c4db060af&url=https%3A%2F%2Fwww.pharmabiz.com%2FNewsDetails.aspx%3Faid%3D178766%26sid%3D2&c=459276203783328142&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2025-06-27T08:59:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "Porton Advanced and EVA Pharma Sign MOU to Expand CAR T-Cell Therapy Access in The Middle East and Africa",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f9ef07be4328a202393c4db060af&url=https%3A%2F%2Fwww.prnewswire.com%2Fnews-releases%2Fporton-advanced-and-eva-pharma-sign-mou-to-expand-car-t-cell-therapy-access-in-the-middle-east-and-africa-302491979.html&c=3092341852945012842&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2025-06-26T07:01:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "إيفا فارما: صادراتنا من الإنسولين في 2030 ستبلغ 100 مليون دولار",
+          "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxORFIzSEhTbG5zNkZMb0FrQ182QV9IVnQ1M0RjU2xLZEVieUxyZ3huQTRZT1Fja0JtZExHTWtxSk95MTRjQ3QxUjBrZ1V2NHBEVHpLbHZxaTAtcV9Nak9UZkZna25qLXRGMVFoZE5IZnJRWWo2RWl6ZE1NenZRNklOclNVX2ZMRWFqWFN4S3dtblozM3o5SnVaS09TVWhKNU9FU3dKQi1PY2VhZWQ3UnpoUzNCR2FENk5yT2FrcXFmUXp5eW5Cb3JRUGFvSUY3eF84b3BpN2dWbl81XzhQQmhxMjZpN3FOM05yaFBBS2NON1IwRWJXNjFweFJZcG5ITVFyVDQ0cEJpVlplVklXMHl4Vy1id1RzN196WFNCQTBBLWRFOGJJUDZiUUptYXBVOU5DbGZlSDhHb2FXU2prRUs5YU9IcTZEanFHa1hoYjBvang0cmpTTlFqWk1zMV9DeEJ4bVJSUnBrRWJyaXpELUFRVjkxZU9nVnNqd2I0Y3F5OXl5Z1Zyb0Y2bmhMS3BWTi1zTnJ0YU9BdE5XUTJUYVNuMGdEYVJ4TFFJZ3N1WjlJR2ctUWNnZy1ELUhmak1VUnJ5U2tMb3FDVUhDa21SODloQVd2MjlnVkxW",
+          "source": "CNN الاقتصادية",
+          "author": "",
+          "publishedAt": "2024-12-17T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "EVA Pharma to set up pharmaceutical complex in Sudair",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b1e30502402cb1bb4ff8c6abc903&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fbusiness%2Feva-pharma-to-set-up-pharmaceutical-complex-in-sudair-1478894&c=4577115018453419996&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2023-09-28T01:29:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "EVA Pharma's New Cairo Vaccine Manufacturing Facility Set for Production In 2022",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b1e30502402cb1bb4ff8c6abc903&url=https%3A%2F%2Fwww.businesswire.com%2Fnews%2Fhome%2F20211108005660%2Fen%2FEVA-Pharmas-New-Cairo-Vaccine-Manufacturing-Facility-Set-for-Production-In-2022&c=379393184820565625&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2021-11-08T00:19:00.000Z",
+          "entity": "EVA Pharma"
+        }
+      ]
+    },
     {
       "id": "r_1798410124695",
       "createdAt": "2026-12-27T22:22:04.695Z",
