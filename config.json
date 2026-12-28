@@ -21,7 +21,8 @@
     "contaminated", "side effect", "adverse", "death", "died", "fine", "penalty", "investigation",
     "fraud", "defective", "suspended", "withdrawn", "toxic", "poisoning", "violation",
     "سحب", "تحذير", "قضية", "غش", "تقليد", "مغشوش", "مقلدة", "وفاة", "تلوث", "حظر",
-    "غرامة", "تحقيق", "معيب", "تسمم", "ضار", "آثار جانبية", "مخالفة", "غلق"
+    "غرامة", "تحقيق", "معيب", "تسمم", "ضار", "آثار جانبية", "مخالفة", "غلق",
+    "فارما"
   ],
   "customFeeds": [
     { "name": "Youm7", "url": "https://www.youm7.com/rss/SectionRss?SectionID=89", "country": "Egypt" },
