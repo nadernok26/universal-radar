@@ -854,11 +854,17 @@ function dayBuckets(items){
   let start = fromDate || keys[0];
   let end   = toDate   || keys[keys.length-1];
   if(start>end){ const t=start; start=end; end=t; }
-  let days=[]; const sD=new Date(start+'T00:00:00Z'), eD=new Date(end+'T00:00:00Z');
-  for(let d=new Date(sD); d<=eD && days.length<400; d.setUTCDate(d.getUTCDate()+1)) days.push(d.toISOString().slice(0,10));
-  if(days.length>60) days=days.slice(days.length-60);
-  const map={}; items.forEach(i=>{ const k=dayKey(i.publishedAt); if(k) map[k]=(map[k]||0)+1; });
-  return {days, counts:days.map(k=>map[k]||0)};
+  const sD=new Date(start+'T00:00:00Z'), eD=new Date(end+'T00:00:00Z');
+  const totalDays=Math.round((eD-sD)/86400000)+1;
+  const step = totalDays<=92 ? 1 : totalDays<=400 ? 7 : 30;   // whole range, day/week/month
+  const endMs=eD.getTime()+86400000;
+  const days=[], counts=[];
+  for(let d=new Date(sD); d.getTime()<endMs && days.length<260; d.setUTCDate(d.getUTCDate()+step)){
+    const bs=d.getTime(), be=Math.min(bs+step*86400000, endMs);
+    days.push(new Date(bs).toISOString().slice(0,10));
+    counts.push(items.filter(i=>{ const t=new Date(i.publishedAt).getTime(); return t>=bs && t<be; }).length);
+  }
+  return {days, counts};
 }
 
 /* ---------- TRENDS ---------- */
