@@ -223,24 +223,22 @@
       <button class="btn sm" data-dd="0" type="button">All time</button>
       <span class="small muted" id="dashRangeLbl" style="margin-left:auto"></span>
     </div>
-    <div class="two3">
-      <div class="panel hero" id="ovTimePanel">
-        <div class="ph"><h2>Mentions over time</h2>
-          <div class="phtools"><button class="btn xs" id="ovCsv" title="Export chart data as CSV">↓ CSV</button><button class="btn xs" id="ovPdf" title="Save chart as PDF">↓ PDF</button></div>
-        </div>
-        <div id="chartTime"></div>
-      </div>
-      <div class="panel">
-        <div class="ph"><h2>Sentiment</h2><span class="meta">coverage tone</span></div>
-        <div id="sentBreak"></div>
-      </div>
-    </div>
-    <div class="panel hero" id="trSovPanel" style="margin-top:14px">
+    <div class="panel hero" id="trSovPanel">
       <div class="ph"><h2>Share of Voice over time</h2>
         <div class="phtools"><button class="btn xs" id="trCsv" title="Export chart data as CSV">↓ CSV</button><button class="btn xs" id="trPdf" title="Save chart as PDF">↓ PDF</button></div>
       </div>
       <div id="trSov"></div>
       <div class="legend" id="trSovLeg"></div>
+    </div>
+    <div class="two3" style="margin-top:14px">
+      <div class="panel">
+        <div class="ph"><h2>Share of Voice</h2><span class="meta">you vs competitors</span></div>
+        <div id="sov"></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Sentiment</h2><span class="meta">coverage tone</span></div>
+        <div id="sentBreak"></div>
+      </div>
     </div>
     <div class="two3" style="margin-top:14px">
       <div class="panel">
@@ -252,15 +250,9 @@
         <div id="themesPanel"></div>
       </div>
     </div>
-    <div class="two" style="margin-top:14px">
-      <div class="panel">
-        <div class="ph"><h2>Share of Voice</h2><span class="meta">you vs competitors</span></div>
-        <div id="sov"></div>
-      </div>
-      <div class="panel">
-        <div class="ph"><h2>Top sources</h2><span class="meta">by mentions</span></div>
-        <div id="leaderboard"></div>
-      </div>
+    <div class="panel" style="margin-top:14px">
+      <div class="ph"><h2>Top sources</h2><span class="meta">by mentions</span></div>
+      <div id="leaderboard"></div>
     </div>
   </section>
 
@@ -567,10 +559,6 @@ function renderOverview(){
   const items=DATA.items||[];
   const topic=DATA.topic||CFG.topic||'';
   const eva = topic ? items.filter(i=>i.entity===topic) : items;
-  const {buckets}=periodBuckets(); const labels=buckets.map(b=>b.key);
-  const counts=buckets.map(b=>countIn(eva,b));
-  ovChart={labels, series:[{name:(topic||'Brand')+' mentions',color:'#4338ca',values:counts}]};
-  $('chartTime').replaceChildren(lineChart(labels,counts));
   renderSentBreak(eva);
   // SoV
   const order=entityOrder(items);
@@ -1275,8 +1263,6 @@ document.querySelectorAll('[data-dd]').forEach(b=>b.addEventListener('click',()=
   else { const keys=(DATA.items||[]).map(i=>dayKey(i.publishedAt)).filter(Boolean).sort(); dashFrom=keys[0]||new Date(Date.now()-89*86400000).toISOString().slice(0,10); dashTo=todayKey(); }
   applyDash();
 }));
-$('ovCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-mentions-over-time', ovChart.labels, ovChart.series));
-$('ovPdf').addEventListener('click',()=>printNode($('ovTimePanel')));
 $('trCsv').addEventListener('click',()=>exportSeriesCSV((DATA.topic||'radar')+'-share-of-voice-over-time', trChart.labels, trChart.series));
 $('trPdf').addEventListener('click',()=>printNode($('trSovPanel')));
 // report builder
