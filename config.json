@@ -64,7 +64,7 @@
     }
   ],
   "competitorLangCount": 4,
-  "alertMaxAgeDays": 30,
+  "alertMaxAgeDays": 3,
   "crisisKeywords": [
     "recall",
     "lawsuit",
@@ -107,8 +107,7 @@
     "ضار",
     "آثار جانبية",
     "مخالفة",
-    "غلق",
-    "فارما"
+    "غلق"
   ],
   "customFeeds": [
     {
