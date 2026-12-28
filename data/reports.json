@@ -1,6 +1,415 @@
 {
-  "updatedAt": "2026-12-28T12:36:03.292Z",
+  "updatedAt": "2026-12-28T18:29:49.537Z",
   "reports": [
+    {
+      "id": "r_1798482589537",
+      "createdAt": "2026-12-28T18:29:49.537Z",
+      "fromISO": "2026-12-28T12:36:03.292Z",
+      "toISO": "2026-12-28T18:29:49.537Z",
+      "topic": "EVA Pharma",
+      "total": 100,
+      "summary": "100 new mentions of EVA Pharma were collected across 48 outlets. Coverage was led by Web (35), اليوم السابع (4), https://www.youlyou.com/ (4). By entity — Pharco: 33, Teva: 26, Rameda: 18, Gennvax: 7, Spimaco: 6, EVA Pharma: 5, Global Napi: 3, Apex Pharma: 2.",
+      "ai": null,
+      "aiError": "HTTP 404 — [{ \"error\": { \"code\": 404, \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-fla",
+      "byOutlet": [
+        [
+          "Web",
+          35
+        ],
+        [
+          "اليوم السابع",
+          4
+        ],
+        [
+          "https://www.youlyou.com/",
+          4
+        ],
+        [
+          "Transfermarkt",
+          4
+        ],
+        [
+          "365Scores",
+          4
+        ],
+        [
+          "Football.com",
+          2
+        ],
+        [
+          "Yahoo Finance",
+          2
+        ],
+        [
+          "Argaam",
+          2
+        ],
+        [
+          "Sofascore",
+          2
+        ],
+        [
+          "جريدة المال",
+          2
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          33
+        ],
+        [
+          "Teva",
+          26
+        ],
+        [
+          "Rameda",
+          18
+        ],
+        [
+          "Gennvax",
+          7
+        ],
+        [
+          "Spimaco",
+          6
+        ],
+        [
+          "EVA Pharma",
+          5
+        ],
+        [
+          "Global Napi",
+          3
+        ],
+        [
+          "Apex Pharma",
+          2
+        ]
+      ],
+      "headlines": [
+        {
+          "title": "قبل اكتمال إنشائه.. شركة سعودية تسعى لاستيراد اللقاحات من مجمع “جينفاكس” المصري",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcnNKY2R1dURPOHdiamZzT25sSFV6MEJVR2tzMFpIcmdGTzZ6cXRIbmw4Sncxc2dNNk8zWUdCZHpWLWI1SWdYcVNMQjRIeGYzdnJmYUk4azJWRUNXNFRjZnJ2TWR4c3lOUTVIakMtUE1wWWRHamVYZEZraU1EZUZ1dHowT2ZyRGQ2QWJnS3NlTFVEbUQyQVZzQ1JjV2g2b3gzSV9DaHJsbGFnTjBobDc4cTF5QjNRTTM2ZWV4R2lqRUR2WVp0OTVGN3dVdFFyUWY3ODBiZ0Q3Q3JyVTFpRUhiWU4taXoyTmpHbjNZSU1xcjBJTVBPNG50ZV93LTROdkc0WHp6SkVjVzNOLWN4ZFBjSjJUcFFMUnFoOHJUX0VWWE9wa3JmS3F1eHNHQldmQ1BiTUJFSmlTMXVSREpTLVlmb1Z3",
+          "source": "خاص عن مصر",
+          "author": "",
+          "publishedAt": "2026-12-28T10:43:06.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Teva ADR (TEVA) Stock Forecast & Price Target",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fteva-pharmaceutical-inds-ltd-consensus-estimates&c=14058761760208916416&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-28T06:55:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Supreme Court Seeks Teva’s Response to Challenge Over ANDA Patent Infringement Standard",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d2d264abeb976b8ee347a4b06&url=https%3A%2F%2Fipwatchdog.com%2F2026%2F12%2F28%2Fsupreme-court-seeks-tevas-response-to-challenge-over-anda-patent-infringement-standard%2F&c=8330419584328981041&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-28T01:14:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva- Pharmaceutical Industries Ltd",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b325a1827f84fac8f7594c4e9440aa0&url=https%3A%2F%2F247wallst.com%2Fcompanies%2Fteva%2Fprice-prediction%2F&c=794072516609112509&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-27T14:31:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Aspire Consulting International and Fawry Sign MoU to Support Entrepreneurs and Foster Business Growth in Egypt",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQjJQaVBScElMWGJPMzQ1eF9iSVBveU1SUndFbFVmLUdYQWJjTlFBc0FiT0kxT0ZrcVB3ckw1dnVnR3NTTWtYYmtVSEtkQWFNbVByVUxEdmdQQlpIUU1ZOFlkRm9oakk2QTFBTXl1VHEyN2NseFFj",
+          "source": "سي نيوز",
+          "author": "",
+          "publishedAt": "2026-12-27T11:57:16.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Rameda Stock Price History",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329f48513d4b58bbac5da8f2ea8f08&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftenth-of-ramadan-for-pharmaceutical-historical-data&c=10271518427755486620&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-27T01:34:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Ismaily vs Pharco live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWTZNdEFuVTJkVXppMGdJaGtWZ2t5NU5FbjlJSElPRmhFRUw0UzdWNHJ2ZkI0aXVRa05VVEd0RXlIUC1KT0RPVmluelpOXzIyOGpxSnhjS09QNC1RTHlhUlpva0VnWWhfeFF5T29zb3lQWlBwSFdBclFZVjdlVTJaVkh1YnpJcVAtVzRBc2RmVi1VVnM",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-27T00:03:15.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "نتائج مثيرة فى الجولة 18 بدورى المحترفين.. الترسانة والمنصورة وفاركو يحققون الفوز",
+          "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOVlhla0I0Qk5jbndlckNlZXduR0hscV9rNFlyOUVwTDZ4SksxTGhZZVhhcU9nbW5XU3dBYjRYX3lyZmFwQXlFRkNpMTVVcmpsUWdPNllhaUxBQkp3bEJuMUhNaHNxOEJGZFJLeV9NM29ucFhWdlJnVVhobTl6Qy15eWNmVktYU3FyTUhHcFVSM256bEUtNWdOWFJTbGt3VURDRmpwaEo3T3o2WVhSTHVJU01FYVd6Z3ZQd1g2STRacTVnWmI0MmdnN3MwMWgzSi1JMG84bzQ3VXExS1gzWnJzY01RQjk4eUwyWHQ3OWlCU1RpTG5KWFkyWjVOR2U5VWU4cWhaZXJnVVk3d1JfQU92M2I0M0dmZzVmUEs4b2RJdVlDLUVJMS1MeF9FN2tyZWxDdUE0ZF9NV1hBXzJIVTI1RktMdlVyUzhuT1U0cDhiR1hHYXhZNnJ4VXNFcm11dGxmRWhOVXdXY1ZwRXV3YXVlUnlBRzBsRWVsYy1NNHhNbEpHb3JqdFQwdmhzRFdjNnZLU1l1MVItZU1oYlJjMHhNdmtsOEhJelA2TDJ3UTJLdzd3X2kzUkloZ0pybE02YjdQeFFhb0JESG00ZDVzWlMxQUxXNkl3UFktSWZ6dHlidk83bmdQRC1jdGVUOUtfNlNCSkFiMUdQTzg3SUtiMDNkLUVnSWRYQ0dyRkh3V1JLdl9Ed2lCNVFoQk00VU83aWlzQVHSAZwEQVVfeXFMUGFJV25TaTg2c0xKOWZLTllUd0RULXZ6NGczbHlLWS1qdDJwd2NhS2JzMkRRQmI1S3M2VFNENDlfenh3YWUzcUpoVG9La0R6NGJYeENqRWNTYWREeWNFV2lLRi1odlgzYnd6T1BFQ0JaeHdfMTByYWJSSUNESGNCZ3h3TFpEWWRiMVdZQzlrcGhvaDZpejhuQlpkRzVTQ0xrTTlfNHZGSF9pSXlyTzhpWk1vY0tIcHVTdFpWQmRlaHhqdXhkZF9ad3hGWE5xYlBQYnF4ZHhDcFpwaElkMHBMLWN5RS1MLUJ0Nk94bGxUNFdYVGwzYUFhWlpsMF80OHNpb193RzRxNEZud0RWSkVVNW4tanoxWjVISEFhenp2bEpUZ0ZvQmxPLTdNaEF3WFRTVEV2ZUNsZDN1SFZFRjFDWnBVVk1XV3NTX2JXWkJrdnEweGR5Z1NzbWNVSXBQV0dEazhUZGhCT0VJR0ZMSmlHRHh0V29vazVFd2VVbVBubDczZ1ZGUnliYzJrS0NxdFUtV3JOdnB4NUN6c2lmU25QUEkxZUM2TnBxYjhKc0o5MThYWjd0Q19ZMXl0a0h0eHdrRWdEc3BGTjkzQzRVVVVKNDFkQmh3b2Q0bXhYTjJSQ1pPZ2Y4bGVuNmhQOEJyZXJST1ZvUEE3Zm92SmhBX1hFN0VQb20zTnVqbEh6WHJoUFZ1YkhCcGszTVNMVXhn",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-25T16:05:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "نقابة الممرضين في بريطانيا تنهي شراكتها مع عملاق الأدوية الإسرائيلي «تيفا»",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32a51ee9fc4fd9bf6ab72f78ae21f7&url=https%3A%2F%2Fwww.saglikaktuel.com%2Far%2Fnews%2Fuk-nursing-union-ends-partnership-with-israeli-drug-giant-teva-108532.htm&c=9563594072922240284&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-24T16:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Why Teva Pharmaceutical Industries (TEVA) Stock Climbed After Its Latest Update",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU3MtZzRrc0FHOVVMa2UzZEI3ODhLQ3NCWTduMlE4WUkxMGMwQU15cHFsY2JEbW53TTN3cjJ3Z0ZDbWRmb29faXRmOUVkM2FnZjl3Ykw5b1Y4akRfWVcwZHV0QVdtbjNHREN5Q2hiNHFoWF9FbnlKem9sTmYtT05iMUN6bkh6RnlZdEFQdmhWaGpmR3QteUZCVGdmZER2NE1hZTlNU2IyczFMUGY1ejR4SjlfN1RLWWpIOUhYRHlwRWR4Z0NBdXFUN29kcjNpNkU0RGxyRFFQWlZIMlpkcHhfemNHeDc4TVBnckVCZVJVcGdnSWfSAfgBQVVfeXFMTlUyWjB5RWZ3bFRXMmgyd200VjZPSEVmMGhlbVBWbU5hVFUtNTRWRXd6VGdpc3VkUktRRTFUT3p5UUxhSjgwVGlmZEVLcU1QNjlQcTlWZnhMTGI1UGZDQjdEdE5BX2VFM3EzQjZJV0lYZ0Y4R1NZbEF2LXQ0RlNucVBrSTRoTWFmTUVsX0ZMbW9ESlhOU3ZXZWRQTnNjYUdvdTY4azNncFB0aDdwNDJMN1g3cTVOZHZWS0lwdERvSG5DcDhtNTZRS0lybGtZVjJaMlNDd01YWS1uQmRMeUJZODZ4cDZ3a2pPRmp5aEZma1cwQkJBNjJxeDM",
+          "source": "Simply Wall St",
+          "author": "",
+          "publishedAt": "2026-12-23T21:12:31.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Egypt’s GennVax, China’s Minhai sign deal to transfer pneumococcal vaccine technology",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab20334496f8532ccb47c46771d&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNewsContentP%2F1%2F577938%2FEgypt%2FEgypt%25E2%2580%2599s-GennVax%2C-China%25E2%2580%2599s-Minhai-sign-deal-to-trans.aspx&c=6463589263237499284&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-23T16:00:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Teva Pharmaceutical Industries (NYSE:TEVA) Workers Threaten A Total Shutdown",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fkalkinemedia.com%2Fus%2Fstocks%2Fhealthcare%2Fteva-pharmaceutical-industries-nyseteva-workers-threaten-a-total-shutdown&c=6907390196977171453&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-23T10:05:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Avalon Pharma Looks to Partner with GennVax Egypt for Vaccine Supply, Local Manufacturing in Saudi Arabia",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b325a1821304c1a9c90b931cb5c0bad&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Favalon-pharma-looks-to-partner-with-gennvax-egypt-for-vaccine-supply-local-manufacturing-in-saudi-a-ce7959dada8ff626&c=5264634610310842214&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-22T22:53:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Pharco vs El Gouna live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTV3STVKRWdjY0RmT0xmUlBNVDJVTThETUhDbWMtejZrTU0ydDl1SlhsRngyZUJMZkhnRXBaU3dmdlRDR191NmxCdktyeGh2T2xsb2dJU2R2bFpDbXc0b2VJbE5CdE8xZ2dFVkF4dUl1U3JVNm9GV2RZMU9LWktwVXc3Z2dVYW9NaldVb3FLNmRzeFJP",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-22T20:11:50.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "سهم CIB يرتفع 1.2%.. أسعار الأسهم القيادية بالبورصة اليوم 22 ديسمبر 2026",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12SXpNZnljcnd6RjRCVHlvSEtMNE13aWtuRVNuMS1IUE5IRWZvWEZpOEJzT3NrNGJlNmZ0UWZ6ZFFmUTV4",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-22T16:35:02.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "فاركو مصر تدعو قدامى مساهميها للاكتتاب في زيادة رأس المال إلى 1.87 مليار جنيه",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZUDhVTy1VQUh6cjUwY283dHF4aG4yTHpvbjZWMFJud1F0eHNLb1FkNFZ3WmlJRmNhQ3I0MzVvaFczMnBy",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-22T09:54:08.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "محمد عبد الغني يدعم دفاع فاركو في رحلة العودة إلى الدوري الممتاز",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PMzJ5ZTBpZloyV1VBSWx3YkEzdnhUaTFiZzh5MWgzT0Q1MEp4elk1NTRmVERQV1NKUEN5eHZPS095cHRZ",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-21T09:03:53.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "فاركو يستعين بخبرات روقا في رحلة المنافسة على الصعود",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wanNmUmJsSExqak5YLW1rYXl4cUxxU0F4MXBvZ21rS0VwUHhVVFFod080eVZYWXp4YzZBWHZoUWxLeEZJ",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-21T08:44:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Teva Pharmaceutical Industries stock: FDA withdraws Teva ANDA approvals",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fwww.ad-hoc-news.de%2Fboerse%2Fnews%2Fcorporate-news%2Fteva-pharmaceutical-industries-stock-fda-withdraws-teva-anda-approvals%2F70692460&c=5759261760881613202&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-21T02:49:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Market Movers RX: Teva Leads Gainers",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91bWFqMkc4UkVUbXE2bkRjTmw5NXNObFNScnJJUWRiOGNvcmZsTXhpLTVqajJHQUFQS1Z5dHVEdWwyNDR3V1JuWklGejZtY25vbmd2WHRqdlpIakpUdEI2b0RydGJSdWhjSXI2Z0VsY0VxbktvTmZ3",
+          "source": "PharmExec.com",
+          "author": "",
+          "publishedAt": "2026-12-18T19:30:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Biocodex Acquires Spasfon®, Vogalène®, and Vogalib® From Teva Santé",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3RyOFVnOHAzZ29PSDdaLUJfbW5EMFJ3WWdVY1Q4enpQVy04aVl1NmRDMjNUaEFKajZCMktZdWFoV1hKTi02VVZXUWNGV0JGUVhHQzNxeGsteGlqRks5b1JzT2N4S0R2TjBKbTRSLTJvZnBXbTREQ0p2cV91cVQ0UHNOVWFNZ0pZLVRmcTlBTmRtNVMxelc3V25qQkJpSzhKYmJSWDVNSExNQTV2U0RSakx1SzNDUEtm",
+          "source": "Business Wire",
+          "author": "",
+          "publishedAt": "2026-12-17T16:05:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Shares Rise on U.S. Commercial Launch of Two Denosumab Biosimilars",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fnews.jkn.co.kr%2Feditions%2Fenglish%2Fpost%2F1168558&c=2380606426547071615&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-15T15:47:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Brenton Point Capital Partners Invests in Crop Nutrition Company TEVA, Merging It with Lakeshore Ag to Form Tellorah Ag",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32902cd39042c188159741b8f9666f&url=https%3A%2F%2Fwww.tennessean.com%2Fpress-release%2Fstory%2F273205%2Fbrenton-point-capital-partners-invests-in-crop-nutrition-company-teva-merging-it-with-lakeshore-ag-to-form-tellorah-ag%2F&c=6006615107786675760&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-15T06:04:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Broadens U.S. Access to Denosumab with Launch of Interchangeable Biosimilars PONLIMSI™ and DEGEVMA™",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab29cbd4209ab8ec3a52774e926&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA-N%2Fpressreleases%2F9289088%2Fteva-broadens-u-s-access-to-denosumab-with-launch-of-interchangeable-biosimilars-ponlimsi-and-degevma%2F&c=119640455693047871&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-15T05:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "FDA Approves SIMPONI® And SIMPONI ARIA® Biosimilars From Teva/Alvotech Partnership",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEtJQXIxS2E0alpyQ2RTamw5Y0pRMXZTWmtaelRKNWE1V1htN0pQVnVMbE9va3duLUhabVphX21idDhGR0pmYWJ2Q2JfWkZsQzgxb0NRZ1AxQmNRSXRvbmhmVEtyUDYtelFGUWdJaHdGYVlCMGJ1RDlEdFdDNmVWZGJMZ3pNZU5LLVBYRE9GTy16VGp5VVBHOHBvMVk2eE84VFh0dTFmY3pHeU50UkJlOUp1M1BlN3dCX2stZktSRVVFN2JtSXF1SlpEbkFWRmt1VDBYTFUtUEJDQmotVGpkN2w3aDhNX2otczhRWW5sTU1Ya1ZNelo3b0ZYaTI",
+          "source": "Legal 500",
+          "author": "",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Escapes Rehearing in Suit Over Medicare Price Negotiations",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnA0czFkbG1ZeGJadW0yWmVNLUhRYWpnYWVRQ0V4b1RVdkNMWEVoMGVSQlpqTXRtWXZoaG9zamlrR1JXWUpndjVuYUljZ1N4SFlzV3BlYnVGbnVtV3F0aWp4QWIwZTBDOEhNaEhYNDQyb3paNjVWWkJVT2ZQS1lJQTNXY0J4c0h3b2ZqVDFpNm1UbkxHWHljQkxkOGFzLU5kZV9YcnNHMDFCbVJmZFN5dlBpdExSdDNh",
+          "source": "Bloomberg Law News",
+          "author": "",
+          "publishedAt": "2026-12-09T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Pharmaceutical Industries Limited (TEVA) Investigation: Bron",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32a79702104cdeaefb0cb2611e2e87&url=https%3A%2F%2Fmarkets.ft.com%2Fdata%2Fequities%2Ftearsheet%2Fsummary%3Fs%3DTEVA%3ANYQ&c=13085438485581153215&mkt=en-us",
+          "source": "The National Law Review",
+          "author": "",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Labor dispute at Teva: Workers' committee launches struggle against layoffs of R&D employees",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab29cbd4209ab8ec3a52774e926&url=https%3A%2F%2Fwww.jpost.com%2Fbusiness-and-innovation%2Fall-news%2Farticle-917400&c=1362019522495602715&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-07T08:25:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva’s Generic Saxenda Gives It a Foothold in Weight Loss With an Unclear Payoff",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPei0tVEpsM1pMd2ZSbEY3R3pVbzhkUEZyS0t0a3pBZ1lsNzhVTVBZY0hjODYyMEN4TU11Q2dUUkg0WV9EREhVY25nblBIRHY1MVg4blFJVUNRV0VYbTcxdGZzeF91TndQTV9XR1BVQXZoV3N0bVpyUWxEWDA0SFptak94UmQzVWlSMUZydExPVG9XS3RUb0tNMkdmNW4",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-12-05T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "FDA Approves Alvotech and Teva's Jyelei as Interchangeable Biosimilar to Eylea",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEtRZEVlNFEzNk1Nbjg0QTY1aUtiWDFSZy0tb3N2OWpCcFd3VHFoOTlBa3ZIWlhKNEkwTTlLYmdpTFVaTWFEaXFEQ1NxOVJyeGo4dDVwT0xDekNCamtwZlBTTkItZF9FcVRlOWc4eDJDazRwZnc3TkhqbVdrSzQ5VVlJUzhJdU12c3N5cFBFNDNIY3Z3NlJMd3dQV2dkb3h3YktwT2E5LUh4amJHNGNKbjgxNWFnaW5sbExtYmx3",
+          "source": "BioPharm International",
+          "author": "",
+          "publishedAt": "2026-12-04T14:43:52.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Alvotech's(ALVO) AVT06 Receives FDA Approval; U.S. Launch Preparations Underway With Teva",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3kwb3kwTUk0QTVicjFwWlVBTFFEU3BJYmkxNUZ6ZkhrckY0N3kyWnExSmROWndlY3M0Z0JFMDNOWjJNazRnb0NZNDV5VTBIYUR2UGxOUVBTdjlsaGtiVHNIcEhyQjhreVd5cUszeXlVV3JocmVMVU1Gd0xWOVFDdWdRS2NpdmgyelhMSm9CM3pEY011cjI2bkpLQ04zV0VRLXA0ZFg5NmVMOW5pNzZn",
+          "source": "Nasdaq",
+          "author": "",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea®",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTlRSVM5Yjh2c3RWS01laHJSd0tRVW84eVdlZUw3MWhoRDU0di04THpmZGFGdEhOeTREZjFvVDBZcVJRU2hua0xhQlp2U1h3SXlfcS1uYVBLT2FGQXVtdEhuX2JVNEFueFh4RTdwdmlVZXZhdURYanJ4eHowU1V3c2tNMWl6MFNrUFVhZ3VQMW1wOEJTRm1RTnNYaVNHcDZXaE9OekhSbm9YU3JRdWNRQ1JMbm1Vc2ZuYzJQYlJTb2ltY3ZhbmV4bHI1d3J5aU5oTVJqT3RGVjF3TVF1cEY5OUFmZDV4bVBa",
+          "source": "GlobeNewswire",
+          "author": "",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Pharmaceutical Industries Raises 2030 Innovative Drug Sales Target to $6 Billion–$7 Billion",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3JLLWVpSThsREdyOVVCSmZvZTNvYVRlYm53UXFIZ3dIcllCd1ZQWEJSV0NRY3BpWU9VM1c3WUx5TDdibGVWbEVPSm5ZSUNtay1XaWM0dk5MQXNOOFlkOE9vM0JlSTZWdGk2WWJUNFF6cERwQ0hwNVAtYVRMSm5KOFBDMm01SHRMTzNnZmlzUkUtSUxZOTRlRmFCQVZzQ3dPVzdMVU1B",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "ارتفاع 14 سهم أدوية بالبورصة المصرية بقيادة جلاكسو",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ1V1RWxhSUxyZmFQSTA3X2stZEhSQ3pzaHYxQS1TcUJJOWJqMWNqSm1heURWcUh6cGxsX3VIcTdlaS1FeXd4UGVCcHhqUjRxcmJWTzNSUzJ1ZjhPQlpmUW9yODE4TEJ4bHB4Y083bGRSdlhFT3NFcm5aSl9zQk9iWmhB",
+          "source": "Dawaa News MENA",
+          "author": "",
+          "publishedAt": "2026-11-05T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Teva CEO Explains Why Drugmaker Is Growing Despite Sales Slump",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b325a1827f84fac8f7594c4e9440aa0&url=https%3A%2F%2Fwww.investors.com%2Fnews%2Ftechnology%2Fteva-stock-teva-pharmaceutical-earnings-q3-2026%2F&c=8663523301841376605&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-11-03T13:30:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "SPIMACO: New gov’t contracts to support 2027 sales growth; Q3 loss includes non-recurring tax expense",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vUkJib0Rpc0xrdDRCS3Uyb0M0YjFuT0dNeTB4UEg1NmJDVW54SWprVWVCY2tjX1JwVzBIaVFWNDk5VzMzNlNSTFhqVmVKUGZjYjhhNjF4c1JzOXBzdUxROHVhT1VpczZNcGc",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "أمير عزمي مجاهد يستقر على تشكيل جهازه الفني المعاون في فاركو",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXX0dfNmp1TVQ1d3U3cXpGR24xSEhac3E5NEhoeHAyQWJmUFJEN0RjelhlQTR2VmNrRC0ybHEwM2pGS2xKaEg5Qkh4R3ZFRlJ4eGQzR1dR",
+          "source": "بوابة الأهرام",
+          "author": "",
+          "publishedAt": "2026-10-27T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Walid Mostafa - Player profile 26/27",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoVGFtYURzak5xN2tBUmNUeHRDOVBqV3FnUU5qQnRXTW9QRTFFNC1vYzlYeGozSzFFSElqek5na3k5Nm5tX19udVYtU20wRW85Um1Ldld2VWJBbFdXYU5vX0l5LTlTZG1wQW1HZHo4dTd1NTA",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-09-30T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "康泰生物与埃及Gennvax公司签约合作",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32832a9e414e8a84458a0cc80298c7&url=https%3A%2F%2Ffund.eastmoney.com%2Fa%2F202609303887636229.html&c=17268742604088999965&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-09-30T06:54:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Jeep® المغرب تعود إلى عالم ركوب الأمواج إلى جانب تيفا بوشغوا",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1c0U0hGcmFqZzNtZ0NmUi1QRkZOUFRvRGlGSmk2SXVGNDhZa0dSWDhUWmw5bXRSVHoyMWxVTVpwZGkzRzFYSGwwVzQ2QXhJS01xYURuRzd0Z2lUMkladkJqTFU1anJyRlZPMmlDZlZSS0E4amp5c19WNkR1LUxJVDdYaC04c1NEOHRTdzJmRDZrMU0ySkFEbFhEQzVfOEo0blcyVGZ4RHpGdWQ1OENoWWtjSTZHRktxRkVCSQ",
+          "source": "Media Stellantis",
+          "author": "",
+          "publishedAt": "2026-09-08T07:00:00.000Z",
+          "entity": "Teva"
+        }
+      ]
+    },
     {
       "id": "r_1798461363292",
       "createdAt": "2026-12-28T12:36:03.292Z",
