@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T10:08:33.522Z",
-  "total": 206,
+  "updatedAt": "2026-12-28T10:17:34.021Z",
+  "total": 246,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -243,6 +243,20 @@
       "collectedAt": "2026-12-27T19:46:33.608Z"
     },
     {
+      "id": "m_aGV0ZXJvIGJlZ2lucyBnZW5lcmljIGxlbmFjYXBhdmly",
+      "title": "Hetero begins generic Lenacapavir shipments to Africa for HIV prevention",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSnBtM3I2bUVmclZCUU93bTdSbjFqQXFaN0FySW5VWFkwVVJNczBDU18zMDNXV3Rlbk1MN1NBY3RVTGs1RTJfaFhHMlpqMFNLN1hIZ1RtRXlLR2RJZ2hOLVVrMDZBUm1fV25aRXJmRlJhT3hzX3otRjFsNV9la3g0VmJfZHozV05KZmJ2RHZqbkZ5NldNVmRqaXA0NFczS0hhcmRXbmh2NmNxeFdMTnFjWk96VzNRNmxXYWpYOEVwUHZkQ21aQjhNWW1mcVRoU2xEX040REpfdUpHOTBtVWhma3k4ONIB6AFBVV95cUxPNFR0c2dxQlMzVkZnSXkxdjM2VVczaUlUWGwzamxla3hJUVU2Y2g3MmVfTkhsQnhrUV9zcUc1Rmc3N2lOX3N1NVAtS0V0R0tIWTE4NGgtc2hHTkZvYTh4cDhXNHdmaU81Yl85MU9GdmRRSXBDM0MwMF83X1BNanh6NEhBX0hNOHVnSDJGWG01QWpJVzAteC10Y1lfd0tYZjRyOUVjd1RBdXBPWHUtOE91TWlVMDNBRVhfeHJmU1BIYXRQNExRSHNoRVN1YWNsVVMxa1lYejJOYktFWVBXRU9pU3lOM3Y3Vmpj",
+      "source": "The Times of India",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "summary": "Hetero begins generic Lenacapavir shipments to Africa for HIV prevention  The Times of India",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.863Z"
+    },
+    {
       "id": "m_ItmH2YnYptmHINin2YTYr9mI2KfYoSIg2KfZhNmF2LXY",
       "title": "\"هيئة الدواء\" المصرية تبحث مع \"إيفا فارما\" تعزيز التعاون",
       "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNSE1ybW85Yk1LVnNDcUQ0d0Q0VnhCSEF0SmR3dkhUX0Nnd0thakVndjdXcmMyY1FJVUFfYWNKWERxUEthWlNGXy1jbFVJVHQyNUtlcEhyRTZPOUFOSmhSbTlQSlluckJJN3h1QlAzZ0Y3YUF5M3FlX0kwWmp2ZjBhSGZ2MGtpZ19pYjhuMTZlejF4ak1oRUVvQmpXMmFvRENtay15LVNMWWpMTTJlOVEwbjd0MDZEUTFjbHJ6STBWTEhiR0hVN2dqWC1XdmFvTU5haVNwUjljU1VGdE82VExrdTVVN1U1VjNydng2ZnlBZzVzV2tLLWVUeXY4dm9rWEswY2t0SUJiYWhiVXExSFFQZUJodU1qNmo5VVQxakhEa1paUXV4aUN4T2o5UGdJWTdibFJ6MEs0QnJabGZmemk0Z1VsaWpCSklEQUhIZXF3UzVlcWlNU051bXVpajFmeE1GOEE2Q1JQQWM1RXlqYzUwaUhoZmxuOVE3RUZISmN6Q0F1SHhrLV9yQVJpVGZ6c0RZTXJUV0hfemVJLTZJWEJtc0JqMkl5SmZaODlZT0RDUzkzaWh5MHRsRmdnRzc",
@@ -327,6 +341,20 @@
       "collectedAt": "2026-12-27T19:46:33.607Z"
     },
     {
+      "id": "m_Z2lsZWFkIGdyYW50cyB2b2x1bnRhcnkgbGljZW5zZXMg",
+      "title": "Gilead grants voluntary licenses of experimental Ebola drug to Dr Reddy’s, two others",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa0R6N3RKbjI2QTdBNmlkNGZISVRmVGpaanY1ekRpd0xqR1NScnBWMFB3OExPTGFvMXY1eElHcWh1NkkxNW9JY2t4c1lXUEJ0dHB0aGRsd1JjZ0xjZDZ1U2d1dF9vXzRFLXM3dGluS01uTl9TVEt5Ylp1NlpQck1uc3d2eVBrOEM0UzI2dnpxa1N4WmIyNVhFVzhzLUVseGM4RFhBZ0F3QlZyQWJacmY2dHRHdldOSm1CcWl6NmpIb0sxblpvOWNiWkpNUUJ4U3lwUkQ3d202SUE1TnFQZ3Zmem1MaEVXZS04WEVoU1VLTdIB9AFBVV95cUxOckZnTzlXVktDaEhERFRXa24zWG5LdlotLS1aTnYzU2ZReHQyMzlKbmxvSTVRSnFyQm1ZNDUxa0cyUHBqNVJpQVJldmJfaDVZdkY5aDNBZ3BveVJjZHlNQ01FblNtNlZpX3N3dmthY0dwelNuUFJYUFdDemNLVTR0OTlhSFZhM2NBaUszSnc2VGliMkdtc2tTOWZPTzdCT3FwazFyeTBsUUppV0xFVVhZM0J6d2ZuOUdCQnJ5dDdtRTlneE5jUDNRcXI4WkN3X2xPYWtEdDhDR1d6SDV3SHpOdzlHWFdVRFhqbFo0OGgzY0dBMkNH",
+      "source": "pharma.economictimes.indiatimes.com",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "summary": "Gilead grants voluntary licenses of experimental Ebola drug to Dr Reddy’s, two others  pharma.economictimes.indiatimes.com",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.863Z"
+    },
+    {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYttmF2YYg2KfZgdi2",
       "title": "إيفا فارما ضمن أفضل 5 شركات مصرية في تبني الذكاء الاصطناعي لتعزيز الإنتاجية والابتكار",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTk9JZzQ5ZDd0RU9xMnJGampMNGxtMXZ4S3B3bGxQZGZSa1BWaFk2WVJTTlBuM0FrSzRXcE5Xa2JQRzNZWEIwSDJ5Yk5wX0tIZ21aTXVkeW9yT19oLVU4VXQwQVg2Q1FmYzc3elZZMVhMVDYxdHRSRHFQTzNVMEJQRXgyVlI2TWs2elZVeksxQQ",
@@ -339,6 +367,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_dmloIDogdW5lIHByZXAgw6AgcHJlbmRyZSBzZXVsZW1l",
+      "title": "VIH : une PrEP à prendre seulement deux fois par an et à bas coût bientôt disponible",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMzRZWVBvWHZXLWNubnBYX0FhNFplMjUtRmVOU3QxWjQ3cmIxQzZMeV9ka2w4VkNWYnVtODRkRHdIbWNmM2NyaHZWSFZ3NVpreVhVODNUR0lpTGgyNGNMdWJEVXZxS3ZVQ1hpNU10SzFqWGVad0Q3MXktSFNIRXQyVzVVaEs2VU43Tjg1ZURyLXlUNGVWcE5JeTduQ0xYYV93LXpNbGY1Rmx5VVU1cG5WNFRYNWZwSVI2cGtFYlMyUzdfaE5PSjdHOTVYdndDTDBiSTEyN0NvSGtqUkU",
+      "source": "Sud Ouest",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "summary": "VIH : une PrEP à prendre seulement deux fois par an et à bas coût bientôt disponible  Sud Ouest",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
     },
     {
       "id": "m_2YXZhtmHINin2YTZhNmHINio2LHZg9in2Kog2KrYqtmI",
@@ -381,6 +423,62 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_bOKAmWFjdHUgdnVlIHBhciByZW1haWRlcyA6IHByZXAg",
+      "title": "L’Actu vue par Remaides : Prep à longue durée d’action : des licences annoncées, mais un accès encore à construire",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ0tKc0VpWTBXa2hnVkpRTk1YRHhTUW5INVlyZWpGM0RhLVNiN3pHcEttYl9KejNackNkaGRlNnB3UkF1TXRzaHB0ZXdHaDFOdVR2cHB4bHpkb0RMV2tiZEtab3gtaXNrVEM3T3MzTnhYZEowaUxXbU5HRDFKS3VGRWdwSHpQTERsVnc",
+      "source": "Aides",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-10-07T07:00:00.000Z",
+      "summary": "L’Actu vue par Remaides : Prep à longue durée d’action : des licences annoncées, mais un accès encore à construire  Aides",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
+      "id": "m_aW5kdXN0cmllIHBoYXJtYWNldXRpcXVlOiB2b2ljaSBs",
+      "title": "Industrie pharmaceutique: voici les 6 groupes nord-africains et les 4 subsahariens qui dominent le Top 10 africain en 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbElEWXRrWFZYZnoybWIzejE0bzBjZFVyVkF2Um1xd0tNamQ5aHlpZkNJMWJDS3BZbHlMYnZkVTRVNUhWMVc2eW9wNjltZDlfaU9MdnJTYk5UcGtQNFpIdHZnSUhrV2VJSzF1WS1mZVI4U2Nfb21MYnZMVkxRNlE2V1FYWHR1OWozSDlqbXM5eUZKTUI3M2hZRVhPQ0d5bVVBOV9LeUZ3dHNLV3RjTkFvYm9XZUtoZl9JRVQ4bFVzbmhONnhkWXBnbGZ0M0lnYW1CU1NjRVM5UEp3ZG9qNlF2b2VqNU1Bc3NkYVpJYXhIdWQ",
+      "source": "Le360 Afrique",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "summary": "Industrie pharmaceutique: voici les 6 groupes nord-africains et les 4 subsahariens qui dominent le Top 10 africain en 2026  Le360 Afrique",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
+      "id": "m_ZGlhcG8uIGluZHVzdHJpZSBwaGFybWFjZXV0aXF1ZTog",
+      "title": "Diapo. Industrie pharmaceutique: voici les 6 groupes nord-africains et les 4 subsahariens qui dominent le Top 10 africain en 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT3Q2el9UQkR3UFVlclptUmVsTWhsMkJWYmR0MU8xUmJlaHZ6MWN5Zmc4OTF5VjMzNmN0SzBhcV9xU2FxdnhiNU55aGdmQmZES2I2eF9UUDBvRjRhR1BGcEZFU1VoLWFjQncwSXI5ZF9jc3NuT2trWF9vcFI4blFvNF9KUWR5ZVRMS05DVXhYQlpfdzZBV0p4ZnVRb2xPQnd1VW1sd2xqeFJzSzFNelg4ak9lUXZEZ0d4UkRfZ2VvamYwcHZCeVUzWTJmNlJ3amdLVDZTQ0YxaWNsbGF5clNUY3kzZnhCNjBWeW4yczgzZWowQUJZ",
+      "source": "Le360 Afrique",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "summary": "Diapo. Industrie pharmaceutique: voici les 6 groupes nord-africains et les 4 subsahariens qui dominent le Top 10 africain en 2026  Le360 Afrique",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
+      "id": "m_aW5kdXN0cmllIHBoYXJtYWNldXRpcXVlIDogbOKAmWFs",
+      "title": "Industrie pharmaceutique : l’Algérie place deux groupes dans le top 10 africain",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHZQZ3J5Umk3a3NaQ3BsdTI3NVdEUDkySmtBeHJjUEV6a29vX3Z4QTg0bmpOc0YzaHZxVDJLZm5TNF84Z2Y2ck5TTjExSUpyN0FMU3NhMHBhSzdncGdhdEd5SUV0dXJpeW1UU201R2JRQUI4d3NYMS1RSnFWaW9fU0NoY3lSLVJfcnBaenIyX3YwWEtack9lQVNiaWVmMkhOQm1Hd3RWd1phdElQdFE",
+      "source": "Maghreb Émergent",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-27T07:00:00.000Z",
+      "summary": "Industrie pharmaceutique : l’Algérie place deux groupes dans le top 10 africain  Maghreb Émergent",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
     },
     {
       "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiNi02LHZg9mHINiz",
@@ -454,6 +552,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_ZHIgcmVkZHnigJlzLCBlbWN1cmUgZ2V0IHZvbHVudGFy",
+      "title": "Dr Reddy’s, Emcure get voluntary license for Gilead’s once-yearly HIV prevention drug",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbDhxTW8yTk9OWXpoY2JSMWZGajB1Zm81WFRjS0k4SlVNSkVzaGVnYkdoRkIyS2U4NEhRa09MSV9zTVI1ZDI4OVByTnZtcndDTS15Nk95RTNIclRlZ0o2am1jS252QVhWZnhuY1NaN255d1ZQd3l2VXpYRE5kVDRfMkFlYWZ4SzYzcXd3Ry00b0otZWRMVUZndXZwSFNwWWtpTmFvbVBPR0hJSzk3UjhtZmdjS2VYc1ZTLW1Jc2E1THRaanpFRThfM1BYdVFTU2dXbW96R19pUUwzckZfSHRPWGNwelBDcmZOa2Y0cWNB0gHzAUFVX3lxTE1xRHBsZnhZSEVvUlZqclVOVXpBeDRJeThBRjhuVmM5OG1EZFNYTTlPcENfLW5tQVF1RGJMTlpZNWJ1bkZnUVgyVU82MkdrZHNCZ3c5TUt4VXlDUE8wMVRCR1gxaUVZdnpDM1prcU1SbnZJQ2RIVWFsX3E0US1iTVZsRFF0dHU1ZXhvc1Z6UlRlRnZzQW1peHJSdDBtamtrNTBheFItdGdGVGoyMDZwcFBxejFWUUw1NkVja00xX1RmQ3ZGS0g1UGtlVTJ6YjRmbWgwX0tLYkllSDdOVk9zOVJCQ0NfQUlsZmJsc01oMktYUlNXOA",
+      "source": "ETPharma",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
+      "summary": "Dr Reddy’s, Emcure get voluntary license for Gilead’s once-yearly HIV prevention drug  ETPharma",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.863Z"
     },
     {
       "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrZiNi32YYg",
@@ -538,6 +650,34 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_bm9uLWNvbW11bmljYWJsZSBkaXNlYXNlcyBmYXN0IGJl",
+      "title": "Non-communicable diseases fast becoming top killer, says report",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXJheXhIUDNPNXBNcWxnTVNoNldSUGRiOVVoNUF4cDNfbncxYkk2cnMzekVhMGlQb19wVTRSMVRXWVhrdjdZLWNRWnFUeXgwa09hUktxMEhGWUFvU3ZnOXVjQ1FsTkVVSU1Hb2lTNnQ0VVpMR1JiczgtX3NZdHFaQ3cxY1JiVnBUdWZudmlnMHdWYkZHNy1UUNIBngFBVV95cUxQMFZDMG1BLTR2bElLa0l1NGYtWUVmRVBBczF6SlpMWlY4NERWQUFJbFE3T3dFX3F5VE1KRmk3aUwwQ0R2VGNfNV9zTkNLTFdYM29OZGt2WUw4SHlLcjZYQUVubVVfRGJnQktpbDgzV1FoTzRsUXNnWm42QXJKNWVUYV8wU0VSdDB1OFppeXhlSHI4MVE3Z1Nua0RNZjBZZw",
+      "source": "The Nation Newspaper",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-09T07:00:00.000Z",
+      "summary": "Non-communicable diseases fast becoming top killer, says report  The Nation Newspaper",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.926Z"
+    },
+    {
+      "id": "m_bm9uLWNvbW11bmljYWJsZSBkaXNlYXNlcyB3aWxsIGJl",
+      "title": "Non-communicable diseases will be Africa’s top killer by 2030, report warns",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVjZjbXEyVzhFa1NPa2JILWRHV19JV1NPMDV3V3dXeXVlV2xRR05oVFNrQWlORmR3TkMtVW1FbV9SaFhrR0h3aFBLbTNmbFY4ODZzVlh1cHQzTnJGaWpLTnZacWFCVFVROGVMNEZ0LTlqeFRYU2F4UlM4c3ZEX3Nwd3AxZ2ExLWlBWVRaSDNnOURUMWNkdTJlMW9sRjZFMEhndmVZeHJmTdIBrAFBVV95cUxQdS02VnVKZTFJczc2MjExa2hMdkFGMG5QVGxkVHR2bkdkLVU1RlhOR2RocGd6bUN4Vm9YOU82YVc3RnpTSU1LeEVOUy0wYnpsNGVibWwzTEcyeVZDNG1BOUhYZzdBcnozcGZheWpfbTFvSWdvXzZCd2hFQXNrN05pM2g5NWFmMzYtQUpSV3FXSmtfcGJsZXRWTnVQcFBwdUZyUm5FcXBJZnE4anhH",
+      "source": "The Nation Newspaper",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
+      "summary": "Non-communicable diseases will be Africa’s top killer by 2030, report warns  The Nation Newspaper",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.926Z"
     },
     {
       "id": "m_2YfZidim2Ycg2KfZhNiv2YjYp9ihINiq2YLYsdixINiz",
@@ -677,6 +817,21 @@
       "collectedAt": "2026-12-27T19:46:33.609Z"
     },
     {
+      "id": "m_2KfZhNi02LHYp9ihINin2YTZhdmI2K3YryDYqtiq2K3Y",
+      "title": "الشراء الموحد تتحرك لتأمين الدواء في مصر.. تعاون جديد مع «إيفا فارما» لتوطين الصناعات الحيوية",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3236f22dea47079321fcfedf05420b&url=https%3A%2F%2Fbesraha.com%2F263785&c=10720452315165555650&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-06-16T15:31:00.000Z",
+      "summary": "شكلت الهيئة المصرية للشراء الموحد والإمداد والتموين الطبي وإدارة التكنولوجيا الطبية فريق عمل فني مشترك مع شركة «إيفا فارما»، بهدف دعم جهود ...",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.311Z"
+    },
+    {
       "id": "m_wqvYp9mE2LTYsdin2KEg2KfZhNmF2YjYrdivwrsg2KrY",
       "title": "«الشراء الموحد» تتعاون مع «إيفا فارما» لدعم الأمن الدوائي المصري",
       "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPZi1fY2RxUWdYSmx0RjRQbktLTWR3MXpTZnUtZlJqMFhJalRBeVc2VFE2dmZSMTdhWVJKQWltcTNvZEVQVE14UkFQcDJXeEstR3g3UUZ0OFRYNW4yM05kWjhwVGNSTm0wX0VVNngzZ3R0VUxkV1lMdGVpTGZSRF9OWG9zZUFsbXJ4bzM3ZDJCZDUxbjV4TG9EelhhZjU4ei1KTXkxQ2hEZS1TYzR3OVNDd0JRUWpPeXVQV0lTNHhCblFoMmpBU1dta194WTJSU3FnWXIzXzNjdlFQLUdmNWFidUxaRm5mcHdqWHdsVklKTy1Ob1c0VjJWaUFZbXVXRmRtOUl6V2paWnhyejhQQlRuQTU2bTVlYXg3NGtNdVVRbWl3a0tLQTBDWGk1bDdSNERjLTB2TDhlRHB0WWMyNVY3NHhnd1QzYk8yU0lqNkdRTVZ0Vy1BdzFMNWQzb2h5RE9BWjlVXzFFbUtjR3Y0UkhxNUN0QQ",
@@ -689,6 +844,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.608Z"
+    },
+    {
+      "id": "m_bGVhZGVycyByYWxseSBiZWhpbmQgaW5qZWN0YWJsZSBt",
+      "title": "Leaders rally behind injectable medication to free world from HIV",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2xsTUl2Z0ppZDFvQmRPbUItMUJob3lFbExpMkpkVklBR2JVNnhvbldOOE1pcmRhdlhnbkxCaDFoMHlaY2JXclBSYXA1TldBUjlaajNKZEdSZlphQ293aDkwOTExbTd0U3ptQ0EyTnZiMEFzV25wMDBKMmEwMzk4QlVUZXB0MFNRc19IU1ctX2hNa0VsYjktMVBHVklCcjEtTW9RaXBIcFpDbzNT",
+      "source": "Daily Nation",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "summary": "Leaders rally behind injectable medication to free world from HIV  Daily Nation",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.926Z"
     },
     {
       "id": "m_2YHZiSDYstmJ2KfYsdiq2Ycg2YTZhdi12YbYuSDYtNix",
@@ -817,6 +986,20 @@
       "collectedAt": "2026-12-27T19:46:33.608Z"
     },
     {
+      "id": "m_cGhhcm1hY2V1dGljYWxz",
+      "title": "Pharmaceuticals",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45Vm9jd1ZRTDRFaFFmQjlPS2FLbjhrUlZSUjFQYl8td0xnWTFKcDRkblAwQnJDdExJVlZIOEExWlRXTTdwdGdidHB4ZnpHY1B2NWxERGZyMWJpdw",
+      "source": "Macau Business",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-02-10T19:58:07.000Z",
+      "summary": "Pharmaceuticals  Macau Business",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.880Z"
+    },
+    {
       "id": "m_dGhlIGxvY2FsaXphdGlvbiBwdXNoOiBhIG5ldyBmb3Jt",
       "title": "The localization push: A new formula for the Egyptian pharma industry",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmd2M0YySU9qUkNUWkNUOUptRGtnVlIwS05JZnVEZ3d5VXkwek4tV2xmcGZYR0JnaVZHQ0xHN0pBQXhzclNRZk5XZ0J6TVBrM0pCNDVwaUJKVHZydXpUODlPdW4zZG1CR0Z0S0duLTNrTm9nNUJqZTBtempseGRQRG51akhacFpNWHYtWFRLTU83ZTcyNzhCMTNLejd6aGdFX3dFcjlVLVJnTDNHUWkwajJPeE5ZMVk",
@@ -842,6 +1025,49 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYQ==",
+      "title": "EVA Pharma",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmlGX2hCajRUeUlvVXFaaGVsT2FqWHFkMjNqRlRQdXdnbWROdHBhV0RFOXpudzM3enNmWjhidy0xTWF5V2h5R1JtaDRwenhwT2RB",
+      "source": "Macau Business",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-27T21:36:37.000Z",
+      "summary": "EVA Pharma  Macau Business",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.880Z"
+    },
+    {
+      "id": "m_YmlvbG9naWNz",
+      "title": "biologics",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05SXpZa21rQllWOFU5ODFwVldmZThMREZSWXlyM3VmME9KdFN4R1RJUGhILVRseU1qNkd2d2NfcEhzc1F5UldHMEZLRjItUloyMkE",
+      "source": "Macau Business",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-26T23:15:16.000Z",
+      "summary": "biologics  Macau Business",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.880Z"
+    },
+    {
+      "id": "m_Y29uYmE=",
+      "title": "Conba",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IVEVjakEwaWJYcEowQWV2cUwzVmVjWkVHeFI5TXA3MVNCdGV4YjYyRTc5ZjBwdTlHMU1MMXRNYTAwLTRKQktzSk4yS1U",
+      "source": "Macau Business",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-12-26T20:08:17.000Z",
+      "summary": "Conba  Macau Business",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.880Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmB2YjYsiDYqNiq",
@@ -1177,6 +1403,20 @@
       "collectedAt": "2026-12-27T19:46:33.974Z"
     },
     {
+      "id": "m_Y2hpIHBoYXJtYSBwYXJ0bmVycyBnZXR6IHBoYXJtYSB0",
+      "title": "CHI Pharma Partners Getz Pharma To Enhance Drug Access, Healthcare Delivery In Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEl5ZmdFM2x3ekFnYU92TC12ZVVtb3d1REt6UUZNaHJxd0VSZlRZUW43dTN6dTJhaVRZc1RVM29qRGRhdHhkMkFncTBQQm03RmR3T0JfdzB5RzBXdFJBR2xWYkVzaFJoY3R4STdTU0Z3NlBGMG9IOE1URnEzVGNEZXJhdllzQmxmdl9XaXZnbWNWWWFUVTVTMzlpc1JoWU00ZmVDQU9HaUNrVENuQnc",
+      "source": "Independent Newspaper Nigeria",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-06T07:00:00.000Z",
+      "summary": "CHI Pharma Partners Getz Pharma To Enhance Drug Access, Healthcare Delivery In Nigeria  Independent Newspaper Nigeria",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:34.020Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSDYqtmB2KrYqtitINmF2YPYqtio2Kcg",
       "title": "Eva Pharma تفتتح مكتبًا جديدًا في الهند لتوسيع Curium تحت EVA Holding",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dXZlbl9Pc2xBQ3MxUEhkeXQyTXF4bFkwSVpXOGhMem1HTDJQYTVfbWI4bnJSSVR5YzRnWGd5X1FXdDhJb0ptaF91bzd6VUFUZ3pRSDZJdll5cDZYSW9xdVJYTEdWTXRQSXdqay1PbHM",
@@ -1218,6 +1458,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-28T08:46:54.182Z"
+    },
+    {
+      "id": "m_cGhhcm1hc2VrdG9yIMOkZ3lwdGVu",
+      "title": "Pharmasektor Ägypten",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ec0s0bkFPS1ZZUUxud1lCbmlaRW1TR3o3SVZfUVdURldZSkdsdm5fdEZpTlV6MkxqcXBlSFNWbExXMDN3aVM2Zi1uMmJSaHltX1BCanFhOFpiRkpNejhGUHhGblRyRWpLbWtJZmhsREpCUQ",
+      "source": "Germany Trade & Invest (GTAI)",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-07-30T07:00:00.000Z",
+      "summary": "Pharmasektor Ägypten  Germany Trade & Invest (GTAI)",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
     },
     {
       "id": "m_2LPYudixINmF2YjZhtis2KfYsdmIINmB2Ykg2YXYtdix",
@@ -1514,6 +1768,20 @@
       "collectedAt": "2026-12-27T19:46:31.659Z"
     },
     {
+      "id": "m_bGlieWEncyBtZWRpY2luZSBpbXBvcnRzIHN1cmdlIGFt",
+      "title": "Libya's medicine imports surge amid local production challenges",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkxGaU1hUEpPTEg5eXoxWW9rTFp3eHVhN3pOa013SUp5QTE4UzZ1NzJXQjdSTzJrb09LS3VhaEdQY0JDSWxIcTBILW9Cek9kR2RSUjdDYURxWnd4MGR1ajlUZi0zOUdoZzF4ay0zaklRRy1TNEdYVVY3QS1ORkFFU0d4UGNUOWtUdGpiUHRHRXk4cVZybEJ6Q2VR",
+      "source": "The Libya Observer",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-22T08:00:00.000Z",
+      "summary": "Libya's medicine imports surge amid local production challenges  The Libya Observer",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:34.017Z"
+    },
+    {
       "id": "m_ZWd5cHQgdGFrZXMgYSBsZWFwIHRvd2FyZCBoZWFsdGgg",
       "title": "Egypt Takes a Leap Toward Health Independence with Locally Produced Insulin",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblpWWlNtS1JTaXFHdVl1S1lNSVNWTmxDTzdvS3BSYWJOb25ZM01xNlhfeHJJZmFnUTNhcEdHSHNZQ0VVdEpTU2NvMGZBQVEzVjc1M2c2cmc2b0pZakwzSUwtZkNaajJQd1pLOVZwVG1hR3ItNmRCTmZaV3ZwZXB2V1pHYjZFcVFmNTVwZnU3VjNGOHowZkZsc2VGdkhpZHdqR25KUk96dXNSMzd1bHJYOHRyX3pmUQ",
@@ -1539,6 +1807,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_5L2c5Li657OW5bC/55eF5aSn5Zu977yM5Z+D5Y+K5oiQ",
+      "title": "作为糖尿病大国，埃及成功实现本土生产胰岛素，将满足1000多万糖尿病患者需求_苏里南_新闻",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxOXJqb2xwM1V3blp3TkZBX1dJcUJGNEwzZGViS0RyYzBVdXBWaWJBUzZxOU5uMlpVMjl6TnEtdDF6UGtteHNudTJ1aVBLc2ZWdFpxV2ZERFV2NmRRVUNB",
+      "source": "华人头条",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-18T08:00:00.000Z",
+      "summary": "作为糖尿病大国，埃及成功实现本土生产胰岛素，将满足1000多万糖尿病患者需求_苏里南_新闻  华人头条",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.097Z"
     },
     {
       "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgYW5ub3VuY2UgcmVn",
@@ -1626,6 +1908,20 @@
       "collectedAt": "2026-12-27T19:46:33.975Z"
     },
     {
+      "id": "m_ZGV1eGnDqG1lIGNvbmbDqXJlbmNlIG1vbmRpYWxlIHN1",
+      "title": "Deuxième Conférence mondiale sur la population, la santé et le développement humain au Caire (Egypte) : Le ministre Garba Hakimi effectue des visites et échange avec son homologue égyptien – Le Sahel",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPQUQydFM0MF9ENmhjM0xMNGpUMHhrWDdfc2t5R1JWUWRHNFhVWm10LVN1SlEycTFuYk1oTHpvWjRlR293LXdfR3dOaFJNZ21yV01YUTZuRUtHTm80X1oyXzlfdEQ4ZVRxV0tZYTA2VVdqWXVlZkF2WUtoOGlKZUo1anZRYWVhOGhMeHRDaU5RaFhKcENqQTd4aGIzQkplb05qMFJrend0NlllSTA5TTZETjdubVJya2dERFlVV0Q5T24zdGZySmpZSHNQekYwS25lN2hSVGZiS2xuS0VyMzFIYy0zaTRaU252M2l5SlpKZUpZR2toZUhnMG9ORnk0U1NmQ0t6cml4eDA1MnF2cmtuaXRxUUhBZU00OFdQUW5keElQNlFHTDFPRXpxT3M4bV9lUHc",
+      "source": "Le Sahel.org",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-11-04T08:00:00.000Z",
+      "summary": "Deuxième Conférence mondiale sur la population, la santé et le développement humain au Caire (Egypte) : Le ministre Garba Hakimi effectue des visites et échange avec son homologue égyptien – Le Sahel  Le Sahel.org",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
       "id": "m_Y2hpIHBoYXJtYWNldXRpY2FscywgZXZhIHBoYXJtYSBt",
       "title": "CHI Pharmaceuticals, EVA Pharma Move To Enhance Access To Quality Healthcare",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmoxR0QwZWJfeEVwR2JLdDVubmpBa1pLN2VsS1p6cnRjQjJKcmZFaXJtWnBEQTZ6YnphVnk5bE9fYVBta2E0Q3cwdFhuVUdxYlBjMWM1NUNzenNwNTg5dzZ0ZkFZVjZxZzloRl9OTnNoU2hlUFVJYWVvNWlDd2tKVmdXZDdyNWktNzQ4a3M4cXVFLXZMWGhEUUhQcTVteFB5Y2YyaEpR",
@@ -1652,6 +1948,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_c2l4LXllYXItb2xkIGdpcmwgcmVzY3VlZCBieSBuYXB0",
+      "title": "Six-Year-Old Girl Rescued by NAPTIP, Two Suspects Arrested in Akwa Ibom",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1IxSXpxZnl2S1NVMnNyOFp6TmFSM3NENU0tazRLdzhTTldQVU9uSFhCWEpYUll0Z2E0c1FTTG5YWTFGSGMyQ2V4S2hDYWFWUFpqcFlDM0d6QlhIOXZOdUV5djZoOGg3cHczc0dwRlVzeWpXYWRVOWM0MXFUcFRXQW1iTUxjYTVyVmg4eFBhODlLQmxVVjF1b0RR",
+      "source": "Independent Newspaper Nigeria",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-24T07:00:00.000Z",
+      "summary": "Six-Year-Old Girl Rescued by NAPTIP, Two Suspects Arrested in Akwa Ibom  Independent Newspaper Nigeria",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:34.020Z"
     },
     {
       "id": "m_cGhhcm1hY2V1dGljYWxzIHBhcnRuZXIgdG8gZXhwYW5k",
@@ -2021,6 +2331,20 @@
       "collectedAt": "2026-12-27T19:46:33.610Z"
     },
     {
+      "id": "m_5Z+D5Y+K5Y2B5LqU5a626aG257qn5Yi26I2v5YWs5Y+4",
+      "title": "埃及十五家顶级制药公司",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51OHlQZGxOallwdGJyZDdLSldnMjVZMEZOS0ZKcTlFMWRzZHhEZlVxclNDU0xuZUZ1RkpNSTlWS3pIWGRzbEhYUHlqNnFyalJTX2c",
+      "source": "阿中产业研究院",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-04-12T07:00:00.000Z",
+      "summary": "埃及十五家顶级制药公司  阿中产业研究院",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.097Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSB0byBidWlsZCBub3ZlbCByZXNlYXJj",
       "title": "EVA Pharma to build novel research & manufacturing complex in Sudair",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fda1924a66b7dea44dddf379ec&url=https%3A%2F%2Fwww.manufacturingchemist.com%2FEVA-Pharma-research-manufacturing-complex-Sudair&c=15667810088991071247&mkt=en-ca",
@@ -2260,6 +2584,20 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T20:54:58.633Z"
+    },
+    {
+      "id": "m_YXJ6bmVpbWl0dGVsLWVuZ3DDpHNzZTogZ8OkbmdpZ2Ug",
+      "title": "Arzneimittel-Engpässe: Gängige Medikamente gegen Grippe fehlen",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNkFjSnoyNWNwa19wVnB1S1JyZkpEUTR3T3BSbnNJRF9YdFR5OEotRnRZQkdyWm9UVXRYa3lxVzJvQ0t6eVhKcjV4blJRTFVWcWxKUXRVQW90SDh4SHlsSW05RF9iZVR5MEVXM0sxLVBkWVlYSE91RHVWX3hQRm1KS01jVUhla3hnZE0xd0RFUG1zS2wtTVZra3F5SGNNRFlrcXRyMlc2dkN1aVY5Tng0VQ",
+      "source": "Kurier",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-01-05T08:00:00.000Z",
+      "summary": "Arzneimittel-Engpässe: Gängige Medikamente gegen Grippe fehlen  Kurier",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
     },
     {
       "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgYW5ub3VuY2UgY29s",
@@ -2617,6 +2955,20 @@
       "collectedAt": "2026-12-27T19:46:31.663Z"
     },
     {
+      "id": "m_dGhlc2UgY291bnRyaWVzIGFyZSBtYWtpbmcgdGhlaXIg",
+      "title": "These countries are making their own Covid-19 vaccines from scratch",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGlsUnpOZ2dqb1J1Q2dHbkd3Rk1HLTY4MHJoME1FV3FTVVB1Y0VIdHYzN0kzTmZEOS1uUmlDQllKaWZmUldfOVhoM2tEeWR1S2Q4MV9icEU5cmViZUZEX29MZzJFZFVPeW9lRnc5eXN6MjJaSWNzOS1IcFVfTHlBTF9xWG1pc1hiTnJjb01haDlPbEpjQnVreUhFVTF4dWZYeWRNb0RtYW1tbUpNbjJBN3k3cGFyeVRtRmE3TQ",
+      "source": "thenationalnews.com",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-28T07:00:00.000Z",
+      "summary": "These countries are making their own Covid-19 vaccines from scratch  thenationalnews.com",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.831Z"
+    },
+    {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2YkgNTAg2K/ZiNmE2YcuLiDY",
       "title": "يستخدم في 50 دولة.. طرح «ريمديسيفير إيفا فارما» المُستخدم في علاج مرضى كورونا لأول مرة بالصيدليات",
       "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxOR1h2VFZYODUwTzVNODNqUE1pb3gwM19ubXBuRi1uNE84aFRpeWR4UTFHOXI0a1Nnc2tZdEQ4RU9XLTkzbHMwM0x5SnFqNDZ2TVpBMTNtVmRPM0k3S1JucUd1UWMxUThKdjZpbXhTWV8tb0FpNVNXTExiTUFVZzVwWmVaa2RUX0FESVBkZkpjYjZQV2pTRTZERjJGZ0VRVGNtOEU5SVFSVHMwOU00STJVZGRLVHVhamJkOW5qRm5wVjhiNGE1eERuMHVDMHU0Njlkb1ZpSEZyQzRHMW5JWXdYMzEzel9fV3V3ZGs0UEpuY3J5TjdTdUlFZ18wa3hDRjZRN0pZQVU5RmtWMkV2aVk2aHhBelBVNjlhMWhteEp6R09HTEQ4Vzlnb2kxQ2NXNTR2N0xRd0VFV3FXeXVWc2h1dFNOTlhHR2piSi1NR0VXNTNGUkdzbUFlNUlMejVWc2JqSjdtYThwb1F5aFBiUUZXbXdqNmIwcWZ5Ylhqa1BpVXIya1lhbk9IUlF3NTVDaWYwcWhIWmhnSUxZc2tSZEljMWNleThDMlV1WUhXSlBOeEVFYnNqRjRTazhsdm00c29xWHBkUUd0eDk4R2YxOGw2UTMwWFBFVk13RXBZdkNNWXnSAdsDQVVfeXFMUENqdXRxdEdCdEdnQTZMSmhObW5XUF9xQUdUTVFWa0liVnVKS2pmUHUtbkF6MFlDOWhZOWQwdF84Znhvc0FJY3JmbFg3TEp5dG9Wdlh0T0xjbVRmaVR0Zl9sUXAtRzlxS2RDU3pVbXhuQ08tSjAwWTVsYlhjYVlZamxrYkJRcUx4RDd2S0tKWllsWTB3Tlc1OWVwMHVLQ05SNFNURWE1VjVpQ0NBYUlhTHJJcW1vZjJpbW1oWF9qWGpyX2xOLWl1Y2tKYW5kWUNCdl83QlVRUXl3Yzhldnl1ZEhZNnhTeklfYm04M3N5VWNsZk92T3Q2NEFrdnBRa0h6d3QxRmdua1A5UVBvSDFkWlE4SWVoSGhJUDZfVzJEUDZFVVZCejVvSlJ6ZDJ6NHlwY0RTSld2Z0Ezc05feDVHcVNPVWJhN1dKVTVjTW9QZmtlTmFNOWU5ak5Uc0phX2dvUEt0QldWZVpfYTdSNXJ1SzA0X253NHJqOURUUGR0T3B0WnVyX085OGs5UHJ3bFBFbDRLLWloOG04c2NCNTRCZVEtSWNrOHpWLU5WV1lIVDBzVXlKZmR6Y19zSjdERTVKNnEzZUtOdHk4RGk4U19sbjJjaTloYTFvLTRvNA",
@@ -2629,6 +2981,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_w6l0aGlvcGllIGFiaXkgZHJhZ3VlIGxlcyBwb2lkcyBs",
+      "title": "Éthiopie Abiy drague les poids lourds européens de l'industrie pharmaceutique",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcG9veUlPWVJ5MU4yaVdHeW9Ock8zSmVkcHNqcFBhdjhvbjZIZ2tfYUpCaVk3LWhDV0dKcHo1Tjg5Njc1NXlWQnNyMjVSdVNPOVdlMUdDT3V3VEZKbHZza3FFYmgyajItcGZhaUFuOUNUVzZzcXphTThCUGN0Ymh1Z1hlcHNRSGcxRnUwd0l5NmhIWFNyUXhFOGhjb01KNzlRODZ0MkZaSnhuMHcwY3VsZm00UzJKbUlXYzlGTEZ3Q3oyYWpQMWVYQ0VIUUF3U1FiTTg1Z2RFUm9DMW1BY1Q5emRR",
+      "source": "Africa Intelligence",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-24T07:00:00.000Z",
+      "summary": "Éthiopie Abiy drague les poids lourds européens de l'industrie pharmaceutique  Africa Intelligence",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
     },
     {
       "id": "m_ZXZhIHBoYXJtYSBjZW86IHdlIHdpbGwgbWFrZSBhIOKA",
@@ -2747,6 +3113,20 @@
       "collectedAt": "2026-12-27T20:54:57.460Z"
     },
     {
+      "id": "m_ZWluc3RlaW4gd8OkcmUgZG9wcGVsdCB2ZXJibMO8ZmZ0",
+      "title": "Einstein wäre doppelt verblüfft - Schnabel - 2021 - Physik in unserer Zeit",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rckgyR3dscDlfOGJhYlh0U3pwNmpsTm5aU1pPb1Uwa2I1RHZOa19UclJzSmRWeG9XLWdNNmJINVBleml5bHJIT01pdG9OMUc0NlFQdDV6eUl0ckljRWFvMXFSRTJTR0Y0Q3ItZnI5Y3UyTFE",
+      "source": "Wiley Online Library",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-04T07:00:00.000Z",
+      "summary": "Einstein wäre doppelt verblüfft - Schnabel - 2021 - Physik in unserer Zeit  Wiley Online Library",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSBiZWNvbWVzIG9mZmljaWFsIGRpc3Ry",
       "title": "EVA Pharma becomes official distributor for Eli Lilly in Egypt",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGFvdGYyWlppaWZIV2ZlLUpkdy1FaHRrOGgyalhtak5zMEhyOHNxbk94NlQ1S3hEdm9XR3d1cjZ1WWI0T0dOZ1I2OGVnWndxc3pvX2dxOEdJUVRDSTEtMlFHeEoxSTFjbFl2bzQtWlFvSGwwT2RtQnp6YXZnOGFjZXZsanlUeVVWZGR1b3RvYmFTYXBTSHBPaFJuTDdqTmFiVER3",
@@ -2760,6 +3140,34 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T20:24:15.521Z"
+    },
+    {
+      "id": "m_Y292aWQtMTk6IHByZW1pZXJzIHLDqXN1bHRhdHMgcHJv",
+      "title": "COVID-19: premiers résultats prometteurs pour les thérapies à base d'anticorps",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm5Ma2NlZE14dlpwWkMyajFldnE3cHU2d2hsRE9QWjRRZmNsTWJfdVlvX1JBUzQwYkJKUW9nVDE4RWRBMEowQngyMTE3Y2h4UGxZV0kwWDlEbWtZUFY2QWRzSnVjRW41ekhJakFBTUdKWTBSNzU2VW9YQ05mbHhlaTJRdVlCQ29jdkp1LVZvMXdRcHBjNXpoV2YxcnctdTZHMjRLajFGWUdmM0dOTVJMTGx5WHVBQ2JaeDdib0NSU2JTcUpRa0libkRSdnRzbmJOUERv0gHWAUFVX3lxTFBjcVlQa0lDYnZHTlUxVDBRMGoycFJVZ291YUNYdU5LVEVRdGcySXBJQTNwRElRbWRPZFpTZk5Ua2dfSzJGMkc1UGplbjNLRE5LOWRhMU9UaEFaVU9QNHhjTXpQZGhHREg4ZDJBZkZYZTAwSUU2YjFRQnRvV0I0bG1STDFMaVFITVZ0aU1RUENyaGJXSi16dXMxcmQxbEpDMDBkUW9QczQ5elZZTnVPcTN6aGhnX2RXY1VUREtHNENwQUJRcTBpT01tLWJJaDdTUXNSeFI2Rmc",
+      "source": "VOA Afrique",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-10-29T07:00:00.000Z",
+      "summary": "COVID-19: premiers résultats prometteurs pour les thérapies à base d'anticorps  VOA Afrique",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
+      "id": "m_dGhlc2UgZHJ1Z3MgYXJlIGNvdmlkLTE5IHRyZWF0bWVu",
+      "title": "These drugs are COVID-19 treatments, not vaccines, and they are available in Western countries",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelBLV1dtNGlSSXJSZUxZU3JMVEpSTmxYUnoybEcxNGMwOUZ2aklnUi02TklqdzI2ekhUdWhnbEFBbTNXYmktbkNUWmh5Nm5WVk9oc3g0LWVrcllxekxfWkZJd1hhNDNhU0xuWXh6UmQtXzB3MFZPdXJPUTdFbGVnTl85NjlVWDdTck16Q1R0S3kwRHo4d0pyaUFiZWRScHAyeHdMS2lXWnk5VWozSWo3MWRZUkR5UQ",
+      "source": "AFP Fact Check",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-09-30T07:00:00.000Z",
+      "summary": "These drugs are COVID-19 treatments, not vaccines, and they are available in Western countries  AFP Fact Check",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.871Z"
     },
     {
       "id": "m_aG93IG9uZSBlZ3lwdGlhbiBkcnVnIG1ha2VyIGhhcyBj",
@@ -2789,6 +3197,104 @@
       "collectedAt": "2026-12-27T19:46:33.975Z"
     },
     {
+      "id": "m_c2F1ZGkgbGFuZCBib3JkZXJzIHJlb3BlbiBhcyByZXN0",
+      "title": "Saudi land borders reopen as restrictions ease",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPNVdiSEdYdVpreDN5ODROS0N0NHJkREQtWU9zeUl0bElOWmV1NmxqeVI0b2lkUFhXUk9EOEVvV1VNeW93Qk5zaURUVEhNZnd5N3Q1S0Fzem1LMHIxX1paLUMwU2FFdTF6VXVNd0tIWEtvVXJXNERfMw",
+      "source": "MEED",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-26T10:43:37.000Z",
+      "summary": "Saudi land borders reopen as restrictions ease  MEED",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.833Z"
+    },
+    {
+      "id": "m_Y29yb25hLWhlaWxtaXR0ZWwgcmVtZGVzaXZpciBqZXR6",
+      "title": "Corona-Heilmittel Remdesivir jetzt auch als Generikum in Indien zugelassen, kostet ein Fünftel",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUlJuMk8yQ0NRTUo5LUJzY3lCbjRfSVZ3TXZRcXhNSUMxZGRFN1hoOHVucXFuWkxPYnlvcW4zWGdRREFJRUpQUDlTSm1XQ1VsQ1pDSmNTaloxOEJvcTdHZGEtUU9Jci1rd0lyU0pWYjNtN2xIX212SW80c2xQQktaMFJJRzRLN3FaLW5ONGt6aENiUmtTLWxYalJlNjZfQ2xvS1FPT0s1RmNVMXhGM2NRMTBJeG4wcUdXUU5BOXVGMVhGQWFHV0J6UElhNFhTaDNoRk42UGV3d2I2bXBaNWVMLXhxTFFHQVF1YVpheUwyNzJyYm5YRUE",
+      "source": "Manager Magazin",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-08T07:00:00.000Z",
+      "summary": "Corona-Heilmittel Remdesivir jetzt auch als Generikum in Indien zugelassen, kostet ein Fünftel  Manager Magazin",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_Y29yb25hLW1lZGlrYW1lbnQ6IHNwYWhuIGJlc3RlaHQg",
+      "title": "Corona-Medikament: Spahn besteht auf Remdesivir-Lieferung",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTWhDd3ZjYmh0ekpUZTJDLTg0VWtTNGNwSzIxUVNkT0c2bjE2Y0x4VEMtVEIxYjUycmRPTmF2a1BNUl9SQ2hKSlBBY2NXN3VpSXgteGEzS2pCLVhzVGZqS1FXeHZOOVBOcWxXcg",
+      "source": "tagesschau.de",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-02T07:00:00.000Z",
+      "summary": "Corona-Medikament: Spahn besteht auf Remdesivir-Lieferung  tagesschau.de",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_dXNhIGthdWZlbiBncm/Dn2UgdGVpbGUgZGVyIGFuZ2Vw",
+      "title": "USA kaufen große Teile der angepeilten Remdesivir-Produktion",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWkR6UFVKeVdOQmxSMUZvZW9QRE5oc0MzenlOQ2ZHOEp5a1FJS3JIZHRkd2o4ZmZ6NEx4azBlRjhERUswSnY0czFKakFFTHc3S0FjQWE3MU1SZm5KMkpnUUdJMk4wNi1Jdjc5X0oyeHhNbENvZW9iVFhCNHVfakZHYTZsZUJ2VmFCRHY4dnlzUHNlM0l2aU1FSDV2bnpmS0tOa0xTaEtfVnFjckZF",
+      "source": "Luxemburger Wort",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-02T07:00:00.000Z",
+      "summary": "USA kaufen große Teile der angepeilten Remdesivir-Produktion  Luxemburger Wort",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_dXMgc2VjdXJlcyBhbG1vc3QgZW50aXJlIHdvcmxkIHN0",
+      "title": "US secures almost entire world stock of Covid-19 drug Remdesivir",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQWFsZ1JsVGE4UHh3d1IzWHc1cHUzMXpZOHh5VHdLQVJ4NjlqWWdDR1pvUmt2WFJxZTh2VjZNQmcwclphYk9nNUtZWVM0NldSWGt0RTE2T1dMQVFxWlpsRV9zb1dGZTBhSXEtV0tyeEhFVmFERzlvc3RhUzBNdjNibm1FUzlhdVA3TzZ0SVU3Qk14V3NzQkczMGFzU2dXQlptOHU3TGhob2VnaWJKcEoxRWdXU0p3a0ZPMjI5QlpMcElMT2JaRkxCN9IBzgFBVV95cUxPSjJ3dFRUZENBdjJVeTVxc0ZhOFplOEFwaVNyVlFxRnNiSVJlTFZVSUZnSVV3SWk1ZG9HZUVSUVJBcTZJdngyVUZJNVM1RHg3d29Xdmc1aGg2NGg4cXllVWFObU4tbWctMjRaN2Jaa1Ftd3FUR1kzUk0zV2VKMHk4VjdlLTRhZHNnc1M5aWZDUWZFS1hSNTBMT2JhQkNOdEJ0N1VUUVBrLS1SakFkTmNGMmpRMUt2dnVyR2dmY1hKV3ZtMkpfVDZQbE11LXN5QQ",
+      "source": "ET HealthWorld",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-07-02T07:00:00.000Z",
+      "summary": "US secures almost entire world stock of Covid-19 drug Remdesivir  ET HealthWorld",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:17:33.863Z"
+    },
+    {
+      "id": "m_Y29yb25hdmlydXMgOiBwb3VycXVvaSBnaWxlYWQgZml4",
+      "title": "Coronavirus : pourquoi Gilead fixe le prix du remdesivir à 2.340 dollars",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUTJmVkozWmdkRVBmYXA2THRLSmN6WlRUWHVQM0N0RHRzaW1rQ3BrYml4RWRrZ1ZNNThXOGV4a29MSmotTHgweXF1TERaSU1jVVpRdHd1M2lSeGtGYnYxbGQzV0lCUTIySmhpVlJJcnplLUdvcDliYm1tblhuc21JZXZsdzJLcjc1RTdOdXhVaGxFSXR6VHNUVHI5RlRnZU92OFJsOEJOcTB1enRTLTFyclRaZ2tjeW1ycjJ5a1lBU0lsZ2RNZ2hpZm5Sa2lRMEdPbGc",
+      "source": "Les Echos",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-30T07:00:00.000Z",
+      "summary": "Coronavirus : pourquoi Gilead fixe le prix du remdesivir à 2.340 dollars  Les Echos",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
+    },
+    {
+      "id": "m_cG9saXRvbG9nZTog4oCeZ3V0LCBkYXNzIGRpZSB3YWhs",
+      "title": "Politologe: „Gut, dass die Wahlen beendet werden konnten“",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX09SbkxJeGFrTzExc2tlZmJkc3lESXV5U1I2VDFJMEdsZUJlR1o1enc2bXNjejg2WjRHeXNRVGVqRWl0clZjVV9sTEpwUjI3ZTFZb2VuZ3pZaWlTc0ZzY3E0TUYyVWdPNWRDRXhxYzZmWno5M3d2ZTVLakY0blZUZlNoRFp6WGxONnNhZDk1VDZyXzFuYjExcC1DUTZReXQybzZZ",
+      "source": "Kurier",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-29T07:00:00.000Z",
+      "summary": "Politologe: „Gut, dass die Wahlen beendet werden konnten“  Kurier",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSBwcm92aWRlcyBhZGVxdWF0ZSBxdWFu",
       "title": "Eva Pharma provides adequate quantities of COVID-19 drug for Egyptian hospitals - Politics - Egypt",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MekVjX1VLUFE1aDEwM0EtMFpfSzBsbFJ4WnUyYjlzcmV2dDZiOUJFdUFYMjc2ckNDdGdZVjllSmgtZWhyYXhCVzM5bU0za1IweDlMeFI1MDU",
@@ -2801,6 +3307,20 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.664Z"
+    },
+    {
+      "id": "m_bCdhZ2VuY2UgZXVyb3DDqWVubmUgZGVzIG3DqWRpY2Ft",
+      "title": "L'Agence européenne des médicaments recommande le Remdesivir pour traiter le coronavirus",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaGtyM3pCbHZCWmwwdWdkbE5kWWRyam9TWWpZSUNkUEhDekhVNnYxMU5fWl9KZldRV002M0h4NTNrSFZlUHNqUGVicW92Q1AtWkJIamNIOEF0RzNYWUYxaDBud0dTZlppcVNRQU5jUzMxd0lTOHBjd085T25ySWg0MjVSTTFhOGJaVUdmeWdoYzFCV19jbG9KbzZJWGc3clE4My1PU0U1TVFwMHZmLWFaclJqTWIxMjFpbENVdE5RMFBYNWJmNVRJZE5XZnJlMFd6VE11aW91b0ZER1k",
+      "source": "Atalayar",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-26T07:00:00.000Z",
+      "summary": "L'Agence européenne des médicaments recommande le Remdesivir pour traiter le coronavirus  Atalayar",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.144Z"
     },
     {
       "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGJlZ2lucyBwcm9kdWNp",
@@ -2887,6 +3407,20 @@
       "collectedAt": "2026-12-27T19:46:33.974Z"
     },
     {
+      "id": "m_dHJhbnNpdGlvbi1tZXRhbOKAk2Jvcm9uIGludGVybWV0",
+      "title": "Transition-Metal–Boron Intermetallics with Strong Interatomic d–sp Orbital Hybridization for High-Performance Electrocatalysis",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yTDdUWFJtVVJDY2x1X0lBbVdXSHlTbTNpSXV5WThyM0lWRUNKaG5KUzBfYTd3SWpxY0JRWDNmSFprT2hpd3J4WWRub1pBNmZwY1JoMlo4bDdKUmZDaVQtbTR4M2FuYXl0NTMtMWhNQQ",
+      "source": "Wiley Online Library",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-01-03T08:00:00.000Z",
+      "summary": "Transition-Metal–Boron Intermetallics with Strong Interatomic d–sp Orbital Hybridization for High-Performance Electrocatalysis  Wiley Online Library",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
       "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYs9iq2KvZ",
       "title": "«إيفا فارما» تستثمر 20 مليون دولار بمصنعها بالسودان",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmYWJUbnIzTkhjeWNncHZybnZvMHlNRHJneUl0MUhtRlZfMUZONWlMTGVLWG4ycUhYZGs0d1JLN3YwNTIyOUJPdDhvYlRqSHUyWUNRT1RR",
@@ -2912,6 +3446,34 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T19:46:34.240Z"
+    },
+    {
+      "id": "m_d2VyIGxvc2zDpHNzdCwgdmVybGllcnQ6IGRlciBrbGFt",
+      "title": "Wer loslässt, verliert: Der Klammerreflex der Erdkröten‐Männchen - Petrischak - 2016 - Biologie in unserer Zeit",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LR2JhS0U0VFBVekEtX3ZxV3lNY0Izcm9WcXhzcG5lNy1EaFFNTW5KUkJQeVdLUWlNSE41YXpQOEpkc2Z4dDAzdkE3N2pwNFJSa05UdWlWbXptbXRnSDNQQUZZeG1NZE9OUk41UDN6YUg",
+      "source": "Wiley Online Library",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2016-02-12T08:00:00.000Z",
+      "summary": "Wer loslässt, verliert: Der Klammerreflex der Erdkröten‐Männchen - Petrischak - 2016 - Biologie in unserer Zeit  Wiley Online Library",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
+    },
+    {
+      "id": "m_aGlnaGxpZ2h0cyBkZXIgc3Rlcm9pZGNoZW1pZTogY2hl",
+      "title": "Highlights der Steroidchemie: chemische Totalsynthese versus Semisynthese",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sZmpPYVVnNklCZTdZcDBpNmdRX1dhYmo2aXVac3E3QmhDbmpGSTJZSW54MW5PUVpuMVN4ZUtMNkNRdjhSa3pDMFAwM0hJTWxxckUtVTdTc3ZrN3FTUnVhVDVsNjRya0dfLWc",
+      "source": "Wiley Online Library",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2008-11-20T08:00:00.000Z",
+      "summary": "Highlights der Steroidchemie: chemische Totalsynthese versus Semisynthese  Wiley Online Library",
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-28T10:16:18.228Z"
     }
   ]
 }
