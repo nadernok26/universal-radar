@@ -21,9 +21,23 @@
     "Jamjoom",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T12:46:16.950Z",
-  "total": 1281,
+  "updatedAt": "2026-12-28T13:57:07.297Z",
+  "total": 1303,
   "items": [
+    {
+      "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
+      "title": "قبل اكتمال إنشائه.. شركة سعودية تسعى لاستيراد اللقاحات من مجمع “جينفاكس” المصري",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcnNKY2R1dURPOHdiamZzT25sSFV6MEJVR2tzMFpIcmdGTzZ6cXRIbmw4Sncxc2dNNk8zWUdCZHpWLWI1SWdYcVNMQjRIeGYzdnJmYUk4azJWRUNXNFRjZnJ2TWR4c3lOUTVIakMtUE1wWWRHamVYZEZraU1EZUZ1dHowT2ZyRGQ2QWJnS3NlTFVEbUQyQVZzQ1JjV2g2b3gzSV9DaHJsbGFnTjBobDc4cTF5QjNRTTM2ZWV4R2lqRUR2WVp0OTVGN3dVdFFyUWY3ODBiZ0Q3Q3JyVTFpRUhiWU4taXoyTmpHbjNZSU1xcjBJTVBPNG50ZV93LTROdkc0WHp6SkVjVzNOLWN4ZFBjSjJUcFFMUnFoOHJUX0VWWE9wa3JmS3F1eHNHQldmQ1BiTUJFSmlTMXVSREpTLVlmb1Z3",
+      "source": "خاص عن مصر",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-28T10:43:06.000Z",
+      "summary": "قبل اكتمال إنشائه.. شركة سعودية تسعى لاستيراد اللقاحات من مجمع “جينفاكس” المصري  خاص عن مصر",
+      "matched": [
+        "جىنفاكس"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.926Z"
+    },
     {
       "id": "m_2LnZhdmI2YXZidmHIMKr2LHYp9mF2YnYr9inwrsg2KrZ",
       "title": "عمومية «راميدا» تقر نقل تمثيل الشركة أمام القضاء والغير إلى الرئيس التنفيذي | أموال الغد",
@@ -247,6 +261,20 @@
         "جمجوم"
       ],
       "collectedAt": "2026-12-28T11:41:32.317Z"
+    },
+    {
+      "id": "m_YXNwaXJlIGNvbnN1bHRpbmcgaW50ZXJuYXRpb25hbCBh",
+      "title": "Aspire Consulting International and Fawry Sign MoU to Support Entrepreneurs and Foster Business Growth in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQjJQaVBScElMWGJPMzQ1eF9iSVBveU1SUndFbFVmLUdYQWJjTlFBc0FiT0kxT0ZrcVB3ckw1dnVnR3NTTWtYYmtVSEtkQWFNbVByVUxEdmdQQlpIUU1ZOFlkRm9oakk2QTFBTXl1VHEyN2NseFFj",
+      "source": "سي نيوز",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-27T11:57:16.000Z",
+      "summary": "Aspire Consulting International and Fawry Sign MoU to Support Entrepreneurs and Foster Business Growth in Egypt  سي نيوز",
+      "matched": [
+        "Gennvax"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.870Z"
     },
     {
       "id": "m_2YXYs9in2YfZhdmI2YYg2LHYptmJ2LPZidmI2YYg2YjY",
@@ -794,6 +822,20 @@
       "collectedAt": "2026-12-28T11:41:32.071Z"
     },
     {
+      "id": "m_2KfZhti32YTYp9mCINiv2YjYsdmHINin2YTYrdmD2YXY",
+      "title": "انطلاق دورة الحكمات الدولية بمشاركة ثلاثين حكمة أردنية",
+      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQRWRxbUQtdU0tWHNtTGgxa3NjRjFRTzlwSm9LUE95Q2wzdHZXUWJERkZjYlpwUzlCOTFuUkRiNGs2Mzh6QkZueUtZTXVUcnlDaGxWMW1FU3dwLWpwTGd3TVAtTjAzeWJwMUlWOG9lQ0p3d0FzdTdZTC1fQURyS3A1bk9odHJ4UW9yTFpKb1hXMXRjYWpOOFRfaWxjU2RMNlRXalI1OWdvQzNCUDVsU0ZoVWI1MGxTN0hNXzlUdkdSdjZiemhFcDY3dlREZmJHS0V4NHNIelV3dHBmU0h0azQ4ZzBTMzdlT3lwSHhrRVBtTVNObjlXSk5Tdy1tV2J0cjNIaF9LeGVHMG42aXE5OTNBSjFSLWNveWtwbzMzS0NPU1pIRUFGNEFocXF5T3lwZ2ZKVlpPbTJYSFZFNlRYc1RTYjJTUUh5MDlGWXptZmVyQmZDc0U",
+      "source": "صراحة نيوز",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-24T13:53:16.000Z",
+      "summary": "انطلاق دورة الحكمات الدولية بمشاركة ثلاثين حكمة أردنية  صراحة نيوز",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.811Z"
+    },
+    {
       "id": "m_c2F1ZGkgZHJ1Z21ha2VyIHNwaW1hY28gY3V0cyBlbmF5",
       "title": "Saudi drugmaker SPIMACO cuts ENAYAH’s additional 12% stake acquisition to SAR 43.8M",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aece1db4c35bd51e0c348f838c9&url=https%3A%2F%2Fwww.argaam.com%2Fen%2Farticle%2Farticledetail%2Fid%2F1963521&c=12243904277836054210&mkt=en-us",
@@ -1016,6 +1058,20 @@
         "جىنفاكس"
       ],
       "collectedAt": "2026-12-28T11:41:32.038Z"
+    },
+    {
+      "id": "m_ZWd5cHTigJlzIGdlbm52YXgsIGNoaW5h4oCZcyBtaW5o",
+      "title": "Egypt’s GennVax, China’s Minhai sign deal to transfer pneumococcal vaccine technology",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab20334496f8532ccb47c46771d&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNewsContentP%2F1%2F577938%2FEgypt%2FEgypt%25E2%2580%2599s-GennVax%2C-China%25E2%2580%2599s-Minhai-sign-deal-to-trans.aspx&c=6463589263237499284&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "summary": "Egypt’s GennVax and China’s Minhai have signed a partnership agreement to transfer PCV-20 pneumococcal vaccine manufacturing technology to Egypt, the Egyptian Drug Authority (EDA) said in a statement ...",
+      "matched": [
+        "gennvax"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.919Z"
     },
     {
       "id": "m_2K7Yp9mE2K8g2KfZhNis2YbYr9mJOiDZgti12Ycg2KfZ",
@@ -1678,6 +1734,20 @@
       "collectedAt": "2026-12-28T11:41:32.068Z"
     },
     {
+      "id": "m_ItmF2YYg2LrYsdio2KrZhyDYp9mE2Ykg2YjYt9mG2Ycg",
+      "title": "\"من غربته إلى وطنه .. حميدان التركي شاهد على حكمة الله ووفاء القيادة”",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zRXh0TTJmOUFVWndqbG9IZXA4ZDZCU0hFSDBvRlBTal84QVJna0VmdU0wenNvSGZEX1dGTGlRUllydXRJeWE3NQ",
+      "source": "صحيفة الشمال الإلكترونية",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-19T16:25:56.000Z",
+      "summary": "\"من غربته إلى وطنه .. حميدان التركي شاهد على حكمة الله ووفاء القيادة”  صحيفة الشمال الإلكترونية",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.810Z"
+    },
+    {
       "id": "m_2YXZhiDYqNin2YHZidiqINin2YTZiSDYrNmF2KzZiNmF",
       "title": "من بافيت إلى جمجوم.. أبرز 10 مليارديرات ودّعهم العالم في 2026",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS0tnWVotbUp0Y250R20td2dCc1pKdXJBQ2VrZHdneE40Ukd5T2p3MV91ckZGOGZFMkR3bDhFUVRJVlFjRVZqUXdyb1NaaXpvM25sSXJHVmdqelNBcmNzSUZtOUVpMFZkSlM3a0VSSmpiVHpLMkpuT01FSV8ya0RPOW1mcHlvc1BXa0c5UXFkN0hQcTg0d1JmZi1jVnM0Y0FsVDI1OTh2eEl5U0h1VUV2RTRGOFczSWdSMzJ0SzNsMVg4VkVIbUo5WW1RWkhOTHl3U2lYcVNB",
@@ -2237,6 +2307,20 @@
       "collectedAt": "2026-12-28T11:41:32.209Z"
     },
     {
+      "id": "m_dGV2YSBicm9hZGVucyB1LnMuIGFjY2VzcyB0byBkZW5v",
+      "title": "Teva Broadens U.S. Access to Denosumab with Launch of Interchangeable Biosimilars PONLIMSI™ and DEGEVMA™",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab29cbd4209ab8ec3a52774e926&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA-N%2Fpressreleases%2F9289088%2Fteva-broadens-u-s-access-to-denosumab-with-launch-of-interchangeable-biosimilars-ponlimsi-and-degevma%2F&c=119640455693047871&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "summary": "Detailed price information for Teva Pharmaceutical Industries ADR (TEVA-N) from The Globe and Mail including charting and trades.",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.700Z"
+    },
+    {
       "id": "m_2KfZhNio2K3YsdmJ2YYg2YHZiSDYuNmEINin2YTYudmH",
       "title": "البحرين في ظل العهد الزاهر.. حكمة القيادة وتماسك الشعب وصناعة الإنجاز الوطن",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96a3RaN3drZTlBcGlOdGpIV0FkeXZPa2RDZ2s0UXZPTkd3czN1d2pSYU54U3B2ZnUybnhtVTc0cjl3QzlSb3dxX3VtUXptVVhreDRHZ215a3Q4dm43SzZkR0J3dzRyWUtUWFhWSGNZNmg",
@@ -2292,6 +2376,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_aGlrbWEgdGFsZW50IHNlYXJjaCBleGFtIHJlc3VsdCAy",
+      "title": "Hikma talent search exam result 2026: Know how to check",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab21cda40919892642960ec3f25&url=https%3A%2F%2Fwww.msn.com%2Fen-in%2Fnews%2Fother%2Fhikma-talent-search-exam-result-2026-know-how-to-check%2Far-AA2jvGl6&c=10189678309843255091&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-14T03:02:05.000Z",
+      "summary": "Kochi: The Integrated Education Council India (IECI) is all set to declare the Hikma talent search exam results 2026 soon. Candidates who had appeared for the talent exam can access IECI Hikma results ...",
+      "matched": [
+        "hikma"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.737Z"
     },
     {
       "id": "m_cGhhcmNvIGZjIHZzIGFsIHNoYXJrZXlhaC1lbnBwaSAt",
@@ -2713,6 +2811,20 @@
         "teva"
       ],
       "collectedAt": "2026-12-28T12:46:16.487Z"
+    },
+    {
+      "id": "m_bGFib3IgZGlzcHV0ZSBhdCB0ZXZhOiB3b3JrZXJzJyBj",
+      "title": "Labor dispute at Teva: Workers' committee launches struggle against layoffs of R&D employees",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab29cbd4209ab8ec3a52774e926&url=https%3A%2F%2Fwww.jpost.com%2Fbusiness-and-innovation%2Fall-news%2Farticle-917400&c=1362019522495602715&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-07T08:25:00.000Z",
+      "summary": "The committee and the Histadrut demand halting the closure of generic R&D operations at the plant, and warn of harm to Israel's pharmaceutical independence in an emergency or boycott. Teva's workers' ...",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.701Z"
     },
     {
       "id": "m_aXMgdGV2YSBwaGFybWFjZXV0aWNhbCBpbmR1c3RyaWVz",
@@ -5798,6 +5910,20 @@
       "collectedAt": "2026-12-28T11:41:31.925Z"
     },
     {
+      "id": "m_bm9nb3VtZm0gI9mG2KzZiNmJX9in2KjYsdin2YfZidmF",
+      "title": "NogoumFM #نجوى_ابراهيم : حكمة المتسول.. دارس الناس وعارف يدخلهم منين وامتى!!",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQd0E3TzNqOVVHekNqeW1XUlJnbXltdmNoRUNSM1NjS09UZ1l3VVJCRVpXTlpuM3J1SFVsZ0daclNycVVXaTV3aVY3T1lpOFpMVlMzY0JEeFg0WGxHd3hNb0xxSnh4c29MVlMtRTByTWpJSkEwckIxTVY5V3BpWmg0RlQwRDloMHhXZnJxYVJKbWt0b3NEMFJWWG5iWkZSWm91U1M0WEZmYkd0ODZ4ejkxY3gwZUN5WXZOYTBReHJLaVFGbWtSQkxWVUlwbm9iNnJPTlZnVmlTajFNU0tpQkdmNUphcTkwc05lOFNfeU1Tb0RxX0Z2eWlWRlVuZ05GdTJHaXZ4TmE5WUlxZ1RFMEFNT2NkWFdJRlotYjZPUGFjU3hkOWppVWJMTFVXRktsd2otNWJVUmZGMFBMcDV6cGZYZWM4WnVEX01qbmpUOQ",
+      "source": "نجوم إف إم",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-09-24T07:00:00.000Z",
+      "summary": "NogoumFM #نجوى_ابراهيم : حكمة المتسول.. دارس الناس وعارف يدخلهم منين وامتى!!  نجوم إف إم",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.949Z"
+    },
+    {
       "id": "m_2KfZgtin2YTZhyDZhdiv2LHYqCDZgdmJINin2YTYr9mI",
       "title": "إقالة مدرب في الدوري الأميركي \"أم أل أس\" بسبب التمييز بحق حكمة",
       "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNaHB2S3Jzd05wc2pHR0I1Q19LemhVUGJGUnRsVHExT3ZhZUszMGtoOWd0d1JvN1Q5NV9Yc2JZVExaQmY4V3Z1UlBxVGRfWXhWVW1sSzdjMXlHZk5yZUJsSmVTYW1BVlJYLWhZMWQxbHRodnVla3hEWndqNGxJemNSOHB0NTgtZkFkbWVwZjVQYlJWb1VJTVJPa0E5NkxMOHF3V3dOeHNiM25PaGxPanRvVGFVR0tCU2hWdVV4eUt3MHdzRzYyMXJCdFNjVzhfUzRpYkRubXNjek9iWk8xb1F4MjJOc1luSG04R1pCRUo5a1h2TTR4cEVjanliM1RlTUxZZThjX082dXZjaGNVUTc0c3h3M2JqYUF3S1hnaTYxbi1RejR4VFE1aFVrNVRpc042cGt1c2tDb2hlSEx2TkNTQkpmWFlxRUExWTlEZnVNWHlRMnlDUnB4WDQ2UVE5OXE4MHc1alltVWhQWUJwbEhmd0RQLTgtRnctUmViOEtkWTJxNVdSNzB1elBiOHdnbVhBWnRpSldTVXJXbkNaRTZVWTU4VDJHZldaTk83QUk4MkUxcXZ5YWJxbzhnV0kxMFlmNm95RWM4WUpHVXF6bHA2cVUyMHBORF9EVWtVamxVa042V0lkWWpDT1NZbm1WX3JEYTBUazBqMHVJTVR4dDRyLXBKRmMyTWNnZ2NIX3dSZ3lSc3A5WmFBTnh4a2lqYm02WU1SYW5lMk9Ha0FsdGNYNjJiSDZtYjJaU3lfOWhpR2I3cUE3ekhwX1o0Y3ZLcDNKNmFZcTI2WGJnNXdmc0E",
@@ -6666,6 +6792,20 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-28T11:41:32.134Z"
+    },
+    {
+      "id": "m_amVlcMKuINin2YTZhdi62LHYqCDYqti52YjYryDYp9mE",
+      "title": "Jeep® المغرب تعود إلى عالم ركوب الأمواج إلى جانب تيفا بوشغوا",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1c0U0hGcmFqZzNtZ0NmUi1QRkZOUFRvRGlGSmk2SXVGNDhZa0dSWDhUWmw5bXRSVHoyMWxVTVpwZGkzRzFYSGwwVzQ2QXhJS01xYURuRzd0Z2lUMkladkJqTFU1anJyRlZPMmlDZlZSS0E4amp5c19WNkR1LUxJVDdYaC04c1NEOHRTdzJmRDZrMU0ySkFEbFhEQzVfOEo0blcyVGZ4RHpGdWQ1OENoWWtjSTZHRktxRkVCSQ",
+      "source": "Media Stellantis",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
+      "summary": "Jeep® المغرب تعود إلى عالم ركوب الأمواج إلى جانب تيفا بوشغوا  Media Stellantis",
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.642Z"
     },
     {
       "id": "m_YWNkaW1hIGNvbXBsZXRlcyBzYWxlIG9mIGVudGlyZSBz",
@@ -8344,6 +8484,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.030Z"
+    },
+    {
+      "id": "m_2YjYstmJ2LEg2KfZhNi52YXZhCDZidiq2YHZgtivICLY",
+      "title": "وزير العمل يتفقد \"راميدا\" للصناعات الدوائية بالجيزة",
+      "link": "https://news.google.com/rss/articles/CBMikAVBVV95cUxOTVE4dUV0SkpZUzFwN0RLZDAwbi1FME9PSFB4d2xyYU9XWkJ3QzRoQVBuQ0RYQTkzZVJ4WmxJLW5OLUFYdl90S211T3ZkMThCbUJuSUdXQ25yUF90a29yMDRkMThobmQyU3FPR3BCQk5yZ3dmQzhKcnpFRHhUeUsxZmx5UG9TY3MwWE5lR2RHS1M5emFVaFBFRWVYY3FoeDlETnFaSllDWmdGaC1vZGFVS0hvcVU1a3BfZnd4d1JRb2xFV3otLVJMWENDakVrVnJZS1lEX3UtVWxBb0JoV2lZUGxseFRtYTJtdHczeXZ2TDloLUxIbXVZVlpKT1hfNlc2OGRZZnNDMEk2OFNzTGtMWndTazV6S0F1ZTFFU1Y3R09XTjZpZFhHT3pEUzItU2ZHVmpsZnJ6V3FjZW91U3hOdXhDdXJqbkIySWE1R3Zqd0hCMUJvbUxJQXBpamppSTVTQ1djM3ZKb09rOHlGZklySXltUkx6TUZTUVFfUWNFWUFCaVBVb0VSTFg4Y2hTM0phMDYtSDZ2MzM2aEQzajNxaDNkTDRzeEl2RUFCVTFoR3BwU2hTSkRrTDB6clBpZElXTHFoMDExLTNsWW1QTnRDYjhtbWRwRFFydHFiQlBSMnd0Yk5RR2tOdHQxQnJQVDBTOGYyQ2xSVDJ1cnJUU3JFd0VSdlV5Z1llWDZ1TFFFbDBjaEl0cDZ4RGFUV0tGek84ZkE1SV84dFdIc09yV3FUZ04tTm1Pb0lWSU40Q1d6V056ZWhtTE11bldTUFExaTNoVzhYS05uME51ejQ0TDNDMTBvemNoOXlsdm9jT2pRU09iVU5pVUtzbEtLMUtQUE9aSDBsQ0RvcGlnSnFFZ0cxMA",
+      "source": "الهيئة العامة للاستعلامات",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-06-30T07:00:00.000Z",
+      "summary": "وزير العمل يتفقد \"راميدا\" للصناعات الدوائية بالجيزة  الهيئة العامة للاستعلامات",
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.882Z"
     },
     {
       "id": "m_ItmC2LHZhyDYp9mG2LHYrNmJIiDYqtmB2YjYsiDYqNin",
@@ -10082,6 +10236,20 @@
       "collectedAt": "2026-12-28T11:41:32.416Z"
     },
     {
+      "id": "m_aGlrbWEgcGhhcm1hJ3MgZ2xvb215IG91dGxvb2sga2lj",
+      "title": "Hikma Pharma's gloomy outlook kicks shares to more than three-year low",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVFrb0JZRUJHN29WTTRVYjF3bTQyQ0pIMmZZZjdRdXdFa1NaaXY0VWlfaC1hQzR0TE1HdUtrMHNuZDNqZVZnYm1TMW5nemVWV0hoc1h5Q3ZPNHlXcDRBV3h3ZUQxSDZrUG84ckE3YU1vMGlqQnlWRDNaV1UtU19qWmkySVdOem1EZFpOZnZvTmxaNGRqbnI2dmhEVG9BMThXSjVmYy04c1pFRGRaWTgwSG5kUHdWXzMxZ2VrRlJudEVnTy1mZGlaUDRSM3dlVWY0VEE",
+      "source": "Reuters",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-02-26T08:00:00.000Z",
+      "summary": "Hikma Pharma's gloomy outlook kicks shares to more than three-year low  Reuters",
+      "matched": [
+        "hikma"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.781Z"
+    },
+    {
       "id": "m_amFtam9vbSBwaGFybWEgcHJvZml0IHJpc2VzIDM0JSBp",
       "title": "Jamjoom Pharma Profit Rises 34% in 2025 to SAR 464 million",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrVkpobjkxbHBWbmdVVlgyYk96ODRKaWFuWC1QR1Z6VGZ4UUJqeWRUVlpKNjg3OEhIMjZ5bHZzb0hOMFZWbUh4NDl3OEJUTUF6dF9aWUVVd1dmOVVkUmZJNzVpeUxlSWdGeEx0Tg",
@@ -10333,6 +10501,20 @@
       "collectedAt": "2026-12-28T11:41:32.071Z"
     },
     {
+      "id": "m_aGlrbWEgcGhhcm1hY2V1dGljYWxzIChsb246aGlrKSBz",
+      "title": "Hikma Pharmaceuticals (LON:HIK) shareholders have endured a 29% loss from investing in the stock five years ago",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab21cda40919892642960ec3f25&url=https%3A%2F%2Ffinance.yahoo.com%2Fnews%2Fhikma-pharmaceuticals-lon-hik-shareholders-052448258.html&c=11683368010169285673&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-01-06T21:24:00.000Z",
+      "summary": "The main aim of stock picking is to find the market-beating stocks. But in any portfolio, there will be mixed results between individual stocks. At this point some shareholders may be questioning ...",
+      "matched": [
+        "hikma"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.737Z"
+    },
+    {
       "id": "m_c3BpbWFjbyBlc3RhYmxpc2hlcyBzdWJzaWRpYXJ5IGZv",
       "title": "SPIMACO Establishes Subsidiary Focused on Development and Manufacturing of Biopharmaceuticals",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nd3dTZGNESGxTNVVMSWlqa3FRTjQ3N2gzenNPUUtFR2hWLWwxdGt4VmpGQnp2T0lpanlhVmFLRko3dkUtazltZVdkQ2l0Qnh4VVk3d1VnLUlIRzg3ZzV1UW15Ykc2VXZxMGFKSQ",
@@ -10514,6 +10696,20 @@
         "جمجوم"
       ],
       "collectedAt": "2026-12-28T11:41:32.297Z"
+    },
+    {
+      "id": "m_2KrYudmJ2YnZhiDYp9mE2K/Zg9iq2YjYsSDZhdmH2YbY",
+      "title": "تعيين الدكتور مهند أبو عبيد مديرا للتسويق في القطاع التجاري في \"سبيماكو الدوائية\"",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcXBFaFItbUtlU2xmWjNXVnNZRTVHaFIwNms3R0dRN1dVcWZackZXOGYyZWVzcEQyVWNtNlpiR2dxZHdrQ1I2WC1haWVocTlTM3puRFNpNXVzRDVoZkRqell4dEJ2Y3NrNmFaS2JYSmtlbTVsaUczSUw2R3VrUzhpQ1pUVUp3TVFxOU0wU1ZHVllwTHV2THNjZS1rUlZsQ0R5aGlsUXlVTDh1RlhWLUdFMnd3RmZrdUhqRlYzS1U0X3JaejgtYzFEVUhCXzNHXzR2Yl9PLWdzUDdqYm5fZ0d0Vmk1ZGFDaWtWelQtR2ZCNXBycHVK",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-12-22T08:00:00.000Z",
+      "summary": "تعيين الدكتور مهند أبو عبيد مديرا للتسويق في القطاع التجاري في \"سبيماكو الدوائية\"  صحيفة مال",
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-28T13:57:07.217Z"
     },
     {
       "id": "m_2K3Zg9mF2Ycg2YTZhNin2K/ZiNmJ2Ycg2KrYudmE2YYg",
@@ -11254,6 +11450,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_2K3Zg9mF2Ycg2YjYs9mJ2YTYqtix2YnZiNmGINiq2YjZ",
+      "title": "حكمة وسيلتريون توقّعان اتفاقية حصرية لتوسيع إتاحة الأدوية البيولوجية المشابهة في الشرق الأوسط وشمال إفريقيا",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJeXNnbEpqU3F0cnJhU2dnRTRNVVY1WUVpTE1UYWZ6bktpUTNCN0JnZlMyRmV5bzFacW92aTRybmltX1dnRlZPS01EM3BQX1N5bDZqSmNsVmRsTTB3d0c2ajJkbkRoVDB2ZV9LOGswQUp2dw",
+      "source": "Dawaa News MENA",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2025-10-06T07:00:00.000Z",
+      "summary": "حكمة وسيلتريون توقّعان اتفاقية حصرية لتوسيع إتاحة الأدوية البيولوجية المشابهة في الشرق الأوسط وشمال إفريقيا  Dawaa News MENA",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.680Z"
     },
     {
       "id": "m_c3BpbWFjbyBwYXJ0bmVycyB3aXRoIGJvc3RvbiBvbmNv",
@@ -16635,6 +16845,20 @@
       "collectedAt": "2026-12-28T11:41:31.919Z"
     },
     {
+      "id": "m_2K3Zg9mF2Ycg2YLZidin2K/Zhy4uINmI2YLZidin2K/Z",
+      "title": "حكمة قيادة.. وقيادة حكيمة",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab2765940c6b3b90aab4ac002f2&url=https%3A%2F%2Fwww.alarabiya.net%2Fsaudi-today%2Fviews%2F2020%2F11%2F16%2F%25D8%25AD%25D9%2583%25D9%2585%25D8%25A9-%25D9%2582%25D9%258A%25D8%25A7%25D8%25AF%25D8%25A9-%25D9%2588%25D9%2582%25D9%258A%25D8%25A7%25D8%25AF%25D8%25A9-%25D8%25AD%25D9%2583%25D9%258A%25D9%2585%25D8%25A9&c=6911148370113040400&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2020-11-15T16:00:00.000Z",
+      "summary": "حكمة قيادة وعهد استثنائي يقوده ملك استثنائي اتصف بكفاءة العمل، ونهج الالتزام، وسرعة التجاوب، وتحقيق النتائج، عمل ونشاط وحراك دؤوب ومتلاحق ...",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.620Z"
+    },
+    {
       "id": "m_c3BpbWFjb+KAmXMgbW9yb2NjbyBwbGFudCBhcHByb3Zl",
       "title": "SPIMACO’s Morocco plant approves capital hike to continue project finance",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44YnFWOW1LNks2VkpTMzZ0ZjZNR0ZxUnU0azNDTEVtaUtTdDRIRXhkV0t5ZEtvLUMzYjBlQ0tJSjFRdkVSZjl3eEZWSnlNNUVqcXljUFpoWnctUGNScEZoN3hlX0tUbVhJOEE",
@@ -17096,6 +17320,20 @@
       "collectedAt": "2026-12-28T11:41:31.844Z"
     },
     {
+      "id": "m_2KfZhNi52KfYtNixINmF2YYg2LHZhdi22KfZhiDZhNmE",
+      "title": "العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (RMDA)",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab22c5d497885d303d85e71fc20&url=https%3A%2F%2Fwww.mubasher.info%2Fmarkets%2FEGX%2Fstocks%2FRMDA%2Fprofile&c=7522011940478415155&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2020-04-22T17:03:00.000Z",
+      "summary": "أخبار مالية وأسعار أسهم وأبرز تحركات السوق وتحليلات وأدوات للمستثمرين في أسواق الشرق الأوسط وشمال أفريقيا. بيانات السوق متأخرة 15 دقيقة خلال جلسة التداول.",
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.745Z"
+    },
+    {
       "id": "m_c3F1YXJlIHBoYXJtYSBpbmtzIGRlYWwgd2l0aCByZW5h",
       "title": "Square Pharma inks deal with Renata, Apex Pharma",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanBzRWNucW9QN2dSSTdOdTlaWjhhcEg1TUJydm5SWTBHUGx3eXFEUWZXUjlDd28ydmVWUmMxNFFoRm9HWnd2enBFdHBrX1lQMnVqRDhvQ2JjcGlyQ3A5X1pwWkF4TjdFanNfTVhQWUJxNTZzOFVSaDl5b1EzS095LXJ4Y211Qmc5LXpoSDdKNnNWOFN3WXJCdHhRX3JVbHRGXzZFRDlMOUc0YW02ajF5OEZRZjJYZ9IBwgFBVV95cUxQYmdGWS1tTTBwUk1KcHhYb1RKQnZySDNvUnA4NHhqYjVmT01fTGFISnR5SWJsOFRjVjFUTElZSTZCNjM2M0R2T3RoRk5RNjctaGtkWHVvc3dBTEs5Y1VqRUp2aFltaVJOd3FmR0VZWW5rZjdfSThOZ2M0a1plQktuYWd4NWx3MmdWWU16dUVySHFoajgxejlvVGZraVFOSGdhbzFTY2FWOENWd3h1RzVBMUNXM1hVUUMwTWwxRTFUdk43Zw",
@@ -17208,6 +17446,20 @@
       "collectedAt": "2026-12-28T10:16:18.228Z"
     },
     {
+      "id": "m_2YfYqNmI2Lcg2LPZh9mFINix2KfZhdmJ2K/YpyDYp9mE",
+      "title": "هبوط سهم راميدا المصرية في أول يوم تداول...ماذا حدث وما التأثير؟",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab22c5d497885d303d85e71fc20&url=https%3A%2F%2Fwww.zawya.com%2Far%2F%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82%2F%D9%87%D8%A8%D9%88%D8%B7-%D8%B3%D9%87%D9%85-%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D9%88%D9%84-%D9%8A%D9%88%D9%85-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1%D8%9F-l0h0hg4u&c=15892629283595980013&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2019-12-11T07:21:00.000Z",
+      "summary": "انخفض سهم شركة العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) بنسبة 4.72% في أول يوم تداول له بالبورصة المصرية، حسب بيانات ...",
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.745Z"
+    },
+    {
       "id": "m_dGVjaG5pY2FsIGFuYWx5c2lzIG9mIHRlbnRoIG9mIHJh",
       "title": "Technical Analysis of Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda (EGX:RMDA)",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwUEJDSzRFdHp5VF92Sk5TN0F4bnIwMzVoLTNEazEzUmF1WHBhSEpDMVMwdVZsdlBIQ1kyb3Z3TlBENkhLSnNaQUFDZDJmaEcwZTdLR2hSMjg3bTk5QU1hb2w0cmR4RU0",
@@ -17248,6 +17500,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:31.863Z"
+    },
+    {
+      "id": "m_2KrYuti32YnZhyDYp9mE2LfYsditINin2YTYudin2YUg",
+      "title": "تغطية الطرح العام لأسهم راميدا للأدوية المصرية نحو 36 مرة والخاص 1.17 مرة",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab22c5d497885d303d85e71fc20&url=https%3A%2F%2Fwww.reuters.com%2Farticle%2Fbusiness%2F-36-117--idUSKBN1Y81PT%2F&c=17426593431747965795&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2019-12-04T05:30:00.000Z",
+      "summary": "القاهرة (رويترز) - أظهرت بيانات بورصة مصر يوم الأربعاء أنه تمت تغطية الطرح العام لأسهم شركة العاشر من رمضان للصناعات الدوائية والمستحضرات ...",
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.745Z"
     },
     {
       "id": "m_cmFtZWRhIHBoYXJtYWNldXRpY2FsIGVneCBzaGFyZSBw",
@@ -17949,6 +18215,34 @@
       "collectedAt": "2026-12-28T11:41:31.799Z"
     },
     {
+      "id": "m_2K3Zg9mF2Ycg2KfZhNis2YfYsSDZiNin2YTYp9iz2LHY",
+      "title": "حكمة الجهر والإسرار في الصلوات",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab2765940c6b3b90aab4ac002f2&url=https%3A%2F%2Fislamweb.net%2Far%2Ffatwa%2F158973%2F%25D8%25AD%25D9%2583%25D9%2585%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25AC%25D9%2587%25D8%25B1-%25D9%2588%25D8%25A7%25D9%2584%25D8%25A5%25D8%25B3%25D8%25B1%25D8%25A7%25D8%25B1-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25B5%25D9%2584%25D9%2588%25D8%25A7%25D8%25AA&c=6987547534351451874&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2011-06-19T17:00:00.000Z",
+      "summary": "الحمد لله، والصلاة والسلام على رسول الله، وعلى آله وصحبه، أما بعد: فإن الصلاة قد خصت بأفعال مخصوصة على هيئات مخصوصة، ومن ذلك الجهر في أوقات ...",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.619Z"
+    },
+    {
+      "id": "m_wqvYp9i52YXYp9ixwrsg2YjCq9in2YTYtNin2YXZhNmH",
+      "title": "«إعمار» و«الشاملة» توقعان اتفاقية لإنشاء مصنع للأدوية",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtYTY4S0FnMDlHbWpaN0ZUdGRFcDFFcktHdE02anQ1cXA4YTF6R2FkTmpVZXZsUGRnYnJpdDRDMFYxdFIyMDQ2N2dqZUdmSnI4UDRvcDQ1anBjWmRz",
+      "source": "جريدة الجزيرة",
+      "author": "",
+      "entity": "Global Napi",
+      "publishedAt": "2011-02-15T08:00:00.000Z",
+      "summary": "«إعمار» و«الشاملة» توقعان اتفاقية لإنشاء مصنع للأدوية  جريدة الجزيرة",
+      "matched": [
+        "Global Napi"
+      ],
+      "collectedAt": "2026-12-28T13:57:06.764Z"
+    },
+    {
       "id": "m_2YjYstin2LHZhyDYp9mE2LXYrdmHINiq2YLYsdixINmI",
       "title": "وزارة الصحة تقرر وقف تداول 6 عقاقير للتخسيس وسحبها من الأسواق - النيلين",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HZ1RKNHViVzQ5ZDlYeFkwdGRvYWdORVdNQzdTb050WWRhRlJoV1hZaU5TTndzSnY2YUtMN04zQTZ3Z2hYOUc4bmp30gFSQVVfeXFMUFJHMjEtMElQNm13UEQyaXhjejhadjZRNGFsUTk2NzhzalRYYWZzVmVzQjExalIxWlZSLUUxZXpJalJGZExNaGhrT1hJTXVPTHkwdw",
@@ -17961,6 +18255,20 @@
         "Apex Pharma"
       ],
       "collectedAt": "2026-12-28T11:41:32.096Z"
+    },
+    {
+      "id": "m_c3BpbWFjbyB0byBiaWQgZm9yIGVneXB0aWFuIGRydWcg",
+      "title": "SPIMACO to bid for Egyptian drug firm",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b326ab2c8424902ab04cd7ed1fbe1c1&url=https%3A%2F%2Fwww.arabianbusiness.com%2Fbusiness%2Fspimaco-bid-for-egyptian-drug-firm-9235&c=2998819427422112997&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2010-01-27T11:10:00.000Z",
+      "summary": "Saudi Pharmaceutical Industries and Medical Appliances Co (Spimaco) said on Wednesday it had made a bid to buy into an unidentified Egyptian peer, which would open a market three times bigger than its ...",
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-28T13:57:07.277Z"
     },
     {
       "id": "m_aGlnaGxpZ2h0cyBkZXIgc3Rlcm9pZGNoZW1pZTogY2hl",
