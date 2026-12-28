@@ -264,13 +264,10 @@ async function sendEmailAlert(items, cfg) {
   } catch (e) { console.warn('Email alert error: ' + e.message); return false; }
 }
 
-// Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
-async function sendAgentMail(items, cfg) {
-  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
-  if (!key || !inbox || !to.length) return false;
-  const html = alertHtml(items, cfg);
-  const text = alertText(items);
-  // Best-effort: set the From display name so recipients see "Universal Radar".
+// Set the AgentMail inbox's From display name (runs every scan, so it's always correct).
+async function ensureSenderName(cfg) {
+  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox;
+  if (!key || !inbox) return;
   const senderName = cfg.senderName || 'Universal Radar';
   try {
     const pr = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}`, {
@@ -280,6 +277,14 @@ async function sendAgentMail(items, cfg) {
     if (pr.ok) console.log('Sender display name set to "' + senderName + '".');
     else console.warn('Set display name failed: HTTP ' + pr.status + ' (key may lack inbox-write permission) ' + (await pr.text()).slice(0, 120));
   } catch (e) { console.warn('Set display name error: ' + e.message); }
+}
+
+// Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
+async function sendAgentMail(items, cfg) {
+  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
+  if (!key || !inbox || !to.length) return false;
+  const html = alertHtml(items, cfg);
+  const text = alertText(items);
   try {
     const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
@@ -304,6 +309,7 @@ async function fetchFeed(feed) {
 
 async function run() {
   const cfg = readJSON(CONFIG, {});
+  await ensureSenderName(cfg);
   const prev = readJSON(OUT, { items: [] });
   const byId = new Map();
   for (const it of (prev.items || [])) byId.set(it.id, it);
