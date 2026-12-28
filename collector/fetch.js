@@ -231,13 +231,27 @@ async function sendTelegram(items, cfg) {
   } catch (e) { console.warn('Telegram alert error: ' + e.message); return false; }
 }
 
+// Shared alert body: hyperlink each headline on its title; no bare URLs.
+function alertHtml(items, cfg) {
+  const rows = items.slice(0, 15).map(i => {
+    const title = esc(i.title || '(untitled)');
+    const head = i.link ? `<a href="${esc(i.link)}" style="font-weight:bold;color:#1a56db;text-decoration:none">${title}</a>` : `<b>${title}</b>`;
+    const meta = `${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}`;
+    return `<p style="margin:0 0 14px;line-height:1.4">${head}<br><span style="color:#777;font-size:13px">${meta}</span></p>`;
+  }).join('');
+  return `<div style="font-family:Arial,sans-serif;font-size:15px;color:#111"><h2 style="margin:0 0 6px">\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p style="color:#555;margin:0 0 16px">${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
+}
+// Plain-text fallback (clients that don't render HTML): title then link.
+function alertText(items) {
+  return items.slice(0, 15).map(i => `• ${i.title || '(untitled)'}\n  ${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}${i.link ? '\n  ' + i.link : ''}`).join('\n\n');
+}
+
 // Crisis alert via email using Resend (secrets RESEND_API_KEY + ALERT_EMAIL; optional ALERT_FROM).
 async function sendEmailAlert(items, cfg) {
   const key = process.env.RESEND_API_KEY, to = recipients();
   if (!key || !to.length) return false;
   const from = process.env.ALERT_FROM || 'Universal Radar <onboarding@resend.dev>';
-  const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
-  const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
+  const html = alertHtml(items, cfg);
   try {
     const r = await withTimeout(fetch('https://api.resend.com/emails', {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
@@ -252,9 +266,8 @@ async function sendEmailAlert(items, cfg) {
 async function sendAgentMail(items, cfg) {
   const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
   if (!key || !inbox || !to.length) return false;
-  const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
-  const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
-  const text = items.slice(0, 15).map(i => `- ${i.title} (${i.source || 'Web'})${i.author ? ' · ' + i.author : ''}\n  ${i.link || ''}`).join('\n');
+  const html = alertHtml(items, cfg);
+  const text = alertText(items);
   try {
     const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
