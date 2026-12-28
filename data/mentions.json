@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T18:16:57.918Z",
-  "total": 1015,
+  "updatedAt": "2026-12-28T18:34:51.231Z",
+  "total": 1017,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -2613,6 +2613,20 @@
       "collectedAt": "2026-12-28T11:41:31.977Z"
     },
     {
+      "id": "m_dGV2YSBmYWxscyBhcyByJmQgaGVhZCBleGl0cyBhbWlk",
+      "title": "Teva falls as R&D head exits amid shift to innovative medicines",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54am9YM01xRGNMUVFKMFRYaTlyMEw5MEdrNTFnQV80OU1pTmpFcUVNSHUteTBFWDA5aXFkTXdqUkRFanpMNmwwaUJEN21TSnF3SEtZVzhYS1lrZmRlTWFjQjFtUlZGZW9GTnN1NzNld0ppb2xwbWhB",
+      "source": "Seeking Alpha",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "summary": "Teva falls as R&D head exits amid shift to innovative medicines  Seeking Alpha",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T18:34:48.200Z"
+    },
+    {
       "id": "m_dGV2YSBhbm5vdW5jZXMgciZkIGxlYWRlcnNoaXAgdHJh",
       "title": "Teva Announces R&D Leadership Transition; Eric Hughes to Depart the Company",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb41c2491a816181e62f35b6ef&url=https%3A%2F%2Ffinance.yahoo.com%2Fhealthcare%2Farticles%2Fteva-announces-r-d-leadership-220000635.html&c=5705152886124369890&mkt=en-us",
@@ -3241,6 +3255,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.980Z"
+    },
+    {
+      "id": "m_d2hhdCBhbmFseXN0IHByb2plY3Rpb25zIGZvciBrZXkg",
+      "title": "What Analyst Projections for Key Metrics Reveal About Teva Pharmaceutical Industries (TEVA) Q3 Earnings",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejJqaDhLQkdhS3JZLWZHcmo4VmRBWEhIRGlHN2xxOFlKNndrODF3cldHeUZ1QjVNOWpPSFZzejRtRGlLX2tNWXA4OVVrX0V3T0prV2h3SmhnbkdaMlFqNlgycVhZc2h4NkY2RXF1aTYySlBDYTNKdjVsOXRVUFFaQTJKSnFkZkdUR2pvRGNTX3hreEp5SDJSbk9wSnBySDBr",
+      "source": "Yahoo Finance",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-10-29T07:00:00.000Z",
+      "summary": "What Analyst Projections for Key Metrics Reveal About Teva Pharmaceutical Industries (TEVA) Q3 Earnings  Yahoo Finance",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T18:34:48.199Z"
     },
     {
       "id": "m_c3BpbWFjbyBwb3N0cyBzYXIgMTAwLjJtIHByb2ZpdCBp",
