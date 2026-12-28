@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T17:26:11.338Z",
-  "total": 991,
+  "updatedAt": "2026-12-28T17:28:05.717Z",
+  "total": 993,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -12093,6 +12093,21 @@
       "collectedAt": "2026-12-27T20:54:57.460Z"
     },
     {
+      "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2LfYsditICLY",
+      "title": "\"ايفا فارما\" تطرح \"أوسوفورتين أوريجينال د٣\" لعلاج نقص فيتامين (د) لدعم المناعة و الصحة العامة",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hSm9iWG1HTzZCbjh0NVhVQ2oxUDAxVkRFdkhscFdNVVM4U21KSExXVHgydnVxRnRmWHd3YlMzZEJ4WUFzT3BGalhLekp0WGU4bUVRdTVVVmU3VVEw",
+      "source": "الوطن",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-23T07:00:00.000Z",
+      "summary": "\"ايفا فارما\" تطرح \"أوسوفورتين أوريجينال د٣\" لعلاج نقص فيتامين (د) لدعم المناعة و الصحة العامة  الوطن",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T17:27:30.462Z"
+    },
+    {
       "id": "m_ZWd5cHQgY29tcGxldGVzIHByZS1jbGluaWNhbCB0cmlh",
       "title": "Egypt completes pre-clinical trials of 3 COVID-19 vaccines; results 'very promising': Minister",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JZEVpM0dCb2R6UjByc3k5WTRzRElFRjlTLWdrb2Foc3czbC1EdzNtYXFrQ3U0TnVocEl6R3B3UGw1ZFJySk05NHB4YVR3QThWMm5kQm1nR1ZERFVEaERZSU5tM056YWFOSl9JdjY0dDJxU3Jr",
@@ -13284,6 +13299,20 @@
         "Teva"
       ],
       "collectedAt": "2026-12-28T11:41:31.919Z"
+    },
+    {
+      "id": "m_cGhhcm1hIGV4cG9ydHMgc2V0IHRvIHRvdWNoICQyMiBi",
+      "title": "Pharma exports set to touch $22 bn in FY20",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329c21814546d1acfd4c6a872dfa97&url=https%3A%2F%2Ftimesofindia.indiatimes.com%2Fbusiness%2Findia-business%2Fpharma-exports-set-to-touch-22-bn-in-fy20%2Farticleshow%2F71119324.cms&c=1431146310501282933&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Apex Pharma",
+      "publishedAt": "2019-09-13T11:29:00.000Z",
+      "summary": "Hyderabad: The economic slowdown is unlikely to impact the growth of pharma exports with apex pharma promotion body, Pharmaceuticals Export Promotion Council of India (Pharmexcil), hopeful of exports ...",
+      "matched": [
+        "apex pharma"
+      ],
+      "collectedAt": "2026-12-28T17:28:01.990Z"
     },
     {
       "id": "m_2KjYs9io2Kgg2KrYp9mF2LEg2KfYrNix2KfZhdmJIC4u",
