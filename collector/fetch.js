@@ -222,5 +222,7 @@ async function run() {
 export { norm, hitKeywords, passesGlobal, sourceOf, cleanTitle, cleanLink, entitiesOf, googleNewsFeeds, bingNewsFeeds };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  run().catch(e => { console.error(e); process.exit(1); });
+  // Exit immediately once the data is written — don't wait for abandoned feed
+  // connections (cut off at 9s) to close on their own, which can add many minutes.
+  run().then(() => process.exit(0)).catch(e => { console.error(e); process.exit(1); });
 }
