@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-27T23:25:33.096Z",
-  "total": 184,
+  "updatedAt": "2026-12-28T00:49:49.833Z",
+  "total": 188,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -126,6 +126,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDCq9mF",
+      "title": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNT0w5Zmw5V0xnaXhCRWEzcHkwQkwwem5pb2ppTDJYbDB5OGU2SGJVUTBfZWZBLVZEY2ptcDVQWm1NS2xOWkFuV2xlcVBFRlZLUmVlbDJBU2ZQcUNEMUJKTk9jVjV0SWxJVUxZMUpvTmR5SGR0TFh5cHJqclZQeUpJNzJtTGt6VFVTaHFGN20zRjR2Zm44VnF0NjlnTzE1TWJQRk5BRmhwQkR3RzlseEhNLUh0U3Q4ZFliQWt2dDhsTzZvckFrM2VZZFFpd195a09lVlh0a01ldHZ0Y0VGWHhDR0RQQ21NbHZVODFzc2VFdjJZVWYtMHV5SzdsOXc2Z1RyUG05eVdLUC1qVUlBUjJBNF90TGFlSEY4Z0RoWmg4cmVxbXZhTG5MTmNXYXFrejhRbU5xZGMwTEc5ajdsMWJVMl9WNVMyZE9GZ1hVdm9QRTR0ZTR5dXhfVFJMaldVNEVrOWVJYnpnQUpVWkozdWY0R2pSVWdwSUllaE82ZmVUZw",
+      "source": "بوابة أخبار اليوم الإلكترونية",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "summary": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي  بوابة أخبار اليوم الإلكترونية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T00:48:35.764Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZhdmJ",
@@ -1387,6 +1402,21 @@
       "collectedAt": "2026-12-27T19:46:33.611Z"
     },
     {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpzog2LXYp9iv2LHYp9iq",
+      "title": "إيفا فارما: صادراتنا من الإنسولين في 2030 ستبلغ 100 مليون دولار",
+      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxORFIzSEhTbG5zNkZMb0FrQ182QV9IVnQ1M0RjU2xLZEVieUxyZ3huQTRZT1Fja0JtZExHTWtxSk95MTRjQ3QxUjBrZ1V2NHBEVHpLbHZxaTAtcV9Nak9UZkZna25qLXRGMVFoZE5IZnJRWWo2RWl6ZE1NenZRNklOclNVX2ZMRWFqWFN4S3dtblozM3o5SnVaS09TVWhKNU9FU3dKQi1PY2VhZWQ3UnpoUzNCR2FENk5yT2FrcXFmUXp5eW5Cb3JRUGFvSUY3eF84b3BpN2dWbl81XzhQQmhxMjZpN3FOM05yaFBBS2NON1IwRWJXNjFweFJZcG5ITVFyVDQ0cEJpVlplVklXMHl4Vy1id1RzN196WFNCQTBBLWRFOGJJUDZiUUptYXBVOU5DbGZlSDhHb2FXU2prRUs5YU9IcTZEanFHa1hoYjBvang0cmpTTlFqWk1zMV9DeEJ4bVJSUnBrRWJyaXpELUFRVjkxZU9nVnNqd2I0Y3F5OXl5Z1Zyb0Y2bmhMS3BWTi1zTnJ0YU9BdE5XUTJUYVNuMGdEYVJ4TFFJZ3N1WjlJR2ctUWNnZy1ELUhmak1VUnJ5U2tMb3FDVUhDa21SODloQVd2MjlnVkxW",
+      "source": "CNN الاقتصادية",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-12-17T08:00:00.000Z",
+      "summary": "إيفا فارما: صادراتنا من الإنسولين في 2030 ستبلغ 100 مليون دولار  CNN الاقتصادية",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T00:48:35.771Z"
+    },
+    {
       "id": "m_2K3Ytdix2YkgItin2YnZgdinINmB2KfYsdmF2KciINmE",
       "title": "حصري \"إيفا فارما\" للعربية: زيادة استثمارات مجمعنا الصناعي بالسعودية إلى 150 مليون دولار",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3178997c0b4ca3a72410b6af47392a&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2024%2F12%2F08%2F-%25D8%25A7%25D9%258A%25D9%2581%25D8%25A7-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25B2%25D9%258A%25D8%25A7%25D8%25AF%25D8%25A9-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AB%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AA-%25D9%2585%25D8%25AC%25D9%2585%25D8%25B9%25D9%2586%25D8%25A7-%25D8%25A7%25D9%2584%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D9%258A-%25D8%25A8%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2589-150-%25D9%2585%25D9%2584%25D9%258A%25D9%2588%25D9%2586-%25D8%25AF%25D9%2588%25D9%2584%25D8%25A7%25D8%25B1&c=3756828139292522662&mkt=en-us",
@@ -1896,6 +1926,21 @@
       "collectedAt": "2026-12-27T19:46:34.240Z"
     },
     {
+      "id": "m_ZXZhIHBoYXJtYSB0byBzZXQgdXAgcGhhcm1hY2V1dGlj",
+      "title": "EVA Pharma to set up pharmaceutical complex in Sudair",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b1e30502402cb1bb4ff8c6abc903&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fbusiness%2Feva-pharma-to-set-up-pharmaceutical-complex-in-sudair-1478894&c=4577115018453419996&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2023-09-28T01:29:00.000Z",
+      "summary": "Under the agreement, EVA Pharma will attain a 50,517 sq m plot of land for its state-of-the-art research and manufacturing complex in Saudi Arabia Saudi Arabia - EVA Pharma, one of the fastest-growing ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T00:48:35.488Z"
+    },
+    {
       "id": "m_bm92byBub3JkaXNrIHRhcHMgYXNwZW4gdG8gaGVscCBw",
       "title": "Novo Nordisk taps Aspen to help produce insulin for Africa",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM2xxQ0kxdzdGbDgzOG9QMGt3UGhZSFFaZi1fV3RFNm9JN2RIWnlFaTFOY3MxbEhncV9hS3VlWHB1cmpsZXpqZTVtdWd5TWctaVQ5SWtFMHNzNlBWcEE5UmxyZVVhWndJR1k0OVlUM1BkRmN0aFRXQ3MyM2I1UUNLRTN1RkRMa0R5NllYeXpOWGdqZVdsdjlIakRpaVN5OHJNVnVyc1Fn",
@@ -2229,6 +2274,21 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSdzIG5ldyBjYWlybyB2YWNjaW5lIG1h",
+      "title": "EVA Pharma's New Cairo Vaccine Manufacturing Facility Set for Production In 2022",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b1e30502402cb1bb4ff8c6abc903&url=https%3A%2F%2Fwww.businesswire.com%2Fnews%2Fhome%2F20211108005660%2Fen%2FEVA-Pharmas-New-Cairo-Vaccine-Manufacturing-Facility-Set-for-Production-In-2022&c=379393184820565625&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-11-08T00:19:00.000Z",
+      "summary": "CAIRO--(BUSINESS WIRE)--EVA Pharma (www.EvaPharma.com), the innovation-led healthcare company based in Egypt, is constructing a state-of-the-art vaccine manufacturing facility in Cairo that will start ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T00:48:35.488Z"
     },
     {
       "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2KjYsdmFINi0",
