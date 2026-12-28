@@ -21,21 +21,36 @@
   a:hover{text-decoration:underline}
   .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
   /* executive dark header */
-  header{background:linear-gradient(120deg,var(--head),var(--head2));color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 rgba(255,255,255,.06)}
-  .head{display:flex;align-items:center;gap:13px;padding:13px 0}
-  .logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:17px;box-shadow:0 4px 12px rgba(67,56,202,.45)}
-  .htext h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.02em;color:#fff}
-  .htext .sub{color:#94a3b8;font-size:12px;margin-top:1px}
-  .live{display:flex;align-items:center;gap:7px;font-size:11.5px;color:#cbd5e1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:5px 10px;border-radius:999px}
+  /* ---- app shell: fixed left sidebar + content ---- */
+  .app{display:flex;min-height:100vh}
+  .side{width:234px;flex:0 0 234px;background:linear-gradient(180deg,var(--head),var(--head2));color:#fff;position:sticky;top:0;align-self:flex-start;height:100vh;display:flex;flex-direction:column;padding:18px 14px}
+  .brand{display:flex;align-items:center;gap:11px;padding:4px 8px 16px}
+  .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:0 4px 12px rgba(67,56,202,.45)}
+  .brand h1{font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em;color:#fff}
+  nav{display:flex;flex-direction:column;gap:3px;margin-top:4px}
+  nav button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#94a3b8;font:inherit;font-size:13.5px;font-weight:600;padding:10px 12px;border-radius:9px;cursor:pointer;white-space:nowrap;text-align:left;width:100%}
+  nav button .ic{width:18px;text-align:center;font-size:15px;opacity:.9}
+  nav button:hover{color:#fff;background:rgba(255,255,255,.06)}
+  nav button.active{color:#fff;background:rgba(99,102,241,.22);box-shadow:inset 3px 0 0 var(--accent2)}
+  .side-foot{margin-top:auto;padding-top:14px;display:flex;flex-direction:column;gap:9px}
+  .scan{background:var(--accent);border:0;color:#fff;font:inherit;font-weight:650;font-size:13px;padding:10px 14px;border-radius:9px;cursor:pointer;box-shadow:0 4px 12px rgba(67,56,202,.4);width:100%}
+  .scan:hover{background:#3730a3}
+  .live{display:flex;align-items:center;gap:7px;font-size:11.5px;color:#cbd5e1;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:7px 11px;border-radius:9px;justify-content:center}
   .pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;animation:p 2s infinite}
   @keyframes p{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
-  .scan{background:var(--accent);border:0;color:#fff;font:inherit;font-weight:650;font-size:13px;padding:8px 14px;border-radius:9px;cursor:pointer;box-shadow:0 4px 12px rgba(67,56,202,.4)}
-  .scan:hover{background:#3730a3}
-  nav{display:flex;gap:1px;overflow-x:auto;background:rgba(0,0,0,.14)}
-  nav button{border:0;background:transparent;color:#94a3b8;font:inherit;font-size:13px;font-weight:600;padding:11px 15px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent}
-  nav button:hover{color:#e2e8f0}
-  nav button.active{color:#fff;border-bottom-color:var(--accent2)}
-  main{padding:22px 0 70px}
+  .content{flex:1;min-width:0;padding:22px 28px 70px}
+  .topline{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+  .topline h2{font-size:21px;margin:0;font-weight:720;letter-spacing:-.02em;color:var(--ink)}
+  .topline .upd{font-size:12px;color:var(--muted)}
+  @media(max-width:860px){
+    .app{flex-direction:column}
+    .side{width:auto;flex:0 0 auto;height:auto;position:sticky;top:0;z-index:20;flex-direction:row;align-items:center;gap:10px;padding:10px 12px}
+    .brand{padding:0;flex:0 0 auto}.brand h1{display:none}
+    nav{flex-direction:row;overflow-x:auto;margin:0;flex:1}
+    nav button{padding:8px 11px}nav button.active{box-shadow:inset 0 -3px 0 var(--accent2)}
+    .side-foot{margin:0;flex-direction:row;flex:0 0 auto}.scan{width:auto;padding:8px 12px}.live{display:none}
+    .content{padding:16px}
+  }
   section.view{animation:f .22s ease}
   @keyframes f{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
   .hide{display:none !important}
@@ -48,8 +63,9 @@
   .kpis{grid-template-columns:repeat(6,1fr)}
   @media(max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}}
-  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:13px 14px}
-  .kpi .n{font-size:24px;font-weight:720;letter-spacing:-.03em;line-height:1}
+  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px 16px;transition:transform .12s,box-shadow .12s}
+  .kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(15,23,42,.08)}
+  .kpi .n{font-size:25px;font-weight:720;letter-spacing:-.03em;line-height:1}
   .kpi .l{font-size:11px;color:var(--muted);margin-top:6px;font-weight:650;text-transform:uppercase;letter-spacing:.03em}
   .kpi .d{font-size:11px;font-weight:650;margin-top:3px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
@@ -122,42 +138,48 @@
   .cell.planned{background:#fef3c7;color:#92400e}
   .cell.sent{background:#dcfce7;color:#166534}
   svg{display:block;width:100%}
+  .chartbox{position:relative}
+  .ctip{position:absolute;pointer-events:none;background:#0f172a;color:#fff;font-size:12px;padding:8px 10px;border-radius:9px;box-shadow:0 8px 24px rgba(15,23,42,.25);min-width:104px;z-index:5;line-height:1.5}
+  .ctip .ck{display:flex;justify-content:space-between;gap:14px}
+  .toggle{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:13.5px;font-weight:600;cursor:pointer}
+  .toggle input{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
+  .togrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  @media(max-width:560px){.togrid{grid-template-columns:1fr}}
+  details.adv{border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:var(--shadow);margin-top:14px}
+  details.adv>summary{cursor:pointer;font-weight:700;font-size:13px;padding:14px 16px;color:#334155;list-style:none}
+  details.adv>summary::-webkit-details-marker{display:none}
+  details.adv>summary::before{content:'▸ ';color:var(--muted)}
+  details.adv[open]>summary::before{content:'▾ '}
+  details.adv .advbody{padding:0 16px 16px}
   @media print{
-    header,nav,.bar,.scan,.live,.note,#view-settings,#view-contacts,#view-occasions,.exp,.btn{display:none !important}
-    body{background:#fff} .panel{box-shadow:none;border-color:#ccc;break-inside:avoid} main{padding:0}
-    .view.hide{display:none !important} .wrap{max-width:none;padding:0}
+    .side,.topline,.bar,.scan,.live,.note,#view-settings,#view-contacts,#view-occasions,.exp,.btn{display:none !important}
+    body{background:#fff} .panel{box-shadow:none;border-color:#ccc;break-inside:avoid} .content{padding:0}
+    .view.hide{display:none !important}
   }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="head">
-      <div class="logo">📡</div>
-      <div class="htext">
-        <h1 id="brand">Universal Radar</h1>
-        <div class="sub" id="sub">Loading…</div>
-      </div>
-      <div style="margin-left:auto;display:flex;align-items:center;gap:10px">
-        <button class="scan" id="scanBtn" title="Run a collection now">⚡ Scan now</button>
-        <div class="live"><span class="pulse"></span><span id="liveTxt">—</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="wrap" style="padding:0">
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="logo">📡</div><h1 id="brand">Universal Radar</h1></div>
     <nav>
-      <button data-view="overview" class="active">Overview</button>
-      <button data-view="mentions">Mentions</button>
-      <button data-view="trends">Trends</button>
-      <button data-view="leaderboard">Influence</button>
-      <button data-view="reports">Reports</button>
-      <button data-view="contacts">Contacts</button>
-      <button data-view="occasions">Occasions</button>
-      <button data-view="settings">Settings</button>
+      <button data-view="overview" class="active"><span class="ic">▣</span>Overview</button>
+      <button data-view="mentions"><span class="ic">📰</span>Mentions</button>
+      <button data-view="trends"><span class="ic">📈</span>Trends</button>
+      <button data-view="leaderboard"><span class="ic">🏆</span>Influence</button>
+      <button data-view="reports"><span class="ic">📋</span>Reports</button>
+      <button data-view="contacts"><span class="ic">👥</span>Contacts</button>
+      <button data-view="occasions"><span class="ic">📅</span>Occasions</button>
+      <button data-view="settings"><span class="ic">⚙️</span>Settings</button>
     </nav>
-  </div>
-</header>
-<main class="wrap">
+    <div class="side-foot">
+      <button class="scan" id="scanBtn" title="Run a collection now">⚡ Scan now</button>
+      <div class="live"><span class="pulse"></span><span id="liveSide">Live</span></div>
+    </div>
+  </aside>
+  <main class="content">
+    <div class="topline"><h2 id="secTitle">Overview</h2><span class="upd" id="liveTxt">—</span></div>
+
 
   <section class="view" id="view-overview">
     <div class="grid kpis" id="kpis"></div>
@@ -288,7 +310,26 @@
   </section>
 
   <section class="view hide" id="view-settings">
-    <div class="note">Universal Radar watches <b>any</b> topic. It reads <code>config.json</code> from the repo. Edit it (topic, keywords, competitors, languages, custom feeds), commit, and the next run (~30 min, or manual) picks it up.</div>
+    <div class="note">Your control panel — change what Universal Radar watches and how it runs, then <b>Save</b>. Changes take effect on the next scan.</div>
+    <div class="panel" style="margin-bottom:14px">
+      <div class="ph"><h2>Connection</h2><span class="meta" id="connState">not connected</span></div>
+      <div class="row">
+        <input id="ghToken" type="password" placeholder="Paste GitHub token (github_pat_…)" autocomplete="off" style="flex:1;min-width:230px">
+        <button class="btn primary" id="ghSave">Connect</button>
+        <button class="btn" id="ghClear">Disconnect</button>
+        <span id="ghNote" class="small muted"></span>
+      </div>
+      <div class="small muted" style="margin-top:8px">One-time setup so <b>Save</b> and <b>Scan now</b> work instantly. Create a GitHub <b>fine-grained token</b> for this repo with <b>Contents</b> and <b>Actions: Read and write</b>. It stays <b>only in this browser</b> and is never shared. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token ↗</a>. Not connected? You can still edit everything here and save manually from Advanced.</div>
+    </div>
+    <div class="panel" style="margin-bottom:14px">
+      <div class="ph"><h2>Sources</h2><span class="meta">where coverage is gathered</span></div>
+      <div class="togrid" id="srcToggles"></div>
+      <div class="row" style="margin:13px 0 0">
+        <button class="btn primary sm" id="srcSave">💾 Save</button>
+        <button class="btn sm" id="srcRescan">↻ Save &amp; scan</button>
+        <span class="small muted" id="srcNote"></span>
+      </div>
+    </div>
     <div class="panel" style="margin-bottom:14px">
       <div class="ph"><h2>Feed health</h2><span class="meta" id="healthWhen"></span></div>
       <div id="healthBody"></div>
@@ -306,7 +347,7 @@
         <button class="btn sm" id="compRescan" title="Run a collection after saving">↻ Save &amp; scan</button>
         <span class="small muted" id="compNote"></span>
       </div>
-      <div class="small muted" style="margin-top:8px">Changes apply to the next scan. <b>Save to GitHub</b> commits <code>config.json</code> for you — this needs your one-click-scan token to also have <b>Contents: Read and write</b> on the repo. No token (or Actions-only)? Use <b>Copy JSON</b> below, then <b>Edit config.json on GitHub</b> to paste &amp; commit.</div>
+      <div class="small muted" style="margin-top:8px">Add or remove, then <b>Save</b>. Needs a Connection (above). Not connected? Use <b>Advanced → Copy JSON</b>.</div>
     </div>
     <div class="panel" style="margin-bottom:14px">
       <div class="ph"><h2>Keywords</h2><span class="meta">terms that define the topic (incl. Arabic variants)</span></div>
@@ -336,32 +377,25 @@
       </div>
       <div class="small muted" style="margin-top:8px">Tip: paste the outlet's RSS/Atom link (often at <code>/rss</code>, <code>/feed</code> or linked in the page's <code>&lt;head&gt;</code>). Dead feeds are skipped automatically and shown in Feed health.</div>
     </div>
-    <div class="panel"><div class="kv" id="cfgView"></div></div>
-    <div class="panel">
-      <div class="ph"><h2>Edit configuration</h2><span class="meta">topic · keywords · competitors · feeds</span></div>
-      <textarea id="cfgEdit" spellcheck="false"></textarea>
-      <div class="row" style="margin-top:10px">
-        <button class="btn primary" id="cfgCopy">Copy JSON</button>
-        <a class="btn" id="cfgEditLink" target="_blank" rel="noopener">Edit config.json on GitHub ↗</a>
-        <a class="btn" id="cfgRunLink" target="_blank" rel="noopener">Run collection ↗</a>
-        <span class="small muted" id="cfgNote"></span>
+    <details class="adv">
+      <summary>Advanced — raw configuration &amp; monitoring summary</summary>
+      <div class="advbody">
+        <div class="kv" id="cfgView" style="margin:4px 0 16px"></div>
+        <div style="font-weight:700;font-size:13px;color:#334155;margin-bottom:8px">Raw configuration (config.json)</div>
+        <textarea id="cfgEdit" spellcheck="false"></textarea>
+        <div class="row" style="margin-top:10px">
+          <button class="btn primary" id="cfgCopy">Copy JSON</button>
+          <a class="btn" id="cfgEditLink" target="_blank" rel="noopener">Edit config.json on GitHub ↗</a>
+          <a class="btn" id="cfgRunLink" target="_blank" rel="noopener">Run collection ↗</a>
+          <span class="small muted" id="cfgNote"></span>
+        </div>
+        <div class="small muted" style="margin-top:8px">For manual edits: Copy JSON, paste it into <code>config.json</code> on GitHub (replace the whole file), commit, then run the workflow.</div>
       </div>
-      <div class="small muted" style="margin-top:8px">Paste the copied JSON into <code>config.json</code> on GitHub (replace the whole file), commit, then open Actions ▸ run the workflow.</div>
-    </div>
-    <div class="panel">
-      <div class="ph"><h2>One-click scan (optional)</h2><span class="meta">makes “Scan now” run instantly</span></div>
-      <div class="small muted" style="margin-bottom:10px">Paste a GitHub <b>fine-grained token</b> with <b>Actions: Read and write</b> (and <b>Contents: Read and write</b> if you also want to save competitors from here) on this repo. It's stored <b>only in this browser</b> (localStorage) and never committed or shared. Without it, the Scan button just opens GitHub so you can click Run manually.</div>
-      <div class="row">
-        <input id="ghToken" type="password" placeholder="github_pat_…" autocomplete="off" style="flex:1;min-width:230px">
-        <button class="btn primary" id="ghSave">Save token</button>
-        <button class="btn" id="ghClear">Clear</button>
-        <span id="ghNote" class="small muted"></span>
-      </div>
-      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" class="small" style="display:inline-block;margin-top:8px">Create a fine-grained token ↗</a>
-    </div>
+    </details>
   </section>
 
-</main>
+  </main>
+</div>
 <script>
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
@@ -438,9 +472,7 @@ async function load(){
   if(rep) REPORTS = rep;
   if(hl) HEALTH = hl;
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
-  const topic=DATA.topic||CFG.topic||'(no topic set)';
-  $('sub').textContent='Monitoring: '+topic;
-  $('liveTxt').textContent=DATA.updatedAt?('updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
+  $('liveTxt').textContent=DATA.updatedAt?('Updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
   const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
   renderOverview(); renderMentions(); renderTrends(); renderReports(); renderLeaderboard(); renderSettings(); renderHealth();
 }
@@ -477,7 +509,8 @@ function renderOverview(){
     ['Competitors',competitorsN,'',''],
     ['Net sentiment',(net>0?'+':'')+net+'%',(sc.positive+'▲ '+sc.negative+'▼'),netColor]
   ];
-  $('kpis').replaceChildren(...kpis.map(([l,n,d,col])=>el('div',{class:'kpi'},
+  const accents=['#4338ca','#0ea5e9','#6366f1','#14b8a6','#8b5cf6', net>5?'#15803d':net<-5?'#b91c1c':'#64748b'];
+  $('kpis').replaceChildren(...kpis.map(([l,n,d,col],i)=>el('div',{class:'kpi',style:'border-left:4px solid '+accents[i]},
     el('div',{class:'n',style:col?('color:'+col):''},String(n)),
     el('div',{class:'l'},l),
     d?el('div',{class:'d',style:'color:'+(col||'var(--muted)')},d):null)));
@@ -540,6 +573,7 @@ function donut(segs,total){
 function lineChart(labels,values){
   return multiLineChart(labels,[{name:'',color:'#4338ca',values,fill:true}]);
 }
+function prettyDay(l){ const d=new Date(String(l)); return isNaN(d)?String(l):d.toLocaleDateString(undefined,{day:'2-digit',month:'short'}); }
 function multiLineChart(labels,series,opts){
   opts=opts||{};
   const ns='http://www.w3.org/2000/svg';
@@ -556,15 +590,39 @@ function multiLineChart(labels,series,opts){
   series.forEach((s,si)=>{
     if(!s.values.length) return;
     let dP=''; s.values.forEach((v,i)=>{ dP+=(i?'L':'M')+x(i)+' '+y(v)+' '; });
-    if(s.fill){ const gid='g'+si; const grad=mk('linearGradient',{id:gid,x1:0,y1:0,x2:0,y2:1});
+    if(s.fill){ const gid='g'+Math.random().toString(36).slice(2,7); const grad=mk('linearGradient',{id:gid,x1:0,y1:0,x2:0,y2:1});
       grad.append(mk('stop',{offset:'0%','stop-color':s.color,'stop-opacity':.2}));
       grad.append(mk('stop',{offset:'100%','stop-color':s.color,'stop-opacity':0})); svg.append(grad);
       svg.append(mk('path',{d:dP+`L${x(n-1)} ${H-pad.b} L${x(0)} ${H-pad.b} Z`,fill:`url(#${gid})`})); }
     svg.append(mk('path',{d:dP,fill:'none',stroke:s.color,'stroke-width':2.1,'stroke-linejoin':'round','stroke-linecap':'round'}));
     if(n<=31) s.values.forEach((v,i)=>{ if(v>0) svg.append(mk('circle',{cx:x(i),cy:y(v),r:2.3,fill:s.color})); });
   });
-  labels.forEach((lb,i)=>{ const step=Math.ceil(n/8); if(i%step!==0&&i!==n-1) return; const t=mk('text',{x:x(i),y:H-8,'text-anchor':'middle','font-size':10.5,fill:'#94a3b8'}); t.textContent=String(lb).slice(5); svg.append(t); });
-  return svg;
+  labels.forEach((lb,i)=>{ const step=Math.ceil(n/8); if(i%step!==0&&i!==n-1) return; const t=mk('text',{x:x(i),y:H-8,'text-anchor':'middle','font-size':10.5,fill:'#94a3b8'}); t.textContent=prettyDay(lb); svg.append(t); });
+  // ---- hover layer: guide line, markers, tooltip ----
+  const guide=mk('line',{y1:pad.t,y2:H-pad.b,stroke:'#cbd5e1','stroke-width':1,'stroke-dasharray':'3 3',opacity:0}); svg.append(guide);
+  const hdots=series.map(s=>{ const c=mk('circle',{r:4,fill:'#fff',stroke:s.color,'stroke-width':2.2,opacity:0}); svg.append(c); return c; });
+  const overlay=mk('rect',{x:pad.l,y:pad.t,width:W-pad.l-pad.r,height:H-pad.t-pad.b,fill:'transparent',style:'cursor:crosshair'}); svg.append(overlay);
+  const box=el('div',{class:'chartbox'}); box.append(svg);
+  const tip=el('div',{class:'ctip'}); tip.style.display='none'; box.append(tip);
+  function at(ev){
+    const r=svg.getBoundingClientRect(); if(!r.width) return;
+    const vbX=(ev.clientX-r.left)/r.width*W;
+    let idx=Math.round((vbX-pad.l)/((W-pad.l-pad.r)/Math.max(1,n-1)));
+    idx=Math.max(0,Math.min(n-1,idx));
+    const gx=x(idx);
+    guide.setAttribute('x1',gx); guide.setAttribute('x2',gx); guide.setAttribute('opacity',1);
+    series.forEach((s,si)=>{ hdots[si].setAttribute('cx',gx); hdots[si].setAttribute('cy',y(s.values[idx]||0)); hdots[si].setAttribute('opacity',1); });
+    const multi=series.length>1 || (series[0]&&series[0].name);
+    const rows=series.map(s=>`<div class="ck"><span style="color:${s.color}">${s.name?s.name:'Mentions'}</span><b>${s.values[idx]||0}</b></div>`).join('');
+    tip.innerHTML=`<div style="font-weight:700;margin-bottom:${multi?'4px':'2px'}">${prettyDay(labels[idx])}</div>${rows}`;
+    tip.style.display='block';
+    const leftPx=(gx/W)*r.width;
+    tip.style.left=Math.max(4,Math.min(r.width-tip.offsetWidth-4, leftPx+12))+'px';
+    tip.style.top='8px';
+  }
+  overlay.addEventListener('pointermove',at);
+  overlay.addEventListener('pointerleave',()=>{ guide.setAttribute('opacity',0); hdots.forEach(d=>d.setAttribute('opacity',0)); tip.style.display='none'; });
+  return box;
 }
 
 /* ---------- MENTIONS ---------- */
@@ -760,7 +818,17 @@ function renderSettings(){
   const eL=$('cfgEditLink'),rL=$('cfgRunLink');
   if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
   else{ eL.classList.add('hide'); rL.classList.add('hide'); }
-  renderCompetitors(); renderKeywords(); renderFeeds();
+  renderCompetitors(); renderKeywords(); renderFeeds(); renderSrcToggles();
+}
+/* ---- source toggles ---- */
+const SOURCE_FLAGS=[['useGoogleNews','Google News'],['useBingNews','Bing News'],['useReddit','Reddit'],['useYouTube','YouTube (needs API key)']];
+function renderSrcToggles(){
+  const box=$('srcToggles'); if(!box) return;
+  box.replaceChildren(...SOURCE_FLAGS.map(([key,label])=>{
+    const cb=el('input',{type:'checkbox'}); cb.checked=!!CFG[key];
+    cb.addEventListener('change',()=>{ CFG[key]=cb.checked; syncCfgEditor(); $('srcNote').textContent='Changed — Save to apply.'; });
+    return el('label',{class:'toggle'}, cb, label);
+  }));
 }
 
 /* ---- competitor manager ---- */
@@ -873,6 +941,8 @@ $('feedAdd').addEventListener('click',addFeed);
 $('feedUrl').addEventListener('keydown',e=>{ if(e.key==='Enter') addFeed(); });
 $('feedSave').addEventListener('click',()=>saveConfigToGitHub(false,'feedNote'));
 $('feedRescan').addEventListener('click',()=>saveConfigToGitHub(true,'feedNote'));
+$('srcSave').addEventListener('click',()=>saveConfigToGitHub(false,'srcNote'));
+$('srcRescan').addEventListener('click',()=>saveConfigToGitHub(true,'srcNote'));
 
 /* ---------- EXPORTS ---------- */
 function downloadBlob(name,text,type){ const b=new Blob([text],{type:type||'text/plain'}); const u=URL.createObjectURL(b); const a=el('a',{href:u,download:name}); document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(u); }
@@ -961,8 +1031,10 @@ $('occAdd').addEventListener('click',()=>{ const name=$('occName').value.trim();
 $('occSample').addEventListener('click',()=>{ const s=[['New Year','2027-01-01'],['Ramadan','2027-02'],['Eid al-Fitr','2027-03-20'],['Eid al-Adha','2027-05-27'],['Coptic Christmas','2027-01-07']]; s.forEach(([n,d])=>{ if(!OCC.some(o=>o.name===n)) OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name:n,date:d}); }); saveOcc(); renderMatrix(); });
 
 /* ---------- NAV ---------- */
+const SEC_TITLE={overview:'Overview',mentions:'Mentions',trends:'Trends',leaderboard:'Influence',reports:'Reports',contacts:'Contacts',occasions:'Occasions',settings:'Settings'};
 document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+  const v0=b.dataset.view; const st=$('secTitle'); if(st) st.textContent=SEC_TITLE[v0]||'';
   ['overview','mentions','trends','leaderboard','reports','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
   if(b.dataset.view==='occasions') renderMatrix();
   if(b.dataset.view==='contacts') renderContacts();
@@ -984,7 +1056,7 @@ $('lbPrint').addEventListener('click',()=>window.print());
 
 /* ---------- SCAN NOW ---------- */
 const GHKEY='ur_gh_token';
-function refreshGhNote(){ const n=$('ghNote'); if(!n) return; n.textContent=localStorage.getItem(GHKEY)?'Token saved — Scan runs instantly.':'No token — Scan opens GitHub.'; const t=$('ghToken'); if(t&&localStorage.getItem(GHKEY)) t.placeholder='•••••• saved ••••••'; }
+function refreshGhNote(){ const connected=!!localStorage.getItem(GHKEY); const n=$('ghNote'); if(n) n.textContent=connected?'Connected — Save & Scan run instantly.':'Not connected — Scan opens GitHub; Save needs Advanced.'; const cs=$('connState'); if(cs) cs.textContent=connected?'● connected':'not connected'; const t=$('ghToken'); if(t&&connected) t.placeholder='•••••• connected ••••••'; }
 $('scanBtn').addEventListener('click', async e=>{
   e.preventDefault();
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
