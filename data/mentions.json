@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T08:41:55.511Z",
-  "total": 192,
+  "updatedAt": "2026-12-28T08:48:09.006Z",
+  "total": 206,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -169,6 +169,21 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.658Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBjb21wYW55IGdyb3d0aCwgc3RhYmls",
+      "title": "EVA pharma Company Growth, Stability & Outlook",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fda1924a66b7dea44dddf379ec&url=https%3A%2F%2Fbuiltin.com%2Fcompany%2Feva-pharma%2Ffaq%2Fstability-growth&c=7681927272704854799&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "summary": "EVA Pharma is positioned as a fast-expanding regional pharmaceutical manufacturer, citing strong multi-year growth, a presence in 70+ countries, large-scale production capacity, and EU-GMP-certified ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.190Z"
     },
     {
       "id": "m_2KfZhNi62YXYsdin2YjZiSDZidio2K3YqyDZhdi5INi0",
@@ -368,6 +383,21 @@
       "collectedAt": "2026-12-27T19:46:32.980Z"
     },
     {
+      "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiNi02LHZg9mHINiz",
+      "title": "إيڤا فارما وشركة سقالة الرعاية الصحية يطلقان أول تركيبة ثلاثية لمرض السكري في السعودية",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fwww.aldawlanews.com%2F1379427&c=6575524721191969098&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-24T15:10:00.000Z",
+      "summary": "عززت شركة إيڤا فارما للصناعة، إحدى الشركات الدوائية الرائدة في مجال تطوير وتصنيع وإتاحة الأدوية في الشرق الأوسط وأفريقيا، وشركة سقالة ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.201Z"
+    },
+    {
       "id": "m_2LTYsdin2YPZhyDCq9in2YnapNinINmB2KfYsdmF2KfC",
       "title": "شراكة «إيڤا فارما» و«سقالة» تُدخل أول تركيبة دوائية ثلاثية جديدة لمرضى السكري إلى السوق السعودي",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vcUJUX0Y1emZyUDdNYmdvUG5xcVM0dXFZUEVZM1RZZW9IemdWQWxyajMtSHhvME42X0djSThOMEJwRERaUkZYUEh0eDMxVkUyenBQQdIBVEFVX3lxTFBwNU1MU08wcWdtWldITG9YNGNiVjlqZlliS0RwTUVDNGx6ZTFVS3BZWjVfY3hIVHV6OThzQmxFcGt3STRnLThlaUdPT1EyR3lmVTJYaA",
@@ -380,6 +410,36 @@
         "اىڤا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_I9in2YnapNinX9mB2KfYsdmF2Kc=",
+      "title": "#إيڤا_فارما",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fx.com%2Fhashtag%2F%D8%A5%D9%8A%DA%A4%D8%A7_%D9%81%D8%A7%D8%B1%D9%85%D8%A7&c=12303410268252902201&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-18T11:26:00.000Z",
+      "summary": "إيڤا فارما وسقالة الرعاية الصحية تطلقان ترايجوتيرك إكس آر في السعودية كأول تركيبة ثلاثية ثابتة الجرعة معتمدة بالمملكة لعلاج السكري من ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.202Z"
+    },
+    {
+      "id": "m_wqvYp9mJ2qTYpyDZgdin2LHZhdinwrsg2YjCq9iz2YLY",
+      "title": "«إيڤا فارما» و«سقالة» تطلقان أول تركيبة ثلاثية ثابتة الجرعة لعلاج السكري من النوع الثاني بالمملكة",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fsabq.org%2Farticle%2Fe8an662&c=10261845965100338465&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-18T07:57:00.000Z",
+      "summary": "فيما تلتزم إيڤا فارما بتوسيع نطاق وصول المرضى إلى خيارات العلاج الحديثة، مع خطط للتصنيع المحلي في مجمع إيڤا فارما الصناعي في مدينة سدير ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.201Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtix2YHYuSDZhdit",
@@ -506,6 +566,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:32.979Z"
+    },
+    {
+      "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiMKr2KzYsdin2YbY",
+      "title": "إيڤا فارما و«جرانزيا» الإيطالية توقعان مذكرة تفاهم لتسهيل وصول مرضى الجهاز التنفسي إلى الدواء ...",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fdawaanews.com%2Feva-pharma-granzia-respiratory-care-nebulizer-partnership-egypt%2F&c=12547213328256771608&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-08-30T19:09:00.000Z",
+      "summary": "التعاون يستهدف تقديم حلول علاجية متكاملة تجمع بين الدواء والجهاز المناسب.. وبرامج مرتقبة لتدريب الصيادلة ورفع الوعي بالربو والأمراض ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.201Z"
     },
     {
       "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDZiNis2LHYp9mG2LLZ",
@@ -656,6 +731,36 @@
         "EVA Pharma"
       ],
       "collectedAt": "2026-12-27T20:54:57.460Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpzog2KrZiNiz2LnYp9iq",
+      "title": "إيفا فارما: توسعات لإنشاء مصنع وخطوط إنتاج جديدة بطاقة إنتاجية تصل إلى 100 مليون وحدة سنويًا",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fd114341d38985a837d888c2f4&url=https%3A%2F%2Fwww.aswaqinformation.com%2F248215&c=3582933248721805403&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-22T20:07:00.000Z",
+      "summary": "زار الدكتور مصطفى مدبولي رئيس الوزراء، خلال جولته اليوم السبت، بمحافظة الجيزة، مصنع شركة إيفا فارما، مؤكدًا أن الحكومة تعمل على دعم وتشجيع ...",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.197Z"
+    },
+    {
+      "id": "m_2LHYptmJ2LMg2KfZhNmI2LLYsdin2KEg2YnYstmI2LEg",
+      "title": "رئيس الوزراء يزور مصنع شركة «إيفا فارما» بمحافظة الجيزة",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fd059f45fbb76f53060a61caa6&url=https%3A%2F%2Fwww.osoulmisrmagazine.com%2F438696&c=8196474073112705040&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-22T18:48:00.000Z",
+      "summary": "في إطار جولته اليوم بمحافظة الجيزة، زار الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، ومرافقوه، مصنع شركة إيفا فارما. وفي مستهل جولته، أكد رئيس ...",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.181Z"
     },
     {
       "id": "m_ZGFsaWEgYWhtZWQ6IG9uY29sb2d5IG1lZGljYWwgYWZm",
@@ -878,6 +983,21 @@
       "collectedAt": "2026-12-27T19:46:33.610Z"
     },
     {
+      "id": "m_2YjYstmJ2LEg2KfZhNi12K3Zhzog2KfYt9mE2KfZgiDZ",
+      "title": "وزير الصحة: إطلاق قطاع «إيڤا فارما للأورام» خطوة استراتيجية نحو تحقيق الأمن الدوائي",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fdff8544ffac2729cf3facfa04&url=https%3A%2F%2Fdaralmaref.com%2FNews%2F2407567.aspx&c=12558650547081626886&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-04T07:33:00.000Z",
+      "summary": "أكد الدكتور خالد عبد الغفار، نائب رئيس مجلس الوزراء وزير الصحة والسكان، أن إطلاق قطاع «إيڤا فارما للأورام» يمثل خطوة مهمة في مسار توطين ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.201Z"
+    },
+    {
       "id": "m_cmlhZCBhcm1hbmlvdXM=",
       "title": "Riad Armanious",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck9XTHpsLTVJWmZSSmxNcGFYY05kN2Z4bnZjb1FSRWx5X1BXWDZJcHVFRmtZM1pNSGxYUlRHMHJob1hFN094YnR2cHBPY2dTYVlSdHdBNVdWeXVHRmxpczNoTUlBTmRBcWdMd2praDh3U3gtdkRjbm4wNkIwdjJXcEo0a3FmNHBjdVM3cHpfY2FWYmFiSXJUbDM4RVIzOVNseVA5RlZ0NA",
@@ -1083,6 +1203,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.974Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtiz2KrZiNix2K8g",
+      "title": "إيفا فارما تستورد قلم مونجارو ®️ كويك بن TM لمكافحة السمنة ومرض السكري من النوع الثاني في مصر",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fd059f45fbb76f53060a61caa6&url=https%3A%2F%2Fwww.almasryalyoum.com%2Fnews%2Fdetails%2F3514310&c=12875227158807767108&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-08-01T10:24:00.000Z",
+      "summary": "أعلنت مجموعة إيفا فارما عن إستيراد مونجارو®️ كويك بنTM (تيرزيباتايد) في مصر لمكافحة مرض السكري من النوع الثاني حيث ﻳﻘﻠل ﻤﺴﺘوى اﻟﺴﻛﺮ ﻓﻰ ...",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.182Z"
     },
     {
       "id": "m_2LPYudixINmF2YjZhtis2KfYsdmIINmB2Ykg2YXYtdix",
@@ -1574,6 +1709,21 @@
       "collectedAt": "2026-12-27T19:46:33.610Z"
     },
     {
+      "id": "m_ZXZhIHBoYXJtYSBzaWducyBhIHZvbHVudGFyeSBsaWNl",
+      "title": "EVA Pharma Signs a Voluntary Licensing Agreement with Gilead to Increase Access to Lenacapavir in 120 Countries with High Human Immunodeficiency Virus (HIV) Incidence and ...",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fda1924a66b7dea44dddf379ec&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fpress-release%2Fafrica-press-releases%2Feva-pharma-signs-a-voluntary-licensing-agreement-with-gilead-to-increase-access-to-lenacapavir-in-120-countries-with-high-human-immunodeficiency-virus-hiv-incidence-and-limited-resources-554193&c=13962210527746127015&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-10-04T04:28:00.000Z",
+      "summary": "EVA Pharma (www.EVAPharma.com) announced today a non-exclusive, royalty-free voluntary licensing agreement signed with Gilead (https://apo-opa.co/4dB3Nwx), allowing EVA Pharma to manufacture and ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.190Z"
+    },
+    {
       "id": "m_2KfZidqk2Kcg2YHYp9ix2YXYpyDYqtio2KfYtNixINiq",
       "title": "إيڤا فارما تباشر تنفيذ استراتيجيتها لدعم مرضى الجهاز التنفسي في السعودية",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31789977214bb08cc86f9fd54e29bc&url=https%3A%2F%2Fmenafn.com%2Farabic%2F1108712658%2F%25d8%25a5%25d9%258a%25d8%25a7-%25d9%2581%25d8%25a7%25d8%25b1%25d9%2585%25d8%25a7-%25d8%25aa%25d8%25a8%25d8%25a7%25d8%25b4%25d8%25b1-%25d8%25aa%25d9%2586%25d9%2581%25d9%258a%25d8%25b0-%25d8%25a7%25d8%25b3%25d8%25aa%25d8%25b1%25d8%25a7%25d8%25aa%25d9%258a%25d8%25ac%25d9%258a%25d8%25aa%25d9%2587%25d8%25a7-%25d9%2584%25d8%25af%25d8%25b9%25d9%2585-%25d9%2585%25d8%25b1%25d8%25b6%25d9%2589-%25d8%25a7%25d9%2584%25d8%25ac%25d9%2587%25d8%25a7%25d8%25b2-%25d8%25a7%25d9%2584%25d8%25aa%25d9%2586%25d9%2581%25d8%25b3%25d9%258a-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d8%25b3%25d8%25b9%25d9%2588%25d8%25af%25d9%258a%25d8%25a9&c=6170422862491698343&mkt=en-us",
@@ -1869,6 +2019,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.610Z"
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSB0byBidWlsZCBub3ZlbCByZXNlYXJj",
+      "title": "EVA Pharma to build novel research & manufacturing complex in Sudair",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fda1924a66b7dea44dddf379ec&url=https%3A%2F%2Fwww.manufacturingchemist.com%2FEVA-Pharma-research-manufacturing-complex-Sudair&c=15667810088991071247&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-02-25T15:59:00.000Z",
+      "summary": "It will comprise an R&D and manufacturing centre, producing various dosage forms such as DPIs, Bi-layer tablets, and ODT EVA Pharma, a pharmaceutical company based in the Middle East and Africa (MEA), ...",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.190Z"
     },
     {
       "id": "m_aG93IHBoYXJtYSBjb21wYW5pZXMgc2tpcnRlZCByZWd1",
@@ -2181,6 +2346,21 @@
       "collectedAt": "2026-12-27T19:46:33.975Z"
     },
     {
+      "id": "m_2KrZgdin2LXZidmEINi32LHYrSDCq9in2YnZgdinINmB",
+      "title": "تفاصيل طرح «إيفا فارما» مستحضرات لعلاج حساسية الصدر والانسداد الرئوي",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3221fd059f45fbb76f53060a61caa6&url=https%3A%2F%2Falmalnews.com%2F1423160%2F%25D8%25AA%25D9%2581%25D8%25A7%25D8%25B5%25D9%258A%25D9%2584-%25D8%25B7%25D8%25B1%25D8%25AD-%25C2%25AB%25D8%25A5%25D9%258A%25D9%2581%25D8%25A7-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7%25C2%25BB-%25D9%2585%25D8%25B3%25D8%25AA%25D8%25AD%25D8%25B6%25D8%25B1%25D8%25A7%25D8%25AA-%25D9%2584%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC-%25D8%25AD%25D8%25B3%25D8%25A7%25D8%25B3%25D9%258A%25D8%25A9%2F&c=4131527995623083918&mkt=en-ca",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-12-11T04:15:00.000Z",
+      "summary": "طرحت شركة «إيفا فارما» مستحضرات دوائية جديدة للمساهمة في علاج أمراض حساسية الصدر والانسداد الرئوي المزمن، من خلال أجهزة الاستنشاق. وأعلنت ...",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.180Z"
+    },
+    {
       "id": "m_ZXZhIHBoYXJtYSBjb29wZXJhdGVzIHdpdGggZWd5cHTi",
       "title": "EVA Pharma cooperates with Egypt’s health ministry, UNAIDS on launch of HIV awareness campaign",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uSTVfSE5LR0lpMjBDamxuVUZDMGo0eHZXc1QyUlNSN1V4MXRhRHdQb0Y5M1MxNEhuaHJ2ZFlIOTdOSms3S0F3eTYyeXBVbTNYZ2o0bmZxeFI",
@@ -2277,6 +2457,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T19:46:33.973Z"
+    },
+    {
+      "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtmD2LTZgSDYp9mE",
+      "title": "إيفا فارما تكشف الآثار الجانبية لعقار مولنوبيرافير المعالج لمرضى كورونا",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUazZjeU5RVzFfcXRURFBWMnVJM0R0ZGhfdkVrNjh0MkxoZEo5WTd2bTVUV2lmS1pfX2c4eVVTSHdWVDRMSkE",
+      "source": "القاهرة 24",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-02-05T08:00:00.000Z",
+      "summary": "إيفا فارما تكشف الآثار الجانبية لعقار مولنوبيرافير المعالج لمرضى كورونا  القاهرة 24",
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.468Z"
     },
     {
       "id": "m_wqvYp9mJ2YHYpyDZgdin2LHZhdinwrsg2KrYt9ix2K0g",
@@ -2463,6 +2658,21 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T20:54:57.460Z"
+    },
+    {
+      "id": "m_ZWd5cHQncyBkcnVnbWFrZXIgZXZhIHBoYXJtYSB0byBt",
+      "title": "Egypt's drugmaker EVA Pharma to manufacture coronavirus vaccine: Cabinet",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XTXZZNW5relM4eUg1bDRKWXIySVJzVmxfU2s5U1pTOGxTaVlpRVV1a1ZkdDdVNjBaZ3prS1dzTUVfWUNXMmdKVktkQlRKQUJQNTJzYzNiekp2bVFCb29iYWFjbFRJTTdOd01zMm9odzNsNkVZ",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-26T07:00:00.000Z",
+      "summary": "Egypt's drugmaker EVA Pharma to manufacture coronavirus vaccine: Cabinet  Ahram Online",
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-28T08:46:54.266Z"
     },
     {
       "id": "m_2KfZhNmH2YbYryDYqtio2LHZhSDYp9iq2YHYp9mC2Kcg",
