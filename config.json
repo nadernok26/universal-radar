@@ -6,14 +6,12 @@
   "exclude": [],
   "exactPhrase": true,
   "competitors": [
-    { "name": "Hikma", "keywords": ["Hikma", "حكمة"] },
     { "name": "Teva", "keywords": ["Teva", "تيفا"] },
     { "name": "Rameda", "keywords": ["Rameda", "راميدا"] },
     { "name": "Pharco", "keywords": ["Pharco", "فاركو"] },
     { "name": "Global Napi", "keywords": ["Global Napi", "جلوبال نابي"] },
     { "name": "Gennvax", "keywords": ["Gennvax", "جينفاكس"] },
     { "name": "Apex Pharma", "keywords": ["Apex Pharma", "أبكس فارما"] },
-    { "name": "Jamjoom", "keywords": ["Jamjoom Pharma", "جمجوم"] },
     { "name": "Spimaco", "keywords": ["Spimaco", "سبيماكو"] }
   ],
   "competitorLangCount": 4,
