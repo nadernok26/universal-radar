@@ -105,6 +105,16 @@
   .chip.ent{background:var(--soft);color:var(--accent)}
   .pill{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.02em}
   .pill.pos{background:var(--posbg);color:var(--pos)} .pill.neu{background:var(--neubg);color:var(--neu)} .pill.neg{background:var(--negbg);color:var(--neg)}
+  .pill.risk{background:#fee2e2;color:#b91c1c;border:1px solid #fecaca}
+  .pill.theme{background:#eef0ff;color:#4338ca}
+  .spikebar{display:flex;align-items:center;gap:12px;background:linear-gradient(90deg,#fff7ed,#fff);border:1px solid #fed7aa;border-left:4px solid #ea580c;border-radius:12px;padding:12px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+  .spikebar.crit{background:linear-gradient(90deg,#fef2f2,#fff);border-color:#fecaca;border-left-color:#dc2626}
+  .spikebar .si{font-size:20px}
+  .modalwrap{position:fixed;inset:0;background:rgba(15,23,42,.5);display:flex;align-items:flex-start;justify-content:center;padding:40px 16px;z-index:50;overflow:auto}
+  .modalbox{background:#fff;border-radius:14px;max-width:720px;width:100%;box-shadow:0 20px 60px rgba(15,23,42,.3);padding:20px 22px;position:relative}
+  .modalbox h3{margin:0 0 4px;font-size:18px}
+  .modalx{position:absolute;top:14px;right:16px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--muted)}
+  .respbox{width:100%;min-height:200px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.5}
   .reach{display:inline-flex;gap:1px;align-items:center}
   .reach i{width:5px;height:5px;border-radius:50%;background:#cbd5e1;display:inline-block}
   .reach i.on{background:var(--accent)}
@@ -193,7 +203,18 @@
 
 
   <section class="view" id="view-overview">
+    <div id="spikeBanner"></div>
     <div class="grid kpis" id="kpis"></div>
+    <div class="two3" style="margin-top:13px">
+      <div class="panel">
+        <div class="ph"><h2>⚠️ Active risks</h2><span class="meta">pharma risk signals · last 14 days</span></div>
+        <div id="riskPanel"></div>
+      </div>
+      <div class="panel">
+        <div class="ph"><h2>Coverage themes</h2><span class="meta">what's being said</span></div>
+        <div id="themesPanel"></div>
+      </div>
+    </div>
     <div class="two3" style="margin-top:13px">
       <div class="panel" id="ovTimePanel">
         <div class="ph"><h2>Mentions over time</h2>
@@ -254,6 +275,8 @@
       <input id="search" type="search" placeholder="Filter by word, title or source…" autocomplete="off">
       <select id="srcFilter"><option value="">All sources</option></select>
       <select id="sentFilter"><option value="">All tones</option><option value="positive">Positive</option><option value="neutral">Neutral</option><option value="negative">Negative</option></select>
+      <select id="riskFilter"><option value="">All risk</option></select>
+      <select id="themeFilter"><option value="">All themes</option></select>
     </div>
     <div class="bar" style="margin-top:-6px">
       <div class="daterange" role="group" aria-label="Published date range">
@@ -402,6 +425,7 @@
 
   </main>
 </div>
+<div id="modal" class="modalwrap hide"><div class="modalbox"><button class="modalx" id="modalX">✕</button><div id="modalBody"></div></div></div>
 <script>
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
@@ -481,6 +505,9 @@ function clientReach(i){
 }
 function sentOf(i){ return i.sentiment || clientSentiment(i); }
 function reachOf(i){ return (i.reach!=null) ? i.reach : clientReach(i); }
+function classifyC(text,map){ const t=' '+norm(text)+' '; const out=[]; for(const k in (map||{})){ if((map[k]||[]).some(w=>{const n=norm(w);return n&&t.includes(n);})) out.push(k); } return out; }
+function riskOf(i){ return (i.risk!=null)?i.risk:classifyC((i.title||'')+' '+(i.summary||''), CFG.riskTypes); }
+function themesOf(i){ return (i.themes!=null)?i.themes:classifyC((i.title||'')+' '+(i.summary||''), CFG.themes); }
 const SENT_LABEL={positive:'Positive',neutral:'Neutral',negative:'Negative'};
 const SENT_CLASS={positive:'pos',neutral:'neu',negative:'neg'};
 
@@ -575,8 +602,98 @@ function renderOverview(){
       el('div',{},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},t.label),
         el('div',{class:'lead-bar'},el('div',{class:'lead-fill',style:`width:${Math.round(100*t.value/max)}%`}))),
       el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(t.value))))); }
+  renderSpikeBanner(); renderRiskPanel(); renderThemes();
 }
 function sentCounts(items){ const c={positive:0,neutral:0,negative:0}; items.forEach(i=>{ c[sentOf(i)]=(c[sentOf(i)]||0)+1; }); return c; }
+
+/* ---- early-warning spike banner ---- */
+function renderSpikeBanner(){
+  const box=$('spikeBanner'); if(!box) return;
+  const sp=HEALTH&&HEALTH.spike;
+  const today=new Date().toISOString().slice(0,10);
+  if(!sp || !sp.isSpike || sp.date!==today){ box.replaceChildren(); return; }
+  const crit=sp.negSpike;
+  const parts=[];
+  if(sp.volSpike) parts.push(`Coverage volume is ${sp.todayVol} today vs ~${Math.round(sp.baseline)}/day normal`);
+  if(sp.negSpike) parts.push(`negative coverage is ${sp.negToday} today vs ~${Math.round(sp.negBaseline)} normal`);
+  box.replaceChildren(el('div',{class:'spikebar'+(crit?' crit':'')},
+    el('span',{class:'si'}, crit?'🚨':'📈'),
+    el('div',{style:'flex:1'},
+      el('div',{style:'font-weight:700;color:'+(crit?'#dc2626':'#c2410c')}, crit?'Early warning — negative coverage spike':'Early warning — coverage spike'),
+      el('div',{class:'small muted'}, parts.join(' · ')+'.')),
+    el('button',{class:'btn sm',onclick:()=>{ document.querySelector('nav button[data-view="mentions"]').click(); curEntity=DATA.topic||CFG.topic||''; $('sentFilter').value=crit?'negative':''; renderMentions(); }},'Review →')));
+}
+
+/* ---- active risks panel (pharma risk radar) ---- */
+function brandScope(days){ const topic=DATA.topic||CFG.topic||''; const since=days>0?Date.now()-days*86400000:0; return (DATA.items||[]).filter(i=>(!topic||i.entity===topic)&&new Date(i.publishedAt).getTime()>=since); }
+function renderRiskPanel(){
+  const box=$('riskPanel'); if(!box) return;
+  const scope=brandScope(14);
+  const counts={}; const withRisk=[];
+  scope.forEach(i=>{ const r=riskOf(i); if(r&&r.length){ withRisk.push(i); r.forEach(t=>counts[t]=(counts[t]||0)+1); } });
+  if(!withRisk.length){ box.replaceChildren(el('div',{style:'padding:16px 2px;color:var(--pos);font-weight:600'},'✓ No risk signals in the last 14 days.')); return; }
+  const chips=el('div',{class:'chips',style:'margin-bottom:12px'}, ...Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([t,c])=>el('span',{class:'pill risk'},t+' · '+c)));
+  const list=el('div',{}, ...withRisk.sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt)).slice(0,6).map(i=>el('div',{style:'padding:9px 0;border-top:1px solid var(--line)'},
+    el('div',{class:'small muted'},(i.source||'Web')+' · '+fmtDate(i.publishedAt)+' · '+(riskOf(i).join(', '))),
+    el('div',{style:'display:flex;justify-content:space-between;gap:10px;align-items:start'},
+      i.link?el('a',{href:i.link,target:'_blank',rel:'noopener',style:'font-weight:600;flex:1'},i.title):el('span',{style:'font-weight:600;flex:1'},i.title),
+      el('button',{class:'btn sm',style:'flex:0 0 auto',onclick:()=>draftResponse(i)},'Draft response')))));
+  box.replaceChildren(chips,list);
+}
+
+/* ---- coverage themes panel ---- */
+function renderThemes(){
+  const box=$('themesPanel'); if(!box) return;
+  const scope=brandScope(30);
+  const counts={}; scope.forEach(i=>themesOf(i).forEach(t=>counts[t]=(counts[t]||0)+1));
+  const arr=Object.entries(counts).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value).slice(0,9);
+  if(!arr.length){ box.replaceChildren(el('div',{class:'muted small',style:'padding:14px 0'},'No themes detected yet.')); return; }
+  const max=arr[0].value;
+  box.replaceChildren(...arr.map(t=>el('div',{class:'lead-row'},
+    el('div',{},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},t.label),
+      el('div',{class:'lead-bar'},el('div',{class:'lead-fill',style:`width:${Math.round(100*t.value/max)}%`}))),
+    el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(t.value)))));
+}
+
+/* ---- crisis -> action: holding statement + journalists ---- */
+function holdingStatement(i){
+  const topic=DATA.topic||CFG.topic||'The company';
+  const risks=(riskOf(i)||[]).join(', ').toLowerCase()||'the matter raised';
+  return `FOR IMMEDIATE RELEASE\n\n${topic} is aware of the recent report "${i.title}" (${i.source||'media'}, ${fmtDate(i.publishedAt)}) concerning ${risks}.\n\nThe safety and trust of our patients and partners is our highest priority. We are reviewing the matter carefully and, where relevant, coordinating with the appropriate regulatory authorities. [Insert verified facts here.]\n\nWe want to reassure our stakeholders that [key reassurance / corrective action]. We remain committed to the quality and integrity of our products. Further information will be shared as the situation develops.\n\nFor media enquiries: [spokesperson], [email], [phone].`;
+}
+function relevantJournalists(i){
+  const outlet=(i.source||'').toLowerCase();
+  const beat=/health|pharma|medic|science|دواء|صحة|طب|علاج/i;
+  return (typeof CONTACTS!=='undefined'?CONTACTS:[]).filter(c=>c.type==='journalist').map(c=>{
+    let s=0; const co=(c.outlet||'').toLowerCase();
+    if((c.name||'').trim().toLowerCase()===(i.author||'').trim().toLowerCase()&&i.author) s+=6;
+    if(co&&outlet&&(co.includes(outlet)||outlet.includes(co))) s+=3;
+    if(beat.test((c.notes||'')+' '+(c.outlet||''))) s+=2;
+    return {c,s};
+  }).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,10).map(x=>x.c);
+}
+function openModal(node){ $('modalBody').replaceChildren(node); $('modal').classList.remove('hide'); }
+function closeModal(){ $('modal').classList.add('hide'); }
+function draftResponse(i){
+  const stmt=holdingStatement(i);
+  const jlist=relevantJournalists(i);
+  const jtable = jlist.length ? el('div',{class:'tbl',style:'margin-top:8px'},el('table',{},
+      el('thead',{},el('tr',{},el('th',{},'Journalist'),el('th',{},'Outlet'),el('th',{},'Email'))),
+      el('tbody',{},...jlist.map(c=>el('tr',{},el('td',{style:'font-weight:600'},c.name||'—'),el('td',{},c.outlet||'—'),el('td',{},c.email||'—'))))))
+    : el('div',{class:'small muted',style:'margin-top:8px'},'No matching journalists in your Contacts yet. Add health/pharma reporters in the Contacts tab and they\u2019ll surface here.');
+  const ta=el('textarea',{class:'respbox'}); ta.value=stmt;
+  openModal(el('div',{},
+    el('h3',{},'Crisis response kit'),
+    el('div',{class:'small muted',style:'margin-bottom:12px'}, (riskOf(i).join(', ')||'Flagged')+' · '+(i.source||'Web')+' · '+fmtDate(i.publishedAt)),
+    el('div',{style:'font-weight:700;font-size:13px;margin-bottom:6px'},'Draft holding statement'),
+    ta,
+    el('div',{class:'row',style:'margin-top:8px'},
+      el('button',{class:'btn primary sm',onclick:()=>{ navigator.clipboard.writeText(ta.value).catch(()=>{}); }},'Copy statement'),
+      i.link?el('a',{class:'btn sm',href:i.link,target:'_blank',rel:'noopener'},'Open article ↗'):null),
+    el('div',{style:'font-weight:700;font-size:13px;margin:16px 0 2px'},'Journalists to brief'),
+    jtable
+  ));
+}
 function renderSentBreak(items){
   const box=$('sentBreak'); const c=sentCounts(items); const tot=items.length;
   if(!tot){ box.replaceChildren(el('div',{class:'empty',style:'padding:20px'},'No brand mentions yet.')); return; }
@@ -664,12 +781,15 @@ function multiLineChart(labels,series,opts){
 function filteredMentions(){
   const items=DATA.items||[];
   const curE=curEntity, curS=$('srcFilter').value, curT=$('sentFilter').value;
+  const curR=$('riskFilter')?$('riskFilter').value:'', curTh=$('themeFilter')?$('themeFilter').value:'';
   const q=($('search').value||'').toLowerCase().trim();
   return items.filter(i=>{
     if(!inRange(i.publishedAt)) return false;
     if(curE&&i.entity!==curE) return false;
     if(curS&&i.source!==curS) return false;
     if(curT&&sentOf(i)!==curT) return false;
+    if(curR&&!(riskOf(i)||[]).includes(curR)) return false;
+    if(curTh&&!(themesOf(i)||[]).includes(curTh)) return false;
     if(q) return ((i.title||'')+' '+(i.summary||'')+' '+(i.source||'')+' '+(i.author||'')).toLowerCase().includes(q);
     return true;
   });
@@ -690,6 +810,9 @@ function renderMentions(){
   const srcSel=$('srcFilter'); const curS=srcSel.value;
   const srcs=Array.from(new Set(items.map(i=>i.source).filter(Boolean))).sort();
   srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
+  const rSel=$('riskFilter'), tSel=$('themeFilter');
+  if(rSel){ const cur=rSel.value; rSel.replaceChildren(el('option',{value:''},'All risk'),...Object.keys(CFG.riskTypes||{}).map(k=>el('option',{value:k},k))); rSel.value=cur; }
+  if(tSel){ const cur=tSel.value; tSel.replaceChildren(el('option',{value:''},'All themes'),...Object.keys(CFG.themes||{}).map(k=>el('option',{value:k},k))); tSel.value=cur; }
   renderBrandChips();
   const list=filteredMentions();
   const filtered = curEntity||curS||$('sentFilter').value||($('search').value||'').trim()||fromDate||toDate;
@@ -699,17 +822,19 @@ function renderMentions(){
   const box=$('mentions');
   if(!items.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions collected yet. Once the collector runs on GitHub, matching headlines appear here automatically.')); return; }
   if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No mentions in this range or filter.')); return; }
-  box.replaceChildren(...list.map(i=>{ const sent=sentOf(i);
-    return el('div',{class:'card '+(sent==='negative'?'neg':sent==='positive'?'pos':'')},
+  box.replaceChildren(...list.map(i=>{ const sent=sentOf(i); const risks=riskOf(i)||[]; const thms=themesOf(i)||[];
+    return el('div',{class:'card '+(risks.length?'neg':sent==='negative'?'neg':sent==='positive'?'pos':'')},
       el('div',{class:'mtop'}, el('span',{class:'src'},i.source||'Web'), el('span',{class:'when'},fmtDate(i.publishedAt))),
       el('div',{class:'mtitle'}, i.link?el('a',{href:i.link,target:'_blank',rel:'noopener'},i.title||'(untitled)'):(i.title||'(untitled)')),
       i.author?el('div',{class:'small muted',style:'margin:-1px 0 6px'},'By '+i.author):null,
       i.summary?el('p',{class:'msum'},i.summary):null,
       el('div',{class:'chips'},
         el('span',{class:'pill '+SENT_CLASS[sent]},SENT_LABEL[sent]),
+        ...risks.map(r=>el('span',{class:'pill risk'},'⚠ '+r)),
+        ...thms.slice(0,2).map(t=>el('span',{class:'pill theme'},t)),
         i.entity?el('span',{class:'chip ent'},i.entity):null,
-        ...(i.matched||[]).slice(0,3).filter(m=>m!==i.entity).map(m=>el('span',{class:'chip'},m)),
-        reachDots(reachOf(i))));
+        reachDots(reachOf(i)),
+        risks.length?el('button',{class:'btn sm',style:'margin-left:auto;padding:3px 10px',onclick:()=>draftResponse(i)},'Draft response'):null));
   }));
 }
 function inRange(iso){
@@ -1139,6 +1264,11 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
 }));
 $('search').addEventListener('input',renderMentions);
 $('srcFilter').addEventListener('change',renderMentions);
+$('riskFilter').addEventListener('change',renderMentions);
+$('themeFilter').addEventListener('change',renderMentions);
+$('modalX').addEventListener('click',closeModal);
+$('modal').addEventListener('click',e=>{ if(e.target.id==='modal') closeModal(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 $('sentFilter').addEventListener('change',renderMentions);
 $('fFrom').addEventListener('change',e=>{ fromDate=e.target.value; renderMentions(); });
 $('fTo').addEventListener('change',e=>{ toDate=e.target.value; renderMentions(); });
