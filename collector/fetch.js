@@ -211,6 +211,22 @@ function toRecord(item, feed, entityName, hit) {
 function withTimeout(p, ms) {
   return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('hard timeout')), ms))]);
 }
+// Instant crisis alert via Telegram (set GitHub secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID).
+async function sendAlert(items, cfg) {
+  const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
+  if (!token || !chat) return false;
+  const lines = items.slice(0, 10).map(i => `\u26A0\uFE0F ${i.title}\n${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}\n${i.link || ''}`);
+  const text = `\uD83D\uDEA8 CRISIS ALERT — ${cfg.topic || 'topic'} (${items.length} new)\n\n` + lines.join('\n\n');
+  try {
+    const r = await withTimeout(fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true })
+    }), 9000);
+    if (!r.ok) console.warn('Alert send failed: HTTP ' + r.status);
+    return r.ok;
+  } catch (e) { console.warn('Alert error: ' + e.message); return false; }
+}
+
 async function fetchFeed(feed) {
   try { const parsed = await withTimeout(parser.parseURL(feed.url), 9000); return (parsed && parsed.items) || []; }
   catch (e) { console.warn(`  ! ${feed.name}: ${e.message}`); return null; }
@@ -276,6 +292,9 @@ async function run() {
           const rec = toRecord(item, feed, ent.name, hit);
           const existing = byId.get(rec.id);
           if (existing) {
+            // Clean attribution: the main brand (EVA) always wins over a competitor, so an
+            // article mentioning EVA counts as EVA — never double-counted as a competitor.
+            if (ent.main && existing.entity !== ent.name) existing.entity = ent.name;
             // Same article from another source: enrich a missing byline (and adopt the
             // outlet's own name) from a copy that carries one — e.g. the outlet's RSS feed
             // over the bare search-engine result.
@@ -306,6 +325,20 @@ async function run() {
   let all = Array.from(byId.values()).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
   const cap = cfg.maxItems || 1500;
   if (all.length > cap) all = all.slice(0, cap);
+
+  // Crisis alerts: new, recent, main-brand mentions hitting a risk keyword
+  const crisis = (cfg.crisisKeywords || []).map(norm).filter(Boolean);
+  if (crisis.length) {
+    const maxAge = (cfg.alertMaxAgeDays || 3) * 86400000;
+    const topic = cfg.topic || '';
+    const alerts = all.filter(i => i.entity === topic && !i.alerted
+      && (Date.now() - new Date(i.publishedAt).getTime()) <= maxAge
+      && crisis.some(k => norm((i.title || '') + ' ' + (i.summary || '')).includes(k)));
+    if (alerts.length) {
+      const ok = await sendAlert(alerts, cfg);
+      if (ok) { alerts.forEach(i => i.alerted = true); console.log(`Crisis alert sent for ${alerts.length} item(s).`); }
+    }
+  }
 
   const out = {
     title: cfg.title || 'Universal Radar',

@@ -15,6 +15,14 @@
     { "name": "Spimaco", "keywords": ["Spimaco", "سبيماكو"] }
   ],
   "competitorLangCount": 4,
+  "alertMaxAgeDays": 3,
+  "crisisKeywords": [
+    "recall", "lawsuit", "sue", "warning", "counterfeit", "fake", "banned", "ban", "contamination",
+    "contaminated", "side effect", "adverse", "death", "died", "fine", "penalty", "investigation",
+    "fraud", "defective", "suspended", "withdrawn", "toxic", "poisoning", "violation",
+    "سحب", "تحذير", "قضية", "غش", "تقليد", "مغشوش", "مقلدة", "وفاة", "تلوث", "حظر",
+    "غرامة", "تحقيق", "معيب", "تسمم", "ضار", "آثار جانبية", "مخالفة", "غلق"
+  ],
   "customFeeds": [
     { "name": "Youm7", "url": "https://www.youm7.com/rss/SectionRss?SectionID=89", "country": "Egypt" },
     { "name": "Al-Masry Al-Youm", "url": "https://www.almasryalyoum.com/rss/rssfeeds", "country": "Egypt" },

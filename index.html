@@ -262,7 +262,7 @@
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
 let CFG = {}, DATA = { items: [] }, REPORTS = { reports: [] }, HEALTH = {};
-let fromDate = '', toDate = '';
+let fromDate = '', toDate = '', mentionsInit = false;
 
 function el(tag, attrs, ...kids){
   const n = document.createElement(tag);
@@ -324,13 +324,15 @@ async function load(){
 function dayKey(iso){ const d=new Date(iso); return isNaN(d)?null:d.toISOString().slice(0,10); }
 function renderOverview(){
   const items=DATA.items||[];
-  const sources=new Set(items.map(i=>i.source).filter(Boolean));
-  const ents=new Set(items.map(i=>i.entity).filter(Boolean));
-  const last24=items.filter(i=>(Date.now()-new Date(i.publishedAt))<86400000).length;
-  const kpis=[['Total mentions',items.length],['Last 24h',last24],['Sources',sources.size],['Entities tracked',ents.size||(CFG.topic?1:0)]];
+  const topic=DATA.topic||CFG.topic||'';
+  const eva = topic ? items.filter(i=>i.entity===topic) : items;        // brand only
+  const competitorsN = new Set(items.map(i=>i.entity).filter(e=>e&&e!==topic)).size;
+  const sources=new Set(eva.map(i=>i.source).filter(Boolean));
+  const last24=eva.filter(i=>(Date.now()-new Date(i.publishedAt))<86400000).length;
+  const kpis=[[(topic||'Brand')+' mentions',eva.length],['Last 24h',last24],['Sources',sources.size],['Competitors',competitorsN]];
   $('kpis').replaceChildren(...kpis.map(([l,n])=>el('div',{class:'kpi'},el('div',{class:'n'},String(n)),el('div',{class:'l'},l))));
   const days=[]; for(let i=13;i>=0;i--){ days.push(new Date(Date.now()-i*86400000).toISOString().slice(0,10)); }
-  const counts=days.map(dk=>items.filter(i=>dayKey(i.publishedAt)===dk).length);
+  const counts=days.map(dk=>eva.filter(i=>dayKey(i.publishedAt)===dk).length);
   $('chartTime').replaceChildren(lineChart(days,counts));
   const order=(DATA.entities&&DATA.entities.length)?DATA.entities:Array.from(ents);
   const sov=order.map(e=>({label:e,value:items.filter(i=>i.entity===e).length})).filter(x=>x.value>0).sort((a,b)=>b.value-a.value);
@@ -344,7 +346,7 @@ function renderOverview(){
         el('div',{class:'sov-track'},el('div',{class:'sov-fill',style:`width:${pct}%;background:${PALETTE[i%PALETTE.length]}`})),
         el('span',{class:'muted',style:'text-align:right'},pct+'%')); }));
   }
-  const sc={}; items.forEach(i=>{ const s=i.source||'Web'; sc[s]=(sc[s]||0)+1; });
+  const sc={}; eva.forEach(i=>{ const s=i.source||'Web'; sc[s]=(sc[s]||0)+1; });
   const top=Object.entries(sc).map(([label,value])=>({label,value})).sort((a,b)=>b.value-a.value).slice(0,8);
   const lb=$('leaderboard');
   if(!top.length){ lb.replaceChildren(el('div',{class:'empty',style:'padding:24px'},'No mentions yet.')); }
@@ -382,10 +384,13 @@ function lineChart(labels,values){
 function renderMentions(){
   const items=DATA.items||[];
   const entSel=$('entFilter'), srcSel=$('srcFilter');
-  const curE=entSel.value, curS=srcSel.value;
+  let curE=entSel.value; const curS=srcSel.value;
+  const topic=DATA.topic||CFG.topic||'';
   const ents=Array.from(new Set(items.map(i=>i.entity).filter(Boolean)));
   const srcs=Array.from(new Set(items.map(i=>i.source).filter(Boolean))).sort();
-  entSel.replaceChildren(el('option',{value:''},'All entities'),...ents.map(e=>el('option',{value:e},e))); entSel.value=curE;
+  entSel.replaceChildren(el('option',{value:''},'All entities'),...ents.map(e=>el('option',{value:e},e)));
+  if(!mentionsInit && topic && ents.includes(topic)){ curE=topic; mentionsInit=true; }
+  entSel.value=curE;
   srcSel.replaceChildren(el('option',{value:''},'All sources'),...srcs.map(s=>el('option',{value:s},s))); srcSel.value=curS;
   const q=($('search').value||'').toLowerCase().trim();
   const list=items.filter(i=>{
