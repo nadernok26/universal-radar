@@ -427,5 +427,6 @@
   "perFeedLimit": 60,
   "maxKeywordQueries": 10,
   "repoUrl": "https://github.com/nadernok26/universal-radar",
-  "agentmailInbox": "universal.radar@agentmail.to"
+  "agentmailInbox": "universal.radar@agentmail.to",
+  "senderName": "Universal Radar"
 }

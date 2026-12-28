@@ -270,6 +270,16 @@ async function sendAgentMail(items, cfg) {
   if (!key || !inbox || !to.length) return false;
   const html = alertHtml(items, cfg);
   const text = alertText(items);
+  // Best-effort: set the From display name so recipients see "Universal Radar".
+  const senderName = cfg.senderName || 'Universal Radar';
+  try {
+    const pr = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}`, {
+      method: 'PATCH', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ display_name: `${senderName} <${inbox}>` })
+    }), 6000);
+    if (pr.ok) console.log('Sender display name set to "' + senderName + '".');
+    else console.warn('Set display name failed: HTTP ' + pr.status + ' (key may lack inbox-write permission) ' + (await pr.text()).slice(0, 120));
+  } catch (e) { console.warn('Set display name error: ' + e.message); }
   try {
     const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
