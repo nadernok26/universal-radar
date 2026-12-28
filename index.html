@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Universal Radar</title>
+<title>Universal Radar — Healthcare & Pharma Media Intelligence</title>
+<meta name="description" content="Universal Radar — global media monitoring and risk intelligence for healthcare and pharmaceutical brands.">
+
 <style>
   :root{
     --bg:#eef1f6; --panel:#ffffff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0;
@@ -27,6 +29,7 @@
   .brand{display:flex;align-items:center;gap:11px;padding:4px 8px 16px}
   .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:0 4px 12px rgba(67,56,202,.45)}
   .brand h1{font-size:16px;margin:0;font-weight:700;letter-spacing:-.01em;color:#fff}
+  .brand .tagline{font-size:10px;color:#94a3b8;margin-top:1px;font-weight:600;letter-spacing:.02em}
   nav{display:flex;flex-direction:column;gap:3px;margin-top:4px}
   nav button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#94a3b8;font:inherit;font-size:13.5px;font-weight:600;padding:10px 12px;border-radius:9px;cursor:pointer;white-space:nowrap;text-align:left;width:100%}
   nav button .ic{width:18px;text-align:center;font-size:15px;opacity:.9}
@@ -45,7 +48,7 @@
   @media(max-width:860px){
     .app{flex-direction:column}
     .side{width:auto;flex:0 0 auto;height:auto;position:sticky;top:0;z-index:20;flex-direction:row;align-items:center;gap:10px;padding:10px 12px}
-    .brand{padding:0;flex:0 0 auto}.brand h1{display:none}
+    .brand{padding:0;flex:0 0 auto}.brand h1,.brand .tagline{display:none}
     nav{flex-direction:row;overflow-x:auto;margin:0;flex:1}
     nav button{padding:8px 11px}nav button.active{box-shadow:inset 0 -3px 0 var(--accent2)}
     .side-foot{margin:0;flex-direction:row;flex:0 0 auto}.scan{width:auto;padding:8px 12px}.live{display:none}
@@ -184,7 +187,7 @@
 <body>
 <div class="app">
   <aside class="side">
-    <div class="brand"><div class="logo">📡</div><h1 id="brand">Universal Radar</h1></div>
+    <div class="brand"><div class="logo">📡</div><div><h1 id="brand">Universal Radar</h1><div class="tagline">Healthcare &amp; Pharma Intelligence</div></div></div>
     <nav>
       <button data-view="overview" class="active"><span class="ic">▣</span>Dashboard</button>
       <button data-view="mentions"><span class="ic">📰</span>Mentions</button>
@@ -316,7 +319,7 @@
     <div class="ph" style="margin:4px 2px 10px"><h2 style="font-size:14px">Scheduled reports</h2>
       <div class="phtools"><input id="repSearch" type="search" placeholder="Search reports…" style="min-width:180px;padding:6px 10px"><button class="btn xs" id="repGen" title="Generate a scheduled report now">⚡ Generate now</button></div>
     </div>
-    <div class="note">Generated automatically <b>3× daily</b> (08:00, 14:00, 20:00 Cairo). Each covers everything collected since the previous one.</div>
+    <div class="note">Generated automatically <b>three times a day</b>. Each covers everything collected since the previous one.</div>
     <div id="reportsList"></div>
   </section>
 
@@ -343,7 +346,7 @@
     <div class="panel">
       <div class="ph"><h2>Engagement matrix</h2><span class="meta">journalists × occasions · click a cell to cycle</span></div>
       <div class="row">
-        <input id="occName" type="text" placeholder="Occasion name (e.g. Eid al-Fitr)" style="flex:1;min-width:180px">
+        <input id="occName" type="text" placeholder="Occasion name (e.g. World Health Day)" style="flex:1;min-width:180px">
         <input id="occDate" type="text" placeholder="Date (e.g. 2027-03-20)" style="width:160px">
         <button class="btn primary sm" id="occAdd">+ Add occasion</button>
         <button class="btn sm" id="occSample">Load sample set</button>
@@ -354,7 +357,7 @@
   </section>
 
   <section class="view hide" id="view-settings">
-    <div class="note">Your control panel — change what Universal Radar watches and how it runs, then <b>Save</b>. Changes take effect on the next scan.</div>
+    <div class="note">Your control panel. Universal Radar is a <b>global media-intelligence tool for any healthcare or pharma brand</b> — set the brand you want to monitor (currently <b id="cfgBrand">EVA Pharma</b>), its competitors, keywords and markets below, then <b>Save</b>. Changes take effect on the next scan.</div>
     <div class="panel" style="margin-bottom:14px">
       <div class="ph"><h2>Connection</h2><span class="meta" id="connState">not connected</span></div>
       <div class="row">
@@ -1037,6 +1040,7 @@ function renderSettings(){
     ['Languages',(CFG.languages||[]).map(l=>l.label||l.hl).join(', ')||'—'],
     ['Custom feeds',(CFG.customFeeds||[]).length?((CFG.customFeeds||[]).length+' feed(s)'):'none']
   ];
+  if($('cfgBrand')) $('cfgBrand').textContent = CFG.topic || 'your brand';
   $('cfgView').replaceChildren(...rows.flatMap(([k,v])=>[el('b',{},k),el('span',{},v)]));
   $('cfgEdit').value=JSON.stringify(CFG,null,2);
   const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
@@ -1249,7 +1253,7 @@ function renderMatrix(){
   box.replaceChildren(el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...rows))));
 }
 $('occAdd').addEventListener('click',()=>{ const name=$('occName').value.trim(); if(!name) return; OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name,date:$('occDate').value.trim()}); $('occName').value='';$('occDate').value=''; saveOcc(); renderMatrix(); });
-$('occSample').addEventListener('click',()=>{ const s=[['New Year','2027-01-01'],['Ramadan','2027-02'],['Eid al-Fitr','2027-03-20'],['Eid al-Adha','2027-05-27'],['Coptic Christmas','2027-01-07']]; s.forEach(([n,d])=>{ if(!OCC.some(o=>o.name===n)) OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name:n,date:d}); }); saveOcc(); renderMatrix(); });
+$('occSample').addEventListener('click',()=>{ const s=[['World Cancer Day','2027-02-04'],['World Health Day','2027-04-07'],['World Heart Day','2027-09-29'],['World Mental Health Day','2027-10-10'],['World Diabetes Day','2027-11-14'],['Antimicrobial Awareness Week','2027-11-18'],['World AIDS Day','2027-12-01']]; s.forEach(([n,d])=>{ if(!OCC.some(o=>o.name===n)) OCC.push({id:'o_'+Math.random().toString(36).slice(2,9),name:n,date:d}); }); saveOcc(); renderMatrix(); });
 
 /* ---------- NAV ---------- */
 const SEC_TITLE={overview:'Overview',mentions:'Mentions',trends:'Trends',leaderboard:'Influence',reports:'Reports',contacts:'Contacts',occasions:'Occasions',settings:'Settings'};

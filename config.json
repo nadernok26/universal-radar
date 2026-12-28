@@ -107,7 +107,19 @@
     "ضار",
     "آثار جانبية",
     "مخالفة",
-    "غلق"
+    "غلق",
+    "warning letter",
+    "import alert",
+    "fda warning",
+    "ema warning",
+    "black box warning",
+    "class action",
+    "falsified",
+    "fatal",
+    "injunction",
+    "serious adverse",
+    "safety alert",
+    "data breach"
   ],
   "customFeeds": [
     {
@@ -553,7 +565,14 @@
       "associated press",
       "theguardian",
       "guardian",
-      "forbes"
+      "forbes",
+      "nytimes",
+      "new york times",
+      "washington post",
+      "the economist",
+      "nature",
+      "science",
+      "npr"
     ],
     "4": [
       "ahram",
@@ -581,7 +600,14 @@
       "daily news egypt",
       "mubasher",
       "egyptindependent",
-      "egypt independent"
+      "egypt independent",
+      "times of india",
+      "south china morning post",
+      "straits times",
+      "le monde",
+      "der spiegel",
+      "el pais",
+      "the hindu"
     ],
     "3": [
       "fiercepharma",
@@ -600,7 +626,20 @@
       "economictimes",
       "economic times",
       "timesofindia",
-      "pharmatimes"
+      "pharmatimes",
+      "biopharmadive",
+      "biopharma dive",
+      "pink sheet",
+      "pharmaphorum",
+      "drug discovery",
+      "the lancet",
+      "nejm",
+      "bmj",
+      "nature medicine",
+      "reuters health",
+      "endpoints news",
+      "fierce pharma",
+      "fierce biotech"
     ],
     "2": [
       "cairo24",
@@ -634,7 +673,12 @@
       "مزيفة",
       "عبوات مقلدة",
       "أدوية مغشوشة",
-      "تقليد"
+      "تقليد",
+      "falsified medicines",
+      "substandard",
+      "diverted product",
+      "SF medical products",
+      "grey market"
     ],
     "Recall": [
       "recall",
@@ -646,7 +690,14 @@
       "سحب دفعة",
       "سحب تشغيلة",
       "سحب المنتج",
-      "سحب عاجل"
+      "سحب عاجل",
+      "class i recall",
+      "class ii recall",
+      "voluntary recall",
+      "field safety notice",
+      "batch recall",
+      "market withdrawal",
+      "drug recall"
     ],
     "Regulatory": [
       "egyptian drug authority",
@@ -664,7 +715,27 @@
       "مخالفة",
       "غلق",
       "تحذير",
-      "سحب ترخيص"
+      "سحب ترخيص",
+      "fda",
+      "ema",
+      "mhra",
+      "who",
+      "tga",
+      "sfda",
+      "health canada",
+      "anvisa",
+      "cdsco",
+      "nmpa",
+      "pmda",
+      "form 483",
+      "import alert",
+      "consent decree",
+      "black box warning",
+      "gmp violation",
+      "data integrity",
+      "clinical hold",
+      "refuse to file",
+      "complete response letter"
     ],
     "Adverse event": [
       "side effect",
@@ -681,7 +752,15 @@
       "تسمم",
       "مضاعفات",
       "رد فعل تحسسي",
-      "جرعة زائدة"
+      "جرعة زائدة",
+      "serious adverse event",
+      "safety signal",
+      "pharmacovigilance",
+      "contraindication",
+      "faers",
+      "death reports",
+      "drug interaction",
+      "product defect"
     ],
     "Legal": [
       "lawsuit",
@@ -694,7 +773,14 @@
       "محكمة",
       "دعوى قضائية",
       "غرامة",
-      "تعويضات"
+      "تعويضات",
+      "class action",
+      "settlement",
+      "department of justice",
+      "antitrust",
+      "patent infringement",
+      "whistleblower",
+      "false claims act"
     ]
   },
   "themes": {
@@ -710,7 +796,12 @@
       "منتج جديد",
       "طرح",
       "تطلق",
-      "أطلقت"
+      "أطلقت",
+      "fda approval",
+      "ema approval",
+      "approval granted",
+      "commercial launch",
+      "market authorization"
     ],
     "Pricing & access": [
       "price",
@@ -725,7 +816,13 @@
       "غلاء",
       "نقص",
       "تسعير",
-      "إتاحة"
+      "إتاحة",
+      "list price",
+      "formulary",
+      "payer",
+      "insurance coverage",
+      "patient assistance",
+      "drug shortage"
     ],
     "Exports & expansion": [
       "export",
@@ -787,7 +884,20 @@
       "تجربة سريرية",
       "تطوير",
       "لقاح",
-      "مستحضر"
+      "مستحضر",
+      "phase 1",
+      "phase 2",
+      "phase 3",
+      "phase i",
+      "phase ii",
+      "phase iii",
+      "breakthrough therapy",
+      "orphan drug",
+      "fast track",
+      "topline results",
+      "generic approval",
+      "gene therapy",
+      "mrna"
     ],
     "Regulatory & quality": [
       "approval",
@@ -816,7 +926,13 @@
       "اتفاقية",
       "تعاون",
       "استحواذ",
-      "مذكرة تفاهم"
+      "مذكرة تفاهم",
+      "licensing deal",
+      "merger",
+      "out-license",
+      "in-license",
+      "co-development",
+      "distribution agreement"
     ],
     "Financial": [
       "revenue",
@@ -829,7 +945,39 @@
       "أرباح",
       "استثمار",
       "مبيعات",
-      "تمويل"
+      "تمويل",
+      "ipo",
+      "quarterly results",
+      "earnings call",
+      "guidance",
+      "market cap",
+      "funding round",
+      "series a"
+    ],
+    "Supply & manufacturing": [
+      "supply chain",
+      "shortage",
+      "manufacturing",
+      "api",
+      "capacity",
+      "plant",
+      "facility",
+      "production",
+      "نقص",
+      "إمداد",
+      "تصنيع",
+      "مصنع"
+    ],
+    "Patents & IP": [
+      "patent",
+      "exclusivity",
+      "intellectual property",
+      "litigation",
+      "generic entry",
+      "loss of exclusivity",
+      "براءة اختراع",
+      "ملكية فكرية"
     ]
-  }
+  },
+  "industry": "Healthcare & Pharma"
 }
