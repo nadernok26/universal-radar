@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T22:54:59.750Z",
+ "generatedAt": "2026-12-28T09:30:27.799Z",
  "total": 1799,
- "success": 785,
- "failed": 1014,
+ "success": 856,
+ "failed": 943,
  "results": [
   {
    "name": "Youm7",
@@ -22,7 +22,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Masrawy",
@@ -110,8 +110,8 @@
    "region": "Egypt",
    "website": "https://www.vetogate.com",
    "status": "ok",
-   "feed": "https://www.vetogate.com/rss.aspx",
-   "how": "link-tag",
+   "feed": "https://www.vetogate.com/rss",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -152,7 +152,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Mal News",
@@ -212,7 +212,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Sout Al-Omma",
@@ -260,8 +260,8 @@
    "region": "Egypt",
    "website": "https://www.elaosboa.com",
    "status": "ok",
-   "feed": "https://www.elaosboa.com/feed",
-   "how": "link-tag",
+   "feed": "https://www.elaosboa.com/feed/",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -329,10 +329,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://manassa.news",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://manassa.news/rss.xml",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Egypt Telegraph",
@@ -432,7 +432,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Nogoum FM",
@@ -471,7 +471,7 @@
    "website": "https://www.bnok24.com",
    "status": "ok",
    "feed": "https://www.bnok24.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -511,7 +511,7 @@
    "website": "https://hapijournal.com",
    "status": "ok",
    "feed": "https://hapijournal.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -519,10 +519,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://elgam3anews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://elgam3anews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Medical Swift",
@@ -552,7 +552,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "Menbar El Tahrir",
@@ -662,7 +662,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Afaq News",
@@ -682,7 +682,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Lamha News",
@@ -699,10 +699,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://azzapress.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://azzapress.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Egypt Today",
@@ -712,17 +712,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Nogoum Masrya",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.ngmisr.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.ngmisr.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Daily News Egypt",
@@ -752,27 +752,27 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Wijha 24",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://alwijha24.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://alwijha24.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Hodhod News",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://hodhodnews.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://hodhodnews.net/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Bawaba 24",
@@ -809,10 +809,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://madanianews.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://madanianews.net/?feed=rss2",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Egypt Independent",
@@ -901,7 +901,7 @@
    "website": "https://algomhuria.gomhuriaonline.com",
    "status": "ok",
    "feed": "https://algomhuria.gomhuriaonline.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -929,10 +929,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://alahalygate.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://alahalygate.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Nile TV Network",
@@ -982,7 +982,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Humat Al Watan",
@@ -1029,10 +1029,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.petromasrnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.petromasrnews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Awatany",
@@ -1089,10 +1089,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://sadamisr.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://sadamisr.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "ICT Business",
@@ -1109,10 +1109,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://misralan.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://misralan.net/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Misr El Aan",
@@ -1152,7 +1152,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Qada News",
@@ -1189,20 +1189,20 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://tebtoday.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://tebtoday.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Ahram Al Dawly",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://alahramaldawly.com",
-   "status": "ok",
-   "feed": "https://alahramaldawly.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Burj Al Youm",
@@ -1219,10 +1219,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://akhbaralgomhuria.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://akhbaralgomhuria.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Bnok Online",
@@ -1239,10 +1239,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://eltahrirnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://eltahrirnews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Tourism Daily News",
@@ -1252,7 +1252,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "Siasa Post",
@@ -1279,10 +1279,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.eg24.net",
-   "status": "ok",
-   "feed": "https://www.eg24.net/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Resala News",
@@ -1319,10 +1319,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://estedamanews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://estedamanews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Oil Masr",
@@ -1352,7 +1352,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Matn News",
@@ -1379,10 +1379,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://akhbarelsaa.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://akhbarelsaa.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Daily Medical Info",
@@ -1411,7 +1411,7 @@
    "website": "https://www.sinai.news",
    "status": "ok",
    "feed": "https://www.sinai.news/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1479,10 +1479,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://egyptoil-gas.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://egyptoil-gas.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Al Awda News",
@@ -1519,10 +1519,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://khabarwkhedma.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://khabarwkhedma.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "One3 News",
@@ -1541,7 +1541,7 @@
    "website": "https://petro-news.com",
    "status": "ok",
    "feed": "https://petro-news.com/feed",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1551,7 +1551,7 @@
    "website": "https://citytodayeg.com",
    "status": "ok",
    "feed": "https://citytodayeg.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1561,7 +1561,7 @@
    "website": "https://soutalomam.net",
    "status": "ok",
    "feed": "https://soutalomam.net/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1569,10 +1569,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://elghad.news",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://elghad.news/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Hona Misr",
@@ -1581,7 +1581,7 @@
    "website": "https://honamisr.news",
    "status": "ok",
    "feed": "https://honamisr.news/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1649,10 +1649,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.akhbarelnaselyoum.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.akhbarelnaselyoum.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Bel Balady",
@@ -1691,7 +1691,7 @@
    "website": "https://almessa.gomhuriaonline.com",
    "status": "ok",
    "feed": "https://almessa.gomhuriaonline.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1699,20 +1699,20 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://alraialmasryeg.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://alraialmasryeg.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "El Nil News",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://elnilnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://elnilnews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Follow ICT",
@@ -1732,7 +1732,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Sada El Omma",
@@ -1762,7 +1762,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Alam Al Business",
@@ -1771,7 +1771,7 @@
    "website": "https://www.alamalbusiness.com",
    "status": "ok",
    "feed": "https://www.alamalbusiness.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1799,10 +1799,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://el-yomnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://el-yomnews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Nedaa El Watan",
@@ -1839,10 +1839,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://exteranews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://exteranews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Msdr News",
@@ -1881,7 +1881,7 @@
    "website": "https://masr360.net",
    "status": "ok",
    "feed": "https://masr360.net/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1900,8 +1900,8 @@
    "region": "Egypt",
    "website": "https://elahlyelyom.net",
    "status": "ok",
-   "feed": "https://elahlyelyom.net/feed/",
-   "how": "link-tag",
+   "feed": "https://elahlyelyom.net/feed/rss/",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1981,7 +1981,7 @@
    "website": "https://alborsagia.news",
    "status": "ok",
    "feed": "https://alborsagia.news/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -1989,10 +1989,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://elwatanelyoum.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://elwatanelyoum.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "C News Arab",
@@ -2001,7 +2001,7 @@
    "website": "https://www.cnewsarab.com",
    "status": "ok",
    "feed": "https://www.cnewsarab.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -2009,10 +2009,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.alalamalan.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.alalamalan.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "El Faisal News",
@@ -2022,17 +2022,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Al Dawla 24",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://aldawla24.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://aldawla24.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Gabha Al Wataniya",
@@ -2049,10 +2049,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://hadithwatan.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://hadithwatan.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "BN Economy",
@@ -2082,7 +2082,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Al Anbaa EG",
@@ -2099,10 +2099,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://almajdnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://almajdnews.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Ghad News",
@@ -2119,20 +2119,20 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.elhayatnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.elhayatnews.com/feed",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Mersal News",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://mersalnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://mersalnews.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Al Fallah Al Youm",
@@ -2171,7 +2171,7 @@
    "website": "https://misralbalad.com",
    "status": "ok",
    "feed": "https://misralbalad.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -2199,10 +2199,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://akhbarelsabah.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://akhbarelsabah.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Post Masr",
@@ -2219,10 +2219,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://as3arlyoum.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://as3arlyoum.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Invest-Gate",
@@ -2389,10 +2389,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://aqaripost.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://aqaripost.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Sabah Al Youm",
@@ -2491,7 +2491,7 @@
    "website": "https://businessnewseg.com",
    "status": "ok",
    "feed": "https://businessnewseg.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -2502,7 +2502,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Daily Press Masr",
@@ -2532,7 +2532,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Eqtisad Misr",
@@ -2549,10 +2549,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://economy-trend.com",
-   "status": "ok",
-   "feed": "https://economy-trend.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "City Money 24",
@@ -2571,7 +2571,7 @@
    "website": "https://economy-live.com",
    "status": "ok",
    "feed": "https://economy-live.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -2579,10 +2579,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://egypthealthgate.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://egypthealthgate.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Misr 5",
@@ -2619,20 +2619,20 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://cairopresseg.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://cairopresseg.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Parliament Economic",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://parliamenteconomic.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://parliamenteconomic.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "El Watan El Masry",
@@ -2649,10 +2649,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://journalteb.com",
-   "status": "ok",
-   "feed": "https://journalteb.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Fasel News",
@@ -2699,10 +2699,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.elbayanelmasry.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.elbayanelmasry.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Mega Masr News",
@@ -2719,10 +2719,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://www.oilnewsagency.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.oilnewsagency.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Cairo Review of Global Affairs",
@@ -2789,10 +2789,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://hawaamagazine.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage timeout"
+   "status": "ok",
+   "feed": "https://hawaamagazine.com/posts.atom",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Akhbar Al Estethmar El Yom",
@@ -2829,10 +2829,10 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://tebelyoum.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://tebelyoum.net/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Aswaq News",
@@ -2869,30 +2869,30 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://businessbelarabi.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://businessbelarabi.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Sada Al Taqa",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://sadaaltaqa.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://sadaaltaqa.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Business Monthly (AmCham Egypt)",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://businessmonthlyeg.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://businessmonthlyeg.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Etisalat Al Youm",
@@ -2969,20 +2969,20 @@
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://egyeconomy.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://egyeconomy.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Business in Egypt",
    "country": "Egypt",
    "region": "Egypt",
    "website": "https://businessinegypt.com",
-   "status": "ok",
-   "feed": "https://businessinegypt.com/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Cash News",
@@ -3109,10 +3109,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://sabq.org",
-   "status": "ok",
-   "feed": "https://sabq.org/api/rss/articles",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Okaz",
@@ -3142,7 +3142,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Argaam",
@@ -3212,17 +3212,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Arabian Business",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.arabianbusiness.com",
-   "status": "ok",
-   "feed": "https://www.arabianbusiness.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Gulf Times",
@@ -3292,7 +3292,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Oman Observer",
@@ -3312,7 +3312,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Ayam",
@@ -3360,8 +3360,8 @@
    "region": "Gulf",
    "website": "https://alroya.om",
    "status": "ok",
-   "feed": "https://alroya.om/rss/category/all",
-   "how": "link-tag",
+   "feed": "https://alroya.om/rss",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -3369,10 +3369,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.timeoutdubai.com",
-   "status": "ok",
-   "feed": "https://www.timeoutdubai.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Atheer",
@@ -3389,10 +3389,10 @@
    "country": "Qatar",
    "region": "Gulf",
    "website": "https://www.iloveqatar.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.iloveqatar.net/feed/rss/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Gulf Daily News (GDN)",
@@ -3419,10 +3419,10 @@
    "country": "Bahrain",
    "region": "Gulf",
    "website": "https://www.newsofbahrain.com",
-   "status": "ok",
-   "feed": "https://www.newsofbahrain.com/rss/en.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Akhbar Al Khaleej",
@@ -3439,10 +3439,10 @@
    "country": "Kuwait",
    "region": "Gulf",
    "website": "https://timeskuwait.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://timeskuwait.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Altibbi",
@@ -3462,17 +3462,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Arab News",
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.arabnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.arabnews.com/rss",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Sayidaty",
@@ -3509,10 +3509,10 @@
    "country": "Qatar",
    "region": "Gulf",
    "website": "https://www.alaraby.co.uk",
-   "status": "ok",
-   "feed": "https://www.alaraby.co.uk/rss",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Emirates News Agency (WAM)",
@@ -3702,7 +3702,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "24.ae",
@@ -3722,7 +3722,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Oman News Agency (ONA)",
@@ -3789,10 +3789,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://alwahdanews.ae",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://alwahdanews.ae/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Watan (Oman)",
@@ -3821,7 +3821,7 @@
    "website": "https://dohanews.co",
    "status": "ok",
    "feed": "https://dohanews.co/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -3831,7 +3831,7 @@
    "website": "https://248am.com",
    "status": "ok",
    "feed": "https://248am.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -3902,7 +3902,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Oman TV and Radio",
@@ -3929,10 +3929,10 @@
    "country": "Qatar",
    "region": "Gulf",
    "website": "https://www.timeoutdoha.com",
-   "status": "ok",
-   "feed": "https://www.timeoutdoha.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Shuoon Omania",
@@ -3949,20 +3949,20 @@
    "country": "Oman",
    "region": "Gulf",
    "website": "https://www.thearabianstories.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.thearabianstories.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Marhaba",
    "country": "Qatar",
    "region": "Gulf",
    "website": "https://marhaba.qa",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://marhaba.qa/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Naba News",
@@ -4072,7 +4072,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "908 News",
@@ -4139,20 +4139,20 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.agbi.com",
-   "status": "ok",
-   "feed": "https://www.agbi.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Time Out Abu Dhabi",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.timeoutabudhabi.com",
-   "status": "ok",
-   "feed": "https://www.timeoutabudhabi.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Al Muraba Net",
@@ -4179,10 +4179,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://nabd.med.sa",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://nabd.med.sa/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al-Watan (Qatar)",
@@ -4192,7 +4192,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Arab (Qatar)",
@@ -4259,10 +4259,10 @@
    "country": "Bahrain",
    "region": "Gulf",
    "website": "https://www.timeoutbahrain.com",
-   "status": "ok",
-   "feed": "https://www.timeoutbahrain.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Al Sabla News",
@@ -4299,10 +4299,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://elaph.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://elaph.com/feed",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "CNBC Arabia",
@@ -4342,7 +4342,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "WIRED Middle East",
@@ -4362,7 +4362,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Forbes Middle East",
@@ -4412,7 +4412,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Majalla",
@@ -4492,7 +4492,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "MENAFN",
@@ -4519,10 +4519,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.hoteliermiddleeast.com",
-   "status": "ok",
-   "feed": "https://www.hoteliermiddleeast.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Makkah",
@@ -4539,10 +4539,10 @@
    "country": "Kuwait",
    "region": "Gulf",
    "website": "https://cckwt.cc",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://cckwt.cc/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Lovin Dubai",
@@ -4599,10 +4599,10 @@
    "country": "Bahrain",
    "region": "Gulf",
    "website": "https://www.bizbahrain.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.bizbahrain.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Destination KSA",
@@ -4622,7 +4622,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Kuwait News",
@@ -4662,7 +4662,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "TAG 91.1",
@@ -4679,10 +4679,10 @@
    "country": "Kuwait",
    "region": "Gulf",
    "website": "https://al-forqan.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://al-forqan.net/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Al Fajr",
@@ -4692,7 +4692,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage timeout"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Almajd TV Network",
@@ -4702,7 +4702,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Al-Hadath",
@@ -4739,10 +4739,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.caterermiddleeast.com",
-   "status": "ok",
-   "feed": "https://www.caterermiddleeast.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Lusail",
@@ -4752,7 +4752,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "GulfWeekly",
@@ -4782,27 +4782,27 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "Oil & Gas Middle East",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.oilandgasmiddleeast.com",
-   "status": "ok",
-   "feed": "https://www.oilandgasmiddleeast.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Al Sawt News",
    "country": "Oman",
    "region": "Gulf",
    "website": "https://www.alsawtnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.alsawtnews.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Oman Magazine",
@@ -4819,10 +4819,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.timeoutjeddah.com",
-   "status": "ok",
-   "feed": "https://www.timeoutjeddah.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "UAE News 24/7",
@@ -4869,10 +4869,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.logisticsmiddleeast.com",
-   "status": "ok",
-   "feed": "https://www.logisticsmiddleeast.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Doha Magazine",
@@ -4909,20 +4909,20 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://ajmannews.ae",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://ajmannews.ae/rss/news.php",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Makkah News",
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.makkahnews.sa",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.makkahnews.sa/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "QBC News",
@@ -4939,10 +4939,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.tahawultech.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.tahawultech.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "ARN News Centre",
@@ -4971,7 +4971,7 @@
    "website": "https://emiratitimes.com",
    "status": "ok",
    "feed": "https://emiratitimes.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5029,10 +5029,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.aviationbusinessme.com",
-   "status": "ok",
-   "feed": "https://www.aviationbusinessme.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Wahh News",
@@ -5069,20 +5069,20 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.timeoutriyadh.com",
-   "status": "ok",
-   "feed": "https://www.timeoutriyadh.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "iSaudi News",
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://isaudinews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://isaudinews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Adwaa Al Watan",
@@ -5101,7 +5101,7 @@
    "website": "https://alkifahnews.com",
    "status": "ok",
    "feed": "https://alkifahnews.com/feed",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5139,10 +5139,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.constructionweekonline.com",
-   "status": "ok",
-   "feed": "https://www.constructionweekonline.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Ajel 24",
@@ -5199,20 +5199,20 @@
    "country": "Kuwait",
    "region": "Gulf",
    "website": "https://q8-press.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://q8-press.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The UAE Times",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://theuaetimes.ae",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://theuaetimes.ae/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Dhofar News",
@@ -5272,7 +5272,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Big News Network",
@@ -5282,7 +5282,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Arabic IT News Portal",
@@ -5382,7 +5382,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Fast Company Middle East",
@@ -5399,10 +5399,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.alkhafji.news",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.alkhafji.news/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "GEC Newswire",
@@ -5422,17 +5422,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Al Tijara Magazine",
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://altijaramagazine.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://altijaramagazine.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Medina Rasd",
@@ -5489,10 +5489,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://meconstructionnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://meconstructionnews.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Riyadh News",
@@ -5511,7 +5511,7 @@
    "website": "https://thebrewnews.com",
    "status": "ok",
    "feed": "https://thebrewnews.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5551,7 +5551,7 @@
    "website": "https://sawt-alwatan.sa",
    "status": "ok",
    "feed": "https://sawt-alwatan.sa/feed",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5579,20 +5579,20 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.taajel.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.taajel.net/rss.xml",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Utilities Middle East",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.utilities-me.com",
-   "status": "ok",
-   "feed": "https://www.utilities-me.com/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 405"
   },
   {
    "name": "Images RetailME",
@@ -5601,7 +5601,7 @@
    "website": "https://www.imagesretailme.com",
    "status": "ok",
    "feed": "https://www.imagesretailme.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5639,10 +5639,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://fintechnews.ae",
-   "status": "ok",
-   "feed": "https://fintechnews.ae/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Samh News",
@@ -5681,7 +5681,7 @@
    "website": "https://thearabianpost.com",
    "status": "ok",
    "feed": "https://thearabianpost.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5749,10 +5749,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://al-dstoornews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://al-dstoornews.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Daily Economic Post",
@@ -5769,10 +5769,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://emiratesreporter.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://emiratesreporter.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Maritime Standard",
@@ -5809,10 +5809,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://www.rabeanews.com",
-   "status": "ok",
-   "feed": "https://www.rabeanews.com/feed",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 500"
   },
   {
    "name": "Khaleej Morning",
@@ -5829,10 +5829,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://businessmagazineuae.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://businessmagazineuae.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "ME News 247",
@@ -5849,10 +5849,10 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://naffajnews.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://naffajnews.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "UAE News 4U",
@@ -5879,20 +5879,20 @@
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://barqnews-24.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://barqnews-24.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Saudi Times",
    "country": "Saudi Arabia",
    "region": "Gulf",
    "website": "https://sauditimesonline.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://sauditimesonline.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Saudi Press",
@@ -5912,7 +5912,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 429"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Al Mashhad Al Khaleeji",
@@ -5922,7 +5922,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Health Magazine (SEHA)",
@@ -5939,10 +5939,10 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://newsmiddleeast.ae",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://newsmiddleeast.ae/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Business Year",
@@ -5951,7 +5951,7 @@
    "website": "https://thebusinessyear.com",
    "status": "ok",
    "feed": "https://thebusinessyear.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -5979,20 +5979,20 @@
    "country": "UAE",
    "region": "Gulf",
    "website": "https://foodbusinessgulf.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://foodbusinessgulf.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Arab Hospital Magazine",
    "country": "UAE",
    "region": "Gulf",
    "website": "https://www.thearabhospital.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.thearabhospital.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Guardian",
@@ -6399,10 +6399,10 @@
    "country": "France",
    "region": "Europe",
    "website": "https://actu.fr",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://actu.fr/rss.xml",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "B.T.",
@@ -6429,10 +6429,10 @@
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.dailymail.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.dailymail.com/ushome/index.rss",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Reuters",
@@ -6479,20 +6479,20 @@
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.thesun.co.uk",
-   "status": "ok",
-   "feed": "https://www.thesun.co.uk/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Daily Mirror",
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.mirror.co.uk",
-   "status": "ok",
-   "feed": "https://www.mirror.co.uk/rss.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "RIA Novosti",
@@ -6619,10 +6619,10 @@
    "country": "Germany",
    "region": "Europe",
    "website": "https://www.faz.net",
-   "status": "ok",
-   "feed": "https://www.faz.net/rss/aktuell/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 302"
   },
   {
    "name": "ORF.at",
@@ -6932,7 +6932,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Siol",
@@ -7172,7 +7172,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Digi24",
@@ -7219,10 +7219,10 @@
    "country": "Ukraine",
    "region": "Europe",
    "website": "https://www.obozrevatel.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.obozrevatel.com/ukr/api/media/out/rss/lastnews.xml",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "HotNews",
@@ -7289,10 +7289,10 @@
    "country": "Bosnia and Herzegovina",
    "region": "Europe",
    "website": "https://www.klix.ba",
-   "status": "ok",
-   "feed": "https://www.klix.ba/rss",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Berliner Zeitung",
@@ -7329,10 +7329,10 @@
    "country": "Poland",
    "region": "Europe",
    "website": "https://www.rp.pl",
-   "status": "ok",
-   "feed": "https://www.rp.pl/rss_main",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Frankfurter Rundschau",
@@ -7380,8 +7380,8 @@
    "region": "Europe",
    "website": "https://nv.ua",
    "status": "ok",
-   "feed": "https://nv.ua/ukr/rss/all.xml",
-   "how": "link-tag",
+   "feed": "https://nv.ua/rss/all.xml",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -7451,7 +7451,7 @@
    "website": "https://www.libertatea.ro",
    "status": "ok",
    "feed": "https://www.libertatea.ro/feed",
-   "how": "pattern",
+   "how": "link-tag",
    "reason": ""
   },
   {
@@ -7629,10 +7629,10 @@
    "country": "Romania",
    "region": "Europe",
    "website": "https://ziare.com",
-   "status": "ok",
-   "feed": "https://ziare.com/rss/breaking_news.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "TF1 info",
@@ -7649,10 +7649,10 @@
    "country": "Portugal",
    "region": "Europe",
    "website": "https://www.cmjornal.pt",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.cmjornal.pt/rss",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Morgunblaðið",
@@ -7692,7 +7692,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "ZDFheute",
@@ -7749,20 +7749,20 @@
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.standard.co.uk",
-   "status": "ok",
-   "feed": "https://www.standard.co.uk/rss",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Interfax",
    "country": "Russia",
    "region": "Europe",
    "website": "https://www.interfax.ru",
-   "status": "ok",
-   "feed": "https://www.interfax.ru/rss",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage timeout"
   },
   {
    "name": "Les Échos",
@@ -8142,7 +8142,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Medycyna Praktyczna",
@@ -8199,10 +8199,10 @@
    "country": "Portugal",
    "region": "Europe",
    "website": "https://www.jornaldenegocios.pt",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.jornaldenegocios.pt/rss",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Puls Biznesu",
@@ -8272,7 +8272,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Time.mk",
@@ -8329,10 +8329,10 @@
    "country": "Moldova",
    "region": "Europe",
    "website": "https://noi.md",
-   "status": "ok",
-   "feed": "https://noi.md/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Pro TV Chișinău",
@@ -8411,7 +8411,7 @@
    "website": "https://www.france24.com",
    "status": "ok",
    "feed": "https://www.france24.com/en/rss",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -8441,7 +8441,7 @@
    "website": "https://www.europe1.fr",
    "status": "ok",
    "feed": "https://www.europe1.fr/rss.xml",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -8522,7 +8522,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "homepage HTTP 302"
   },
   {
    "name": "Santé Magazine",
@@ -8559,10 +8559,10 @@
    "country": "San Marino",
    "region": "Europe",
    "website": "https://sanmarinortv.sm",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://sanmarinortv.sm/rss.xml",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Läkartidningen",
@@ -8649,20 +8649,20 @@
    "country": "Russia",
    "region": "Europe",
    "website": "https://vademec.ru",
-   "status": "ok",
-   "feed": "https://vademec.ru/rss",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage fetch failed"
   },
   {
    "name": "New Statesman",
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.newstatesman.com",
-   "status": "ok",
-   "feed": "https://www.newstatesman.com/feed",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Ärzte Zeitung",
@@ -8691,7 +8691,7 @@
    "website": "https://gacetamedica.com",
    "status": "ok",
    "feed": "https://gacetamedica.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -8729,10 +8729,10 @@
    "country": "Russia",
    "region": "Europe",
    "website": "https://pharmvestnik.ru",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://pharmvestnik.ru/rss.xml",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "ConSalud",
@@ -8782,7 +8782,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "The Pharmaceutical Journal",
@@ -8912,7 +8912,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "dpa",
@@ -8989,10 +8989,10 @@
    "country": "United Kingdom",
    "region": "Europe",
    "website": "https://www.pharmaceutical-technology.com",
-   "status": "ok",
-   "feed": "https://www.pharmaceutical-technology.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Indiatimes",
@@ -9099,30 +9099,30 @@
    "country": "India",
    "region": "India",
    "website": "https://indianexpress.com",
-   "status": "ok",
-   "feed": "https://indianexpress.com/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "News18",
    "country": "India",
    "region": "India",
    "website": "https://www.news18.com",
-   "status": "ok",
-   "feed": "https://www.news18.com/commonfeeds/v1/eng/rss/text.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "News18 Hindi",
    "country": "India",
    "region": "India",
    "website": "https://hindi.news18.com",
-   "status": "ok",
-   "feed": "https://hindi.news18.com/commonfeeds/v1/hin/rss/text.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Hindu",
@@ -9269,10 +9269,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.sakshi.com",
-   "status": "ok",
-   "feed": "https://www.sakshi.com/rss.xml",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Mathrubhumi",
@@ -9342,7 +9342,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Prabhat Khabar",
@@ -9362,7 +9362,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "India TV",
@@ -9370,8 +9370,8 @@
    "region": "India",
    "website": "https://www.indiatv.in",
    "status": "ok",
-   "feed": "https://api.indiatvnews.com/v3/hi/gp7naGtJSQrs9oi/rss/topstory",
-   "how": "link-tag",
+   "feed": "https://www.indiatv.in/rss.xml",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -9422,7 +9422,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Dina Thanthi",
@@ -9479,10 +9479,10 @@
    "country": "India",
    "region": "India",
    "website": "https://bengali.news18.com",
-   "status": "ok",
-   "feed": "https://bengali.news18.com/commonfeeds/v1/ben/rss/latest.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Webdunia",
@@ -9532,7 +9532,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "TV9 Bangla",
@@ -9559,10 +9559,10 @@
    "country": "India",
    "region": "India",
    "website": "https://malayalam.news18.com",
-   "status": "ok",
-   "feed": "https://malayalam.news18.com/commonfeeds/v1/mal/rss/latest.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Financial Express",
@@ -9572,7 +9572,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Firstpost",
@@ -9742,7 +9742,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Nai Dunia",
@@ -9761,7 +9761,7 @@
    "website": "https://www.sangbadpratidin.in",
    "status": "ok",
    "feed": "https://www.sangbadpratidin.in/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -9769,10 +9769,10 @@
    "country": "India",
    "region": "India",
    "website": "https://keralakaumudi.com",
-   "status": "ok",
-   "feed": "https://www.keralakaumudi.com/rss/topstories",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Lallantop",
@@ -9822,7 +9822,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Dinakaran",
@@ -9929,10 +9929,10 @@
    "country": "India",
    "region": "India",
    "website": "https://chandrikadaily.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://chandrikadaily.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "NDTV Profit",
@@ -9969,10 +9969,10 @@
    "country": "India",
    "region": "India",
    "website": "https://scroll.in",
-   "status": "ok",
-   "feed": "https://feeds.feedburner.com/ScrollinArticles.rss",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "WION",
@@ -10051,7 +10051,7 @@
    "website": "https://punemirror.com",
    "status": "ok",
    "feed": "https://punemirror.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10069,10 +10069,10 @@
    "country": "India",
    "region": "India",
    "website": "https://sanjevani.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://sanjevani.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Deshonnati",
@@ -10092,7 +10092,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "The Free Press Journal",
@@ -10149,10 +10149,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.twentyfournews.com",
-   "status": "ok",
-   "feed": "https://www.twentyfournews.com/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "DT Next",
@@ -10182,7 +10182,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "O Heraldo",
@@ -10232,7 +10232,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Public TV",
@@ -10262,7 +10262,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Dharitri",
@@ -10389,10 +10389,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.suryaa.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.suryaa.com/rss",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Janmabhumi",
@@ -10401,7 +10401,7 @@
    "website": "https://janmabhumi.in",
    "status": "ok",
    "feed": "https://janmabhumi.in/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10459,10 +10459,10 @@
    "country": "India",
    "region": "India",
    "website": "https://assam.news18.com",
-   "status": "ok",
-   "feed": "https://assam.news18.com/commonfeeds/v1/asm/rss/latest.xml",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Frontline",
@@ -10480,7 +10480,7 @@
    "region": "India",
    "website": "https://yourstory.com",
    "status": "ok",
-   "feed": "https://yourstory.com/feed/",
+   "feed": "https://yourstory.com/feed",
    "how": "pattern",
    "reason": ""
   },
@@ -10502,7 +10502,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "OpIndia",
@@ -10511,7 +10511,7 @@
    "website": "https://www.opindia.com",
    "status": "ok",
    "feed": "https://www.opindia.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10532,7 +10532,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 502"
+   "reason": "homepage HTTP 500"
   },
   {
    "name": "Dainik Statesman",
@@ -10552,7 +10552,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Pioneer",
@@ -10612,7 +10612,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Sentinel",
@@ -10629,10 +10629,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.newslaundry.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 429"
+   "status": "ok",
+   "feed": "https://www.newslaundry.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "News 24",
@@ -10712,7 +10712,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Shillong Times",
@@ -10732,7 +10732,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Alt News",
@@ -10780,8 +10780,8 @@
    "region": "India",
    "website": "https://www.newsx.com",
    "status": "ok",
-   "feed": "https://newsx.com/feed/",
-   "how": "link-tag",
+   "feed": "https://www.newsx.com/feed/",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10831,7 +10831,7 @@
    "website": "https://kashmirobserver.net",
    "status": "ok",
    "feed": "https://kashmirobserver.net/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10881,7 +10881,7 @@
    "website": "https://organiser.org",
    "status": "ok",
    "feed": "https://organiser.org/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10890,8 +10890,8 @@
    "region": "India",
    "website": "https://navhindtimes.in",
    "status": "ok",
-   "feed": "https://navhindtimes.in/feed/",
-   "how": "link-tag",
+   "feed": "https://navhindtimes.in/feed/rss/",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -10922,7 +10922,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Indian Defence News",
@@ -10939,10 +10939,10 @@
    "country": "India",
    "region": "India",
    "website": "https://nagalandpost.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://nagalandpost.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Legally India",
@@ -10972,7 +10972,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Panchjanya",
@@ -10981,7 +10981,7 @@
    "website": "https://panchjanya.com",
    "status": "ok",
    "feed": "https://panchjanya.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11071,7 +11071,7 @@
    "website": "https://royalbulletin.in",
    "status": "ok",
    "feed": "https://royalbulletin.in/rss",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11139,10 +11139,10 @@
    "country": "India",
    "region": "India",
    "website": "https://navabharat.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://navabharat.com/?feed=rss2",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Gujarati Midday",
@@ -11169,10 +11169,10 @@
    "country": "India",
    "region": "India",
    "website": "https://taasir.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://taasir.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Dainik Janambhumi",
@@ -11202,7 +11202,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Mysooru Mithra",
@@ -11212,7 +11212,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Tarun Bharat",
@@ -11232,7 +11232,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Rozana Spokesman",
@@ -11349,10 +11349,10 @@
    "country": "India",
    "region": "India",
    "website": "https://epunyanagari.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://epunyanagari.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Storyboard18",
@@ -11381,7 +11381,7 @@
    "website": "https://munsifdaily.in",
    "status": "ok",
    "feed": "https://munsifdaily.in/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11389,10 +11389,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.healthshots.com",
-   "status": "ok",
-   "feed": "https://www.healthshots.com/comments/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "ET Now",
@@ -11541,7 +11541,7 @@
    "website": "https://www.uniindia.com",
    "status": "ok",
    "feed": "https://www.uniindia.com/rss",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11579,10 +11579,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.expresscomputer.in",
-   "status": "ok",
-   "feed": "https://www.expresscomputer.in/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Mangalorean",
@@ -11690,8 +11690,8 @@
    "region": "India",
    "website": "https://www.deshbandhu.co.in",
    "status": "ok",
-   "feed": "https://www.deshbandhu.co.in/google_feeds.xml",
-   "how": "link-tag",
+   "feed": "https://www.deshbandhu.co.in/feed",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11712,7 +11712,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Sanmarg Hindi",
@@ -11739,10 +11739,10 @@
    "country": "India",
    "region": "India",
    "website": "https://arunachal24.in",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://arunachal24.in/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Daily Chhattisgarh",
@@ -11779,20 +11779,20 @@
    "country": "India",
    "region": "India",
    "website": "https://www.krishakjagat.org",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.krishakjagat.org/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Lokshahi",
    "country": "India",
    "region": "India",
    "website": "https://lokshahilive.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://lokshahilive.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Asomiya Khobor",
@@ -11809,10 +11809,10 @@
    "country": "India",
    "region": "India",
    "website": "https://knewsodisha.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://knewsodisha.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Karavali Munjavu",
@@ -11839,10 +11839,10 @@
    "country": "India",
    "region": "India",
    "website": "https://the-ken.com",
-   "status": "ok",
-   "feed": "https://the-ken.com/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Outlook Business",
@@ -11872,7 +11872,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Pharmabiz",
@@ -11889,10 +11889,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.biospectrumindia.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.biospectrumindia.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "BW Marketing World",
@@ -11902,7 +11902,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Express Pharma",
@@ -11929,10 +11929,10 @@
    "country": "India",
    "region": "India",
    "website": "https://www.healthcareradius.in",
-   "status": "ok",
-   "feed": "https://www.healthcareradius.in/feed",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Campaign India",
@@ -11961,7 +11961,7 @@
    "website": "https://medicalbuyer.co.in",
    "status": "ok",
    "feed": "https://medicalbuyer.co.in/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -11972,7 +11972,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Indian Pharma Post",
@@ -11992,7 +11992,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "NetEase News",
@@ -12119,10 +12119,10 @@
    "country": "Hong Kong",
    "region": "China",
    "website": "https://www.etnet.com.hk",
-   "status": "ok",
-   "feed": "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Ming Pao",
@@ -12182,7 +12182,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Hong Kong Economic Journal",
@@ -12452,7 +12452,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Tonghuashun Finance",
@@ -12492,7 +12492,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 520"
   },
   {
    "name": "Orange News",
@@ -12582,7 +12582,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Jornal Tribuna de Macau",
@@ -12632,7 +12632,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Caixin",
@@ -12662,7 +12662,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "China.com",
@@ -12802,7 +12802,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Eastday",
@@ -13032,7 +13032,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Science and Technology Daily",
@@ -13052,7 +13052,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Yangcheng Evening News",
@@ -13102,7 +13102,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Qingdao News",
@@ -13292,7 +13292,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Zhitong Finance",
@@ -13352,7 +13352,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "GeekPark",
@@ -13642,7 +13642,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Qianlong (Beijing)",
@@ -14052,7 +14052,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Sichuan Radio and Television",
@@ -14312,7 +14312,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Fujian Daily",
@@ -14632,7 +14632,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "MENET",
@@ -14682,7 +14682,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Dute News (Shenzhen)",
@@ -14862,7 +14862,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Zhengguan News",
@@ -14992,7 +14992,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage timeout"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "IOL (Independent Online)",
@@ -15000,8 +15000,8 @@
    "region": "Africa",
    "website": "https://iol.co.za",
    "status": "ok",
-   "feed": "https://iol.co.za/rss/",
-   "how": "link-tag",
+   "feed": "https://iol.co.za/rss",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -15082,7 +15082,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "TimesLIVE",
@@ -15102,7 +15102,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Daily Post",
@@ -15419,10 +15419,10 @@
    "country": "Somalia",
    "region": "Africa",
    "website": "https://www.caasimada.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.caasimada.net/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Al Chourouk",
@@ -15512,7 +15512,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Daily Trust",
@@ -15541,7 +15541,7 @@
    "website": "https://leadership.ng",
    "status": "ok",
    "feed": "https://leadership.ng/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -15549,10 +15549,10 @@
    "country": "Namibia",
    "region": "Africa",
    "website": "https://namibian.com.na",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://namibian.com.na/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Briefly",
@@ -15581,7 +15581,7 @@
    "website": "https://tribuneonlineng.com",
    "status": "ok",
    "feed": "https://tribuneonlineng.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -15622,7 +15622,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Maroela Media",
@@ -15652,7 +15652,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Dakaractu",
@@ -15692,7 +15692,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Senenews",
@@ -15712,7 +15712,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Africaguinée",
@@ -15721,7 +15721,7 @@
    "website": "https://www.africaguinee.com",
    "status": "ok",
    "feed": "https://www.africaguinee.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -15729,10 +15729,10 @@
    "country": "Tunisia",
    "region": "Africa",
    "website": "https://www.babnet.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.babnet.net/feed.php",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Cape Town ETC",
@@ -15752,7 +15752,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Défi Media",
@@ -15779,10 +15779,10 @@
    "country": "Burkina Faso",
    "region": "Africa",
    "website": "https://lefaso.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://lefaso.net/spip.php?page=backend",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Mwananchi",
@@ -15792,7 +15792,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Sunday World",
@@ -15812,7 +15812,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Actualité.cd",
@@ -15820,7 +15820,7 @@
    "region": "Africa",
    "website": "https://actualite.cd",
    "status": "ok",
-   "feed": "https://actualite.cd/feed/",
+   "feed": "https://actualite.cd/rss.xml",
    "how": "pattern",
    "reason": ""
   },
@@ -15842,7 +15842,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Sudan Akhbar",
@@ -15951,7 +15951,7 @@
    "website": "https://actucameroun.com",
    "status": "ok",
    "feed": "https://actucameroun.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16000,7 +16000,7 @@
    "region": "Africa",
    "website": "https://www.elbilad.net",
    "status": "ok",
-   "feed": "https://www.elbilad.net/feed/",
+   "feed": "https://www.elbilad.net/feed",
    "how": "pattern",
    "reason": ""
   },
@@ -16059,10 +16059,10 @@
    "country": "Tunisia",
    "region": "Africa",
    "website": "https://www.tunisienumerique.com",
-   "status": "ok",
-   "feed": "https://www.tunisienumerique.com/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Guinéematin",
@@ -16079,10 +16079,10 @@
    "country": "Tanzania",
    "region": "Africa",
    "website": "https://dailynews.co.tz",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://dailynews.co.tz/rss",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Radio Algeria",
@@ -16100,7 +16100,7 @@
    "region": "Africa",
    "website": "https://telquel.ma",
    "status": "ok",
-   "feed": "https://telquel.ma/feed/",
+   "feed": "https://telquel.ma/feed",
    "how": "pattern",
    "reason": ""
   },
@@ -16122,7 +16122,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Al Akhbar",
@@ -16130,8 +16130,8 @@
    "region": "Africa",
    "website": "https://www.alakhbar.info",
    "status": "ok",
-   "feed": "https://www.alakhbar.info/latest/rss/",
-   "how": "link-tag",
+   "feed": "https://www.alakhbar.info/rss",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16152,7 +16152,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Wasat TV",
@@ -16162,7 +16162,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "IGFM (Groupe Futurs Médias)",
@@ -16172,7 +16172,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Linfodrome",
@@ -16190,8 +16190,8 @@
    "region": "Africa",
    "website": "https://www.lexpress.mg",
    "status": "ok",
-   "feed": "https://www.lexpress.mg/feeds/posts/default",
-   "how": "link-tag",
+   "feed": "https://www.lexpress.mg/rss.xml",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16259,10 +16259,10 @@
    "country": "Mauritania",
    "region": "Africa",
    "website": "https://saharamedias.net",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://saharamedias.net/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Pindula",
@@ -16272,7 +16272,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 403"
+   "reason": "homepage HTTP 426"
   },
   {
    "name": "Republic of Togo",
@@ -16300,8 +16300,8 @@
    "region": "Africa",
    "website": "https://www.kenyan-post.com",
    "status": "ok",
-   "feed": "https://www.kenyan-post.com/feeds/posts/default",
-   "how": "link-tag",
+   "feed": "https://www.kenyan-post.com/rss.xml",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16330,7 +16330,7 @@
    "region": "Africa",
    "website": "https://nilepost.co.ug",
    "status": "ok",
-   "feed": "https://nilepost.co.ug/feed/",
+   "feed": "https://nilepost.co.ug/feed",
    "how": "pattern",
    "reason": ""
   },
@@ -16359,10 +16359,10 @@
    "country": "Zimbabwe",
    "region": "Africa",
    "website": "https://www.thezimbabwean.co",
-   "status": "ok",
-   "feed": "https://www.thezimbabwean.co/feed/",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "Midi Madagasikara",
@@ -16389,10 +16389,10 @@
    "country": "Mauritania",
    "region": "Africa",
    "website": "https://cridem.org",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://cridem.org/rss/actualites.xml",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Agence ivoirienne de presse",
@@ -16439,10 +16439,10 @@
    "country": "Algeria",
    "region": "Africa",
    "website": "https://algerie-eco.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://algerie-eco.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Burkina 24",
@@ -16472,7 +16472,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage timeout"
   },
   {
    "name": "News Diggers!",
@@ -16489,10 +16489,10 @@
    "country": "Eswatini",
    "region": "Africa",
    "website": "https://times.co.sz",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://times.co.sz/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Angonotícias",
@@ -16551,7 +16551,7 @@
    "website": "https://assarih.com",
    "status": "ok",
    "feed": "https://assarih.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16582,7 +16582,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Umuryango",
@@ -16702,17 +16702,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage HTTP 503"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Correio da Kianda",
    "country": "Angola",
    "region": "Africa",
    "website": "https://correiokianda.info",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://correiokianda.info/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "La Nouvelle Chaîne Ivoirienne",
@@ -16812,7 +16812,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "ITWeb",
@@ -16842,7 +16842,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "BellaNaija",
@@ -16871,7 +16871,7 @@
    "website": "https://techcabal.com",
    "status": "ok",
    "feed": "https://techcabal.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -16890,8 +16890,8 @@
    "region": "Africa",
    "website": "https://www.agenceecofin.com",
    "status": "ok",
-   "feed": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
-   "how": "link-tag",
+   "feed": "https://www.agenceecofin.com/feed/",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17019,10 +17019,10 @@
    "country": "Algeria",
    "region": "Africa",
    "website": "https://www.lesoirdalgerie.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://www.lesoirdalgerie.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Voice of Nigeria",
@@ -17082,7 +17082,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "FIJ (Foundation for Investigative Journalism)",
@@ -17092,7 +17092,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "George Herald",
@@ -17119,20 +17119,20 @@
    "country": "Kenya",
    "region": "Africa",
    "website": "https://tech-ish.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://tech-ish.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Voice of the Cape",
    "country": "South Africa",
    "region": "Africa",
    "website": "https://vocfm.co.za",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://vocfm.co.za/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Witness",
@@ -17172,17 +17172,17 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "FrontPage Africa",
    "country": "Liberia",
    "region": "Africa",
    "website": "https://frontpageafricaonline.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://frontpageafricaonline.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Liberian Observer",
@@ -17212,7 +17212,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "Alwihda Info",
@@ -17259,10 +17259,10 @@
    "country": "Benin",
    "region": "Africa",
    "website": "https://www.24haubenin.info",
-   "status": "ok",
-   "feed": "https://www.24haubenin.info/spip.php?page=backend",
-   "how": "link-tag",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "A Nação",
@@ -17279,10 +17279,10 @@
    "country": "Sao Tome and Principe",
    "region": "Africa",
    "website": "https://www.telanon.info",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 503"
+   "status": "ok",
+   "feed": "https://www.telanon.info/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Sudan Tribune",
@@ -17322,7 +17322,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage fetch failed"
   },
   {
    "name": "CEO East Africa",
@@ -17339,10 +17339,10 @@
    "country": "Senegal",
    "region": "Africa",
    "website": "https://www.financialafrik.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.financialafrik.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Seychelles News Agency",
@@ -17359,10 +17359,10 @@
    "country": "Malawi",
    "region": "Africa",
    "website": "https://www.maravipost.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.maravipost.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "ActuNiger",
@@ -17391,7 +17391,7 @@
    "website": "https://economist.com.na",
    "status": "ok",
    "feed": "https://economist.com.na/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17429,10 +17429,10 @@
    "country": "Botswana",
    "region": "Africa",
    "website": "https://thevoicebw.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage HTTP 403"
+   "status": "ok",
+   "feed": "https://thevoicebw.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Tchadinfos",
@@ -17449,20 +17449,20 @@
    "country": "Lesotho",
    "region": "Africa",
    "website": "https://lestimes.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage timeout"
+   "status": "ok",
+   "feed": "https://lestimes.com/?feed=rss2",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Seychelles Broadcasting Corporation",
    "country": "Seychelles",
    "region": "Africa",
    "website": "https://sbc.sc",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.sbc.sc/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Foroyaa",
@@ -17472,7 +17472,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "homepage fetch failed"
+   "reason": "no feed link or pattern matched"
   },
   {
    "name": "STP-Press",
@@ -17539,20 +17539,20 @@
    "country": "Djibouti",
    "region": "Africa",
    "website": "https://rtd.dj",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://rtd.dj/rss.xml",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "The Calabash Newspaper",
    "country": "Sierra Leone",
    "region": "Africa",
    "website": "https://thecalabashnewspaper.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://thecalabashnewspaper.com/feed",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Journal de Bangui",
@@ -17570,8 +17570,8 @@
    "region": "Africa",
    "website": "https://www.habarizacomores.com",
    "status": "ok",
-   "feed": "https://www.habarizacomores.com/feeds/posts/default",
-   "how": "link-tag",
+   "feed": "https://www.habarizacomores.com/rss.xml",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17601,7 +17601,7 @@
    "website": "https://oubanguimedias.com",
    "status": "ok",
    "feed": "https://oubanguimedias.com/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17619,10 +17619,10 @@
    "country": "Djibouti",
    "region": "Africa",
    "website": "https://www.adi.dj",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://www.adi.dj/rss",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Agência de Notícias da Guiné (ANG)",
@@ -17652,7 +17652,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "O Democrata",
@@ -17672,7 +17672,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "The Sierra Leone Telegraph",
@@ -17709,20 +17709,20 @@
    "country": "Burundi",
    "region": "Africa",
    "website": "https://isanganiro.org",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://isanganiro.org/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Vox Congo",
    "country": "Republic of the Congo",
    "region": "Africa",
    "website": "https://www.vox.cg",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.vox.cg/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "SOICO",
@@ -17759,10 +17759,10 @@
    "country": "South Sudan",
    "region": "Africa",
    "website": "https://pachodo.org",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://pachodo.org/?format=feed&amp;type=rss",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Burundi AGnews",
@@ -17802,7 +17802,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "2M",
@@ -17829,10 +17829,10 @@
    "country": "Tunisia",
    "region": "Africa",
    "website": "https://www.leconomistemaghrebin.com",
-   "status": "ok",
-   "feed": "https://www.leconomistemaghrebin.com/feed/",
-   "how": "pattern",
-   "reason": ""
+   "status": "failed",
+   "feed": "",
+   "how": "",
+   "reason": "homepage timeout"
   },
   {
    "name": "Les Inspirations Éco",
@@ -17849,20 +17849,20 @@
    "country": "Morocco",
    "region": "Africa",
    "website": "https://www.challenge.ma",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://www.challenge.ma/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "HealthTimes",
    "country": "Zimbabwe",
    "region": "Africa",
    "website": "https://healthtimes.co.zw",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://healthtimes.co.zw/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Proshare",
@@ -17872,7 +17872,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Engineering News",
@@ -17882,7 +17882,7 @@
    "status": "failed",
    "feed": "",
    "how": "",
-   "reason": "no feed link or pattern matched"
+   "reason": "homepage HTTP 403"
   },
   {
    "name": "Health-e News",
@@ -17891,7 +17891,7 @@
    "website": "https://health-e.org.za",
    "status": "ok",
    "feed": "https://health-e.org.za/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17901,7 +17901,7 @@
    "website": "https://bhekisisa.org",
    "status": "ok",
    "feed": "https://bhekisisa.org/feed/",
-   "how": "link-tag",
+   "how": "pattern",
    "reason": ""
   },
   {
@@ -17909,10 +17909,10 @@
    "country": "Nigeria",
    "region": "Africa",
    "website": "https://nigeriahealthwatch.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://nigeriahealthwatch.com/feed/",
+   "how": "pattern",
+   "reason": ""
   },
   {
    "name": "Spotlight",
@@ -17939,10 +17939,10 @@
    "country": "Nigeria",
    "region": "Africa",
    "website": "https://africanhealthreport.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "homepage fetch failed"
+   "status": "ok",
+   "feed": "https://africanhealthreport.com/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Ecofin Agency",
@@ -17969,10 +17969,10 @@
    "country": "Nigeria",
    "region": "Africa",
    "website": "https://pharmanewsonline.com",
-   "status": "failed",
-   "feed": "",
-   "how": "",
-   "reason": "no feed link or pattern matched"
+   "status": "ok",
+   "feed": "https://pharmanewsonline.com/comments/feed/",
+   "how": "link-tag",
+   "reason": ""
   },
   {
    "name": "Finances News Hebdo",

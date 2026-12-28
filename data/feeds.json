@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T22:54:59.749Z",
- "count": 775,
+ "generatedAt": "2026-12-28T09:30:27.798Z",
+ "count": 848,
  "feeds": [
   {
    "name": "Sada El Balad",
@@ -10,19 +10,25 @@
   },
   {
    "name": "Veto Gate",
-   "url": "https://www.vetogate.com/rss.aspx",
+   "url": "https://www.vetogate.com/rss",
    "country": "Egypt",
    "region": "Egypt"
   },
   {
    "name": "El Osboa",
-   "url": "https://www.elaosboa.com/feed",
+   "url": "https://www.elaosboa.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
   {
    "name": "Ahl Masr News",
    "url": "https://ahlmasrnews.com/sitemap.xml",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al-Manassa",
+   "url": "https://manassa.news/rss.xml",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -75,6 +81,12 @@
    "region": "Egypt"
   },
   {
+   "name": "El Gam3a News",
+   "url": "https://elgam3anews.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Medical Swift",
    "url": "https://medical-swift.com/feed/",
    "country": "Egypt",
@@ -105,8 +117,32 @@
    "region": "Egypt"
   },
   {
+   "name": "Azza Press",
+   "url": "https://azzapress.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Nogoum Masrya",
+   "url": "https://www.ngmisr.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al Wijha 24",
+   "url": "https://alwijha24.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Hodhod News",
+   "url": "https://hodhodnews.net/feed",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -129,6 +165,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Madania News",
+   "url": "https://madanianews.net/?feed=rss2",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Egypt Independent",
    "url": "https://www.egyptindependent.com/feed/",
    "country": "Egypt",
@@ -143,6 +185,12 @@
   {
    "name": "El Gomhuria",
    "url": "https://algomhuria.gomhuriaonline.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al-Ahaly",
+   "url": "https://alahalygate.com/feed",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -165,6 +213,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Petro Masr News",
+   "url": "https://www.petromasrnews.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Awatany",
    "url": "https://www.awatany.com/feed/",
    "country": "Egypt",
@@ -177,14 +231,26 @@
    "region": "Egypt"
   },
   {
+   "name": "Sada Misr",
+   "url": "https://sadamisr.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "ICT Business",
    "url": "https://ictbusiness.org/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
   {
-   "name": "Al Ahram Al Dawly",
-   "url": "https://alahramaldawly.com/feed/",
+   "name": "Misr Al An",
+   "url": "https://misralan.net/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Teb Today",
+   "url": "https://tebtoday.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -195,8 +261,20 @@
    "region": "Egypt"
   },
   {
+   "name": "Akhbar Al Gomhuria",
+   "url": "https://akhbaralgomhuria.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Bnok Online",
    "url": "https://www.bnokonline.com/rss",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "El Tahrir News",
+   "url": "https://eltahrirnews.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -213,14 +291,20 @@
    "region": "Egypt"
   },
   {
-   "name": "EG 24",
-   "url": "https://www.eg24.net/feed/",
+   "name": "Estedama News",
+   "url": "https://estedamanews.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
   {
    "name": "SNA Business",
    "url": "https://www.snabusiness.com/rss/iqtisad/rss.xml",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Akhbar El Saa",
+   "url": "https://akhbarelsaa.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -255,6 +339,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Egypt Oil & Gas",
+   "url": "https://egyptoil-gas.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Al Awda News",
    "url": "https://alawdanews.com/feed",
    "country": "Egypt",
@@ -263,6 +353,12 @@
   {
    "name": "Zawia3",
    "url": "https://zawia3.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Khabar w Khedma",
+   "url": "https://khabarwkhedma.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -281,6 +377,12 @@
   {
    "name": "Sout Al Omam",
    "url": "https://soutalomam.net/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "El Ghad News",
+   "url": "https://elghad.news/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -315,6 +417,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Akhbar El Nas El Youm",
+   "url": "https://www.akhbarelnaselyoum.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Bel Balady",
    "url": "https://belbalady.net/feed/",
    "country": "Egypt",
@@ -335,6 +443,18 @@
   {
    "name": "El Messa",
    "url": "https://almessa.gomhuriaonline.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al Raai Al Masry",
+   "url": "https://alraialmasryeg.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "El Nil News",
+   "url": "https://elnilnews.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -369,8 +489,20 @@
    "region": "Egypt"
   },
   {
+   "name": "El Yom News",
+   "url": "https://el-yomnews.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Nedaa El Watan",
    "url": "https://nedaelwatan.com/?format=feed&amp;type=rss",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Extera News",
+   "url": "https://exteranews.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -394,7 +526,7 @@
   },
   {
    "name": "El Ahly El Youm",
-   "url": "https://elahlyelyom.net/feed/",
+   "url": "https://elahlyelyom.net/feed/rss/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -435,8 +567,32 @@
    "region": "Egypt"
   },
   {
+   "name": "El Watan El Youm",
+   "url": "https://elwatanelyoum.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "C News Arab",
    "url": "https://www.cnewsarab.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al Alam Al An",
+   "url": "https://www.alalamalan.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Al Dawla 24",
+   "url": "https://aldawla24.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Hadith Watan",
+   "url": "https://hadithwatan.com/feed",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -453,8 +609,26 @@
    "region": "Egypt"
   },
   {
+   "name": "Al Majd News",
+   "url": "https://almajdnews.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Ghad News",
    "url": "https://www.ghadnews.net/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "El Hayat News",
+   "url": "https://www.elhayatnews.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Mersal News",
+   "url": "https://mersalnews.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -473,6 +647,18 @@
   {
    "name": "Misr Al Balad",
    "url": "https://misralbalad.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Akhbar El Sabah",
+   "url": "https://akhbarelsabah.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "As3ar Al Youm",
+   "url": "https://as3arlyoum.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -521,6 +707,12 @@
   {
    "name": "Hurghada Today",
    "url": "https://hurghada-today.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Aqari Post",
+   "url": "https://aqaripost.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -585,12 +777,6 @@
    "region": "Egypt"
   },
   {
-   "name": "Economy Trend",
-   "url": "https://economy-trend.com/feed/",
-   "country": "Egypt",
-   "region": "Egypt"
-  },
-  {
    "name": "City Money 24",
    "url": "https://citymoney24.com/rss",
    "country": "Egypt",
@@ -599,6 +785,12 @@
   {
    "name": "Economy Live",
    "url": "https://economy-live.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Egypt Health Gate",
+   "url": "https://egypthealthgate.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -621,14 +813,20 @@
    "region": "Egypt"
   },
   {
-   "name": "El Watan El Masry",
-   "url": "https://elwatanelmasry.com/feed/",
+   "name": "Cairo Press",
+   "url": "https://cairopresseg.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
   {
-   "name": "Journal Teb",
-   "url": "https://journalteb.com/feed/",
+   "name": "Parliament Economic",
+   "url": "https://parliamenteconomic.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "El Watan El Masry",
+   "url": "https://elwatanelmasry.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -639,8 +837,20 @@
    "region": "Egypt"
   },
   {
+   "name": "El Bayan El Masry",
+   "url": "https://www.elbayanelmasry.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Mega Masr News",
    "url": "https://megamasr.news/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Oil News Agency",
+   "url": "https://www.oilnewsagency.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -663,6 +873,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Hawaa",
+   "url": "https://hawaamagazine.com/posts.atom",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Akhbar Al Estethmar El Yom",
    "url": "https://www.akhbaralestethmarelyom.com/feed",
    "country": "Egypt",
@@ -681,6 +897,12 @@
    "region": "Egypt"
   },
   {
+   "name": "Teb El Youm",
+   "url": "https://tebelyoum.net/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
    "name": "Aswaq News",
    "url": "https://www.aswaqnewseg.com/feed/",
    "country": "Egypt",
@@ -695,6 +917,24 @@
   {
    "name": "Business Elite News",
    "url": "https://businesselitenews.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Business Bel Arabi",
+   "url": "https://businessbelarabi.com/feed/",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Sada Al Taqa",
+   "url": "https://sadaaltaqa.com/feed",
+   "country": "Egypt",
+   "region": "Egypt"
+  },
+  {
+   "name": "Business Monthly (AmCham Egypt)",
+   "url": "https://businessmonthlyeg.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -723,8 +963,8 @@
    "region": "Egypt"
   },
   {
-   "name": "Business in Egypt",
-   "url": "https://businessinegypt.com/feed/",
+   "name": "Egy Economy",
+   "url": "https://egyeconomy.com/feed/",
    "country": "Egypt",
    "region": "Egypt"
   },
@@ -771,12 +1011,6 @@
    "region": "Gulf"
   },
   {
-   "name": "Sabq",
-   "url": "https://sabq.org/api/rss/articles",
-   "country": "Saudi Arabia",
-   "region": "Gulf"
-  },
-  {
    "name": "Okaz",
    "url": "https://www.okaz.com.sa/rss/all.xml",
    "country": "Saudi Arabia",
@@ -814,26 +1048,32 @@
   },
   {
    "name": "Al Roya",
-   "url": "https://alroya.om/rss/category/all",
+   "url": "https://alroya.om/rss",
    "country": "Oman",
    "region": "Gulf"
   },
   {
-   "name": "Time Out Dubai",
-   "url": "https://www.timeoutdubai.com/feed",
-   "country": "UAE",
+   "name": "I Love Qatar",
+   "url": "https://www.iloveqatar.net/feed/rss/",
+   "country": "Qatar",
    "region": "Gulf"
   },
   {
-   "name": "The Daily Tribune – News of Bahrain",
-   "url": "https://www.newsofbahrain.com/rss/en.xml",
-   "country": "Bahrain",
+   "name": "The Times Kuwait",
+   "url": "https://timeskuwait.com/feed/",
+   "country": "Kuwait",
    "region": "Gulf"
   },
   {
    "name": "Altibbi",
    "url": "https://altibbi.com/rss/editorial",
    "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Arab News",
+   "url": "https://www.arabnews.com/rss",
+   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -846,12 +1086,6 @@
    "name": "Asharq News",
    "url": "https://asharq.com/rss.xml",
    "country": "Saudi Arabia",
-   "region": "Gulf"
-  },
-  {
-   "name": "Al-Araby Al-Jadeed",
-   "url": "https://www.alaraby.co.uk/rss",
-   "country": "Qatar",
    "region": "Gulf"
   },
   {
@@ -903,6 +1137,12 @@
    "region": "Gulf"
   },
   {
+   "name": "Al Wahda News",
+   "url": "https://alwahdanews.ae/feed",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
    "name": "Kuwait Up2Date",
    "url": "https://www.kuwaitup2date.com/feed/",
    "country": "Kuwait",
@@ -927,15 +1167,21 @@
    "region": "Gulf"
   },
   {
-   "name": "Time Out Doha",
-   "url": "https://www.timeoutdoha.com/feed",
-   "country": "Qatar",
-   "region": "Gulf"
-  },
-  {
    "name": "Shuoon Omania",
    "url": "https://shuoon.om/?feed=rss2",
    "country": "Oman",
+   "region": "Gulf"
+  },
+  {
+   "name": "The Arabian Stories",
+   "url": "https://www.thearabianstories.com/feed/",
+   "country": "Oman",
+   "region": "Gulf"
+  },
+  {
+   "name": "Marhaba",
+   "url": "https://marhaba.qa/feed/",
+   "country": "Qatar",
    "region": "Gulf"
   },
   {
@@ -963,20 +1209,14 @@
    "region": "Gulf"
   },
   {
-   "name": "AGBI",
-   "url": "https://www.agbi.com/feed/",
-   "country": "UAE",
-   "region": "Gulf"
-  },
-  {
-   "name": "Time Out Abu Dhabi",
-   "url": "https://www.timeoutabudhabi.com/feed",
-   "country": "UAE",
-   "region": "Gulf"
-  },
-  {
    "name": "Al Muraba Net",
    "url": "https://www.almuraba.net/feed/",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Nabd Med",
+   "url": "https://nabd.med.sa/feed/",
    "country": "Saudi Arabia",
    "region": "Gulf"
   },
@@ -993,15 +1233,15 @@
    "region": "Gulf"
   },
   {
-   "name": "Time Out Bahrain",
-   "url": "https://www.timeoutbahrain.com/feed",
-   "country": "Bahrain",
-   "region": "Gulf"
-  },
-  {
    "name": "Al Sabla News",
    "url": "https://alsablanews.com/feed",
    "country": "Oman",
+   "region": "Gulf"
+  },
+  {
+   "name": "Elaph",
+   "url": "https://elaph.com/feed",
+   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -1071,9 +1311,9 @@
    "region": "Gulf"
   },
   {
-   "name": "Hotelier Middle East",
-   "url": "https://www.hoteliermiddleeast.com/feed",
-   "country": "UAE",
+   "name": "Crimes and Courts",
+   "url": "https://cckwt.cc/feed/",
+   "country": "Kuwait",
    "region": "Gulf"
   },
   {
@@ -1095,9 +1335,21 @@
    "region": "Gulf"
   },
   {
+   "name": "BizBahrain",
+   "url": "https://www.bizbahrain.com/feed/",
+   "country": "Bahrain",
+   "region": "Gulf"
+  },
+  {
    "name": "Virgin Radio Oman",
    "url": "https://virginradiooman.com/feed/",
    "country": "Oman",
+   "region": "Gulf"
+  },
+  {
+   "name": "Al Forqan",
+   "url": "https://al-forqan.net/feed/",
+   "country": "Kuwait",
    "region": "Gulf"
   },
   {
@@ -1113,33 +1365,21 @@
    "region": "Gulf"
   },
   {
-   "name": "Caterer Middle East",
-   "url": "https://www.caterermiddleeast.com/feed",
-   "country": "UAE",
-   "region": "Gulf"
-  },
-  {
    "name": "Campaign Middle East",
    "url": "https://campaignme.com/feed/",
    "country": "UAE",
    "region": "Gulf"
   },
   {
-   "name": "Oil & Gas Middle East",
-   "url": "https://www.oilandgasmiddleeast.com/feed",
-   "country": "UAE",
+   "name": "Al Sawt News",
+   "url": "https://www.alsawtnews.com/feed/",
+   "country": "Oman",
    "region": "Gulf"
   },
   {
    "name": "Oman Magazine",
    "url": "https://omanmagazine.com/feed/",
    "country": "Oman",
-   "region": "Gulf"
-  },
-  {
-   "name": "Time Out Jeddah",
-   "url": "https://www.timeoutjeddah.com/feed",
-   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -1152,12 +1392,6 @@
    "name": "Al Eqtisadyah",
    "url": "https://aleqtisadyah.com/rss.xml",
    "country": "Kuwait",
-   "region": "Gulf"
-  },
-  {
-   "name": "Logistics Middle East",
-   "url": "https://www.logisticsmiddleeast.com/feed",
-   "country": "UAE",
    "region": "Gulf"
   },
   {
@@ -1176,6 +1410,24 @@
    "name": "Sarahah News",
    "url": "https://www.sra7h.com/feed/",
    "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Ajman News",
+   "url": "https://ajmannews.ae/rss/news.php",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Makkah News",
+   "url": "https://www.makkahnews.sa/feed",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "TahawulTech",
+   "url": "https://www.tahawultech.com/feed/",
+   "country": "UAE",
    "region": "Gulf"
   },
   {
@@ -1209,12 +1461,6 @@
    "region": "Gulf"
   },
   {
-   "name": "Aviation Business Middle East",
-   "url": "https://www.aviationbusinessme.com/feed",
-   "country": "UAE",
-   "region": "Gulf"
-  },
-  {
    "name": "Wahh News",
    "url": "https://wahhnews.com/?feed=rss2",
    "country": "Saudi Arabia",
@@ -1227,8 +1473,8 @@
    "region": "Gulf"
   },
   {
-   "name": "Time Out Riyadh",
-   "url": "https://www.timeoutriyadh.com/feed",
+   "name": "iSaudi News",
+   "url": "https://isaudinews.com/feed/",
    "country": "Saudi Arabia",
    "region": "Gulf"
   },
@@ -1236,12 +1482,6 @@
    "name": "Al Kifah News",
    "url": "https://alkifahnews.com/feed",
    "country": "Saudi Arabia",
-   "region": "Gulf"
-  },
-  {
-   "name": "Construction Week",
-   "url": "https://www.constructionweekonline.com/feed",
-   "country": "UAE",
    "region": "Gulf"
   },
   {
@@ -1260,6 +1500,18 @@
    "name": "Abariq News",
    "url": "https://abariqnews.com/feed/",
    "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Q8 Press",
+   "url": "https://q8-press.com/feed/",
+   "country": "Kuwait",
+   "region": "Gulf"
+  },
+  {
+   "name": "The UAE Times",
+   "url": "https://theuaetimes.ae/feed/",
+   "country": "UAE",
    "region": "Gulf"
   },
   {
@@ -1299,9 +1551,21 @@
    "region": "Gulf"
   },
   {
+   "name": "Al Khafji News",
+   "url": "https://www.alkhafji.news/feed/",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
    "name": "GEC Newswire",
    "url": "https://gecnewswire.com/feed/",
    "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Al Tijara Magazine",
+   "url": "https://altijaramagazine.com/feed/",
+   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -1319,6 +1583,12 @@
   {
    "name": "Economy Middle East",
    "url": "https://economymiddleeast.com/web-stories/feed/",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Middle East Construction News",
+   "url": "https://meconstructionnews.com/feed",
    "country": "UAE",
    "region": "Gulf"
   },
@@ -1365,9 +1635,9 @@
    "region": "Gulf"
   },
   {
-   "name": "Utilities Middle East",
-   "url": "https://www.utilities-me.com/feed",
-   "country": "UAE",
+   "name": "Taajel",
+   "url": "https://www.taajel.net/rss.xml",
+   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -1379,12 +1649,6 @@
   {
    "name": "Circle Live News",
    "url": "https://circlelivenews.com/feed/",
-   "country": "UAE",
-   "region": "Gulf"
-  },
-  {
-   "name": "Fintech News Middle East",
-   "url": "https://fintechnews.ae/feed/",
    "country": "UAE",
    "region": "Gulf"
   },
@@ -1419,9 +1683,21 @@
    "region": "Gulf"
   },
   {
+   "name": "Al Dstoor News",
+   "url": "https://al-dstoornews.com/feed",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
    "name": "Daily Economic Post",
    "url": "https://dailyeconomicpost.com/feed/",
    "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Emirates Reporter",
+   "url": "https://emiratesreporter.com/feed/",
+   "country": "UAE",
    "region": "Gulf"
   },
   {
@@ -1437,15 +1713,21 @@
    "region": "Gulf"
   },
   {
-   "name": "Rabea News",
-   "url": "https://www.rabeanews.com/feed",
-   "country": "Saudi Arabia",
-   "region": "Gulf"
-  },
-  {
    "name": "Khaleej Morning",
    "url": "https://www.khaleejmorning.com/feed/",
    "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Business Magazine UAE",
+   "url": "https://businessmagazineuae.com/feed/",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Naffaj News",
+   "url": "https://naffajnews.com/feed/",
+   "country": "Saudi Arabia",
    "region": "Gulf"
   },
   {
@@ -1457,6 +1739,18 @@
   {
    "name": "GCC Tender News",
    "url": "https://gcctendernews.com/feed/",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Barq News 24",
+   "url": "https://barqnews-24.com/feed/",
+   "country": "Saudi Arabia",
+   "region": "Gulf"
+  },
+  {
+   "name": "Saudi Times",
+   "url": "https://sauditimesonline.com/feed/",
    "country": "Saudi Arabia",
    "region": "Gulf"
   },
@@ -1473,8 +1767,26 @@
    "region": "Gulf"
   },
   {
+   "name": "News Middle East",
+   "url": "https://newsmiddleeast.ae/feed/",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
    "name": "The Business Year",
    "url": "https://thebusinessyear.com/feed/",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "Food Business Gulf & Middle East",
+   "url": "https://foodbusinessgulf.com/feed/",
+   "country": "UAE",
+   "region": "Gulf"
+  },
+  {
+   "name": "The Arab Hospital Magazine",
+   "url": "https://www.thearabhospital.com/feed/",
    "country": "UAE",
    "region": "Gulf"
   },
@@ -1647,9 +1959,21 @@
    "region": "Europe"
   },
   {
+   "name": "actu.fr",
+   "url": "https://actu.fr/rss.xml",
+   "country": "France",
+   "region": "Europe"
+  },
+  {
    "name": "Nova.rs",
    "url": "https://nova.rs/feed/",
    "country": "Serbia",
+   "region": "Europe"
+  },
+  {
+   "name": "Daily Mail",
+   "url": "https://www.dailymail.com/ushome/index.rss",
+   "country": "United Kingdom",
    "region": "Europe"
   },
   {
@@ -1661,18 +1985,6 @@
   {
    "name": "The Independent",
    "url": "https://www.independent.co.uk/us/rss",
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "name": "The Sun",
-   "url": "https://www.thesun.co.uk/feed/",
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "name": "Daily Mirror",
-   "url": "https://www.mirror.co.uk/rss.xml",
    "country": "United Kingdom",
    "region": "Europe"
   },
@@ -1709,12 +2021,6 @@
   {
    "name": "tagesschau.de",
    "url": "https://www.tagesschau.de/index~atom.xml",
-   "country": "Germany",
-   "region": "Europe"
-  },
-  {
-   "name": "Frankfurter Allgemeine Zeitung",
-   "url": "https://www.faz.net/rss/aktuell/",
    "country": "Germany",
    "region": "Europe"
   },
@@ -1935,6 +2241,12 @@
    "region": "Europe"
   },
   {
+   "name": "Obozrevatel",
+   "url": "https://www.obozrevatel.com/ukr/api/media/out/rss/lastnews.xml",
+   "country": "Ukraine",
+   "region": "Europe"
+  },
+  {
    "name": "HotNews",
    "url": "https://hotnews.ro/feed",
    "country": "Romania",
@@ -1959,12 +2271,6 @@
    "region": "Europe"
   },
   {
-   "name": "Klix.ba",
-   "url": "https://www.klix.ba/rss",
-   "country": "Bosnia and Herzegovina",
-   "region": "Europe"
-  },
-  {
    "name": "Berliner Zeitung",
    "url": "https://www.berliner-zeitung.de/feed/rss/",
    "country": "Germany",
@@ -1983,12 +2289,6 @@
    "region": "Europe"
   },
   {
-   "name": "Rzeczpospolita",
-   "url": "https://www.rp.pl/rss_main",
-   "country": "Poland",
-   "region": "Europe"
-  },
-  {
    "name": "24.hu",
    "url": "https://24.hu/feed/",
    "country": "Hungary",
@@ -2002,7 +2302,7 @@
   },
   {
    "name": "The New Voice of Ukraine",
-   "url": "https://nv.ua/ukr/rss/all.xml",
+   "url": "https://nv.ua/rss/all.xml",
    "country": "Ukraine",
    "region": "Europe"
   },
@@ -2139,15 +2439,15 @@
    "region": "Europe"
   },
   {
-   "name": "Ziare.com",
-   "url": "https://ziare.com/rss/breaking_news.xml",
-   "country": "Romania",
-   "region": "Europe"
-  },
-  {
    "name": "TF1 info",
    "url": "https://www.tf1info.fr/feeds/rss-une.xml",
    "country": "France",
+   "region": "Europe"
+  },
+  {
+   "name": "Correio da Manhã",
+   "url": "https://www.cmjornal.pt/rss",
+   "country": "Portugal",
    "region": "Europe"
   },
   {
@@ -2160,18 +2460,6 @@
    "name": "Metro",
    "url": "https://metro.co.uk/feed/",
    "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "name": "Evening Standard",
-   "url": "https://www.standard.co.uk/rss",
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "name": "Interfax",
-   "url": "https://www.interfax.ru/rss",
-   "country": "Russia",
    "region": "Europe"
   },
   {
@@ -2301,6 +2589,12 @@
    "region": "Europe"
   },
   {
+   "name": "Jornal de Negócios",
+   "url": "https://www.jornaldenegocios.pt/rss",
+   "country": "Portugal",
+   "region": "Europe"
+  },
+  {
    "name": "BalkanWeb",
    "url": "https://www.balkanweb.com/feed/",
    "country": "Albania",
@@ -2328,12 +2622,6 @@
    "name": "cash",
    "url": "https://www.cash.ch/rss-article.xml",
    "country": "Switzerland",
-   "region": "Europe"
-  },
-  {
-   "name": "Noi.md",
-   "url": "https://noi.md/feed/",
-   "country": "Moldova",
    "region": "Europe"
   },
   {
@@ -2409,6 +2697,12 @@
    "region": "Europe"
   },
   {
+   "name": "San Marino RTV",
+   "url": "https://sanmarinortv.sm/rss.xml",
+   "country": "San Marino",
+   "region": "Europe"
+  },
+  {
    "name": "Läkartidningen",
    "url": "https://lakartidningen.se/feed/",
    "country": "Sweden",
@@ -2439,18 +2733,6 @@
    "region": "Europe"
   },
   {
-   "name": "Vademecum",
-   "url": "https://vademec.ru/rss",
-   "country": "Russia",
-   "region": "Europe"
-  },
-  {
-   "name": "New Statesman",
-   "url": "https://www.newstatesman.com/feed",
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
    "name": "Pulse Today",
    "url": "https://www.pulsetoday.co.uk/feed/",
    "country": "United Kingdom",
@@ -2466,6 +2748,12 @@
    "name": "Nursing Times",
    "url": "https://www.nursingtimes.net/feed/",
    "country": "United Kingdom",
+   "region": "Europe"
+  },
+  {
+   "name": "Pharmvestnik",
+   "url": "https://pharmvestnik.ru/rss.xml",
+   "country": "Russia",
    "region": "Europe"
   },
   {
@@ -2577,24 +2865,6 @@
    "region": "India"
   },
   {
-   "name": "The Indian Express",
-   "url": "https://indianexpress.com/feed/",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "News18",
-   "url": "https://www.news18.com/commonfeeds/v1/eng/rss/text.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "News18 Hindi",
-   "url": "https://hindi.news18.com/commonfeeds/v1/hin/rss/text.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
    "name": "The Hindu",
    "url": "https://www.thehindu.com/feeder/default.rss",
    "country": "India",
@@ -2631,12 +2901,6 @@
    "region": "India"
   },
   {
-   "name": "Sakshi",
-   "url": "https://www.sakshi.com/rss.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
    "name": "Mathrubhumi",
    "url": "https://www.mathrubhumi.com/sitemaps/mathrubhumi/rss",
    "country": "India",
@@ -2656,7 +2920,7 @@
   },
   {
    "name": "India TV",
-   "url": "https://api.indiatvnews.com/v3/hi/gp7naGtJSQrs9oi/rss/topstory",
+   "url": "https://www.indiatv.in/rss.xml",
    "country": "India",
    "region": "India"
   },
@@ -2697,12 +2961,6 @@
    "region": "India"
   },
   {
-   "name": "News18 Bangla",
-   "url": "https://bengali.news18.com/commonfeeds/v1/ben/rss/latest.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
    "name": "Webdunia",
    "url": "https://webdunia.com/rss/all.xml",
    "country": "India",
@@ -2723,12 +2981,6 @@
   {
    "name": "TV9 Bangla",
    "url": "https://tv9bangla.com/feed",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "News18 Kerala",
-   "url": "https://malayalam.news18.com/commonfeeds/v1/mal/rss/latest.xml",
    "country": "India",
    "region": "India"
   },
@@ -2771,12 +3023,6 @@
   {
    "name": "Sangbad Pratidin",
    "url": "https://www.sangbadpratidin.in/feed/",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "Kerala Kaumudi",
-   "url": "https://www.keralakaumudi.com/rss/topstories",
    "country": "India",
    "region": "India"
   },
@@ -2835,6 +3081,12 @@
    "region": "India"
   },
   {
+   "name": "Chandrika",
+   "url": "https://chandrikadaily.com/feed",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "TV9 Bharatvarsh",
    "url": "https://www.tv9hindi.com/feed/gn",
    "country": "India",
@@ -2843,12 +3095,6 @@
   {
    "name": "Zee Business",
    "url": "https://www.zeebiz.com/rss.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "Scroll",
-   "url": "https://feeds.feedburner.com/ScrollinArticles.rss",
    "country": "India",
    "region": "India"
   },
@@ -2877,6 +3123,12 @@
    "region": "India"
   },
   {
+   "name": "Sanjevani",
+   "url": "https://sanjevani.com/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "The News Minute",
    "url": "https://www.thenewsminute.com/feed/",
    "country": "India",
@@ -2897,12 +3149,6 @@
   {
    "name": "Swarajya",
    "url": "https://swarajyamag.com/feed/",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "TwentyFour News",
-   "url": "https://www.twentyfournews.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -2985,6 +3231,12 @@
    "region": "India"
   },
   {
+   "name": "Suryaa",
+   "url": "https://www.suryaa.com/rss",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "Janmabhumi",
    "url": "https://janmabhumi.in/feed/",
    "country": "India",
@@ -3009,12 +3261,6 @@
    "region": "India"
   },
   {
-   "name": "News18 Assam/North-East",
-   "url": "https://assam.news18.com/commonfeeds/v1/asm/rss/latest.xml",
-   "country": "India",
-   "region": "India"
-  },
-  {
    "name": "Frontline",
    "url": "https://frontline.thehindu.com/feeder/default.rss",
    "country": "India",
@@ -3022,7 +3268,7 @@
   },
   {
    "name": "YourStory",
-   "url": "https://yourstory.com/feed/",
+   "url": "https://yourstory.com/feed",
    "country": "India",
    "region": "India"
   },
@@ -3053,6 +3299,12 @@
   {
    "name": "The Sentinel",
    "url": "https://www.sentinelassam.com/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
+   "name": "Newslaundry",
+   "url": "https://www.newslaundry.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3118,7 +3370,7 @@
   },
   {
    "name": "NewsX",
-   "url": "https://newsx.com/feed/",
+   "url": "https://www.newsx.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3166,7 +3418,7 @@
   },
   {
    "name": "The Navhind Times",
-   "url": "https://navhindtimes.in/feed/",
+   "url": "https://navhindtimes.in/feed/rss/",
    "country": "India",
    "region": "India"
   },
@@ -3179,6 +3431,12 @@
   {
    "name": "Indian Defence News",
    "url": "https://www.indiandefensenews.in/feeds/posts/default",
+   "country": "India",
+   "region": "India"
+  },
+  {
+   "name": "Nagaland Post",
+   "url": "https://nagalandpost.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3249,8 +3507,20 @@
    "region": "India"
   },
   {
+   "name": "Nava Bharat",
+   "url": "https://navabharat.com/?feed=rss2",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "Tripura Times",
    "url": "https://tripuratimes.com/rss.xml",
+   "country": "India",
+   "region": "India"
+  },
+  {
+   "name": "Taasir",
+   "url": "https://taasir.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3309,6 +3579,12 @@
    "region": "India"
   },
   {
+   "name": "Punya Nagari",
+   "url": "https://epunyanagari.com/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "South First",
    "url": "https://thesouthfirst.com/feed/",
    "country": "India",
@@ -3317,12 +3593,6 @@
   {
    "name": "The Munsif Daily",
    "url": "https://munsifdaily.in/feed/",
-   "country": "India",
-   "region": "India"
-  },
-  {
-   "name": "Health Shots",
-   "url": "https://www.healthshots.com/comments/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3387,12 +3657,6 @@
    "region": "India"
   },
   {
-   "name": "Express Computer",
-   "url": "https://www.expresscomputer.in/feed/",
-   "country": "India",
-   "region": "India"
-  },
-  {
    "name": "Mangalorean",
    "url": "https://www.mangalorean.com/feed/",
    "country": "India",
@@ -3418,7 +3682,7 @@
   },
   {
    "name": "Deshbandhu",
-   "url": "https://www.deshbandhu.co.in/google_feeds.xml",
+   "url": "https://www.deshbandhu.co.in/feed",
    "country": "India",
    "region": "India"
   },
@@ -3429,14 +3693,32 @@
    "region": "India"
   },
   {
+   "name": "Arunachal24",
+   "url": "https://arunachal24.in/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
    "name": "Daily Chhattisgarh",
    "url": "https://www.dailychhattisgarh.com/feed/",
    "country": "India",
    "region": "India"
   },
   {
-   "name": "The Ken",
-   "url": "https://the-ken.com/feed/",
+   "name": "Krishak Jagat",
+   "url": "https://www.krishakjagat.org/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
+   "name": "Lokshahi",
+   "url": "https://lokshahilive.com/feed/",
+   "country": "India",
+   "region": "India"
+  },
+  {
+   "name": "KNews Odisha",
+   "url": "https://knewsodisha.com/feed",
    "country": "India",
    "region": "India"
   },
@@ -3447,14 +3729,14 @@
    "region": "India"
   },
   {
-   "name": "eHealth (Elets)",
-   "url": "https://ehealth.eletsonline.com/feed/",
+   "name": "BioSpectrum India",
+   "url": "https://www.biospectrumindia.com/feed/",
    "country": "India",
    "region": "India"
   },
   {
-   "name": "Healthcare Radius",
-   "url": "https://www.healthcareradius.in/feed",
+   "name": "eHealth (Elets)",
+   "url": "https://ehealth.eletsonline.com/feed/",
    "country": "India",
    "region": "India"
   },
@@ -3485,12 +3767,6 @@
   {
    "name": "South China Morning Post",
    "url": "https://www.scmp.com/rss/feed",
-   "country": "Hong Kong",
-   "region": "China"
-  },
-  {
-   "name": "etnet",
-   "url": "https://www.etnet.com.hk/www/tc/news/rss.php?section=editor&fid=538467",
    "country": "Hong Kong",
    "region": "China"
   },
@@ -3694,7 +3970,7 @@
   },
   {
    "name": "IOL (Independent Online)",
-   "url": "https://iol.co.za/rss/",
+   "url": "https://iol.co.za/rss",
    "country": "South Africa",
    "region": "Africa"
   },
@@ -3837,6 +4113,12 @@
    "region": "Africa"
   },
   {
+   "name": "Caasimada Online",
+   "url": "https://www.caasimada.net/feed/",
+   "country": "Somalia",
+   "region": "Africa"
+  },
+  {
    "name": "Al Chourouk",
    "url": "https://www.alchourouk.com/rss",
    "country": "Tunisia",
@@ -3888,6 +4170,12 @@
    "name": "Leadership",
    "url": "https://leadership.ng/feed/",
    "country": "Nigeria",
+   "region": "Africa"
+  },
+  {
+   "name": "The Namibian",
+   "url": "https://namibian.com.na/feed/",
+   "country": "Namibia",
    "region": "Africa"
   },
   {
@@ -3957,6 +4245,12 @@
    "region": "Africa"
   },
   {
+   "name": "Babnet",
+   "url": "https://www.babnet.net/feed.php",
+   "country": "Tunisia",
+   "region": "Africa"
+  },
+  {
    "name": "Cape Town ETC",
    "url": "https://www.capetownetc.com/feed/",
    "country": "South Africa",
@@ -3969,6 +4263,12 @@
    "region": "Africa"
   },
   {
+   "name": "LeFaso.net",
+   "url": "https://lefaso.net/spip.php?page=backend",
+   "country": "Burkina Faso",
+   "region": "Africa"
+  },
+  {
    "name": "Sunday World",
    "url": "https://sundayworld.co.za/feed/",
    "country": "South Africa",
@@ -3976,7 +4276,7 @@
   },
   {
    "name": "Actualité.cd",
-   "url": "https://actualite.cd/feed/",
+   "url": "https://actualite.cd/rss.xml",
    "country": "DR Congo",
    "region": "Africa"
   },
@@ -4042,7 +4342,7 @@
   },
   {
    "name": "El Bilad",
-   "url": "https://www.elbilad.net/feed/",
+   "url": "https://www.elbilad.net/feed",
    "country": "Algeria",
    "region": "Africa"
   },
@@ -4071,26 +4371,26 @@
    "region": "Africa"
   },
   {
-   "name": "Tunisie Numerique",
-   "url": "https://www.tunisienumerique.com/feed/",
-   "country": "Tunisia",
-   "region": "Africa"
-  },
-  {
    "name": "Guinéematin",
    "url": "https://guineematin.com/feed/",
    "country": "Guinea",
    "region": "Africa"
   },
   {
+   "name": "Daily News",
+   "url": "https://dailynews.co.tz/rss",
+   "country": "Tanzania",
+   "region": "Africa"
+  },
+  {
    "name": "TelQuel",
-   "url": "https://telquel.ma/feed/",
+   "url": "https://telquel.ma/feed",
    "country": "Morocco",
    "region": "Africa"
   },
   {
    "name": "Al Akhbar",
-   "url": "https://www.alakhbar.info/latest/rss/",
+   "url": "https://www.alakhbar.info/rss",
    "country": "Mauritania",
    "region": "Africa"
   },
@@ -4108,7 +4408,7 @@
   },
   {
    "name": "L'Express de Madagascar",
-   "url": "https://www.lexpress.mg/feeds/posts/default",
+   "url": "https://www.lexpress.mg/rss.xml",
    "country": "Madagascar",
    "region": "Africa"
   },
@@ -4137,6 +4437,12 @@
    "region": "Africa"
   },
   {
+   "name": "saharamedias.net",
+   "url": "https://saharamedias.net/feed/",
+   "country": "Mauritania",
+   "region": "Africa"
+  },
+  {
    "name": "Malawi 24",
    "url": "https://malawi24.com/feed/",
    "country": "Malawi",
@@ -4144,7 +4450,7 @@
   },
   {
    "name": "Kenyan Daily Post",
-   "url": "https://www.kenyan-post.com/feeds/posts/default",
+   "url": "https://www.kenyan-post.com/rss.xml",
    "country": "Kenya",
    "region": "Africa"
   },
@@ -4156,7 +4462,7 @@
   },
   {
    "name": "Nile Post",
-   "url": "https://nilepost.co.ug/feed/",
+   "url": "https://nilepost.co.ug/feed",
    "country": "Uganda",
    "region": "Africa"
   },
@@ -4164,12 +4470,6 @@
    "name": "Eye Radio",
    "url": "https://eyeradio.org/feed/",
    "country": "South Sudan",
-   "region": "Africa"
-  },
-  {
-   "name": "The Zimbabwean",
-   "url": "https://www.thezimbabwean.co/feed/",
-   "country": "Zimbabwe",
    "region": "Africa"
   },
   {
@@ -4182,6 +4482,12 @@
    "name": "Radio Tamazuj",
    "url": "https://www.radiotamazuj.org/en/feed",
    "country": "South Sudan",
+   "region": "Africa"
+  },
+  {
+   "name": "Cridem.org",
+   "url": "https://cridem.org/rss/actualites.xml",
+   "country": "Mauritania",
    "region": "Africa"
   },
   {
@@ -4203,6 +4509,12 @@
    "region": "Africa"
   },
   {
+   "name": "Algérie Eco",
+   "url": "https://algerie-eco.com/feed/",
+   "country": "Algeria",
+   "region": "Africa"
+  },
+  {
    "name": "Burkina 24",
    "url": "https://burkina24.com/feed/",
    "country": "Burkina Faso",
@@ -4218,6 +4530,12 @@
    "name": "News Diggers!",
    "url": "https://diggers.news/feed/",
    "country": "Zambia",
+   "region": "Africa"
+  },
+  {
+   "name": "Times of Swaziland",
+   "url": "https://times.co.sz/feed/",
+   "country": "Eswatini",
    "region": "Africa"
   },
   {
@@ -4293,6 +4611,12 @@
    "region": "Africa"
   },
   {
+   "name": "Correio da Kianda",
+   "url": "https://correiokianda.info/feed/",
+   "country": "Angola",
+   "region": "Africa"
+  },
+  {
    "name": "Le Matinal",
    "url": "https://lematinal.bj/feed/",
    "country": "Benin",
@@ -4354,7 +4678,7 @@
   },
   {
    "name": "Agence Ecofin",
-   "url": "https://www.agenceecofin.com/component/obrss/agence-ecofin-full",
+   "url": "https://www.agenceecofin.com/feed/",
    "country": "Cameroon",
    "region": "Africa"
   },
@@ -4407,6 +4731,12 @@
    "region": "Africa"
   },
   {
+   "name": "Le Soir d'Algérie",
+   "url": "https://www.lesoirdalgerie.com/feed/",
+   "country": "Algeria",
+   "region": "Africa"
+  },
+  {
    "name": "Voice of Nigeria",
    "url": "https://von.gov.ng/feed/",
    "country": "Nigeria",
@@ -4425,9 +4755,27 @@
    "region": "Africa"
   },
   {
+   "name": "Tech-ish",
+   "url": "https://tech-ish.com/feed/",
+   "country": "Kenya",
+   "region": "Africa"
+  },
+  {
+   "name": "Voice of the Cape",
+   "url": "https://vocfm.co.za/feed/",
+   "country": "South Africa",
+   "region": "Africa"
+  },
+  {
    "name": "The Witness",
    "url": "https://witness.co.za/feed/",
    "country": "South Africa",
+   "region": "Africa"
+  },
+  {
+   "name": "FrontPage Africa",
+   "url": "https://frontpageafricaonline.com/feed/",
+   "country": "Liberia",
    "region": "Africa"
   },
   {
@@ -4455,15 +4803,15 @@
    "region": "Africa"
   },
   {
-   "name": "24 Heures au Bénin",
-   "url": "https://www.24haubenin.info/spip.php?page=backend",
-   "country": "Benin",
-   "region": "Africa"
-  },
-  {
    "name": "A Nação",
    "url": "https://www.anacao.cv/feed/",
    "country": "Cabo Verde",
+   "region": "Africa"
+  },
+  {
+   "name": "Téla Nón",
+   "url": "https://www.telanon.info/feed/",
+   "country": "Sao Tome and Principe",
    "region": "Africa"
   },
   {
@@ -4476,6 +4824,18 @@
    "name": "CEO East Africa",
    "url": "https://www.ceo.co.ug/feed/",
    "country": "Uganda",
+   "region": "Africa"
+  },
+  {
+   "name": "Financial Afrik",
+   "url": "https://www.financialafrik.com/feed/",
+   "country": "Senegal",
+   "region": "Africa"
+  },
+  {
+   "name": "The Maravi Post",
+   "url": "https://www.maravipost.com/feed/",
+   "country": "Malawi",
    "region": "Africa"
   },
   {
@@ -4515,9 +4875,27 @@
    "region": "Africa"
   },
   {
+   "name": "The Voice",
+   "url": "https://thevoicebw.com/feed/",
+   "country": "Botswana",
+   "region": "Africa"
+  },
+  {
    "name": "Tchadinfos",
    "url": "https://tchadinfos.com/feed/",
    "country": "Chad",
+   "region": "Africa"
+  },
+  {
+   "name": "Lesotho Times",
+   "url": "https://lestimes.com/?feed=rss2",
+   "country": "Lesotho",
+   "region": "Africa"
+  },
+  {
+   "name": "Seychelles Broadcasting Corporation",
+   "url": "https://www.sbc.sc/feed/",
+   "country": "Seychelles",
    "region": "Africa"
   },
   {
@@ -4533,6 +4911,18 @@
    "region": "Africa"
   },
   {
+   "name": "Radiodiffusion Télévision de Djibouti",
+   "url": "https://rtd.dj/rss.xml",
+   "country": "Djibouti",
+   "region": "Africa"
+  },
+  {
+   "name": "The Calabash Newspaper",
+   "url": "https://thecalabashnewspaper.com/feed",
+   "country": "Sierra Leone",
+   "region": "Africa"
+  },
+  {
    "name": "Journal de Bangui",
    "url": "https://www.journaldebangui.com/feed/",
    "country": "Central African Republic",
@@ -4540,7 +4930,7 @@
   },
   {
    "name": "Habari za Comores",
-   "url": "https://www.habarizacomores.com/feeds/posts/default",
+   "url": "https://www.habarizacomores.com/rss.xml",
    "country": "Comoros",
    "region": "Africa"
   },
@@ -4554,6 +4944,12 @@
    "name": "Oubangui Médias",
    "url": "https://oubanguimedias.com/feed/",
    "country": "Central African Republic",
+   "region": "Africa"
+  },
+  {
+   "name": "ADI",
+   "url": "https://www.adi.dj/rss",
+   "country": "Djibouti",
    "region": "Africa"
   },
   {
@@ -4575,6 +4971,18 @@
    "region": "Africa"
   },
   {
+   "name": "Radio Isanganiro",
+   "url": "https://isanganiro.org/feed/",
+   "country": "Burundi",
+   "region": "Africa"
+  },
+  {
+   "name": "Vox Congo",
+   "url": "https://www.vox.cg/feed/",
+   "country": "Republic of the Congo",
+   "region": "Africa"
+  },
+  {
    "name": "Burundi Eco",
    "url": "https://burundi-eco.com/feed/",
    "country": "Burundi",
@@ -4584,6 +4992,12 @@
    "name": "Public Eye News",
    "url": "https://publiceyenews.com/feed/",
    "country": "Lesotho",
+   "region": "Africa"
+  },
+  {
+   "name": "Pachodo",
+   "url": "https://pachodo.org/?format=feed&amp;type=rss",
+   "country": "South Sudan",
    "region": "Africa"
   },
   {
@@ -4605,15 +5019,21 @@
    "region": "Africa"
   },
   {
-   "name": "L'Économiste Maghrébin",
-   "url": "https://www.leconomistemaghrebin.com/feed/",
-   "country": "Tunisia",
-   "region": "Africa"
-  },
-  {
    "name": "Les Inspirations Éco",
    "url": "https://leseco.ma/feed",
    "country": "Morocco",
+   "region": "Africa"
+  },
+  {
+   "name": "Challenge",
+   "url": "https://www.challenge.ma/feed/",
+   "country": "Morocco",
+   "region": "Africa"
+  },
+  {
+   "name": "HealthTimes",
+   "url": "https://healthtimes.co.zw/feed/",
+   "country": "Zimbabwe",
    "region": "Africa"
   },
   {
@@ -4629,6 +5049,12 @@
    "region": "Africa"
   },
   {
+   "name": "Nigeria Health Watch",
+   "url": "https://nigeriahealthwatch.com/feed/",
+   "country": "Nigeria",
+   "region": "Africa"
+  },
+  {
    "name": "Spotlight",
    "url": "https://www.spotlightnsp.co.za/feed/",
    "country": "South Africa",
@@ -4641,9 +5067,21 @@
    "region": "Africa"
   },
   {
+   "name": "African Health Report",
+   "url": "https://africanhealthreport.com/feed/",
+   "country": "Nigeria",
+   "region": "Africa"
+  },
+  {
    "name": "Ecofin Agency",
    "url": "https://www.ecofinagency.com/component/obrss/agency-rss",
    "country": "Cameroon",
+   "region": "Africa"
+  },
+  {
+   "name": "Pharmanews",
+   "url": "https://pharmanewsonline.com/comments/feed/",
+   "country": "Nigeria",
    "region": "Africa"
   },
   {
