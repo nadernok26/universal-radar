@@ -293,6 +293,21 @@
       <div class="ph"><h2>Feed health</h2><span class="meta" id="healthWhen"></span></div>
       <div id="healthBody"></div>
     </div>
+    <div class="panel" style="margin-bottom:14px">
+      <div class="ph"><h2>Competitors</h2><span class="meta">tracked for Share of Voice &amp; Influence</span></div>
+      <div id="compList" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"></div>
+      <div class="row" style="margin-bottom:6px">
+        <input id="compName" type="text" placeholder="Competitor name (e.g. Teva)" style="flex:1;min-width:170px">
+        <input id="compKw" type="text" placeholder="Extra keywords incl. Arabic, comma-separated (optional)" style="flex:1.5;min-width:220px">
+        <button class="btn primary sm" id="compAdd">+ Add</button>
+      </div>
+      <div class="row" style="margin:8px 0 0">
+        <button class="btn primary sm" id="compSave">💾 Save to GitHub</button>
+        <button class="btn sm" id="compRescan" title="Run a collection after saving">↻ Save &amp; scan</button>
+        <span class="small muted" id="compNote"></span>
+      </div>
+      <div class="small muted" style="margin-top:8px">Changes apply to the next scan. <b>Save to GitHub</b> commits <code>config.json</code> for you — this needs your one-click-scan token to also have <b>Contents: Read and write</b> on the repo. No token (or Actions-only)? Use <b>Copy JSON</b> below, then <b>Edit config.json on GitHub</b> to paste &amp; commit.</div>
+    </div>
     <div class="panel"><div class="kv" id="cfgView"></div></div>
     <div class="panel">
       <div class="ph"><h2>Edit configuration</h2><span class="meta">topic · keywords · competitors · feeds</span></div>
@@ -307,7 +322,7 @@
     </div>
     <div class="panel">
       <div class="ph"><h2>One-click scan (optional)</h2><span class="meta">makes “Scan now” run instantly</span></div>
-      <div class="small muted" style="margin-bottom:10px">Paste a GitHub <b>fine-grained token</b> with <b>Actions: Read and write</b> on this repo. It's stored <b>only in this browser</b> (localStorage) and never committed or shared. Without it, the Scan button just opens GitHub so you can click Run manually.</div>
+      <div class="small muted" style="margin-bottom:10px">Paste a GitHub <b>fine-grained token</b> with <b>Actions: Read and write</b> (and <b>Contents: Read and write</b> if you also want to save competitors from here) on this repo. It's stored <b>only in this browser</b> (localStorage) and never committed or shared. Without it, the Scan button just opens GitHub so you can click Run manually.</div>
       <div class="row">
         <input id="ghToken" type="password" placeholder="github_pat_…" autocomplete="off" style="flex:1;min-width:230px">
         <button class="btn primary" id="ghSave">Save token</button>
@@ -717,6 +732,51 @@ function renderSettings(){
   const eL=$('cfgEditLink'),rL=$('cfgRunLink');
   if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
   else{ eL.classList.add('hide'); rL.classList.add('hide'); }
+  renderCompetitors();
+}
+
+/* ---- competitor manager ---- */
+function compName(c){ return typeof c==='string'?c:(c&&c.name)||''; }
+function syncCfgEditor(){ const t=$('cfgEdit'); if(t) t.value=JSON.stringify(CFG,null,2); }
+function renderCompetitors(){
+  const box=$('compList'); if(!box) return;
+  const comps=CFG.competitors||[];
+  if(!comps.length){ box.replaceChildren(el('span',{class:'small muted'},'No competitors yet — add one below.')); return; }
+  box.replaceChildren(...comps.map((c,idx)=>{ const kws=(typeof c==='object'&&c.keywords&&c.keywords.length)?(' · '+c.keywords.length+' kw'):'';
+    return el('span',{class:'chip',style:'display:inline-flex;align-items:center;gap:7px;font-size:12.5px;padding:5px 6px 5px 11px'},
+      el('b',{style:'font-weight:650'},compName(c)+kws),
+      el('button',{class:'btn sm',style:'padding:0 7px;line-height:1.6',title:'Remove',onclick:()=>{ CFG.competitors.splice(idx,1); syncCfgEditor(); renderCompetitors(); $('compNote').textContent='Removed — click “Save to GitHub” to apply.'; }},'✕')); }));
+}
+function addCompetitor(){
+  const name=($('compName').value||'').trim(); if(!name){ $('compNote').textContent='Enter a name first.'; return; }
+  const kws=($('compKw').value||'').split(',').map(s=>s.trim()).filter(Boolean);
+  if(!Array.isArray(CFG.competitors)) CFG.competitors=[];
+  if(CFG.competitors.some(c=>compName(c).toLowerCase()===name.toLowerCase())){ $('compNote').textContent='Already in the list.'; return; }
+  CFG.competitors.push(kws.length?{name,keywords:[name,...kws]}:name);
+  $('compName').value=''; $('compKw').value='';
+  syncCfgEditor(); renderCompetitors(); $('compNote').textContent='Added — click “Save to GitHub” to apply.';
+}
+async function saveConfigToGitHub(thenScan){
+  const note=$('compNote'); const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
+  if(!rp){ note.textContent='No repo configured.'; return false; }
+  if(!tok){ note.textContent='No token saved. Use “Copy JSON” then “Edit config.json on GitHub” to commit manually.'; syncCfgEditor(); return false; }
+  note.textContent='Saving…';
+  try{
+    const api=`https://api.github.com/repos/${rp.owner}/${rp.repo}/contents/config.json`;
+    const H={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+    const g=await fetch(api,{headers:H});
+    if(!g.ok){ note.textContent='Could not read config (HTTP '+g.status+'). The token needs Contents: Read and write. Or commit manually via Copy JSON.'; return false; }
+    const meta=await g.json();
+    const content=btoa(unescape(encodeURIComponent(JSON.stringify(CFG,null,2))));
+    const p=await fetch(api,{method:'PUT',headers:H,body:JSON.stringify({message:'Update competitors via dashboard',content,sha:meta.sha})});
+    if(!(p.status===200||p.status===201)){ note.textContent='Save failed (HTTP '+p.status+'). The token likely lacks Contents: Read and write.'; return false; }
+    note.textContent='✓ Saved to GitHub.'+(thenScan?' Starting a scan…':' It applies on the next scan.');
+    if(thenScan){
+      const d=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/collect.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main'})});
+      note.textContent = d.status===204 ? '✓ Saved & scan started — new competitor data appears in a few minutes.' : '✓ Saved. (Scan needs Actions: Read and write to auto-start — or click Scan now.)';
+    }
+    return true;
+  }catch(e){ note.textContent='Save error: '+e.message; return false; }
 }
 function renderHealth(){
   const lr = HEALTH && HEALTH.lastRun;
@@ -732,6 +792,11 @@ function renderHealth(){
   ));
 }
 $('cfgCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText($('cfgEdit').value); $('cfgNote').textContent='Copied — paste into config.json on GitHub.'; }catch(_){ $('cfgEdit').select(); $('cfgNote').textContent='Select-all + copy the box.'; }});
+$('compAdd').addEventListener('click',addCompetitor);
+$('compName').addEventListener('keydown',e=>{ if(e.key==='Enter') addCompetitor(); });
+$('compKw').addEventListener('keydown',e=>{ if(e.key==='Enter') addCompetitor(); });
+$('compSave').addEventListener('click',()=>saveConfigToGitHub(false));
+$('compRescan').addEventListener('click',()=>saveConfigToGitHub(true));
 
 /* ---------- EXPORTS ---------- */
 function downloadBlob(name,text,type){ const b=new Blob([text],{type:type||'text/plain'}); const u=URL.createObjectURL(b); const a=el('a',{href:u,download:name}); document.body.append(a); a.click(); a.remove(); URL.revokeObjectURL(u); }
