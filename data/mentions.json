@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T19:50:40.415Z",
-  "total": 1023,
+  "updatedAt": "2026-12-28T20:31:03.992Z",
+  "total": 1025,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -149,6 +149,22 @@
       "collectedAt": "2026-12-28T11:41:31.828Z",
       "sentiment": "neutral",
       "reach": 1
+    },
+    {
+      "id": "m_2KjYudivIDUwMCDZidmI2YUuLiDYstmJ2LLZiCDZidmD",
+      "title": "بعد 500 يوم.. زيزو يكرر ثنائية فاركو مع الأهلي في الدوري",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32c707f69541a1b1b6136791aa663d&url=https%3A%2F%2Fwww.msn.com%2Far-eg%2Fsports%2Fother%2F%25D8%25A8%25D8%25B9%25D8%25AF-500-%25D9%258A%25D9%2588%25D9%2585-%25D8%25B2%25D9%258A%25D8%25B2%25D9%2588-%25D9%258A%25D9%2583%25D8%25B1%25D8%25B1-%25D8%25AB%25D9%2586%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D9%2585%25D8%25B9-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2587%25D9%2584%25D9%258A-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25B1%25D9%258A%2Far-AA2kuVhq&c=6036944708799948633&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-27T23:59:00.000Z",
+      "summary": "سجل أحمد سيد زيزو، لاعب الأهلي، ثنائية في شباك الاتحاد السكندري، مساء اليوم الإثنين، على استاد السلام، ضمن منافسات الجولة الثالثة عشرة من الدوري المصري الممتاز.",
+      "sentiment": "neutral",
+      "reach": 1,
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T20:31:03.509Z"
     },
     {
       "id": "m_aXQgYXBwZWFycyB0aGlzIHRldmEgYmxva2UgZ290IHZl",
@@ -2963,6 +2979,22 @@
       "collectedAt": "2026-12-27T19:46:33.608Z",
       "sentiment": "positive",
       "reach": 1
+    },
+    {
+      "id": "m_dGV2YSdzIG1peGVkIHNtYSBzaWduYWxzOiBzaG91bGQg",
+      "title": "Teva's Mixed SMA Signals: Should You Stay Invested or Exit the Stock?",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32c707cb564a05b42b8f6c37a610ee&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA%2Fpressreleases%2F8965651%2Ftevas-mixed-sma-signals-should-you-stay-invested-or-exit-the-stock%2F&c=12373781959277919264&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-23T06:29:00.000Z",
+      "summary": "Detailed price information for Teva Pharmaceutical Industries ADR (TEVA-N) from The Globe and Mail including charting and trades.",
+      "sentiment": "positive",
+      "reach": 1,
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T20:31:03.363Z"
     },
     {
       "id": "m_YWJkZWwgcmFobWFuIHJhbWFkYW4=",
