@@ -211,8 +211,10 @@ function toRecord(item, feed, entityName, hit) {
 function withTimeout(p, ms) {
   return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('hard timeout')), ms))]);
 }
-// Instant crisis alert via Telegram (set GitHub secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID).
-async function sendAlert(items, cfg) {
+function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+// Crisis alert via Telegram (secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID).
+async function sendTelegram(items, cfg) {
   const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chat) return false;
   const lines = items.slice(0, 10).map(i => `\u26A0\uFE0F ${i.title}\n${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}\n${i.link || ''}`);
@@ -222,9 +224,32 @@ async function sendAlert(items, cfg) {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true })
     }), 9000);
-    if (!r.ok) console.warn('Alert send failed: HTTP ' + r.status);
+    if (!r.ok) console.warn('Telegram alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 120));
     return r.ok;
-  } catch (e) { console.warn('Alert error: ' + e.message); return false; }
+  } catch (e) { console.warn('Telegram alert error: ' + e.message); return false; }
+}
+
+// Crisis alert via email using Resend (secrets RESEND_API_KEY + ALERT_EMAIL; optional ALERT_FROM).
+async function sendEmailAlert(items, cfg) {
+  const key = process.env.RESEND_API_KEY, to = process.env.ALERT_EMAIL;
+  if (!key || !to) return false;
+  const from = process.env.ALERT_FROM || 'Universal Radar <onboarding@resend.dev>';
+  const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
+  const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
+  try {
+    const r = await withTimeout(fetch('https://api.resend.com/emails', {
+      method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ from, to, subject: `\uD83D\uDEA8 Crisis alert: ${cfg.topic || 'topic'} (${items.length})`, html })
+    }), 9000);
+    if (!r.ok) console.warn('Email alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
+    return r.ok;
+  } catch (e) { console.warn('Email alert error: ' + e.message); return false; }
+}
+
+async function sendAlert(items, cfg) {
+  const tg = await sendTelegram(items, cfg);
+  const em = await sendEmailAlert(items, cfg);
+  return tg || em;
 }
 
 async function fetchFeed(feed) {
