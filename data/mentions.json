@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T17:39:42.348Z",
-  "total": 1005,
+  "updatedAt": "2026-12-28T17:41:33.457Z",
+  "total": 1008,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -259,6 +259,20 @@
         "Rameda"
       ],
       "collectedAt": "2026-12-28T11:41:31.863Z"
+    },
+    {
+      "id": "m_cmFtZWRhIHN0b2NrIHByaWNlIGhpc3Rvcnk=",
+      "title": "Rameda Stock Price History",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b329f48513d4b58bbac5da8f2ea8f08&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Ftenth-of-ramadan-for-pharmaceutical-historical-data&c=10271518427755486620&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-27T01:34:00.000Z",
+      "summary": "What Is the Average Daily Trading Volume of Rameda (RMDA)? The average daily trading volume for Rameda (RMDA) is 1,776,320. Today’s Rameda (RMDA) range is from 4.93 to 5.00. What Was the Opening Price ...",
+      "matched": [
+        "rameda"
+      ],
+      "collectedAt": "2026-12-28T17:41:28.974Z"
     },
     {
       "id": "m_2YbYrNmFINin2YTYstmF2KfZhNmDINin2YTYs9in2KjZ",
@@ -565,7 +579,8 @@
       "matched": [
         "EVA Pharma"
       ],
-      "collectedAt": "2026-12-27T19:46:34.239Z"
+      "collectedAt": "2026-12-27T19:46:34.239Z",
+      "alerted": true
     },
     {
       "id": "m_2YHYp9ix2YPZiCDZidmB2YjYsiDYudmE2Ykg2KfZhNiz",
@@ -1055,7 +1070,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:32.979Z"
+      "collectedAt": "2026-12-27T19:46:32.979Z",
+      "alerted": true
     },
     {
       "id": "m_4oCYYSBkZWNhZGUtbG9uZyBydW53YXkgb2YgZ3Jvd3Ro",
@@ -1127,7 +1143,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:32.978Z"
+      "collectedAt": "2026-12-27T19:46:32.978Z",
+      "alerted": true
     },
     {
       "id": "m_aXNsYW0gZWwgbWl6emF5bg==",
@@ -1476,7 +1493,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:33.606Z"
+      "collectedAt": "2026-12-27T19:46:33.606Z",
+      "alerted": true
     },
     {
       "id": "m_2KfZhNi52YbZiNin2YY6INin2YTYudin2LTYsSDZhdmG",
@@ -1560,7 +1578,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:33.608Z"
+      "collectedAt": "2026-12-27T19:46:33.608Z",
+      "alerted": true
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDZhNin",
@@ -1574,7 +1593,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:32.979Z"
+      "collectedAt": "2026-12-27T19:46:32.979Z",
+      "alerted": true
     },
     {
       "id": "m_2KfZhNi52YbZiNin2YYgOiDYp9mE2LnYp9i02LEg2YXZ",
@@ -1645,7 +1665,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-28T00:48:35.764Z"
+      "collectedAt": "2026-12-28T00:48:35.764Z",
+      "alerted": true
     },
     {
       "id": "m_wqvZgdin2LHZg9mIwrs6INin2LbYt9ix2KfYqCDYs9mE",
@@ -1673,7 +1694,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:32.979Z"
+      "collectedAt": "2026-12-27T19:46:32.979Z",
+      "alerted": true
     },
     {
       "id": "m_cGhhcmNvIGZjIHZzIGFsIHNoYXJrZXlhaC1lbnBwaSAt",
@@ -2360,7 +2382,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:33.607Z"
+      "collectedAt": "2026-12-27T19:46:33.607Z",
+      "alerted": true
     },
     {
       "id": "m_Itin2YTYr9mI2KfYoSIg2KfZhNmF2LXYsdmJ2Ycg2KrY",
@@ -2374,7 +2397,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T19:46:33.607Z"
+      "collectedAt": "2026-12-27T19:46:33.607Z",
+      "alerted": true
     },
     {
       "id": "m_2LHYptmJ2LMg2YfZidim2Ycg2KfZhNiv2YjYp9ihINmJ",
@@ -2389,7 +2413,8 @@
         "اىفا فارما",
         "اىفا فارما"
       ],
-      "collectedAt": "2026-12-27T20:54:57.459Z"
+      "collectedAt": "2026-12-27T20:54:57.459Z",
+      "alerted": true
     },
     {
       "id": "m_2K3YsdizINin2YTYrdiv2YjYryDZidmI2KfYrNmHINmB",
@@ -3846,6 +3871,20 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-28T11:41:32.072Z"
+    },
+    {
+      "id": "m_d2FsaWQgbW9zdGFmYSAtIHBsYXllciBwcm9maWxlIDI2",
+      "title": "Walid Mostafa - Player profile 26/27",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoVGFtYURzak5xN2tBUmNUeHRDOVBqV3FnUU5qQnRXTW9QRTFFNC1vYzlYeGozSzFFSElqek5na3k5Nm5tX19udVYtU20wRW85Um1Ldld2VWJBbFdXYU5vX0l5LTlTZG1wQW1HZHo4dTd1NTA",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "summary": "Walid Mostafa - Player profile 26/27  Transfermarkt",
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-28T17:41:29.117Z"
     },
     {
       "id": "m_5bq35rOw55Sf54mp5LiO5Z+D5Y+KZ2VubnZheOWFrOWP",
@@ -9714,6 +9753,20 @@
         "اىفا فارما"
       ],
       "collectedAt": "2026-12-27T20:54:57.849Z"
+    },
+    {
+      "id": "m_ZWhhYiBnYWxhbA==",
+      "title": "Ehab Galal",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiU3lpOWZLWWJUMTV0U0IwQnN2eWRfTWV0Y1Y4NW5xS3FmWk5hYUhuRXZaRGUyYmFLQXpkU1FkTDl2QjlFM1NVZGMzMnZXTzNscnlaNjJEWmVLYWlwcWFWLTRxdkZQX0ZhUXpKcQ",
+      "source": "transfermarkt.us",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2024-09-11T07:00:00.000Z",
+      "summary": "Ehab Galal  transfermarkt.us",
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-28T17:41:29.117Z"
     },
     {
       "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgdG8gZXhwYW5kIGJh",
