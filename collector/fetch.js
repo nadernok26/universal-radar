@@ -239,7 +239,9 @@ function alertHtml(items, cfg) {
     const meta = `${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}`;
     return `<p style="margin:0 0 14px;line-height:1.4">${head}<br><span style="color:#777;font-size:13px">${meta}</span></p>`;
   }).join('');
-  return `<div style="font-family:Arial,sans-serif;font-size:15px;color:#111"><h2 style="margin:0 0 6px">\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p style="color:#555;margin:0 0 16px">${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
+  const brand = `<div style="font-size:12px;letter-spacing:2px;color:#1a56db;font-weight:bold;margin:0 0 4px">\u26A1 UNIVERSAL RADAR</div>`;
+  const foot = `<p style="color:#999;font-size:12px;margin:18px 0 0;border-top:1px solid #eee;padding-top:10px">Sent by Universal Radar · automated media monitoring</p>`;
+  return `<div style="font-family:Arial,sans-serif;font-size:15px;color:#111">${brand}<h2 style="margin:0 0 6px">\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p style="color:#555;margin:0 0 16px">${items.length} new mention(s) hit a risk word:</p>${rows}${foot}</div>`;
 }
 // Plain-text fallback (clients that don't render HTML): title then link.
 function alertText(items) {
