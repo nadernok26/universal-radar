@@ -186,23 +186,54 @@ function siteQueryFeeds(keywords, cfg, domains) {
   return feeds;
 }
 
-function toRecord(item, feed, entityName, hit) {
+// Rule-based tone (no paid AI): count positive vs negative cues (crisis words count negative).
+function sentimentOf(text, cfg) {
+  const t = ' ' + norm(text) + ' ';
+  const pos = (cfg.positiveWords || []).map(norm);
+  const neg = [...(cfg.negativeWords || []), ...(cfg.crisisKeywords || [])].map(norm);
+  let p = 0, n = 0;
+  for (const w of pos) { if (w && t.includes(w)) p++; }
+  for (const w of neg) { if (w && t.includes(w)) n++; }
+  if (n > p) return 'negative';
+  if (p > n) return 'positive';
+  return 'neutral';
+}
+// Reach weight: bigger outlets count more. Matches source name + domain against tiered lists.
+function reachOf(source, link, cfg) {
+  const hay = norm((source || '') + ' ' + (link || ''));
+  const tiers = cfg.reachTiers || {};
+  let best = 0;
+  for (const [w, list] of Object.entries(tiers)) {
+    const weight = Number(w) || 0;
+    if (weight <= best) continue;
+    if ((list || []).some(p => p && hay.includes(norm(p)))) best = weight;
+  }
+  return best || (cfg.reachDefault || 1);
+}
+
+function toRecord(item, feed, entityName, hit, cfg) {
+  cfg = cfg || {};
   const link = cleanLink(item.link || (item.guid || ''));
   // de-dup on the cleaned title so the same story found via several keyword/language
   // queries collapses to one (Google News redirect links differ per query, titles don't)
-  const base = norm(cleanTitle(item.title)) || norm(link) || String(Math.random());
+  const title = cleanTitle(item.title);
+  const base = norm(title) || norm(link) || String(Math.random());
   const id = 'm_' + Buffer.from(base).toString('base64').slice(0, 44);
   let d = new Date(item.isoDate || item.pubDate || Date.now());
   if (isNaN(d.getTime())) d = new Date(); // guard against malformed feed dates
+  const source = feed.youtube ? 'YouTube' : sourceOf(item, feed.prematched ? 'Web' : feed.name);
+  const summary = String(item.contentSnippet || item.summary || '').slice(0, 320);
   return {
     id,
-    title: cleanTitle(item.title),
+    title,
     link,
-    source: feed.youtube ? 'YouTube' : sourceOf(item, feed.prematched ? 'Web' : feed.name),
+    source,
     author: cleanAuthor(item),
     entity: entityName,
     publishedAt: d.toISOString(),
-    summary: String(item.contentSnippet || item.summary || '').slice(0, 320),
+    summary,
+    sentiment: sentimentOf(title + ' ' + summary, cfg),
+    reach: reachOf(source, link, cfg),
     matched: hit && hit.length ? hit : [entityName],
     collectedAt: new Date().toISOString()
   };
@@ -317,7 +348,12 @@ async function run() {
   await ensureSenderName(cfg);
   const prev = readJSON(OUT, { items: [] });
   const byId = new Map();
-  for (const it of (prev.items || [])) byId.set(it.id, it);
+  for (const it of (prev.items || [])) {
+    // backfill tone + reach on items collected before these features existed
+    if (it.sentiment === undefined) it.sentiment = sentimentOf((it.title || '') + ' ' + (it.summary || ''), cfg);
+    if (it.reach === undefined) it.reach = reachOf(it.source, it.link, cfg);
+    byId.set(it.id, it);
+  }
 
   const entities = entitiesOf(cfg);
   const discovered = (readJSON(FEEDS, { feeds: [] }).feeds) || [];
@@ -370,7 +406,7 @@ async function run() {
           // Search engines (Google/Bing News) already matched the query, so keep their items even
           // if the snippet doesn't repeat the phrase. Custom/discovered feeds must mention the entity.
           if (!feed.prematched && ent.keywords.length && hit.length === 0) continue;
-          const rec = toRecord(item, feed, ent.name, hit);
+          const rec = toRecord(item, feed, ent.name, hit, cfg);
           const existing = byId.get(rec.id);
           if (existing) {
             // Clean attribution: the main brand (EVA) always wins over a competitor, so an
@@ -390,6 +426,8 @@ async function run() {
               existing.link = rec.link;
               if (!feed.prematched && rec.source) existing.source = rec.source;
             }
+            // keep reach in step with the best-known source/link
+            existing.reach = reachOf(existing.source, existing.link, cfg);
             continue;
           }
           byId.set(rec.id, rec);
