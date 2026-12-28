@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T16:33:55.919Z",
-  "total": 988,
+  "updatedAt": "2026-12-28T16:37:01.657Z",
+  "total": 989,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -1575,6 +1575,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.030Z"
+    },
+    {
+      "id": "m_YnJlbnRvbiBwb2ludCBjYXBpdGFsIHBhcnRuZXJzIGlu",
+      "title": "Brenton Point Capital Partners Invests in Crop Nutrition Company TEVA, Merging It with Lakeshore Ag to Form Tellorah Ag",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32902cd39042c188159741b8f9666f&url=https%3A%2F%2Fwww.tennessean.com%2Fpress-release%2Fstory%2F273205%2Fbrenton-point-capital-partners-invests-in-crop-nutrition-company-teva-merging-it-with-lakeshore-ag-to-form-tellorah-ag%2F&c=6006615107786675760&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-15T06:04:00.000Z",
+      "summary": "Tellorah Ag will serve growers in more than 30 states with customized liquid nutrition programs designed to improve ...",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T16:37:00.673Z"
     },
     {
       "id": "m_YnJlbnRvbiBwb2ludCB0YWtlcyBtYWpvcml0eSBzdGFr",
