@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T15:41:32.801Z",
-  "total": 974,
+  "updatedAt": "2026-12-28T15:46:55.013Z",
+  "total": 984,
   "items": [
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
@@ -63,6 +63,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.029Z"
+    },
+    {
+      "id": "m_dGV2YSBhZHIgKHRldmEpIHN0b2NrIGZvcmVjYXN0ICYg",
+      "title": "Teva ADR (TEVA) Stock Forecast & Price Target",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fteva-pharmaceutical-inds-ltd-consensus-estimates&c=14058761760208916416&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-28T06:55:00.000Z",
+      "summary": "An estimate of a stock's true price based on valuation models like discounted cash flow, peer valuation multiples, and dividend discount models.",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.133Z"
     },
     {
       "id": "m_dGV2YSByZWplY3RlZCBhdCAkNDMuODkgcmVzaXN0YW5j",
@@ -848,6 +862,20 @@
       "collectedAt": "2026-12-28T11:41:32.010Z"
     },
     {
+      "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbCBpbmR1c3RyaWVzIChu",
+      "title": "Teva Pharmaceutical Industries (NYSE:TEVA) Workers Threaten A Total Shutdown",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fkalkinemedia.com%2Fus%2Fstocks%2Fhealthcare%2Fteva-pharmaceutical-industries-nyseteva-workers-threaten-a-total-shutdown&c=6907390196977171453&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-23T10:05:00.000Z",
+      "summary": "Teva Pharmaceutical Industries (NYSE:TEVA) workers disrupted operations and threatened a full shutdown over plans to close generic research labs.",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.133Z"
+    },
+    {
       "id": "m_2KfZgdin2YTZiNmGINmB2KfYsdmF2Kcg2KrYqti52KfZ",
       "title": "أفالون فارما تتعاون مع «جينفاكس إيجيبت» لتوطين صناعة اللقاحات بالسعودية",
       "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNZFpVNW13LWdtc2RJM3FKMFpockg0b05wcTVmU1I4dnNPdUVfb1drZVlqelZlMVhVQk54UmRXTTFPMnRKb0FWQzJRSkVKcG1jWmFYUVh4RlJaTkdGS2VtSzA2RVpueG1iLUNkVk85bUNzbElGa1R1eFc2bm5FcTZvUVZ2eGl1ZjlzSEczRWNuM2pBSjhVVEtIZ1hKTGhZaTRHOGVXQ1dTUEpSTVBXV3RuNTN6NHh3bkdXbmpETmZtTmdRYUFlbDlxM1l1SkJzc1pUY210d3pnSUN4Rlh5bGliME5rRUlVOHRpMTFKZl9jZ25mWVIyN3hCeC1SUjR2dGt1WEV5LU1tOGdGWG9nZ3RueUFwdGlpM0dEYVZSZ0k1NWR1aWZIUzdKT3BjUWs2eUJTZXBEOEl5dWhWN0ltak1KczBoRGNXdktHUEt6LU9qS20xTmFaRVU2b3VHMDR1Nmo3S1BHNnlFWlFlazM4c2xXYWxCUHRzN19LbVA1V1FfVncwYXVSSW1mR20zME51ZTNqakI2aUFR",
@@ -1030,6 +1058,20 @@
       "collectedAt": "2026-12-28T11:41:31.977Z"
     },
     {
+      "id": "m_2YHYp9ix2YPZiCDZhdi12LEg2KrYr9i52Ygg2YLYr9in",
+      "title": "فاركو مصر تدعو قدامى مساهميها للاكتتاب في زيادة رأس المال إلى 1.87 مليار جنيه",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZUDhVTy1VQUh6cjUwY283dHF4aG4yTHpvbjZWMFJud1F0eHNLb1FkNFZ3WmlJRmNhQ3I0MzVvaFczMnBy",
+      "source": "https://www.youlyou.com/",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-22T09:54:08.000Z",
+      "summary": "فاركو مصر تدعو قدامى مساهميها للاكتتاب في زيادة رأس المال إلى 1.87 مليار جنيه  https://www.youlyou.com/",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.539Z"
+    },
+    {
       "id": "m_ZWwgZ2Fpc2ggdnMgcGhhcmNvIGxpdmUgc2NvcmUsIHJl",
       "title": "El Gaish vs Pharco live score, result & stats",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT29LY2U3YTM3enNHV1dVbWY5d0N5dHVZMnhEc0NWZzc5QV93MXk2VHh6TzBZTXFTYllWQkt0M2hwQ1Y1M2RfZE5pb0pWUlpTbVBYQ1pXQ3BGeTIyOS1NRUp0UFREU2FSSmJpUDR0NlgxY3FoeHMtYWdzQmRLRlc1QmI4NkFVang2WnZ2ZjhCa0Y5clVkUkc0T013",
@@ -1118,7 +1160,7 @@
     {
       "id": "m_dGV2YSBicmluZ3MgaXRzIG9uY29sb2d5IHBsYXlib29r",
       "title": "Teva Brings Its Oncology Playbook to Ophthalmology With Jyelei",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTY3ZHRNZ0VGMlIxWDNRVGFLY1lMSUZYMERETkl5VjR3T0hLcEtvNGhwVlp4cTFEMTNsQVdxcHpHdkk4M3RSTWE5VzlqbTg5d1NNb0tZUnpValQ1VzdnUnBYSUVYaFdxUzU4UV81R3lXaXlhMHE5RE10UlpDVmh6TTVRbTVYdlp6N3VSZHVEV3pXa1JfSFc2NUk2SDMtTVZfSWl0WVJOaw",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fwww.centerforbiosimilars.com%2Fview%2Fteva-brings-its-oncology-playbook-to-ophthalmology-with-jyelei&c=1860534093180959607&mkt=en-us",
       "source": "Center for Biosimilars",
       "author": "",
       "entity": "Teva",
@@ -1184,6 +1226,48 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-28T11:41:31.873Z"
+    },
+    {
+      "id": "m_2YXYrdmF2K8g2LnYqNivINin2YTYutmG2Ykg2YnYr9i5",
+      "title": "محمد عبد الغني يدعم دفاع فاركو في رحلة العودة إلى الدوري الممتاز",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PMzJ5ZTBpZloyV1VBSWx3YkEzdnhUaTFiZzh5MWgzT0Q1MEp4elk1NTRmVERQV1NKUEN5eHZPS095cHRZ",
+      "source": "https://www.youlyou.com/",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-21T09:03:53.000Z",
+      "summary": "محمد عبد الغني يدعم دفاع فاركو في رحلة العودة إلى الدوري الممتاز  https://www.youlyou.com/",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.540Z"
+    },
+    {
+      "id": "m_2YHYp9ix2YPZiCDZidiz2KrYudmJ2YYg2KjYrtio2LHY",
+      "title": "فاركو يستعين بخبرات روقا في رحلة المنافسة على الصعود",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wanNmUmJsSExqak5YLW1rYXl4cUxxU0F4MXBvZ21rS0VwUHhVVFFod080eVZYWXp4YzZBWHZoUWxLeEZJ",
+      "source": "https://www.youlyou.com/",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-21T08:44:00.000Z",
+      "summary": "فاركو يستعين بخبرات روقا في رحلة المنافسة على الصعود  https://www.youlyou.com/",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.540Z"
+    },
+    {
+      "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbCBpbmR1c3RyaWVzIHN0",
+      "title": "Teva Pharmaceutical Industries stock: FDA withdraws Teva ANDA approvals",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fwww.ad-hoc-news.de%2Fboerse%2Fnews%2Fcorporate-news%2Fteva-pharmaceutical-industries-stock-fda-withdraws-teva-anda-approvals%2F70692460&c=5759261760881613202&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-21T02:49:00.000Z",
+      "summary": "Teva Pharmaceutical Industries stock faces an FDA withdrawal covering several applications held by indirect subsidiaries. The action takes effect on January 20, 2027. The FDA withdrew approval of 23 ...",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.133Z"
     },
     {
       "id": "m_2KfZidio2YPYsyDZgdin2LHZhdinINiq2LfZhNmCINiz",
@@ -1407,6 +1491,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.031Z"
+    },
+    {
+      "id": "m_dGV2YSBzaGFyZXMgcmlzZSBvbiB1LnMuIGNvbW1lcmNp",
+      "title": "Teva Shares Rise on U.S. Commercial Launch of Two Denosumab Biosimilars",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846d5ef34ba19941daa89aaf65b0&url=https%3A%2F%2Fnews.jkn.co.kr%2Feditions%2Fenglish%2Fpost%2F1168558&c=2380606426547071615&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-15T15:47:00.000Z",
+      "summary": "Shares of Teva Pharmaceutical Industries gained 1.61% on Tuesday following the commercial rollout of interchangeable biosimilars PONLIMSI and DEGEVMA in ...",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.133Z"
     },
     {
       "id": "m_2LHYp9mF2YnYr9inINiq2KrZhSDYp9mE2KfYs9iq2K3Z",
@@ -4746,6 +4844,20 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-28T14:47:42.521Z"
+    },
+    {
+      "id": "m_2YHZiSDYp9mE2KzZiNmEINmJ2YPYtNmBINmD2YjYp9mE",
+      "title": "في الجول يكشف كواليس إلغاء مباراة فاركو والمنصورة بدوري المحترفين",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oWTIzZEdqYjUwSy1nRkpYN3RhRVVJM21vdmtYZFBCV1g4SWJRUWJ6VF9kZC1rWEdHQXhtc2M2bWVEcWZ6cmpSWUx5UDNjV1Bj0gGjBEFVX3lxTE1kMElEYTduWTFLVVhtOEdZVy1FY0tBUW1VZ0duMjg0S1JOd3pHU3JuQktBTXFIRUprejVJWFNOTndubnNiNGpjTHNJaU12Y1ROUnRaZFNxd1pzQzM1RTVzYUlFWjFuXzZvRU5LaU9BQmN1cHpSQkIzS0c1R3VCS1RUcV8xd0dUVl9ZRDVVOURxYVRVYjFGWDlpMUEyWUJWRl9qT2daUllQRXc2M3pad0FJRkhnVWptZmFoR0htQS1vUlVVZVliTVRyYXd6S1NCd25sNVUwSWg1Yk5QMXdhaXFYdWpnYS0tYS1Mck1nQS1qYzBXRThBcDZtUG9TVzRhVHg0VmVxVVVONWJGY3g2NklFMlhuZHoydGhZdkJhZEhVRmgxejRZNXU3ellqbF85TWRFVnZ3cFowNW5vNDRBdmZIZTJtd2JyOXRkZk8wX0M0WFBZVFFwbmt6a1VGN0ZYSUdyMm9DR29HSi1YR3NEcEdmYjQ1YlRaekFmTWp2Z0Z4cWxNRi04c3FTS0d0MFlValA2MWxnRmV4bV9JMHYyb1IwWGxKbEVxWVA4VndWelR3dGNGVkZXS3UwRlFfVlZKTzM1QVBFaEd0MkN1RUg0S1E2YW51b2ZQdFcyX1NPLXpyakFiQmJKQXVzUXFiSXlUNUZMa3EwRm11akF4dHdKQ1I2OTVOX0NudzRrQ2E5UWpTQkZLd1AxeTRQUURhNEFsbEN0MlU",
+      "source": "FilGoal",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-08-28T07:00:00.000Z",
+      "summary": "في الجول يكشف كواليس إلغاء مباراة فاركو والمنصورة بدوري المحترفين  FilGoal",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.541Z"
     },
     {
       "id": "m_dGhlIHRldmEgdHJhaWxwZWFrIHNob3dzIHByb21pc2Us",
@@ -10151,6 +10263,20 @@
       "collectedAt": "2026-12-28T11:41:32.057Z"
     },
     {
+      "id": "m_2KjZidix2KfZhdmJ2K/YsiAyIC0gMCDZgdin2LHZg9mI",
+      "title": "بيراميدز 2 - 0 فاركو (٢١‏/١٠): مجريات المباراة، الإحصائيات، والتشكيلات، والمواجهات ، المباشرة، والقنوات الناقلة.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHJlQ3VmQk14X2oxRENRTEU1WEZfQi11Q2tUN0VWNmRqTXBYa3BYU2NoSUZnYnJpQzBZRlJTNmtqNi1yTlJSbW90eTFiUUYzNTFNOTN5SF9qNklFcGpzQnRRcHZhdmtxcWlfdmI4MWE4NHdTdFVqLWlJX3FiVDBydlVPZmpzaEhDWHNRdmdMU0ZBRUx6VF9jd2l3",
+      "source": "365Scores",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2024-02-12T06:28:05.000Z",
+      "summary": "بيراميدز 2 - 0 فاركو (٢١‏/١٠): مجريات المباراة، الإحصائيات، والتشكيلات، والمواجهات ، المباشرة، والقنوات الناقلة.  365Scores",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.282Z"
+    },
+    {
       "id": "m_2YHYp9ix2YPZiCAyIC0gMCDYp9mE2K/Yp9iu2YTZidmH",
       "title": "فاركو 2 - 0 الداخلية (٠٨‏/٠٧): مجريات المباراة، الإحصائيات، والتشكيلات، والمواجهات ، المباشرة، والقنوات الناقلة.",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0gyVzZaMUhrcnJxb2FzUzhubzJlYVJQU3R5NjVnXy15ekZRaVpnajV2TVAwRjMzdENqSnpRZS1FcUhlNjFKVVJNWUVMcVQwTzYyOFNNSW1FQ1RFV1dxeE5KUHRGclRjQlI5TTBJdkRjal9FbWlqV19nc0tJWFNFUnBoSUoxRHgxM002dk1KMUY1NzVHNnFoLTdqQ3d2YXdN",
@@ -10306,7 +10432,7 @@
     {
       "id": "m_YXBleCBwaGFybWEgdG8gYnVpbGQgZWdwIDQgYmxuIGlu",
       "title": "APEX Pharma to build EGP 4 bln in factories in Egypt, Saudi Arabia next year - Economy - Business",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2JFLVRLcmM3bGlodHYwY1RNR2VRMVF6SFdVQmFrWWNPZ3pQbHhaOXRSbEVVT3RDcmtpMm15MC0zZVd3Y1RYQ24tXzhMb1lSbVp3YVZDUEVhNGUzcUNXNVMtVjlfNGI3M1hJZmZ1Nk4xMWw4V00tOWJPcTNuS3pycVMtYUZqdWJmdUpuQV9qalc0bXNwd1NrWmZxWUdjYWNuaTlzUU9ueEZTMHJVS1pQVmhqZ01ZWm42TDIxN3c3bkRDVVU",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846ee8754690ad5ed2c188318aee&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNewsContent%2F3%2F12%2F514188%2FBusiness%2FEconomy%2FAPEX-Pharma-to-build-EGP--bln-in-factories-in-Egyp.aspx&c=18417806636508207007&mkt=en-us",
       "source": "Ahram Online",
       "author": "",
       "entity": "Apex Pharma",
@@ -11075,6 +11201,20 @@
         "Teva"
       ],
       "collectedAt": "2026-12-28T11:41:31.917Z"
+    },
+    {
+      "id": "m_YXBleCBwaGFybWEgdGVhbXMgdXAgd2l0aCBzYW5vZmkt",
+      "title": "Apex Pharma teams up with Sanofi-aventis",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32846ee8754690ad5ed2c188318aee&url=https%3A%2F%2Fwww.thedailystar.net%2Fnews-detail-194142&c=16866211086584988742&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Apex Pharma",
+      "publishedAt": "2022-12-25T16:00:00.000Z",
+      "summary": "Apex Pharma Ltd has recently inked a deal with Sanofi-aventis to market, promote and distribute selected products of the global pharmaceutical giant in Bangladesh, the company said in a statement ...",
+      "matched": [
+        "apex pharma"
+      ],
+      "collectedAt": "2026-12-28T15:46:54.287Z"
     },
     {
       "id": "m_bGlsbHkgYW5kIGV2YSBwaGFybWEgYW5ub3VuY2UgY29s",
