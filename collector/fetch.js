@@ -239,13 +239,18 @@ function alertHtml(items, cfg) {
     const meta = `${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}`;
     return `<p style="margin:0 0 14px;line-height:1.4">${head}<br><span style="color:#777;font-size:13px">${meta}</span></p>`;
   }).join('');
-  const brand = `<div style="font-size:12px;letter-spacing:2px;color:#1a56db;font-weight:bold;margin:0 0 4px">\u26A1 UNIVERSAL RADAR</div>`;
-  const foot = `<p style="color:#999;font-size:12px;margin:18px 0 0;border-top:1px solid #eee;padding-top:10px">Sent by Universal Radar · automated media monitoring</p>`;
-  return `<div style="font-family:Arial,sans-serif;font-size:15px;color:#111">${brand}<h2 style="margin:0 0 6px">\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p style="color:#555;margin:0 0 16px">${items.length} new mention(s) hit a risk word:</p>${rows}${foot}</div>`;
+  const heading = `${esc(cfg.topic || 'Universal Radar')} — News`;
+  const foot = `<p style="color:#999;font-size:12px;margin:20px 0 0;border-top:1px solid #eee;padding-top:10px">Universal Radar · automated media monitoring</p>`;
+  return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111;max-width:640px"><h2 style="margin:0 0 4px;font-size:18px;font-weight:700">${heading}</h2><p style="color:#555;margin:0 0 16px;font-size:14px">${items.length} recent mention(s):</p>${rows}${foot}</div>`;
 }
 // Plain-text fallback (clients that don't render HTML): title then link.
-function alertText(items) {
-  return items.slice(0, 15).map(i => `• ${i.title || '(untitled)'}\n  ${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}${i.link ? '\n  ' + i.link : ''}`).join('\n\n');
+function alertText(items, cfg) {
+  const head = `${(cfg && cfg.topic) || 'Universal Radar'} — News\n${items.length} recent mention(s):\n\n`;
+  return head + items.slice(0, 15).map(i => `- ${i.title || '(untitled)'}\n  ${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}${i.link ? '\n  ' + i.link : ''}`).join('\n\n');
+}
+// Email subject — plain and professional, no emoji.
+function alertSubject(cfg) {
+  return cfg.alertSubject || `${cfg.topic || 'Universal Radar'} - News`;
 }
 
 // Crisis alert via email using Resend (secrets RESEND_API_KEY + ALERT_EMAIL; optional ALERT_FROM).
@@ -257,7 +262,7 @@ async function sendEmailAlert(items, cfg) {
   try {
     const r = await withTimeout(fetch('https://api.resend.com/emails', {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from, to, subject: `\uD83D\uDEA8 Crisis alert: ${cfg.topic || 'topic'} (${items.length})`, html })
+      body: JSON.stringify({ from, to, subject: alertSubject(cfg), html })
     }), 9000);
     if (!r.ok) console.warn('Email alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
     return r.ok;
@@ -284,11 +289,11 @@ async function sendAgentMail(items, cfg) {
   const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
   if (!key || !inbox || !to.length) return false;
   const html = alertHtml(items, cfg);
-  const text = alertText(items);
+  const text = alertText(items, cfg);
   try {
     const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ to, subject: `\uD83D\uDEA8 Crisis alert: ${cfg.topic || 'topic'} (${items.length})`, text, html })
+      body: JSON.stringify({ to, subject: alertSubject(cfg), text, html })
     }), 9000);
     if (!r.ok) console.warn('AgentMail alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
     return r.ok;

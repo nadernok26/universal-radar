@@ -427,5 +427,6 @@
   "maxKeywordQueries": 10,
   "repoUrl": "https://github.com/nadernok26/universal-radar",
   "agentmailInbox": "universal.radar@agentmail.to",
-  "senderName": "Universal Radar"
+  "senderName": "Universal Radar",
+  "alertSubject": "EVA Pharma - News"
 }
