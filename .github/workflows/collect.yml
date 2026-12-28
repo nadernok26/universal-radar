@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'   # every 30 minutes (GitHub may delay a few minutes)
   workflow_dispatch:           # lets you run it on demand from the Actions tab
+    inputs:
+      test_alert:
+        description: 'Send a test alert email to the recipients'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +42,7 @@ jobs:
           ALERT_FROM: ${{ secrets.ALERT_FROM }}
           AGENTMAIL_API_KEY: ${{ secrets.AGENTMAIL_API_KEY }}
           AGENTMAIL_INBOX_ID: ${{ secrets.AGENTMAIL_INBOX_ID }}
+          TEST_ALERT: ${{ inputs.test_alert }}
 
       - name: Commit updated mentions
         run: |

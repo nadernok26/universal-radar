@@ -402,6 +402,15 @@ async function run() {
   const cap = cfg.maxItems || 1500;
   if (all.length > cap) all = all.slice(0, cap);
 
+  // Manual test alert: dispatch the workflow with test_alert=true to fire one email now.
+  if (process.env.TEST_ALERT === 'true') {
+    const topicT = cfg.topic || '';
+    const sample = all.filter(i => i.entity === topicT).slice(0, 5);
+    const testItems = sample.length ? sample : [{ title: `Test alert — ${cfg.title || 'Universal Radar'} is working`, source: 'Universal Radar', link: cfg.repoUrl || '' }];
+    const ok = await sendAlert(testItems, cfg);
+    console.log('TEST_ALERT send: ' + (ok ? 'sent to recipients' : 'FAILED (check keys/recipients)'));
+  }
+
   // Crisis alerts: new, recent, main-brand mentions hitting a risk keyword
   const crisis = (cfg.crisisKeywords || []).map(norm).filter(Boolean);
   if (crisis.length) {
