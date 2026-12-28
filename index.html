@@ -227,7 +227,11 @@
   </section>
 
   <section class="view hide" id="view-settings">
-    <div class="note">Universal Radar watches <b>any</b> topic. It reads <code>config.json</code> from the repo. Edit it (topic, keywords, competitors, languages, custom feeds), commit, and the next run (~30 min, or manual) picks it up — no AI, just keyword matching on real RSS.</div>
+    <div class="note">Universal Radar watches <b>any</b> topic. It reads <code>config.json</code> from the repo. Edit it (topic, keywords, competitors, languages, custom feeds), commit, and the next run (~30 min, or manual) picks it up.</div>
+    <div class="panel" style="margin-bottom:16px">
+      <div class="ph"><h2>Feed health</h2><span class="meta" id="healthWhen"></span></div>
+      <div id="healthBody"></div>
+    </div>
     <div class="panel"><div class="kv" id="cfgView"></div></div>
     <div class="panel">
       <div class="ph"><h2>Edit configuration</h2><span class="meta">topic · keywords · competitors · feeds</span></div>
@@ -257,7 +261,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const bust = () => '?t=' + Date.now();
-let CFG = {}, DATA = { items: [] }, REPORTS = { reports: [] };
+let CFG = {}, DATA = { items: [] }, REPORTS = { reports: [] }, HEALTH = {};
 let fromDate = '', toDate = '';
 
 function el(tag, attrs, ...kids){
@@ -301,15 +305,19 @@ async function load(){
   }
   if(!d) d = await fetchJSON('./data/mentions.json'+bust());
   if(!rep) rep = await fetchJSON('./data/reports.json'+bust());
+  let hl = null;
+  if(rp) hl = await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/feed-health.json?t=${Date.now()}`);
+  if(!hl) hl = await fetchJSON('./data/feed-health.json'+bust());
   if(d) DATA = d;
   if(rep) REPORTS = rep;
+  if(hl) HEALTH = hl;
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
   const topic=DATA.topic||CFG.topic||'(no topic set)';
   $('sub').textContent='Monitoring: '+topic;
   $('liveTxt').textContent=DATA.updatedAt?('updated '+fmtWhen(DATA.updatedAt)):'awaiting first run';
   const repo=(CFG.repoUrl||'').replace(/\/+$/,'');
   const sb=$('scanBtn'); if(repo){ sb.href=repo+'/actions/workflows/collect.yml'; sb.style.display=''; } else { sb.style.display='none'; }
-  renderOverview(); renderMentions(); renderReports(); renderLeaderboard(); renderSettings();
+  renderOverview(); renderMentions(); renderReports(); renderLeaderboard(); renderSettings(); renderHealth();
 }
 
 /* OVERVIEW */
@@ -517,6 +525,19 @@ function renderSettings(){
   const eL=$('cfgEditLink'),rL=$('cfgRunLink');
   if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
   else{ eL.classList.add('hide'); rL.classList.add('hide'); }
+}
+function renderHealth(){
+  const lr = HEALTH && HEALTH.lastRun;
+  const when=$('healthWhen'), body=$('healthBody');
+  if(!lr){ when.textContent=''; body.replaceChildren(el('div',{class:'small muted'},'No scan recorded yet.')); return; }
+  when.textContent = 'last scan '+fmtWhen(lr.at);
+  const pct = lr.feedsTotal ? Math.round(100*lr.responded/lr.feedsTotal) : 0;
+  body.replaceChildren(el('div',{class:'kv'},
+    el('b',{},'Feeds responded'), el('span',{}, lr.responded+' of '+lr.feedsTotal+' ('+pct+'%)'),
+    el('b',{},'Failed this run'), el('span',{}, String(lr.failed)),
+    el('b',{},'New mentions'), el('span',{}, String(lr.newMentions)),
+    el('b',{},'Pruned (dead feeds)'), el('span',{}, String(lr.pruned||0))
+  ));
 }
 $('cfgCopy').addEventListener('click',async()=>{ try{ await navigator.clipboard.writeText($('cfgEdit').value); $('cfgNote').textContent='Copied — paste into config.json on GitHub.'; }catch(_){ $('cfgEdit').select(); $('cfgNote').textContent='Select-all + copy the box.'; }});
 

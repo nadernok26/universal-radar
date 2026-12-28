@@ -15,6 +15,7 @@ const CONFIG = path.join(ROOT, 'config.json');
 const OUT = path.join(ROOT, 'data', 'mentions.json');
 const FEEDS = path.join(ROOT, 'data', 'feeds.json');
 const FAILED = path.join(ROOT, 'data', 'failed-domains.json');
+const HEALTH = path.join(ROOT, 'data', 'feed-health.json');
 
 const parser = new Parser({
   timeout: 8000,
@@ -105,11 +106,11 @@ function entitiesOf(cfg) {
   return list;
 }
 
-function googleNewsFeeds(keywords, cfg) {
+function googleNewsFeeds(keywords, cfg, langsOverride) {
   const feeds = [];
   if (!cfg.useGoogleNews) return feeds;
-  const langs = (cfg.languages && cfg.languages.length) ? cfg.languages
-    : [{ label: 'English', hl: 'en-US', gl: 'US', ceid: 'US:en' }];
+  const langs = langsOverride || ((cfg.languages && cfg.languages.length) ? cfg.languages
+    : [{ label: 'English', hl: 'en-US', gl: 'US', ceid: 'US:en' }]);
   const kws = (keywords || []).slice(0, cfg.maxKeywordQueries || 10);
   for (const lang of langs) {
     for (const kw of kws) {
@@ -143,6 +144,31 @@ function redditFeeds(keywords, cfg) {
   return feeds;
 }
 
+// YouTube search via the Data API (optional; set the GitHub secret YT_API_KEY).
+// One combined query per run to stay within the free quota.
+function youtubeFeeds(keywords, cfg) {
+  if (!cfg.useYouTube || !process.env.YT_API_KEY) return [];
+  const kws = (keywords || []).slice(0, cfg.maxKeywordQueries || 10);
+  const q = kws.map(k => (cfg.exactPhrase === false ? k : '"' + k + '"')).join('|');
+  return [{ name: 'YouTube', youtube: true, query: q, prematched: true }];
+}
+async function fetchYouTube(query) {
+  const key = process.env.YT_API_KEY; if (!key) return null;
+  const url = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&order=date&maxResults=25&q=${encodeURIComponent(query)}&key=${key}`;
+  try {
+    const r = await withTimeout(fetch(url), 9000);
+    if (!r.ok) { console.warn('  ! YouTube API: HTTP ' + r.status); return null; }
+    const j = await r.json();
+    return (j.items || []).filter(it => it.id && it.id.videoId).map(it => ({
+      title: it.snippet.title,
+      link: 'https://www.youtube.com/watch?v=' + it.id.videoId,
+      isoDate: it.snippet.publishedAt,
+      creator: it.snippet.channelTitle,
+      contentSnippet: it.snippet.description
+    }));
+  } catch (e) { console.warn('  ! YouTube API: ' + e.message); return null; }
+}
+
 // Google News site: queries to cover outlets that have no usable RSS feed.
 // Domains are OR-grouped so one query sweeps many outlets at once.
 function siteQueryFeeds(keywords, cfg, domains) {
@@ -172,7 +198,7 @@ function toRecord(item, feed, entityName, hit) {
     id,
     title: cleanTitle(item.title),
     link,
-    source: sourceOf(item, feed.prematched ? 'Web' : feed.name),
+    source: feed.youtube ? 'YouTube' : sourceOf(item, feed.prematched ? 'Web' : feed.name),
     author: cleanAuthor(item),
     entity: entityName,
     publishedAt: d.toISOString(),
@@ -205,21 +231,40 @@ async function run() {
   // Build the full task list (entity x feed), then fetch with a concurrency pool
   // so hundreds of feeds finish in minutes instead of serially.
   const failedDomains = (readJSON(FAILED, { domains: [] }).domains) || [];
-  const tasks = [];
-  for (const ent of entities) {
-    let feeds = googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(redditFeeds(ent.keywords, cfg));
-    if (ent.main) feeds = feeds.concat(customFeeds).concat(siteQueryFeeds(ent.keywords, cfg, failedDomains));
-    for (const feed of feeds) tasks.push({ ent, feed });
-  }
-  console.log(`Fetching ${tasks.length} feeds…`);
+  const health = readJSON(HEALTH, { feeds: {} });
+  if (!health.feeds) health.feeds = {};
+  const nowISO = new Date().toISOString();
+  const PRUNE_AT = cfg.pruneAt || 6;           // consecutive failures before a feed is pruned
+  const compLangs = (cfg.languages || []).slice(0, cfg.competitorLangCount || 4);
 
-  let added = 0, scanned = 0, ti = 0;
+  const tasks = [];
+  let prunedSkipped = 0;
+  for (const ent of entities) {
+    let feeds = ent.main
+      ? googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(redditFeeds(ent.keywords, cfg)).concat(youtubeFeeds(ent.keywords, cfg)).concat(customFeeds).concat(siteQueryFeeds(ent.keywords, cfg, failedDomains))
+      : googleNewsFeeds(ent.keywords, cfg, compLangs).concat(bingNewsFeeds(ent.keywords, cfg)).concat(redditFeeds(ent.keywords, cfg));
+    for (const feed of feeds) {
+      // Prune: skip RSS feeds that have failed many runs in a row (give them an
+      // occasional retry in case they recover). Search sources are never pruned.
+      if (!feed.prematched) {
+        const h = health.feeds[feed.url];
+        if (h && h.fails >= PRUNE_AT && Math.random() > 0.12) { prunedSkipped++; continue; }
+      }
+      tasks.push({ ent, feed });
+    }
+  }
+  console.log(`Fetching ${tasks.length} feeds (${prunedSkipped} pruned)…`);
+
+  let added = 0, scanned = 0, ti = 0, responded = 0, failed = 0;
   const CONC = cfg.concurrency || 50;
   async function worker() {
     while (ti < tasks.length) {
       const { ent, feed } = tasks[ti++];
-      const items = await fetchFeed(feed);
-      if (!items) continue;
+      const key = feed.youtube ? 'youtube' : feed.url;
+      const items = feed.youtube ? await fetchYouTube(feed.query) : await fetchFeed(feed);
+      const h = health.feeds[key] || (health.feeds[key] = { fails: 0 });
+      if (items === null) { h.fails = (h.fails || 0) + 1; h.lastTryAt = nowISO; failed++; continue; }
+      h.fails = 0; h.lastOkAt = nowISO; responded++;
       for (const item of items.slice(0, cfg.perFeedLimit || 60)) {
         scanned++;
         try {
@@ -254,6 +299,9 @@ async function run() {
     }
   }
   await Promise.all(Array.from({ length: Math.min(CONC, tasks.length) }, worker));
+
+  health.lastRun = { at: nowISO, feedsTotal: tasks.length, responded, failed, newMentions: added, pruned: prunedSkipped };
+  fs.writeFileSync(HEALTH, JSON.stringify(health, null, 1));
 
   let all = Array.from(byId.values()).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
   const cap = cfg.maxItems || 1500;
