@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T22:06:54.525Z",
-  "total": 1040,
+  "updatedAt": "2026-12-28T23:08:29.330Z",
+  "total": 1041,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -19316,6 +19316,26 @@
       "themes": [
         "Exports & expansion"
       ]
+    },
+    {
+      "id": "m_c3BpbWFjbyB0byBwcm9kdWNlIGNhbmNlciBtZWRpY2lu",
+      "title": "SPIMACO to produce cancer medicines by 2020, says CEO",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FMUhZRTdnT2RETkdJcUpWenAtdjE5bmRodnJqWktlODlMUGRzS0oxcWRzNExQLUQ3TjJtTk1mZmVxbFRPbWExbjdNdUVMM1h3LUFOOFBDUWlXU09IX1dIR2ZBeEFPdHRF",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2018-04-17T07:00:00.000Z",
+      "summary": "SPIMACO to produce cancer medicines by 2020, says CEO  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-28T23:08:27.950Z"
     },
     {
       "id": "m_YXJlIHBoYXJjbyBzYeKAmXMgKGVicjpwaGFyKSBpbnRl",
