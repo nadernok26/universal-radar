@@ -246,9 +246,27 @@ async function sendEmailAlert(items, cfg) {
   } catch (e) { console.warn('Email alert error: ' + e.message); return false; }
 }
 
+// Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
+async function sendAgentMail(items, cfg) {
+  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID, to = process.env.ALERT_EMAIL;
+  if (!key || !inbox || !to) return false;
+  const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
+  const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
+  const text = items.slice(0, 15).map(i => `- ${i.title} (${i.source || 'Web'})${i.author ? ' · ' + i.author : ''}\n  ${i.link || ''}`).join('\n');
+  try {
+    const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
+      method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ to, subject: `\uD83D\uDEA8 Crisis alert: ${cfg.topic || 'topic'} (${items.length})`, text, html })
+    }), 9000);
+    if (!r.ok) console.warn('AgentMail alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
+    return r.ok;
+  } catch (e) { console.warn('AgentMail alert error: ' + e.message); return false; }
+}
+
 async function sendAlert(items, cfg) {
   const tg = await sendTelegram(items, cfg);
-  const em = await sendEmailAlert(items, cfg);
+  // Email channel: AgentMail if its key is set, otherwise Resend.
+  const em = process.env.AGENTMAIL_API_KEY ? await sendAgentMail(items, cfg) : await sendEmailAlert(items, cfg);
   return tg || em;
 }
 
