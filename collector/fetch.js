@@ -14,6 +14,7 @@ const ROOT = path.join(__dirname, '..');
 const CONFIG = path.join(ROOT, 'config.json');
 const OUT = path.join(ROOT, 'data', 'mentions.json');
 const FEEDS = path.join(ROOT, 'data', 'feeds.json');
+const FAILED = path.join(ROOT, 'data', 'failed-domains.json');
 
 const parser = new Parser({
   timeout: 8000,
@@ -131,6 +132,34 @@ function bingNewsFeeds(keywords, cfg) {
   return feeds;
 }
 
+// Reddit search (discussion coverage)
+function redditFeeds(keywords, cfg) {
+  const feeds = [];
+  if (!cfg.useReddit) return feeds;
+  for (const kw of (keywords || []).slice(0, cfg.maxKeywordQueries || 10)) {
+    const q = encodeURIComponent(cfg.exactPhrase === false ? kw : ('"' + kw + '"'));
+    feeds.push({ name: `Reddit: ${kw}`, url: `https://www.reddit.com/search.rss?q=${q}&sort=new&limit=50`, prematched: true });
+  }
+  return feeds;
+}
+
+// Google News site: queries to cover outlets that have no usable RSS feed.
+// Domains are OR-grouped so one query sweeps many outlets at once.
+function siteQueryFeeds(keywords, cfg, domains) {
+  const feeds = [];
+  if (!cfg.useFailedSiteQueries || !domains || !domains.length) return feeds;
+  const kw = (keywords || []).slice(0, cfg.maxKeywordQueries || 10);
+  const kwQ = kw.map(k => (cfg.exactPhrase === false ? k : '"' + k + '"')).join(' OR ');
+  const lang = (cfg.languages && cfg.languages[0]) || { hl: 'en-US', gl: 'US', ceid: 'US:en' };
+  const batch = cfg.siteQueryBatch || 15;
+  for (let i = 0; i < domains.length; i += batch) {
+    const siteQ = domains.slice(i, i + batch).map(d => 'site:' + d).join(' OR ');
+    const q = encodeURIComponent(`(${kwQ}) (${siteQ})`);
+    feeds.push({ name: `GN site-group ${i / batch + 1}`, url: `https://news.google.com/rss/search?q=${q}&hl=${lang.hl}&gl=${lang.gl}&ceid=${lang.ceid}`, prematched: true });
+  }
+  return feeds;
+}
+
 function toRecord(item, feed, entityName, hit) {
   const link = cleanLink(item.link || (item.guid || ''));
   // de-dup on the cleaned title so the same story found via several keyword/language
@@ -175,9 +204,11 @@ async function run() {
 
   // Build the full task list (entity x feed), then fetch with a concurrency pool
   // so hundreds of feeds finish in minutes instead of serially.
+  const failedDomains = (readJSON(FAILED, { domains: [] }).domains) || [];
   const tasks = [];
   for (const ent of entities) {
-    const feeds = googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(ent.main ? customFeeds : []);
+    let feeds = googleNewsFeeds(ent.keywords, cfg).concat(bingNewsFeeds(ent.keywords, cfg)).concat(redditFeeds(ent.keywords, cfg));
+    if (ent.main) feeds = feeds.concat(customFeeds).concat(siteQueryFeeds(ent.keywords, cfg, failedDomains));
     for (const feed of feeds) tasks.push({ ent, feed });
   }
   console.log(`Fetching ${tasks.length} feeds…`);
@@ -224,7 +255,7 @@ async function run() {
   console.log(`Scanned ${scanned}, added ${added} new, stored ${all.length} total.`);
 }
 
-export { norm, hitKeywords, passesGlobal, sourceOf, cleanTitle, cleanLink, entitiesOf, googleNewsFeeds, bingNewsFeeds };
+export { norm, hitKeywords, passesGlobal, sourceOf, cleanTitle, cleanLink, entitiesOf, googleNewsFeeds, bingNewsFeeds, redditFeeds, siteQueryFeeds };
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   // Exit immediately once the data is written — don't wait for abandoned feed

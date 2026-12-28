@@ -58,11 +58,18 @@
   ],
   "useGoogleNews": true,
   "useBingNews": true,
+  "useReddit": true,
+  "useFailedSiteQueries": true,
+  "siteQueryBatch": 15,
   "languages": [
     { "label": "English", "hl": "en-US", "gl": "US", "ceid": "US:en" },
     { "label": "Arabic (Egypt)", "hl": "ar", "gl": "EG", "ceid": "EG:ar" },
     { "label": "Arabic (Saudi)", "hl": "ar", "gl": "SA", "ceid": "SA:ar" },
-    { "label": "Arabic (UAE)", "hl": "ar", "gl": "AE", "ceid": "AE:ar" }
+    { "label": "Arabic (UAE)", "hl": "ar", "gl": "AE", "ceid": "AE:ar" },
+    { "label": "French", "hl": "fr-FR", "gl": "FR", "ceid": "FR:fr" },
+    { "label": "German", "hl": "de-DE", "gl": "DE", "ceid": "DE:de" },
+    { "label": "Hindi", "hl": "hi-IN", "gl": "IN", "ceid": "IN:hi" },
+    { "label": "Chinese", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans" }
   ],
   "maxItems": 1500,
   "perFeedLimit": 60,

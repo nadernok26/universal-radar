@@ -15,6 +15,7 @@ const SITES = path.join(ROOT, 'data', 'sites.json');
 const FEEDS = path.join(ROOT, 'data', 'feeds.json');
 const REPORT = path.join(ROOT, 'data', 'feed-discovery.json');
 const CSV = path.join(ROOT, 'data', 'feed-discovery.csv');
+const FAILED = path.join(ROOT, 'data', 'failed-domains.json');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
 const CONCURRENCY = 14;
@@ -119,6 +120,10 @@ async function run() {
   const header = ['name', 'country', 'region', 'website', 'status', 'feed', 'how', 'reason'];
   const csv = [header.join(',')].concat(results.map(r => header.map(h => csvEsc(r[h])).join(','))).join('\n');
   fs.writeFileSync(CSV, '\ufeff' + csv);
+
+  // failed domains -> used by the collector for Google News site: coverage
+  const failedDomains = [...new Set(results.filter(r => r.status !== 'ok').map(r => { try { return new URL(r.website).hostname.replace(/^www\./, ''); } catch (_) { return null; } }).filter(Boolean))];
+  fs.writeFileSync(FAILED, JSON.stringify({ generatedAt: new Date().toISOString(), count: failedDomains.length, domains: failedDomains }, null, 1));
 
   console.log(`Done. ${ok.length}/${results.length} sites have feeds; ${feeds.length} new added to data/feeds.json.`);
 }
