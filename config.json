@@ -1,81 +1,371 @@
 {
   "title": "Universal Radar",
   "topic": "EVA Pharma",
-  "keywords": ["EVA Pharma", "Eva Pharma", "إيفا فارما", "ايفا فارما", "إيڤا فارما", "ايڤا فارما"],
+  "keywords": [
+    "EVA Pharma",
+    "Eva Pharma",
+    "إيفا فارما",
+    "ايفا فارما",
+    "إيڤا فارما",
+    "ايڤا فارما"
+  ],
   "mustAlso": [],
   "exclude": [],
   "exactPhrase": true,
   "competitors": [
-    { "name": "Teva", "keywords": ["Teva", "تيفا"] },
-    { "name": "Rameda", "keywords": ["Rameda", "راميدا"] },
-    { "name": "Pharco", "keywords": ["Pharco", "فاركو"] },
-    { "name": "Global Napi", "keywords": ["Global Napi", "جلوبال نابي"] },
-    { "name": "Gennvax", "keywords": ["Gennvax", "جينفاكس"] },
-    { "name": "Apex Pharma", "keywords": ["Apex Pharma", "أبكس فارما"] },
-    { "name": "Spimaco", "keywords": ["Spimaco", "سبيماكو"] }
+    {
+      "name": "Teva",
+      "keywords": [
+        "Teva",
+        "تيفا"
+      ]
+    },
+    {
+      "name": "Rameda",
+      "keywords": [
+        "Rameda",
+        "راميدا"
+      ]
+    },
+    {
+      "name": "Pharco",
+      "keywords": [
+        "Pharco",
+        "فاركو"
+      ]
+    },
+    {
+      "name": "Global Napi",
+      "keywords": [
+        "Global Napi",
+        "جلوبال نابي"
+      ]
+    },
+    {
+      "name": "Gennvax",
+      "keywords": [
+        "Gennvax",
+        "جينفاكس"
+      ]
+    },
+    {
+      "name": "Apex Pharma",
+      "keywords": [
+        "Apex Pharma",
+        "أبكس فارما"
+      ]
+    },
+    {
+      "name": "Spimaco",
+      "keywords": [
+        "Spimaco",
+        "سبيماكو"
+      ]
+    }
   ],
   "competitorLangCount": 4,
   "alertMaxAgeDays": 3,
   "crisisKeywords": [
-    "recall", "lawsuit", "sue", "warning", "counterfeit", "fake", "banned", "ban", "contamination",
-    "contaminated", "side effect", "adverse", "death", "died", "fine", "penalty", "investigation",
-    "fraud", "defective", "suspended", "withdrawn", "toxic", "poisoning", "violation",
-    "سحب", "تحذير", "قضية", "غش", "تقليد", "مغشوش", "مقلدة", "وفاة", "تلوث", "حظر",
-    "غرامة", "تحقيق", "معيب", "تسمم", "ضار", "آثار جانبية", "مخالفة", "غلق",
+    "recall",
+    "lawsuit",
+    "sue",
+    "warning",
+    "counterfeit",
+    "fake",
+    "banned",
+    "ban",
+    "contamination",
+    "contaminated",
+    "side effect",
+    "adverse",
+    "death",
+    "died",
+    "fine",
+    "penalty",
+    "investigation",
+    "fraud",
+    "defective",
+    "suspended",
+    "withdrawn",
+    "toxic",
+    "poisoning",
+    "violation",
+    "سحب",
+    "تحذير",
+    "قضية",
+    "غش",
+    "تقليد",
+    "مغشوش",
+    "مقلدة",
+    "وفاة",
+    "تلوث",
+    "حظر",
+    "غرامة",
+    "تحقيق",
+    "معيب",
+    "تسمم",
+    "ضار",
+    "آثار جانبية",
+    "مخالفة",
+    "غلق",
     "فارما"
   ],
   "customFeeds": [
-    { "name": "Youm7", "url": "https://www.youm7.com/rss/SectionRss?SectionID=89", "country": "Egypt" },
-    { "name": "Al-Masry Al-Youm", "url": "https://www.almasryalyoum.com/rss/rssfeeds", "country": "Egypt" },
-    { "name": "Masrawy", "url": "https://www.masrawy.com/rss/feed/25/", "country": "Egypt" },
-    { "name": "Masrawy - Articles", "url": "https://www.masrawy.com/rss/feed/211/", "country": "Egypt" },
-    { "name": "Mada Masr", "url": "https://www.madamasr.com/en/feed/", "country": "Egypt" },
-    { "name": "Egypt Independent", "url": "https://egyptindependent.com/feed/", "country": "Egypt" },
-    { "name": "Daily News Egypt", "url": "https://www.dailynewsegypt.com/feed/", "country": "Egypt" },
-    { "name": "Egyptian Streets", "url": "https://egyptianstreets.com/feed/", "country": "Egypt" },
-    { "name": "Al-Dostor", "url": "https://www.dostor.org/rss.aspx", "country": "Egypt" },
-    { "name": "Egypt Oil & Gas", "url": "https://egyptoil-gas.com/news/feed/", "country": "Egypt" },
-    { "name": "Arab News", "url": "https://www.arabnews.com/rss.xml", "country": "Saudi Arabia" },
-    { "name": "Asharq Al-Awsat", "url": "https://aawsat.com/feed", "country": "Saudi Arabia" },
-    { "name": "Okaz", "url": "https://www.okaz.com.sa/rssFeed/190", "country": "Saudi Arabia" },
-    { "name": "Al-Sharq", "url": "https://al-sharq.com/rss/latestNews", "country": "Qatar" },
-    { "name": "24.ae", "url": "https://24.ae/rss.aspx", "country": "UAE" },
-    { "name": "Kuwait News", "url": "https://kuwaitnews.com/feed/", "country": "Kuwait" },
-    { "name": "Gulf Business", "url": "https://gulfbusiness.com/feed/", "country": "UAE" },
-    { "name": "Arabian Business", "url": "https://www.arabianbusiness.com/feed", "country": "UAE" },
-    { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "country": "UK" },
-    { "name": "The Guardian Business", "url": "https://www.theguardian.com/uk/business/rss", "country": "UK" },
-    { "name": "Politico Europe", "url": "https://www.politico.eu/feed/", "country": "EU" },
-    { "name": "Euronews", "url": "https://www.euronews.com/rss", "country": "EU" },
-    { "name": "Deutsche Welle", "url": "https://rss.dw.com/rdf/rss-en-all", "country": "Germany" },
-    { "name": "France 24", "url": "https://www.france24.com/en/rss", "country": "France" },
-    { "name": "The Economist (Finance)", "url": "https://www.economist.com/finance-and-economics/rss.xml", "country": "UK" },
-    { "name": "SCMP Business", "url": "https://www.scmp.com/rss/92/feed", "country": "China" },
-    { "name": "SCMP China", "url": "https://www.scmp.com/rss/4/feed", "country": "China" },
-    { "name": "Times of India Business", "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms", "country": "India" },
-    { "name": "The Hindu Business", "url": "https://www.thehindu.com/business/feeder/default.rss", "country": "India" },
-    { "name": "Economic Times", "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms", "country": "India" },
-    { "name": "Business Standard", "url": "https://www.business-standard.com/rss/home_page_top_stories.rss", "country": "India" },
-    { "name": "LiveMint", "url": "https://www.livemint.com/rss/news", "country": "India" },
-    { "name": "AllAfrica", "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf", "country": "Africa" },
-    { "name": "The Africa Report", "url": "https://www.theafricareport.com/feed/", "country": "Africa" },
-    { "name": "Daily Maverick", "url": "https://www.dailymaverick.co.za/feed/", "country": "South Africa" },
-    { "name": "Business Day Nigeria", "url": "https://businessday.ng/feed/", "country": "Nigeria" },
-    { "name": "Moneyweb", "url": "https://www.moneyweb.co.za/feed/", "country": "South Africa" },
-    { "name": "FiercePharma", "url": "https://www.fiercepharma.com/rss/xml", "country": "Pharma" },
-    { "name": "FierceBiotech", "url": "https://www.fiercebiotech.com/rss/xml", "country": "Pharma" },
-    { "name": "Pharmaceutical Technology", "url": "https://www.pharmaceutical-technology.com/feed/", "country": "Pharma" },
-    { "name": "Endpoints News", "url": "https://endpts.com/feed/", "country": "Pharma" },
-    { "name": "STAT Pharma", "url": "https://www.statnews.com/category/pharma/feed/", "country": "Pharma" },
-    { "name": "BioPharma Dive", "url": "https://www.biopharmadive.com/feeds/news/", "country": "Pharma" },
-    { "name": "PharmaTimes", "url": "https://pharmatimes.com/news/rss/", "country": "Pharma" },
-    { "name": "pharmaphorum", "url": "https://pharmaphorum.com/feed", "country": "Pharma" },
-    { "name": "World Pharma News", "url": "https://www.worldpharmanews.com/?format=feed&type=rss", "country": "Pharma" },
-    { "name": "ET Pharma", "url": "https://health.economictimes.indiatimes.com/rss/topstories", "country": "India" },
-    { "name": "Express Pharma", "url": "https://www.expresspharma.in/feed/", "country": "India" },
-    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "country": "Qatar" },
-    { "name": "CNBC Health", "url": "https://www.cnbc.com/id/10000108/device/rss/rss.html", "country": "USA" },
-    { "name": "CNBC Top News", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "country": "USA" }
+    {
+      "name": "Youm7",
+      "url": "https://www.youm7.com/rss/SectionRss?SectionID=89",
+      "country": "Egypt"
+    },
+    {
+      "name": "Al-Masry Al-Youm",
+      "url": "https://www.almasryalyoum.com/rss/rssfeeds",
+      "country": "Egypt"
+    },
+    {
+      "name": "Masrawy",
+      "url": "https://www.masrawy.com/rss/feed/25/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Masrawy - Articles",
+      "url": "https://www.masrawy.com/rss/feed/211/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Mada Masr",
+      "url": "https://www.madamasr.com/en/feed/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Egypt Independent",
+      "url": "https://egyptindependent.com/feed/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Daily News Egypt",
+      "url": "https://www.dailynewsegypt.com/feed/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Egyptian Streets",
+      "url": "https://egyptianstreets.com/feed/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Al-Dostor",
+      "url": "https://www.dostor.org/rss.aspx",
+      "country": "Egypt"
+    },
+    {
+      "name": "Egypt Oil & Gas",
+      "url": "https://egyptoil-gas.com/news/feed/",
+      "country": "Egypt"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "country": "Saudi Arabia"
+    },
+    {
+      "name": "Asharq Al-Awsat",
+      "url": "https://aawsat.com/feed",
+      "country": "Saudi Arabia"
+    },
+    {
+      "name": "Okaz",
+      "url": "https://www.okaz.com.sa/rssFeed/190",
+      "country": "Saudi Arabia"
+    },
+    {
+      "name": "Al-Sharq",
+      "url": "https://al-sharq.com/rss/latestNews",
+      "country": "Qatar"
+    },
+    {
+      "name": "24.ae",
+      "url": "https://24.ae/rss.aspx",
+      "country": "UAE"
+    },
+    {
+      "name": "Kuwait News",
+      "url": "https://kuwaitnews.com/feed/",
+      "country": "Kuwait"
+    },
+    {
+      "name": "Gulf Business",
+      "url": "https://gulfbusiness.com/feed/",
+      "country": "UAE"
+    },
+    {
+      "name": "Arabian Business",
+      "url": "https://www.arabianbusiness.com/feed",
+      "country": "UAE"
+    },
+    {
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "country": "UK"
+    },
+    {
+      "name": "The Guardian Business",
+      "url": "https://www.theguardian.com/uk/business/rss",
+      "country": "UK"
+    },
+    {
+      "name": "Politico Europe",
+      "url": "https://www.politico.eu/feed/",
+      "country": "EU"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss",
+      "country": "EU"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-all",
+      "country": "Germany"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss",
+      "country": "France"
+    },
+    {
+      "name": "The Economist (Finance)",
+      "url": "https://www.economist.com/finance-and-economics/rss.xml",
+      "country": "UK"
+    },
+    {
+      "name": "SCMP Business",
+      "url": "https://www.scmp.com/rss/92/feed",
+      "country": "China"
+    },
+    {
+      "name": "SCMP China",
+      "url": "https://www.scmp.com/rss/4/feed",
+      "country": "China"
+    },
+    {
+      "name": "Times of India Business",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+      "country": "India"
+    },
+    {
+      "name": "The Hindu Business",
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "country": "India"
+    },
+    {
+      "name": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
+      "country": "India"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "country": "India"
+    },
+    {
+      "name": "LiveMint",
+      "url": "https://www.livemint.com/rss/news",
+      "country": "India"
+    },
+    {
+      "name": "AllAfrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "country": "Africa"
+    },
+    {
+      "name": "The Africa Report",
+      "url": "https://www.theafricareport.com/feed/",
+      "country": "Africa"
+    },
+    {
+      "name": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/feed/",
+      "country": "South Africa"
+    },
+    {
+      "name": "Business Day Nigeria",
+      "url": "https://businessday.ng/feed/",
+      "country": "Nigeria"
+    },
+    {
+      "name": "Moneyweb",
+      "url": "https://www.moneyweb.co.za/feed/",
+      "country": "South Africa"
+    },
+    {
+      "name": "FiercePharma",
+      "url": "https://www.fiercepharma.com/rss/xml",
+      "country": "Pharma"
+    },
+    {
+      "name": "FierceBiotech",
+      "url": "https://www.fiercebiotech.com/rss/xml",
+      "country": "Pharma"
+    },
+    {
+      "name": "Pharmaceutical Technology",
+      "url": "https://www.pharmaceutical-technology.com/feed/",
+      "country": "Pharma"
+    },
+    {
+      "name": "Endpoints News",
+      "url": "https://endpts.com/feed/",
+      "country": "Pharma"
+    },
+    {
+      "name": "STAT Pharma",
+      "url": "https://www.statnews.com/category/pharma/feed/",
+      "country": "Pharma"
+    },
+    {
+      "name": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "country": "Pharma"
+    },
+    {
+      "name": "PharmaTimes",
+      "url": "https://pharmatimes.com/news/rss/",
+      "country": "Pharma"
+    },
+    {
+      "name": "pharmaphorum",
+      "url": "https://pharmaphorum.com/feed",
+      "country": "Pharma"
+    },
+    {
+      "name": "World Pharma News",
+      "url": "https://www.worldpharmanews.com/?format=feed&type=rss",
+      "country": "Pharma"
+    },
+    {
+      "name": "ET Pharma",
+      "url": "https://health.economictimes.indiatimes.com/rss/topstories",
+      "country": "India"
+    },
+    {
+      "name": "Express Pharma",
+      "url": "https://www.expresspharma.in/feed/",
+      "country": "India"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "country": "Qatar"
+    },
+    {
+      "name": "CNBC Health",
+      "url": "https://www.cnbc.com/id/10000108/device/rss/rss.html",
+      "country": "USA"
+    },
+    {
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "country": "USA"
+    }
   ],
   "useGoogleNews": true,
   "useBingNews": true,
@@ -84,17 +374,58 @@
   "useFailedSiteQueries": true,
   "siteQueryBatch": 15,
   "languages": [
-    { "label": "English", "hl": "en-US", "gl": "US", "ceid": "US:en" },
-    { "label": "Arabic (Egypt)", "hl": "ar", "gl": "EG", "ceid": "EG:ar" },
-    { "label": "Arabic (Saudi)", "hl": "ar", "gl": "SA", "ceid": "SA:ar" },
-    { "label": "Arabic (UAE)", "hl": "ar", "gl": "AE", "ceid": "AE:ar" },
-    { "label": "French", "hl": "fr-FR", "gl": "FR", "ceid": "FR:fr" },
-    { "label": "German", "hl": "de-DE", "gl": "DE", "ceid": "DE:de" },
-    { "label": "Hindi", "hl": "hi-IN", "gl": "IN", "ceid": "IN:hi" },
-    { "label": "Chinese", "hl": "zh-CN", "gl": "CN", "ceid": "CN:zh-Hans" }
+    {
+      "label": "English",
+      "hl": "en-US",
+      "gl": "US",
+      "ceid": "US:en"
+    },
+    {
+      "label": "Arabic (Egypt)",
+      "hl": "ar",
+      "gl": "EG",
+      "ceid": "EG:ar"
+    },
+    {
+      "label": "Arabic (Saudi)",
+      "hl": "ar",
+      "gl": "SA",
+      "ceid": "SA:ar"
+    },
+    {
+      "label": "Arabic (UAE)",
+      "hl": "ar",
+      "gl": "AE",
+      "ceid": "AE:ar"
+    },
+    {
+      "label": "French",
+      "hl": "fr-FR",
+      "gl": "FR",
+      "ceid": "FR:fr"
+    },
+    {
+      "label": "German",
+      "hl": "de-DE",
+      "gl": "DE",
+      "ceid": "DE:de"
+    },
+    {
+      "label": "Hindi",
+      "hl": "hi-IN",
+      "gl": "IN",
+      "ceid": "IN:hi"
+    },
+    {
+      "label": "Chinese",
+      "hl": "zh-CN",
+      "gl": "CN",
+      "ceid": "CN:zh-Hans"
+    }
   ],
   "maxItems": 1500,
   "perFeedLimit": 60,
   "maxKeywordQueries": 10,
-  "repoUrl": "https://github.com/nadernok26/universal-radar"
+  "repoUrl": "https://github.com/nadernok26/universal-radar",
+  "agentmailInbox": "universal.radar@agentmail.to"
 }

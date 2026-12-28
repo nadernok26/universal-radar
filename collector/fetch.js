@@ -250,7 +250,7 @@ async function sendEmailAlert(items, cfg) {
 
 // Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
 async function sendAgentMail(items, cfg) {
-  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID, to = recipients();
+  const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
   if (!key || !inbox || !to.length) return false;
   const rows = items.slice(0, 15).map(i => `<p style="margin:0 0 14px"><b>${esc(i.title)}</b><br><span style="color:#666">${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}</span><br><a href="${esc(i.link || '')}">${esc(i.link || '')}</a></p>`).join('');
   const html = `<div style="font-family:Arial,sans-serif"><h2>\uD83D\uDEA8 Crisis alert — ${esc(cfg.topic || 'topic')}</h2><p>${items.length} new mention(s) hit a risk word:</p>${rows}</div>`;
