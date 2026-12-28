@@ -198,6 +198,18 @@ function sentimentOf(text, cfg) {
   if (p > n) return 'positive';
   return 'neutral';
 }
+// Classify text against a {label: [keywords]} map; returns the matched labels.
+function classify(text, map) {
+  const t = ' ' + norm(text) + ' ';
+  const out = [];
+  for (const [label, words] of Object.entries(map || {})) {
+    if ((words || []).some(w => { const n = norm(w); return n && t.includes(n); })) out.push(label);
+  }
+  return out;
+}
+function riskOf(text, cfg) { return classify(text, cfg.riskTypes || {}); }
+function themesOf(text, cfg) { return classify(text, cfg.themes || {}); }
+
 // Reach weight: bigger outlets count more. Matches source name + domain against tiered lists.
 function reachOf(source, link, cfg) {
   const hay = norm((source || '') + ' ' + (link || ''));
@@ -234,6 +246,8 @@ function toRecord(item, feed, entityName, hit, cfg) {
     summary,
     sentiment: sentimentOf(title + ' ' + summary, cfg),
     reach: reachOf(source, link, cfg),
+    risk: riskOf(title + ' ' + summary, cfg),
+    themes: themesOf(title + ' ' + summary, cfg),
     matched: hit && hit.length ? hit : [entityName],
     collectedAt: new Date().toISOString()
   };
@@ -245,13 +259,16 @@ function withTimeout(p, ms) {
 function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 // ALERT_EMAIL may be a single address or a comma-separated list; returns an array.
 function recipients() { return (process.env.ALERT_EMAIL || '').split(',').map(s => s.trim()).filter(Boolean); }
+function dayKeyISO(iso) { const d = new Date(iso); return isNaN(d.getTime()) ? null : d.toISOString().slice(0, 10); }
 
 // Crisis alert via Telegram (secrets TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID).
-async function sendTelegram(items, cfg) {
+async function sendTelegram(items, cfg, opts) {
+  opts = opts || {};
   const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chat) return false;
-  const lines = items.slice(0, 10).map(i => `\u26A0\uFE0F ${i.title}\n${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}\n${i.link || ''}`);
-  const text = `\uD83D\uDEA8 CRISIS ALERT — ${cfg.topic || 'topic'} (${items.length} new)\n\n` + lines.join('\n\n');
+  const lines = items.slice(0, 10).map(i => `\u26A0\uFE0F ${i.title}${(i.risk && i.risk.length) ? ' [' + i.risk.join(', ') + ']' : ''}\n${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}\n${i.link || ''}`);
+  const banner = opts.kind === 'risk' ? `\uD83D\uDEA8 RISK ALERT — ${cfg.topic || 'topic'}: ${opts.label || ''}` : opts.kind === 'spike' ? `\uD83D\uDCC8 COVERAGE SPIKE — ${cfg.topic || 'topic'}` : `\uD83D\uDEA8 ALERT — ${cfg.topic || 'topic'} (${items.length} new)`;
+  const text = banner + (opts.note ? '\n' + opts.note : '') + '\n\n' + lines.join('\n\n');
   try {
     const r = await withTimeout(fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -263,37 +280,50 @@ async function sendTelegram(items, cfg) {
 }
 
 // Shared alert body: hyperlink each headline on its title; no bare URLs.
-function alertHtml(items, cfg) {
+function alertHtml(items, cfg, opts) {
+  opts = opts || {};
   const rows = items.slice(0, 15).map(i => {
     const title = esc(i.title || '(untitled)');
     const head = i.link ? `<a href="${esc(i.link)}" style="font-weight:bold;color:#1a56db;text-decoration:none">${title}</a>` : `<b>${title}</b>`;
-    const meta = `${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}`;
+    const riskTag = (i.risk && i.risk.length) ? ` <span style="color:#b91c1c;font-weight:700">[${esc(i.risk.join(', '))}]</span>` : '';
+    const meta = `${esc(i.source || 'Web')}${i.author ? ' · ' + esc(i.author) : ''}${riskTag}`;
     return `<p style="margin:0 0 14px;line-height:1.4">${head}<br><span style="color:#777;font-size:13px">${meta}</span></p>`;
   }).join('');
-  const heading = `${esc(cfg.topic || 'Universal Radar')} — News`;
+  const topic = esc(cfg.topic || 'Universal Radar');
+  let heading, sub, hcol = '#111';
+  if (opts.kind === 'risk') { heading = `&#9888;&#65039; ${topic} — Risk alert`; sub = `${esc(opts.label || '')} &middot; ${items.length} flagged mention(s):`; hcol = '#b91c1c'; }
+  else if (opts.kind === 'spike') { heading = `${topic} — Coverage spike`; sub = esc(opts.note || (items.length + ' recent mention(s):')); hcol = '#b45309'; }
+  else { heading = `${topic} — News`; sub = `${items.length} recent mention(s):`; }
   const foot = `<p style="color:#999;font-size:12px;margin:20px 0 0;border-top:1px solid #eee;padding-top:10px">Universal Radar · automated media monitoring</p>`;
-  return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111;max-width:640px"><h2 style="margin:0 0 4px;font-size:18px;font-weight:700">${heading}</h2><p style="color:#555;margin:0 0 16px;font-size:14px">${items.length} recent mention(s):</p>${rows}${foot}</div>`;
+  return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111;max-width:640px"><h2 style="margin:0 0 4px;font-size:18px;font-weight:700;color:${hcol}">${heading}</h2><p style="color:#555;margin:0 0 16px;font-size:14px">${sub}</p>${rows}${foot}</div>`;
 }
 // Plain-text fallback (clients that don't render HTML): title then link.
-function alertText(items, cfg) {
-  const head = `${(cfg && cfg.topic) || 'Universal Radar'} — News\n${items.length} recent mention(s):\n\n`;
-  return head + items.slice(0, 15).map(i => `- ${i.title || '(untitled)'}\n  ${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}${i.link ? '\n  ' + i.link : ''}`).join('\n\n');
+function alertText(items, cfg, opts) {
+  opts = opts || {};
+  const topic = (cfg && cfg.topic) || 'Universal Radar';
+  const title = opts.kind === 'risk' ? (topic + ' — Risk alert: ' + (opts.label || '')) : opts.kind === 'spike' ? (topic + ' — Coverage spike') : (topic + ' — News');
+  const sub = opts.kind === 'spike' && opts.note ? opts.note : (items.length + ' mention(s):');
+  return title + '\n' + sub + '\n\n' + items.slice(0, 15).map(i => `- ${i.title || '(untitled)'}${(i.risk && i.risk.length) ? ' [' + i.risk.join(', ') + ']' : ''}\n  ${i.source || 'Web'}${i.author ? ' · ' + i.author : ''}${i.link ? '\n  ' + i.link : ''}`).join('\n\n');
 }
 // Email subject — plain and professional, no emoji.
-function alertSubject(cfg) {
-  return cfg.alertSubject || `${cfg.topic || 'Universal Radar'} - News`;
+function alertSubject(cfg, opts) {
+  opts = opts || {};
+  const topic = cfg.topic || 'Universal Radar';
+  if (opts.kind === 'risk') return `${topic} - Risk alert: ${opts.label || 'flagged coverage'}`;
+  if (opts.kind === 'spike') return `${topic} - Coverage spike detected`;
+  return cfg.alertSubject || `${topic} - News`;
 }
 
 // Crisis alert via email using Resend (secrets RESEND_API_KEY + ALERT_EMAIL; optional ALERT_FROM).
-async function sendEmailAlert(items, cfg) {
+async function sendEmailAlert(items, cfg, opts) {
   const key = process.env.RESEND_API_KEY, to = recipients();
   if (!key || !to.length) return false;
   const from = process.env.ALERT_FROM || 'Universal Radar <onboarding@resend.dev>';
-  const html = alertHtml(items, cfg);
+  const html = alertHtml(items, cfg, opts);
   try {
     const r = await withTimeout(fetch('https://api.resend.com/emails', {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from, to, subject: alertSubject(cfg), html })
+      body: JSON.stringify({ from, to, subject: alertSubject(cfg, opts), html })
     }), 9000);
     if (!r.ok) console.warn('Email alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
     return r.ok;
@@ -316,25 +346,25 @@ async function ensureSenderName(cfg) {
 }
 
 // Crisis alert via AgentMail (secrets AGENTMAIL_API_KEY + AGENTMAIL_INBOX_ID + ALERT_EMAIL).
-async function sendAgentMail(items, cfg) {
+async function sendAgentMail(items, cfg, opts) {
   const key = process.env.AGENTMAIL_API_KEY, inbox = process.env.AGENTMAIL_INBOX_ID || cfg.agentmailInbox, to = recipients();
   if (!key || !inbox || !to.length) return false;
-  const html = alertHtml(items, cfg);
-  const text = alertText(items, cfg);
+  const html = alertHtml(items, cfg, opts);
+  const text = alertText(items, cfg, opts);
   try {
     const r = await withTimeout(fetch(`https://api.agentmail.to/v0/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: 'POST', headers: { 'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ to, subject: alertSubject(cfg), text, html })
+      body: JSON.stringify({ to, subject: alertSubject(cfg, opts), text, html })
     }), 9000);
     if (!r.ok) console.warn('AgentMail alert failed: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 160));
     return r.ok;
   } catch (e) { console.warn('AgentMail alert error: ' + e.message); return false; }
 }
 
-async function sendAlert(items, cfg) {
-  const tg = await sendTelegram(items, cfg);
+async function sendAlert(items, cfg, opts) {
+  const tg = await sendTelegram(items, cfg, opts);
   // Email channel: AgentMail if its key is set, otherwise Resend.
-  const em = process.env.AGENTMAIL_API_KEY ? await sendAgentMail(items, cfg) : await sendEmailAlert(items, cfg);
+  const em = process.env.AGENTMAIL_API_KEY ? await sendAgentMail(items, cfg, opts) : await sendEmailAlert(items, cfg, opts);
   return tg || em;
 }
 
@@ -349,9 +379,12 @@ async function run() {
   const prev = readJSON(OUT, { items: [] });
   const byId = new Map();
   for (const it of (prev.items || [])) {
-    // backfill tone + reach on items collected before these features existed
-    if (it.sentiment === undefined) it.sentiment = sentimentOf((it.title || '') + ' ' + (it.summary || ''), cfg);
+    // backfill derived fields on items collected before these features existed
+    const txt = (it.title || '') + ' ' + (it.summary || '');
+    if (it.sentiment === undefined) it.sentiment = sentimentOf(txt, cfg);
     if (it.reach === undefined) it.reach = reachOf(it.source, it.link, cfg);
+    if (it.risk === undefined) it.risk = riskOf(txt, cfg);
+    if (it.themes === undefined) it.themes = themesOf(txt, cfg);
     byId.set(it.id, it);
   }
 
@@ -463,10 +496,38 @@ async function run() {
       && (Date.now() - new Date(i.publishedAt).getTime()) <= maxAge
       && crisis.some(k => norm((i.title || '') + ' ' + (i.summary || '')).includes(k)));
     if (alerts.length) {
-      const ok = await sendAlert(alerts, cfg);
-      if (ok) { alerts.forEach(i => i.alerted = true); console.log(`Crisis alert sent for ${alerts.length} item(s).`); }
+      const types = [...new Set(alerts.flatMap(i => i.risk || []))];
+      const opts = types.length ? { kind: 'risk', label: types.join(', ') } : {};
+      const ok = await sendAlert(alerts, cfg, opts);
+      if (ok) { alerts.forEach(i => i.alerted = true); console.log(`Crisis alert sent (${opts.label || 'general'}) for ${alerts.length} item(s).`); }
     }
   }
+
+  // Early-warning: flag abnormal brand volume or negative-tone spikes vs a 14-day baseline.
+  try {
+    const topic = cfg.topic || '';
+    const brand = all.filter(i => i.entity === topic);
+    const today = new Date().toISOString().slice(0, 10);
+    const baseDays = []; for (let d = 1; d <= 14; d++) baseDays.push(new Date(Date.now() - d * 86400000).toISOString().slice(0, 10));
+    const cnt = (arr, dk) => arr.filter(i => dayKeyISO(i.publishedAt) === dk).length;
+    const vols = baseDays.map(dk => cnt(brand, dk));
+    const mean = vols.reduce((a, b) => a + b, 0) / (vols.length || 1);
+    const sd = Math.sqrt(vols.reduce((a, b) => a + (b - mean) * (b - mean), 0) / (vols.length || 1));
+    const todayVol = cnt(brand, today);
+    const neg = arr => arr.filter(i => i.sentiment === 'negative');
+    const negToday = cnt(neg(brand), today);
+    const negMean = baseDays.map(dk => cnt(neg(brand), dk)).reduce((a, b) => a + b, 0) / (baseDays.length || 1);
+    const volSpike = todayVol >= (cfg.spikeMinVolume || 4) && todayVol >= Math.max(mean * 2, mean + 2 * sd);
+    const negSpike = negToday >= (cfg.spikeMinNeg || 3) && negToday >= Math.max(negMean * 2, negMean + 2);
+    health.spike = { date: today, todayVol, baseline: Math.round(mean * 10) / 10, negToday, negBaseline: Math.round(negMean * 10) / 10, volSpike, negSpike, isSpike: volSpike || negSpike };
+    if ((volSpike || negSpike) && health.spikeAlertedDate !== today) {
+      const note = [volSpike ? `Volume ${todayVol} today vs ~${Math.round(mean)}/day average.` : '', negSpike ? `Negative coverage ${negToday} today vs ~${Math.round(negMean)} average.` : ''].filter(Boolean).join(' ');
+      const spikeItems = brand.filter(i => dayKeyISO(i.publishedAt) === today).slice(0, 10);
+      const ok = await sendAlert(spikeItems.length ? spikeItems : brand.slice(0, 5), cfg, { kind: 'spike', note });
+      if (ok) { health.spikeAlertedDate = today; console.log('Spike alert sent: ' + note); }
+    }
+  } catch (e) { console.warn('Spike check error: ' + e.message); }
+  fs.writeFileSync(HEALTH, JSON.stringify(health, null, 1));
 
   const out = {
     title: cfg.title || 'Universal Radar',
