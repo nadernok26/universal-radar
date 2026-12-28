@@ -64,7 +64,7 @@
     }
   ],
   "competitorLangCount": 4,
-  "alertMaxAgeDays": 3,
+  "alertMaxAgeDays": 30,
   "crisisKeywords": [
     "recall",
     "lawsuit",
