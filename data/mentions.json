@@ -21,9 +21,23 @@
     "Jamjoom",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T13:57:07.297Z",
-  "total": 1303,
+  "updatedAt": "2026-12-28T14:47:42.800Z",
+  "total": 1317,
   "items": [
+    {
+      "id": "m_aW50ZWxsZWN0dWFsIHN5bXBvc2l1bSBhdCBhbC1oaWtt",
+      "title": "Intellectual Symposium at Al-Hikma University in Sana'a",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZZ1RhUnNrRmlnTU1GVHJad1lhdThmZy1mT0p2YnJKZWJPQzh3NXRLQUhyOHhsRDBQZnlmVEt5d0lIcU1PdTZxSHJndzdsamM",
+      "source": "وكالة سبأ",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-28T14:05:38.000Z",
+      "summary": "Intellectual Symposium at Al-Hikma University in Sana'a  وكالة سبأ",
+      "matched": [
+        "hikma"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.327Z"
+    },
     {
       "id": "m_2YLYqNmEINin2YPYqtmF2KfZhCDYp9mG2LTYp9im2Ycu",
       "title": "قبل اكتمال إنشائه.. شركة سعودية تسعى لاستيراد اللقاحات من مجمع “جينفاكس” المصري",
@@ -93,6 +107,20 @@
         "teva"
       ],
       "collectedAt": "2026-12-28T11:41:31.977Z"
+    },
+    {
+      "id": "m_c3VwcmVtZSBjb3VydCBzZWVrcyB0ZXZh4oCZcyByZXNw",
+      "title": "Supreme Court Seeks Teva’s Response to Challenge Over ANDA Patent Infringement Standard",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d2d264abeb976b8ee347a4b06&url=https%3A%2F%2Fipwatchdog.com%2F2026%2F12%2F28%2Fsupreme-court-seeks-tevas-response-to-challenge-over-anda-patent-infringement-standard%2F&c=8330419584328981041&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-28T01:14:00.000Z",
+      "summary": "The question presented is whether a generic manufacturer that files an ANDA can avoid infringement by presenting evidence that infringement is unlikely to occur in the future.",
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.150Z"
     },
     {
       "id": "m_2LnZhdmI2YXZidmHIOKAnNix2KfZhdmJ2K/Yp+KAnSDY",
@@ -391,7 +419,7 @@
     {
       "id": "m_2KfZhNi52YnYs9mI2Yk6INmC2YjZhyDYp9mE2KfYsdiv",
       "title": "العيسوي: قوة الأردن ومكانته ثمرة حكمة قيادته الهاشمية ووعي شعبه",
-      "link": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNcG93NzNmZTl0RjZnMXdQR19BN0ozam5fTU9Qbzh5SG9tRDRoQnNtYzZBdFJ1QWE4cm4yUGZYWF9GT0Jjel9aQm9rQnYxRTlFMDRveUQwaXRWeWZrZDdvTnk4aFVXTDh5U1lpSS1COTRmdDZ2UDNEbXB4Y3pVV0ZwdG1zYmtVQWN2UE12R25hUklCN3RxaU42SkR5RWt1NmR0RWlaOVNIM1hSTkM1OWVubXNWSGhNTzN4SE5Cc2ZEWklEZkZ1RTJ6bXFKeDhHX2tCdGJBbmg0QTdxRldXQlBzM3o2RDQ1a1hWX0tydjdOcmxNM2FmdmhjeGt2dW1qX2MtX2ZNZ3pabXk1dTJMVEJjck9NbjRiNzVMWEZMcjdxMFpSMDd4RlpOblBOdFFTNi1DUDZXYmJkZTROcTQ0eHFlYVhId1VDTFpMaHVtMTh5Rk8wSWE3eHZBSnBTMzN1ZDZxdXFHQldkZF90V05pczcweENNT2lmQ1dvTjd0ZzROUEdnRzV4cW02VGR0TjBPemxScW1vNVM5TDk4eHBOcmtqazlJLUp0X2NtOWFaWnM4VV80YnJTbTFiN2J6S3VXYlpPdVR0V25QcmVHYm1BaTkxZmdIemNkdE1CRWVrTXhTMENMT1QyMDR4OGdFZEJWTWdyNHlmNHFyMmJhYzQxcTRmdVN0ZnVFX0dCREZMbU9qZGdBVUhuTUJ2Zl9TVktpazBJa3hYamdvTjhLcDBUSkNNWnE1ekJFZHZGR3JLSmRZcVVSS2hrUWJjZTkwRWJUbjlvRVM2R3M3TVhVcTRkakR3",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d467a4e3582c4ae1053a20145&url=https%3A%2F%2Falghad.com%2FSection-199%2F%25D8%25A7%25D9%2584%25D8%25BA%25D8%25AF-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25AF%25D9%2586%25D9%258A%2F%25D8%25A7%25D9%2584%25D8%25B9%25D9%258A%25D8%25B3%25D9%2588%25D9%258A-%25D9%2582%25D9%2588%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25AF%25D9%2586-%25D9%2588%25D9%2585%25D9%2583%25D8%25A7%25D9%2586%25D8%25AA%25D9%2587-%25D8%25AB%25D9%2585%25D8%25B1%25D8%25A9-%25D8%25AD%25D9%2583%25D9%2585%25D8%25A9-%25D9%2582%25D9%258A%25D8%25A7%25D8%25AF%25D8%25AA%25D9%2587-%25D8%25A7%25D9%2584%25D9%2587%25D8%25A7%25D8%25B4%25D9%2585%25D9%258A%25D8%25A9-%25D9%2588%25D9%2588%25D8%25B9%25D9%258A-%25D8%25B4%25D8%25B9%25D8%25A8%25D9%2587-2108869&c=7489131513691656940&mkt=en-us",
       "source": "جريدة الغد",
       "author": "",
       "entity": "Hikma",
@@ -1312,6 +1340,20 @@
       "collectedAt": "2026-12-28T11:41:31.924Z"
     },
     {
+      "id": "m_2LPZh9mFIGNpYiDZidix2KrZgdi5IDEuMiUuLiDYp9iz",
+      "title": "سهم CIB يرتفع 1.2%.. أسعار الأسهم القيادية بالبورصة اليوم 22 ديسمبر 2026",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12SXpNZnljcnd6RjRCVHlvSEtMNE13aWtuRVNuMS1IUE5IRWZvWEZpOEJzT3NrNGJlNmZ0UWZ6ZFFmUTV4",
+      "source": "https://www.youlyou.com/",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-22T16:35:02.000Z",
+      "summary": "سهم CIB يرتفع 1.2%.. أسعار الأسهم القيادية بالبورصة اليوم 22 ديسمبر 2026  https://www.youlyou.com/",
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.420Z"
+    },
+    {
       "id": "m_2KfYudmE2KfZhiDYtNix2YPZhyDYp9mE2LTYsdmCINin",
       "title": "إعلان شركة الشرق الأوسط للصناعات الدوائية عن توقيع مذكرة تفاهم مع شركة جينفاكس إيجيبت لاستكشاف ...",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb228e4ac9b521c6a8d5b42566&url=https%3A%2F%2Fwww.mubasher.info%2Fnews%2Fsa%2Fnow%2Fannouncements%2F4199876%2F%25D8%25A5%25D8%25B9%25D9%2584%25D8%25A7%25D9%2586-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25B4%25D8%25B1%25D9%2582-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2588%25D8%25B3%25D8%25B7-%25D9%2584%25D9%2584%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9-%25D8%25B9%25D9%2586-%25D8%25AA%25D9%2588%25D9%2582%25D9%258A%25D8%25B9-%25D9%2585%25D8%25B0%25D9%2583%25D8%25B1%25D8%25A9-%25D8%25AA%25D9%2581%25D8%25A7%25D9%2587%25D9%2585-%25D9%2585%25D8%25B9-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25AC%25D9%258A%25D9%2586%25D9%2581%25D8%25A7%25D9%2583%25D8%25B3-%25D8%25A5%25D9%258A%25D8%25AC%25D9%258A%25D8%25A8%25D8%25AA-%25D9%2584%25D8%25A7%25D8%25B3%25D8%25AA%25D9%2583%25D8%25B4%25D8%25A7%25D9%2581-%25D9%2588%25D8%25AA%25D9%2582%25D9%258A%25D9%258A%25D9%2585-%25D8%25A3%25D9%2588%25D8%25AC%25D9%2587-%25D8%25A7%25D9%2584%25D8%25AA%25D8%25B9%25D8%25A7%25D9%2588%25D9%2586&c=15349303713250709841&mkt=en-us",
@@ -1552,6 +1594,20 @@
       "collectedAt": "2026-12-28T11:41:32.084Z"
     },
     {
+      "id": "m_2KfZhNmC2LbYp9ihINin2YTYp9ix2KzZhtiq2YnZhtmJ",
+      "title": "القضاء الأرجنتيني يصدر حكمه في قضية وفاة مارادونا اليوم",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d467a4e3582c4ae1053a20145&url=https%3A%2F%2Falghad.com%2FSection-140%2F%25D9%2583%25D8%25B1%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2582%25D8%25AF%25D9%2585%2F%25D8%25A7%25D9%2584%25D9%2582%25D8%25B6%25D8%25A7%25D8%25A1-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25AC%25D9%2586%25D8%25AA%25D9%258A%25D9%2586%25D9%258A-%25D9%258A%25D8%25B5%25D8%25AF%25D8%25B1-%25D8%25AD%25D9%2583%25D9%2585%25D9%2587-%25D9%2581%25D9%258A-%25D9%2582%25D8%25B6%25D9%258A%25D8%25A9-%25D9%2588%25D9%2581%25D8%25A7%25D8%25A9-%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AF%25D9%2588%25D9%2586%25D8%25A7-%25D8%25A7%25D9%2584%25D9%258A%25D9%2588%25D9%2585-2108411&c=2005141575602378989&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-21T19:53:00.000Z",
+      "summary": "من المقرر أن تصدر محكمة أرجنتينية اليوم الثلاثاء حكمها في محاكمة ستة من أفراد الطاقم الطبي المسؤول عن رعاية دييغو مارادونا، والمتهمين بالقتل غير العمد نتيجة الإهمال في وفاة أسطورة كرة القدم في عام 202 ...",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.144Z"
+    },
+    {
       "id": "m_Z2VvcmdlIHNhYWRhbiBzdGFydHMgbmV3IHJvbGUgYXMg",
       "title": "George Saadan Starts New Role as Corporate Chief People Officer at EVA Pharma Group",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnI0THJOb01YRWZuUzhUcmF3SXVBS19ZYjVLR2lhaGpfRUd0dlF0SnF0M2gzdExwT004ZDVJUThiTEpteW5Fa2FIUHFQZGhXa0dpcEJFNU1oOXpwY19qQ3ZDdF9zMVVLbmlXTzJLZHl1V0VLSUl0ZTNhV3BVVXZsRW9xZlBiV1hBaFpoNjluVUNyTk9QeUtFaEMxMVBXeUlEenhOVlRn",
@@ -1708,7 +1764,7 @@
     {
       "id": "m_2KfZhNix2KjYuSDYp9mE2KfYrtmJ2LEg2YXZhiDYp9mE",
       "title": "الربع الأخير من العمر: حين يتراجع صخب الإنجاز وتتقدّم حكمة الحياة",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TdnJCLUVIZ01VMFdscVQ3WFpDRFlQenZ3djBaSFhnVllqZWY4WGpUZmFhZDc5UHVwdUVxSmZpX1pDcEUzbGpVU2dYaVRrVkh3V21R",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d467a4e3582c4ae1053a20145&url=https%3A%2F%2Fwww.ammonnews.net%2Farticle%2F1053917&c=9160310184529121965&mkt=en-us",
       "source": "وكالة عمون الاخبارية",
       "author": "",
       "entity": "Hikma",
@@ -1774,6 +1830,20 @@
         "حكمه"
       ],
       "collectedAt": "2026-12-28T11:41:32.047Z"
+    },
+    {
+      "id": "m_2YfZhCDYqtiz2KjYqCDYp9mH2YXYp9mEINin2YTYp9i3",
+      "title": "هل تسبّب إهمال الأطباء بوفاة مارادونا؟ القضاء الأرجنتيني يستعد لإصدار حكمه",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768d467a4e3582c4ae1053a20145&url=https%3A%2F%2Fwww.france24.com%2Far%2F%25D8%25A7%25D9%2584%25D8%25A3%25D8%25AE%25D8%25A8%25D8%25A7%25D8%25B1%25D8%25A7%25D9%2584%25D9%2585%25D8%25B3%25D8%25AA%25D9%2585%25D8%25B1%25D8%25A9%2F20261219-%25D9%2587%25D9%2584-%25D8%25AA%25D8%25B3%25D8%25A8%25D9%2591%25D8%25A8-%25D8%25A5%25D9%2587%25D9%2585%25D8%25A7%25D9%2584-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B7%25D8%25A8%25D8%25A7%25D8%25A1-%25D8%25A8%25D9%2588%25D9%2581%25D8%25A7%25D8%25A9-%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AF%25D9%2588%25D9%2586%25D8%25A7-%25D8%25A7%25D9%2584%25D9%2582%25D8%25B6%25D8%25A7%25D8%25A1-%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25AC%25D9%2586%25D8%25AA%25D9%258A%25D9%2586%25D9%258A-%25D9%258A%25D8%25B3%25D8%25AA%25D8%25B9%25D8%25AF-%25D9%2584%25D8%25A5%25D8%25B5%25D8%25AF%25D8%25A7%25D8%25B1-%25D8%25AD%25D9%2583%25D9%2585%25D9%2587&c=17627972922463679501&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-19T03:11:00.000Z",
+      "summary": "تصل المحاكمة التي استمرت ستة أشهر وشهدت لحظات مؤثرة بشأن وفاة أسطورة كرة القدم الأرجنتينية دييغو مارادونا عام 2020، إلى ذروتها الثلاثاء، عندما يصدر القضاة حكمهم بشأن ما إذا كان إهمال الفريق الطبي ...",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.144Z"
     },
     {
       "id": "m_2K8uINmF2K3ZhdivINin2YTYrtmE2YnZgdmJOiDYp9mF",
@@ -3007,6 +3077,20 @@
         "teva"
       ],
       "collectedAt": "2026-12-28T12:46:16.489Z"
+    },
+    {
+      "id": "m_2KfYrdmF2K8g2YjYtdmB2Yk6INit2YPZhdmHINin2YTZ",
+      "title": "أحمد وصفي: حكمة المشير طنطاوي أنقذت مصر من حرب أهلية",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9MX3cwX0luRW5IcWdJOGZfaHlzZGpjSUtvRWFiZ3lVSDJndW1yaXd4VTRXUWt5VzRkbHBVQVA0TFJscy1Z",
+      "source": "youlyou.com",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "summary": "أحمد وصفي: حكمة المشير طنطاوي أنقذت مصر من حرب أهلية  youlyou.com",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.468Z"
     },
     {
       "id": "m_Y29uZmlybWVkIHRyYW5zZmVycyBvZiBwbGF5ZXJzIHRv",
@@ -4523,6 +4607,20 @@
       "collectedAt": "2026-12-28T11:41:32.406Z"
     },
     {
+      "id": "m_c3BpbWFjbzogbmV3IGdvduKAmXQgY29udHJhY3RzIHRv",
+      "title": "SPIMACO: New gov’t contracts to support 2027 sales growth; Q3 loss includes non-recurring tax expense",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vUkJib0Rpc0xrdDRCS3Uyb0M0YjFuT0dNeTB4UEg1NmJDVW54SWprVWVCY2tjX1JwVzBIaVFWNDk5VzMzNlNSTFhqVmVKUGZjYjhhNjF4c1JzOXBzdUxROHVhT1VpczZNcGc",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "summary": "SPIMACO: New gov’t contracts to support 2027 sales growth; Q3 loss includes non-recurring tax expense  Argaam",
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.638Z"
+    },
+    {
       "id": "m_2KfZhti32YTYp9mCINmF2LnYs9mD2LEg2YHZidmB2Kcg",
       "title": "انطلاق معسكر فيفا لتأهيل 40 حكمة ومساعدة للكرة النسائية اليوم",
       "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNSloxUEJnZDVfczV3YWxUckJTZXNEWTdKbWJ0RFhiZzl3U0ktMm9NeWNBWUNIMnJ2a0FpeGJZc0FKb1F2WUoxQ2FiN2RRWHJoSDI0dTZyRWdTOURsNnFNbTlDaGExYndYdk9PWUQyR0FNNWs1cWo5X2F1bTJiakJTcXNsREZ1bDUwTEc1azhWNmxmcExIQ19sTFpGNjFJOEVqU0tjYUFNenNvRkZ0U3JPWEJCY0ZXYVBXVXlsc09OZGdIMDhEVWlUZUNEY1RYNFlKUV9BMmNNcWJ4S0w1LUowWTZBNUZ1RTJOYjlrSGt3VmY0aUFGZF9XT3BxeF85bXhLekJpaWlwVE5CXy1HUHlHQ016UzhiVFlWTTlEaGE2Rnd0MVlyeTZCQ3BCcFY2R0RoajVEU3BjUUR2Um1hTWF4VzRTLVp3WnhOMzVLOWpFSzBVQlJsVzNGRlgtVkREUGRMT1MzTDJMMHhEVDBhbEVrQVp4bngwRk5UcGlneWdTV252RmxqTjQ1QVNEYVBpcHd3a0hmR1hKZUZScHZaSE00ZDlYMFBjNlJhRkJMVVJaTE8zNWQ3LUxqRHFfN3RPRlRMVDYtbUVyM2J2OTBZVXpobVk4Tk44MVItZzRNZ1FGZW5KeU9MTVJnUmozUTZUWnJ3Y291a3R6QTbSAfMDQVVfeXFMT3p1RGt1aGxEVVFKZkNXblFNTTYwbW9laTJucUNxYUtPbGlyblU0MV9wSzhad2JFNlJjQ0lDODJrMTVoY3E1RGNIOHFGTjIxN0JvS0JmOFRnT081dEp4U292SG1id2hNZENBU21uZUg5Tm9IZTAtdkV6bGFZckRDWXhFbEgzTnZ6dzJhNTJFMUNJY2JtUDgzZ3VmcnB0cDBIR29HaVFNR0N2c0xxVnRDZjRLTTUycEFxMjF1aGt5b25NclJfSHhPQlJDV1FYbkU3UVpYQXF2eGx4cjRTSzFuRk1KMEtDZElCck5fdXduM2hNMTZPWUlobWp6bzBYYmNZdkI2czU5QXZDdkVpbERoYUVDNU0tZHZ5ZGRERmZyUGl2dUtjQTlJam9CMm9tTFBHdkJFQ0dqVEFXcEtOUWJtdENYN1J1VFZqZEhsZ3JocEoyU1NnazJiQTd6dGVrM2I0TTBfVmtIUHhiTk9vci0xOXNkcVhVcGRkVWZqREJBN2xheDBBMWY5QlVzTWtETW9DZzZ5c2VJNFhpTzhZcENsakx3amZEOFg4aDZ3LWVBSk1jT2xqVXZmUllyVWJRa0s4Q0FXVWNvRzFDckJkd0g4aDh2R1JmWXd6dG5qa2gyQnZWcTJtUkVLdXgxZmF5Q1ZESU1XUQ",
@@ -5739,6 +5837,20 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-28T11:41:32.072Z"
+    },
+    {
+      "id": "m_2KfZhNiw2YPYp9ihINin2YTYp9i12LfZhtin2LnZiSDZ",
+      "title": "الذكاء الاصطناعي يتوارث حكمة الأطباء الصينيين",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PRVM3VmdwbW5HaVRhUElOTzNSM2dLbTRoekM0R1VfMWNCRjE0ZDU3V3h2QXU3Vl83Q1hKTUdhRHV3X1ZrWFdFME40b0FaWlI5djhXRVdpRmhoeXFBSlI4bFhTZmhIcHc",
+      "source": "البيان",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "summary": "الذكاء الاصطناعي يتوارث حكمة الأطباء الصينيين  البيان",
+      "matched": [
+        "حكمه"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.468Z"
     },
     {
       "id": "m_2K3Zg9mF2Ycg2YTZhNin2K/ZiNmJ2Ycg2KrYrdi12YQg",
@@ -7075,6 +7187,20 @@
       "collectedAt": "2026-12-28T11:41:32.201Z"
     },
     {
+      "id": "m_2KzYr9mEINmI2KfZhtiz2K3Yp9ioLi4g2KfZhNmF2YbY",
+      "title": "جدل وانسحاب.. المنصورة يعترض على هدف فاركو في دوري المحترفين",
+      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxNdGpRTWtpa2dMdUxwbnBzUjBjYVg3QjEtcDlpcGE4MDRJbFhVa0hKbjlEN1gzdFBOQktSRzBMQTB4YXFaUEVLQmFpNDRvQ0g0UV9lOG9RVmExZ1Y0Z1RwT3JNNUpTQ0NEemxwbGQwdjBVN3d6RjNlQmhoWWpCQ1BsdTJma24xeHhrOGFJenFoQ0psQmFOY1lYX3VuYlJ4WlBkcng5WmpSdmFoeDFYUnJ1U2g2c0FKNUpfUVc2enFOVW43UVRGa2pNQVVKM25JRHkzYUgzWlhjeWRoQkRiMGJOUGlHRDZQUmJLeTJuQmFRRlVPU0xfcFlWWjlSenEyU1FubENqdEVCWFMwSEZHTEEzRHBoMER1QmZhZHpBUnliR0YtZGltakdEUzNQREpXbE9JbmZNeUhFeldNbEVHRWhhT2pjR0JqZkJsY1NPVHpDbE9QZnpNOER0OWhINnpWYy03OTBpbTVwRUpsT0xOSi1kb0s5MU1fWDRDUkZyLTk1aTFiN3FrTk81T2pmUGtzRjgwWXViZEZ0S0pyVllRWHJJQU5IMVRtNE1UajZtYkZXQXVRNGFqV3hEVjByQ3A4ZFpzZXhxUzd2Z3V0NWRzdmVwWUpHWU1uLXNYV1QzVTl3Q1I4UzNBWGtuQS1OclFMUEJMU2FMQ19kOGFTZzA0MTlQdDliQUgtakJ2clFn0gGQBEFVX3lxTE1TbTQ5aUVmbDlfc3pZLXRXaVJfNzBQVFFCS0tlSjE5NS1FUGIxU1lZdk1wTlEtZUtCQThNb3V2N01vd1RCa1JrSlhTcDZ1NFFPV0FFWmxvYjBSYkdueUtTMkI0SnhLNWZuaU9xSDdsTHlwcnZpUVRfRnhwdUM2SklKeDhzT0ZaSzdpdHZBdDNRX2dJbHRLU1NCVEUydU8yeG0tRzNBbEg5bmd4N1Bsd0hBNWNFUW5TYUJ0ZGdBZlR5amgtVGc0Q1ZzZklYaERtMjF0V0h3SDZUZ0xzQW5CLUcydzBXOXlKRkZXODZibEpiR2d0Q1o3bndRdVRZWDFERDFJSG5qZVhid2JjVGNKMnNpTUhPX1FFV000MDJVZTY2VlQ2WjNTbjhHcDVnZTlVNVJ4LWZBU2dQWWZhcGVMMmZqbXl5amJnempPZ1ZERmI4d2dvZUlDVjIyZ2hHVlYtdE1ES21sczViaEUyeXQzN0lRVHVNei12Z3lyZWtRNmQ5UUNrdTZReHMwNVRHU00yODRNTEk3YWtNbTVjVGZTNnFGUVcxUGlTYlJyTW5mZlRiTGxLWDR1eUlCSS1uYVlpT1d6V2hlWEhvV21NRk5saTJuNDRVYi03OTMxZk5qWmRNRGREOVkxbm1zUXlENVRncm1rVW5YNkRLMmJJMHN3Q1NRSzRJSm9rSld6ZFFrTzR5dw",
+      "source": "يلاكورة",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-08-28T07:00:00.000Z",
+      "summary": "جدل وانسحاب.. المنصورة يعترض على هدف فاركو في دوري المحترفين  يلاكورة",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.521Z"
+    },
+    {
       "id": "m_dGhlIHRldmEgdHJhaWxwZWFrIHNob3dzIHByb21pc2Us",
       "title": "The Teva TrailPeak shows promise, but here’s what it’s missing",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94dlBaN2F1aVY5bGRtOGlmSFRvRzV0ZkwzTDZ3TjdLWWVFaHRHVnp3WUxhYnlvMDI4S2Fsem81Vl9PbHZuSVBYQl9kclVwM3NuYlcyT0NObTBoc1BJblVKN2JUcHozNmFiZmdGY3hIdGoyNGZIX1E",
@@ -7942,7 +8068,7 @@
     {
       "id": "m_amFtam9vbSBwaGFybWEgc2lnbnMgYmluZGluZyBzaGFy",
       "title": "Jamjoom Pharma signs binding share subscription deal for biopharma SPV",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKaG10VFptRzN6aG1nVkVVemhvZk1yd0RtWTFqeWdnR1BOQWc1dmdGS1RmNHRfbG1IMDEtQV9feGljYmxLUUJiNFlJYW9kZmY4bE9ETldHRnA0ODZSb3dCREdFdHE4SXNzN0E",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768ebed846b7884c87db7b845a32&url=https%3A%2F%2Fwww.argaam.com%2Fen%2Farticle%2Farticledetail%2Fid%2F1922502&c=1321657620084899542&mkt=en-us",
       "source": "Argaam",
       "author": "",
       "entity": "Jamjoom",
@@ -8484,6 +8610,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.030Z"
+    },
+    {
+      "id": "m_2YXZiNi22YjYuSDYp9mE2KfYudmE2KfZhiA6INmC2YnY",
+      "title": "موضوع الاعلان : قيد أسهم زيادة رأس المال المصدر والمدفوعاسم الشركة : العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية - راميداالايزين",
+      "link": "https://news.google.com/rss/articles/CBMiqwhBVV95cUxQT2ZNZG1YZ2V2NjdQbi1wVlhoRTJQc0g1YW0wZG1BMkhTeHdpRzdTX051WGM4cXB0RjJ2dDBJLWFoazY1YXVoSG5fb1dGRGhjTF84WjJKdGY1N2RMbi0zQkRJQ3BYOTBFdHVVeFREbndLVDZuLUtEazdWQ0FwNG5VSmt6TmJaZzZST21fNmRxa1dOOS05eEZRcVpZdTdidTVRV2JfWWJVaDctYmxnYWlsdmRKZFZCdVNhamUyRVEwRkt4LTc3WENvMlBYSTdsZjNMVXlYMW16YWVpUW1IV1dyME15ZWlxMkk4Tk05dlVPOE96bDFWNkZGeUJWRVlPcjNrc21iclRMd2RaaV84R054OWRtSVo5WmY0S3RTcHVaV29ENW5uUlRxVzBtRVplMUZCMzJweHFqZXFOM3l2V2pMTU9vbW9wb2VVbE9zM2lhY0cxSXdGWm5ieHVsZ3l1ai1XM3ptU01QOVVvUEd3dzBIcG9sTzhsTDI5anhkZ0ZnSlBKcFJURHFGb2hLOVhNbmExVHpHVENwbWJ5dkdYSFFHWGhOdHBIaHByczNSdXRybkdvcUVvVm42S3dMSHc2aG1VY2lCdkpob0ZKM0xsdEp0V1ViYUZuZHJhWlY2VFZCd3BnOXZCSWVLcWZkQTVjdHZIN0p1Nks1S0JnUGVWOG9YYmc0NkFKOU1HUkFDQ2JIT0NzVHR3aXZ0RFM4T2R5LTlrX1d5RlpncVZYa0NxRXhNelV4aE1hX0tqZkNlX0k3aEdLNGlDem01b21hMkMzcTg5STNGT1NuN0pCZWdBOUdYTWdQd0JGcGIzU1k2Qkt3ZEFOSEVEYjZBLW54QXNhY1I4cFk0cmZQT3JZX2dENWR4Y1djSVY3T21VOGJLV1RiM2FBWDJYNVVVbmlsN2ZLWWw5Q09pQkJyVjJPWlF6aXBKNXFKbVhPX3VJNEpIV1VaLVVoMmNLTFI4VVF0QXI3bVphWFJTQkowX1RPajV2RWJ2amZxXzJsTUd4Z1ItdklSSmVXdnJOZS1fZGEtN3hGTXdnZkJmUm8tRV96ZXhTa0Jwcm5CTFcxVVZXLXY0Y1FxbENuMWd0RHFxX2dyb09hVU5ITm9NcHVCTFh2UmY0MHBsTFlXZ2plTk9SRUlJdEswd1BMS1FmX3BEcmZjdFVfWnRTTXowWTFDenFpR0g2WnoxMVU4RGtwS0FSWVhPRTZ4ZXVTcDdYT3lieXhBSzdZeXB2SG1pOW51cFFJRWRzVHoxQTlRdmJweXB6cGNOMmNwckNxdmM1SnJ1UDlDRlRDVHZvWUlqQTRSTlBWdFFpNXFtdXg2czEtRmZYZy0xVVFld0NfSENTZkgtWWZ2QlJaekE3NWJNekp5MDVuTU5ZWWhpRHhzc2JzZlZFZmZYSmVjWWNOYW5od25NVlphbw",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-07-01T07:00:00.000Z",
+      "summary": "موضوع الاعلان : قيد أسهم زيادة رأس المال المصدر والمدفوعاسم الشركة : العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية - راميداالايزين  مباشر",
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.421Z"
     },
     {
       "id": "m_2YjYstmJ2LEg2KfZhNi52YXZhCDZidiq2YHZgtivICLY",
@@ -9256,6 +9396,20 @@
       "collectedAt": "2026-12-28T11:41:31.925Z"
     },
     {
+      "id": "m_c2NvdHVzIGJhY2tzIGdlbmVyaWMgZmlybSBoaWttYSBp",
+      "title": "SCOTUS backs generic firm Hikma in skinny label dispute",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV0RBbDB0SFM3UTA4ZnByU2U4WUpGTWxjT2d3ZXg3NnAwUGpnWjVnODctNktEbkRxTjV0Q0UwWHBUTTFJRzBKWnZpbEI0OUhuVDVUSEYyYVFtTFpIdFpqZTZoVW9BYkpPTmlKMUJLeTJHODA3amo5YkxMckprRnpka2V6Vkl0WE4tVVE",
+      "source": "Pharmaphorum",
+      "author": "",
+      "entity": "Hikma",
+      "publishedAt": "2026-06-04T07:00:00.000Z",
+      "summary": "SCOTUS backs generic firm Hikma in skinny label dispute  Pharmaphorum",
+      "matched": [
+        "hikma"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.329Z"
+    },
+    {
       "id": "m_aGlrbWEgcGhhcm1hY2V1dGljYWxzIHBsYW5zICQyNjcg",
       "title": "Hikma Pharmaceuticals plans $267 million Ohio expansion, adding 350 jobs",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGkwZ29XR0tiMkNWMWFjQUpMbmZnVkpSRGF3NGktR2M2OGVEZXpNTmx4SFNFNjNjWkhzMFJVMGhlM1Q5U1R6T2xJdnNjMnRYSWdlUHpxMXpJSUdGOFZPeWEweU90bnJqZ1RJb1MxRHR3NTExblY5cmtRdWplZTI5bVM2Z0xHN1FaOUtIZVEtWUR0TU85RGhQMlJOcFpfMHdBc0E",
@@ -9296,6 +9450,20 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-28T11:41:32.032Z"
+    },
+    {
+      "id": "m_2LHYp9mF2YnYr9inINiq2LnZhNmGINiq2LTZg9mJ2YQg",
+      "title": "راميدا تعلن تشكيل مجلس إدارة جديد برئاسة شريف الأخضر",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PaG5uVUtTUTRIbDVJbDZNaVBHaERVamlqZmowWldHWUoxRDIwZ3FkVGZGbkdQTGlSMm56N05JaWZEdw",
+      "source": "youlyou.com",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-06-03T07:00:00.000Z",
+      "summary": "راميدا تعلن تشكيل مجلس إدارة جديد برئاسة شريف الأخضر  youlyou.com",
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.420Z"
     },
     {
       "id": "m_aGlrbWEgcGhhcm1hY2V1dGljYWxzIGFubm91bmNlcyBt",
@@ -11857,6 +12025,20 @@
       "collectedAt": "2026-12-28T11:41:32.105Z"
     },
     {
+      "id": "m_2LfYsdivINmF2K3ZhdivINmH2KfZhtmJINmB2Ykg2KfZ",
+      "title": "طرد محمد هاني في الدقيقة الأخيرة من مباراة الأهلي وفاركو",
+      "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQQzJtbzNqWUgzd1E1YXhSRDdlY3VxQ19NRXdIbDRpR2djdkROLTRYc3Y0SUt6R0dUbzIzWXBCQnBDbXlua1lUUXhMc2tHWmR1Yk9ETE41RVpuaUFwYnFQZk5kdWxQdHhkNGFVQTlsRFc3eEJhWXlNT204MjVPU01UQ1JncGhUWXRVSWk4djhxSGZ4R1p1MmNHWHdjRmRUZ2ZVTE01cTNQanUtMW02ZEpVYmxEZ0lETlBlWTNmZWtoVlpiX0s0TWdHVXZxamh3TWxqNVZWQUUyakM1QXQwVWh5QnNFdW9XbzZ5UVJ5RXNpcjBESjdwNTFEM2JDQUhORnpsaGc1WUkxYXpKdVVOY2Z6U1ZTQlIxYVVscWtIb1RBZUFoY2tjdk5TS0o5UkN4N2dweE5heWJuc25IWENwQWN2NTBkRkh1X2NlQ1RENEZLQVN4ZWNNemZNbzdVRXJTT2llNVFvVXQ5OWs5Mm8wSnF6MUhlTmlDVlR0WnRWeUVpdU02TXJtRHg0cEdoQUNsdHlUU1NiMzFHN1FWSDc1Nmh1ZFBETXRTdEhvNVotLTk3UUxBT2JzdHp5WXoyYUxKQXJPQ1RmWnBVeEtETDgtZVhrNTM2cldZQWNrUUNVOE1R0gHYA0FVX3lxTE1JdXZEQ19JXzQwTy1TZFUybXBRbFZLTVlWaE8zSldNdFRxSXJoOEFMZllmdlVGbFZIRlhxc0JEQ2VtY2h0SGNxS2R5dXdMWkppVGJpTG9NTHRpMmh1R2t0MGx5Y3RYcEV5UmV1VEZCRmZTenJiR0w3TTZzenNsT1ZQdkU0QTZ1MDBtdHl1WXFpQkgya045NE9QQ1BSQ1hBN2NJN2x5b3JHeG9XUnA5Z1VXVzhxNVBSd3lkVTQ1NmJsMk5fd3lwWFJSSW1fYnpkd08tTFVzUS11cDk3OVpSTGpxQWpCMUhMQV9IcXhHYWNtVURSbmdFbnhNMEZlVDhFV2laTkZPWEV4cjFlZWlYWldPU01uWnFLOTEwLXpGQWxfUGNQVl9EMlJpcHMtT3BweURQZ0g2b2g5SWwzSmUxVXdBazIzMEpoanBLVXZLN3hsZHpxLUpIX0JiQThjQkttYlhJaWlCUktJUWJpcTRoMTR6SFpmRFk2SGh4OFlpa1F0cDF3Q1V6NWNES2NZbzhZQ1h0ckNJdWZzeXdybzZhZmxsNW0yOTVIWEpZNVEwVlU3T1FrWXZsMXJsTVVrRmFjaHAxelJnSzJMaHZVVXA2UUlYZEVuSFlBb1o",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2025-08-15T07:00:00.000Z",
+      "summary": "طرد محمد هاني في الدقيقة الأخيرة من مباراة الأهلي وفاركو  اليوم السابع",
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.378Z"
+    },
+    {
       "id": "m_2KjYqyDZhdio2KfYtNixINmF2KjYp9ix2KfZhyDYp9mE",
       "title": "بث مباشر مباراة الأهلي أمام فاركو في الدوري المصري بدون تقطيع",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb7e0d454a99b48b550a62c887&url=https%3A%2F%2Fsport.elwatannews.com%2Far%2F1%2F1%2F1258388%2F%2525252525252525252525252525252525252525252525252525253Cstrange-chars%2525252525252525252525252525252525252525252525252525253E&c=16421250222413885958&mkt=en-us",
@@ -13599,7 +13781,7 @@
     {
       "id": "m_ZWxpIGxpbGx5IGxvb2tzIHRvIGV4cGFuZCBhY2Nlc3Mg",
       "title": "Eli Lilly looks to expand access to Olumiant across Africa with Eva Pharma licensing deal",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYi1sdUEtT3E3eTVwbkt6OS1ZbjRBeTJ3RWkxNEE2MUl6NHdGNlRKa25lRGVmY3h1UUNBRTJab1B2WW9KQzZONXIwcmZ5UVJMUlBlcnVlMWxkaEJoLW40a1NsR3JaUENRQVVhQnpBcGlVWVVuYlRrM2dtZWpHNjNJZ1V6cnpQcU5oXzBKajk2WjMwS2RCN2hjV24wNGtfeUFlQXVFT25wMU5CWFRBMWtvbmgteWZLaUNrMWNN",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327649fa394022b136dbd563bc41f8&url=https%3A%2F%2Fwww.fiercepharma.com%2Fmanufacturing%2Feli-lilly-widens-access-its-olumiant-across-africa-eva-pharma-licensing-deal&c=16770299861338250593&mkt=en-us",
       "source": "Fierce Pharma",
       "entity": "EVA Pharma",
       "publishedAt": "2024-09-04T07:00:00.000Z",
@@ -16439,7 +16621,7 @@
     {
       "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIHRvIGV4cG9ydCBjb3Zp",
       "title": "Egypt's Eva Pharma to export COVID-19 drug remdesivir to India",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGwzSkxoM2JJdWYtblNCWHpVUHAwMDB5QlYwYmZoeGNJRTZQcmo5WU1TdWM2Y21MblBoTmdhLUo3WmVxRkRreE1qS3o2a0VUeFA5dnFfejM2YTU5MGEzNTNVclZFWE9oSXNTMmJyT2NhUHd5WXEwTlZwWkU3dDBnU1RwQS1RTHVRSm82QXh3VEdCQVNYZDM4TEc5eVRBVFlwaE5mSC1WRDZXR3ZfVFJ3TlF4NEhueXdkaHlHMXlQc094TmotSEE",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327649fa394022b136dbd563bc41f8&url=https%3A%2F%2Fwww.nasdaq.com%2Farticles%2Fegypts-eva-pharma-to-export-covid-19-drug-remdesivir-to-india-2021-05-10&c=14032264808863508840&mkt=en-us",
       "source": "Reuters",
       "entity": "EVA Pharma",
       "publishedAt": "2021-05-10T07:00:00.000Z",
@@ -17180,9 +17362,23 @@
       "collectedAt": "2026-12-28T10:16:18.144Z"
     },
     {
+      "id": "m_Y292aWQtMTk6IGVneXB04oCZcyByYW1lZGEgYmVnaW5z",
+      "title": "COVID-19: Egypt’s Rameda begins manufacturing Anviziram tablets to fight coronavirus",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32768ee300469dacadf3eb13b2a3d9&url=https%3A%2F%2Fgulfnews.com%2Fworld%2Fmena%2Fcovid-19-egypts-rameda-begins-manufacturing-anviziram-tablets-to-fight-coronavirus-1.72244566&c=8202204438345609617&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2020-06-25T07:39:00.000Z",
+      "summary": "To be available within three weeks, could be exported to neighbouring countries Abu Dhabi: Egypt’s pharmaceutical company Rameda says it has begun manufacturing a generic of Japanese anti-viral ...",
+      "matched": [
+        "rameda"
+      ],
+      "collectedAt": "2026-12-28T14:47:42.245Z"
+    },
+    {
       "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGJlZ2lucyBwcm9kdWNp",
       "title": "Egypt's Eva Pharma begins producing COVID-19 drug Remdesivir",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdl9zMHpQWnpOM1NuMWo4c18tNllSUHFad2hqaFJKMVJTSWpNN18yQWlaYlMzVTBtMnFGaXJVNHJ1VkJZaFlnSVdjUlEtYWYzel9fUlpfTnFSNGd0WHZ5STdXdnplLURVZ0cyNU1mMUxsdV9HcDlnSjFCQWR0bVpEalJTaXNpYm15YlNZMGRkTWlOMGhLMko5Rm00emdOdXdNNjFSNlVtZEk0bXBGMFFOb1o3cWZoSjZIN2tZN2l2NHZNb2hWbENua0VVZjRUSGxKNVRnVkNqSDYyQQ",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327649fa394022b136dbd563bc41f8&url=https%3A%2F%2Fwww.reuters.com%2Farticle%2Fbusiness%2Fhealthcare-pharmaceuticals%2Fegypts-eva-pharma-begins-producing-covid-19-drug-remdesivir-idUSKBN23W3BF%2F&c=9994588891935851579&mkt=en-us",
       "source": "Reuters",
       "entity": "EVA Pharma",
       "publishedAt": "2020-06-25T07:00:00.000Z",
@@ -17239,7 +17435,7 @@
     {
       "id": "m_ZWd5cHQncyBldmEgcGhhcm1hIGJlZ2lucyBtYW51ZmFj",
       "title": "Egypt's Eva Pharma begins manufacturing of COVID-19 drug approved by Russia - Politics - Egypt",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90U3JMX1RIb1BDZE90WmNpeUVwT3dmODRHTEp3X3l5akVPS1JadC14M0lLY3MyOXd6aHRtYUg1UVMwcDRKTkVpckFrVHZPZVRIMlRSWnpRM3E",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b327649fa394022b136dbd563bc41f8&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNewsContent%2F1%2F64%2F372735%2FEgypt%2FPolitics-%2FEgypts-Eva-Pharma-begins-manufacturing-of-COVID-dr.aspx&c=4790536480083314001&mkt=en-us",
       "source": "Ahram Online",
       "entity": "EVA Pharma",
       "publishedAt": "2020-06-23T07:00:00.000Z",
