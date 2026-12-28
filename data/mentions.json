@@ -12,8 +12,8 @@
   "entities": [
     "EVA Pharma"
   ],
-  "updatedAt": "2026-12-28T01:59:06.304Z",
-  "total": 188,
+  "updatedAt": "2026-12-28T02:49:06.627Z",
+  "total": 189,
   "items": [
     {
       "id": "m_2YnYs9iq2K7Yr9mFINmB2Ykg2LnZhNin2Kwg2KfZhNi1",
@@ -820,6 +820,21 @@
         "eva pharma"
       ],
       "collectedAt": "2026-12-27T19:46:31.665Z"
+    },
+    {
+      "id": "m_2KfZhNi12K3Zhzog2KfYt9mE2KfZgiDCq9in2YnapNin",
+      "title": "الصحة: إطلاق «إيڤا فارما للأورام» خطوة استراتيجية لتوطين صناعة علاجات السرطان في مصر",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31cde585ce4decaf79eaf5e0b2a299&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25A7%25D9%2584%25D8%25B5%25D8%25AD%25D8%25A9-%25D8%25A5%25D8%25B7%25D9%2584%25D8%25A7%25D9%2582-%25D8%25A5%25D9%258A%25DA%25A4%25D8%25A7-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D9%2584%25D8%25A3%25D9%2588%25D8%25B1%25D8%25A7%25D9%2585-%25D8%25AE%25D8%25B7%25D9%2588%25D8%25A9-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25B1%25D8%25A7%25D8%25AA%25D9%258A%25D8%25AC%25D9%258A%25D8%25A9-%25D9%2584%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D8%25A9-%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC%25D8%25A7%25D8%25AA-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B1%25D8%25B7%25D8%25A7%25D9%2586-%25D9%2581%25D9%258A-%25D9%2585%25D8%25B5%25D8%25B1%2Far-AA1PNqA3&c=16791109317268868304&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-11-05T02:06:00.000Z",
+      "summary": "قال خالد عبدالغفار، نائب رئيس مجلس الوزراء، وزير الصحة والسكان، إن إطلاق قطاع «إيڤا فارما للأورام» يمثل خطوة مهمة في مسار توطين الصناعات ...",
+      "matched": [
+        "اىڤا فارما",
+        "اىڤا فارما"
+      ],
+      "collectedAt": "2026-12-28T02:48:06.035Z"
     },
     {
       "id": "m_ZWd5cHQgbGF1bmNoZXMgbmV3IGNhbmNlciBwaGFybWFj",
