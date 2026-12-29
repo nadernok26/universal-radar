@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-29T09:29:55.649Z",
+ "updatedAt": "2026-12-29T09:34:18.227Z",
  "items": [],
  "runs": [
+  {
+   "at": "2026-12-29T09:34:18.227Z",
+   "region": "Middle East & North Africa",
+   "country": "Egypt",
+   "beat": "health, medicine, healthcare and the pharmaceutical industry",
+   "wanted": 15,
+   "suggested": 0,
+   "verified": 0,
+   "added": 0,
+   "dropped": [],
+   "status": "error",
+   "error": "quota (gemini-flash-lite-latest): You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  },
   {
    "at": "2026-12-29T09:29:55.649Z",
    "region": "Middle East & North Africa",
