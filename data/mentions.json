@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T08:47:39.609Z",
-  "total": 1064,
+  "updatedAt": "2026-12-29T09:45:24.189Z",
+  "total": 1067,
   "items": [
+    {
+      "id": "m_cGhhcmNvIGZjIC0gZWwgZ291bmEgZmMgbGluZS11cDog",
+      "title": "Pharco FC - El Gouna FC Line-up: ORA League Football",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU210NVVVUnEzLXE5bElZa2NHUUtFT1dISXBxbk1NTktXSXVqN0lYeEpoNzlSc0FHVWdBSzc2Y2ZDVVdnMm9pQWdWTlppTnJuYVN1eHlxRHlYQ1l0d1dPcUxTc1FHazB6ckZINkQzVDN6LTM3Y1VRMUgxbXgzbFVDbU1KcjN6WExrMF9XRW1mTFA5SThqSXlnU21HWTlWb2IwNElYOWxSREc4N0FIbEp3cWxFaw",
+      "source": "TNT Sports",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-29T01:35:00.000Z",
+      "summary": "Pharco FC - El Gouna FC Line-up: ORA League Football  TNT Sports",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-29T09:45:20.644Z"
+    },
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
       "title": "Did Denosumab Biosimilar Launches Just Shift Teva Stock Investment Narrative?",
@@ -13596,6 +13614,26 @@
       "themes": []
     },
     {
+      "id": "m_ZmlybSB1bnZlaWxzIG1lZGljYXRpb25zIGZvciBkaWFi",
+      "title": "Firm unveils medications for diabetes",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Qkw1aGllX0V6dzZ6anR0UzRZbkpjSVNmbVp5OHFKb2l3N1YwcFZKUVdDQm1WbEJpRXdEQUdUeENfSGNXN19JOFlpYTczdlREU1dlaXpWX19zTUthWFBnZGViRHZPT1RISmc",
+      "source": "Punch Newspapers",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-11-22T08:00:00.000Z",
+      "summary": "Firm unveils medications for diabetes  Punch Newspapers",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Product & launches"
+      ],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T09:44:29.119Z"
+    },
+    {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti52YnYryDYqti5",
       "title": "إيفا فارما تعيد تعريف الرعاية الصحية في نيجيريا بإطلاق مجموعة منتجات مبتكرة لإدارة الأمراض المزمنة",
       "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxPenJYWDdIREtGUXFZTGVrX1pBVVg0WVpqLVQ5XzBuSUVodlJaR2lXMU80aHI2Y2U1eVJ1a1E2SV84b1JrRUtsRTFEaTRHR1dEUnVkYkp0aWFWcWlBSkVQdlU4X2hwU1dnSmpNSE4yeS15UFlieURqV29zYUYzWFprdWZVdFNhYzRDLVFNVURLWTl4TUFMQmlWb29yOFlWanFyak1VX1IxNmpZYWhBeEdfMFIwNHNyaWtXSm9vS25nY3JvSGtJcWZoS3hHTG5MYXFCQnA5YUNSQUlfZ1IwWmMwaVBjWEdTZGZqTE9QZjZZQUh1SlY1cGpTWEJpcGo1dzlHNW1KOGpfSktUMDFIdzc0cGxuMEhGcENnT1p0ZVlMNjBrODFzeGNEOEI0X2ZTNHlSRnpiOVNZR1pOemIwRzVudVl0cHduS1A3MlFIQ0h5dnhweV85bE9GVEZDZFJMR1FuTWlWNUhXMFNCdFcwdXZDaUY3b0pyZllKZHlJVzFQTGxPQklDWWRPQi05b3g4d2dtbmVkWFU1SWtBS2twNTMwdWZVVVFCdGFuaE83T1ZlMXBnVndXUkZLYm0tZVJkSjJsTnJ4QlVsQkZxcG1neFBfV0p5NWtzdExLMEU1bkhPc0VqX0pRMFVaMklseXd1V0oyNnk3R3g0RWNudjZpODBMNGlyR0hiWDJlMnFsNnppancyTE1wRGJPWnhsbTJTM2FuUklBVXlFSHF0Uy1EajM2enkxNkUwUVpTMk1aWXhTUHc5bFAySm1ETTZhaVVnZTNGMWwwZ1lteS1uQnVjRHNra1gyNDE3TjBhT05sRmFPV0FXRVpvcWR6dkd1UWxuQ215cTE3STdfYjFXTjN4R194Zm1MQkx3ZUkwR284UXUwWnNwbXA1aFZMX2xaVUJ5OVRwdkstNG1DWnhtUHR5dTVXV2NxSHNCRTFlUVd5UTRLTjh0S0lUQzR1NTQzYkZOVDhmaUpyazF3V0ZERm5yTHc",
@@ -16301,6 +16339,26 @@
       "themes": [
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2KfZhNix2KjYp9i3OiDYp9mE2KzYqNmH2Ycg2KfZhNmF",
+      "title": "الرباط: الجبهة المغربية لدعم فلسطين وضد التطبيع تراسل وزير الصحة ومديرية الأدوية والصيدلة لطرد شركة تيفا الصهيونية من سوق الأدوية المغربي - الجامعة الوطنية للتعليم",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vTy1UMExVZXJueXFrV3p1clRTWU9nelp4WWR5VkVLeTlFS01SQmR1OFJLYU40OC1oQXcxVHhtWXYwQ0RCbU5yRQ",
+      "source": "الجامعة الوطنية للتعليم - FNE",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2023-03-11T08:00:00.000Z",
+      "summary": "الرباط: الجبهة المغربية لدعم فلسطين وضد التطبيع تراسل وزير الصحة ومديرية الأدوية والصيدلة لطرد شركة تيفا الصهيونية من سوق الأدوية المغربي  الجامعة الوطنية للتعليم - FNE",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-29T09:45:20.393Z"
     },
     {
       "id": "m_2KrYutin2LLZiNiqIDog2KfYqNi32KfZhCDYp9mE2YXY",
