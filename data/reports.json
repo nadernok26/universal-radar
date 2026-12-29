@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-12-29T06:58:14.983Z",
+  "updatedAt": "2026-12-29T09:07:20.652Z",
   "reports": [
+    {
+      "id": "r_1798535240652",
+      "createdAt": "2026-12-29T09:07:20.652Z",
+      "fromISO": "2026-12-29T06:58:14.983Z",
+      "toISO": "2026-12-29T09:07:20.652Z",
+      "topic": "EVA Pharma",
+      "total": 12,
+      "summary": "12 new mentions of EVA Pharma were collected across 9 outlets. Coverage was led by Argaam (3), ET HealthWorld (2), 懂球帝 (1). By entity — EVA Pharma: 5, Spimaco: 3, Pharco: 2, Teva: 2.",
+      "ai": {
+        "summary": "Direct news coverage of EVA Pharma is very thin, representing only two relevant stories out of 12 collected mentions across 9 outlets. Relevant coverage highlights a partnership with Vezeeta for diabetes and obesity care, as well as a focus on human insulin production. The remaining volume consists of competitor updates on SPIMACO, historic Remdesivir import news, and unrelated noise matching search keywords.",
+        "stoodOut": [
+          "EVA Pharma partnered with Vezeeta to improve access to care for obesity and diabetes patients.",
+          "Dr. Riad Armanious announced that human insulin production is a top priority for EVA Pharma.",
+          "A majority of captured items were competitor stories (SPIMACO) or unrelated noise (Pharco FC and Teva entertainment)."
+        ],
+        "risks": [
+          "Direct brand visibility is thin and easily diluted by competitor and keyword noise.",
+          "Media monitoring tools are capturing high false-positive rates from sports and entertainment terms."
+        ],
+        "nextSteps": [
+          "Refine search query Boolean logic to exclude sports and entertainment terms matching 'Pharco' and 'Teva'.",
+          "Monitor pickup and sentiment around the Vezeeta partnership across Egyptian and regional healthcare media.",
+          "Track future developments regarding EVA Pharma's human insulin manufacturing roadmap."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "Argaam",
+          3
+        ],
+        [
+          "ET HealthWorld",
+          2
+        ],
+        [
+          "懂球帝",
+          1
+        ],
+        [
+          "جريدة المال",
+          1
+        ],
+        [
+          "YouTube",
+          1
+        ],
+        [
+          "Dawaa News MENA",
+          1
+        ],
+        [
+          "Transfermarkt",
+          1
+        ],
+        [
+          "NDTV",
+          1
+        ],
+        [
+          "Netflix",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "EVA Pharma",
+          5
+        ],
+        [
+          "Spimaco",
+          3
+        ],
+        [
+          "Pharco",
+          2
+        ],
+        [
+          "Teva",
+          2
+        ]
+      ],
+      "competitorMoves": [],
+      "headlines": [
+        {
+          "title": "Pharco: results, fixtures and stats",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hNGZFZzJQN05UdHY1Z2hkMllRclk2TjhMTE5hb2FCdDc2X21fWGhWS2xrRGlmVllqZEVsNlJyX2dCUHE5V21MMFBxb0dqZGhFLWc",
+          "source": "懂球帝",
+          "author": "",
+          "publishedAt": "2026-10-14T05:21:48.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "شراكة بين \"فيزيتا\" و\"إيفا فارما\" لتسهيل الوصول إلى الرعاية والعلاج لمرضى السمنة والسكري",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNTllHUjNhWnoxWVBaZkVQVHdGYXk0ZHRzVExNOXRRdEdZS2JXVzdHanpDdEY2bkJoTUdySmhuSHVWZjNMWEd2NDYteEVJdGtDd1hQc0NCdk43bFdfSEMtZGEwa0dVaDBSWmlVVklDcGd1em1EUFNyZnpaM1BPU3lRd0tvWTBZbUZqTjN0NUZQdFFpRnBZLUw1NXhBcUl5SjZxZGlEVUZzcU5LQmhLNmVOQ0NXNzhtQUlQcjZFMEJLVzVCMTVKY3NNOE5zTG5lYWVuUWM5NjN1YVlfMnFaVld2V3BoR1J0YjFRSEtzYnNYVGo1Qm9sR09xd2FObzh4b01tRFYtUGVpS09KT3YxRG1pWWVBdTIyM3lkWTg5UjVLSFFhOGRrRXMySG51d3BvU2JqWVpKQ0JRTUVzVFpHWkE",
+          "source": "جريدة المال",
+          "author": "",
+          "publishedAt": "2026-09-13T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "عضلاتك متقويش قلبك \" مدخلش حكاية واطلع خسران \" النسخة الأصلية - احمد كوكي - تيفا - جديد وحصري",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lQ3FMelN5ZWFDT2kwamVsZEFSRTdKZzNmN3Y4by03aDl2SHFjZUFtSDhPUldDT1p2ZTZ1cGRvdk4wNEtWOE9SbFFuRGNrUnBsa2phQjlFRHR1MzBV",
+          "source": "YouTube",
+          "author": "",
+          "publishedAt": "2026-06-09T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "SPIMACO CEO agrees to retain post for 6 additional months",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrMXVmZ0ttNGZpR1ZuLVhFczJtdmtDRmswdGNwa1RjNEd0WnVpdmYxenljTzB5OFYtUGptNllNME9uYjhEdG5iSmFfYXRqclhZQVYyV2VsQzBPd3FlcHhvQkI4WHozdTRTN0E",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2025-02-12T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "دكتور رياض أرمانيوس: إنتاج \"الأنسولين البشري\" يأتي على رأس أولويات إيفا فارما",
+          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUmZkYlE5UlVPV0dXd3dlTmpLalFJbjJmdW12MWp4NmpnVTVKNGVkR2xQc1JUQnpmZ1l6ZkhVWTJpaGRQQ0lQeEpGODNVNEJpWWVIWFZuYWF0bVhRUi05cFdnZ2Q1R1JCVXFnMHBidnNzRDFsSkxLMWpxWjRxa1lwaGlPRzEySk96RkhPTlVJdnVFcTJOU2ZjX05CUk12NW4zWXo4ZzE5S1dNR2dNNlhUM0ZEVm1kUzFvZnlQRnZKV3JFSXpTTDJ1UnpzUEp1OWN3c3MxdHdvZm81WVBpb0xjbUpZc1NDZlA2VjRUcjZnUzk3TWZCelBRLWhpS0dnbEIwamdfSWJMOGpKelk0amk0WWZyZFhaTVRkU2hPZ29saFJvRjVEMnhqZkhEaXMycVZrbWJnMHY4cF84WlR6V1g3VGNjMA",
+          "source": "Dawaa News MENA",
+          "author": "",
+          "publishedAt": "2024-09-22T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "Pharco FC - Future FC, 09/05/2022 - Egyptian Premier League - Match sheet",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS091MnVnRi1pM3l6Z1B1cmpydHdyMk1fVVl3RHZTRU1yY0FtcmUyNXkteEhZNzdfWG9LbER4bWFadlNMMXJwODdWNmNuMFVQOFpPLUNhdHZqZXVrNDZKNFpYMW9RQW5RT2thYXItSGs2Y21OOVYzLXJOWlQxalVONVV5bjV5Rml0MzA3ajFzRkFNMXJzNFFidEpSWGJhX2hCZWVROXJraFk0WWJfMHNudWlPal94Z19sS0JDajNqUHQ3bHRnWklN",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2023-08-21T16:19:01.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO signs SAR 135 mln contract for license, supply, co-marketing of 2 products",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsc0JXQWJyWUpwUUFqU015ZVEta3RBQ0xhQ1NfaWJjWnJtcjdia20tbEdTSVowTHlVa1RHenpWTmVxQjRXYzA3aXlVYUd0UUpSOTJrbjdFaE80dzAxNk5tWGZKY055aUV4VEE",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2022-09-20T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Government to import 4.5 lakh vials of antiviral drug Remdesivir",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVklscmN1dzUyVVBNMktyUVFvM0dxWGlzUW9VNXRWdHcxVV9JOThfbHZybTBzUnZod2Y3ZjNVcktVQmIwUEMxZy1XbFdpZ2lqcWN0NGoyVktORURfVS1aSTdUSlE5bndzREswN3NaN04xNTYxWVpLeHNnZ3RITXhRX1BPYzZ4UEw4MUlsRVJFSFcza1ZJbHVLS1N4cV96MU5rZlRhWTYybkNuOXljNGFySjRTT1ZxTGgxTUlTWXVTSXh5Vkl2SzA0QTIxb9IB0AFBVV95cUxNNjF5SlhSbHowMGNhVkR6RHdlRVo3MXhrSjdFOUh5S1NFcG9WaUY5RF9iTXd6VFJ2OVRpR3o3OWhiVGlIVU04WS05RlNQdFVYOUprc1Vmd0w1UHVtZzdrcFJHVzFBT09iXzVQTmc1NFpxR0FpcGZGcVdYd0k2YkI2OWRlUVh4UWtuNGcxUzlTLUhYZ2JHNW1oYk5sRzR5cWY3S1k3WDhNNDYxRzlRejJQcDJwOGYyb3VuMkEzb2Vka2puQmRyZjB1dGI4N3NZNlI0",
+          "source": "ET HealthWorld",
+          "author": "",
+          "publishedAt": "2021-05-01T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "India's Covid-19 human crisis spirals with record new cases",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV09yYVl2TzBVUi1zejh3amNlSkNNbjh4cGhSckNkU2VpREpqUkdPOG95Nmg0SXhpaHlsQnEzNHdJWkZhSG1yb2xVY0xnY3BMSUF5R2NUUmJPeFgwd3dUb3pFWnp1OUF1S1FfT2hRbGx6clFmNkd4RE01ME9ZRDBOWEdRdjVtZzBRSHQ1Z0V5R2hZS2gxbExCR0dBRV9tVlhETDRmZ0U1bDF5VHBSZ082OGlDaFBscUx0ZVhybnFXWkRIUWPSAcgBQVVfeXFMUENvcktMSWZsREw0MGcxaWR5bVExVU04LVFwU1gzYXQxdTlQb1hmWXhfOEVRbDlFZ1lqQ3dNeXU5MnQzWHM5SVVvX09UYjd0TGZpbWRLOW14MlZvR3hBWWxJT0doMEVtRGFWWktocmk2NFk3d0IzWnpPeTN1WWV2bWpwQ3RodEZnWW0tTng4THg5NE5hbkJwZVd1QkRHR2syY2lfaVJxdDBMcjNlTFBqd0txTnNiZlQ2WlhUMVFQR3dCSlNEVnNIelA",
+          "source": "ET HealthWorld",
+          "author": "",
+          "publishedAt": "2021-05-01T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "India To Import 4,50,000 Vials Of Anti-Viral Drug Remdesivir: Centre Amid Shortage",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHIzZHlUN2s5eTZPN0ZvUWg2TGtUVUFydHNmeFZYNEFsVTJ6MlRZbmtaaHRwTndYTVJ0aGVtTnFtUXNjQ1paem5LTDVtZzhWSGlJell2cG04OWdXLWNqc29mMGVuM0JTaW1aZnBuWUZoaXdwOW9PUjRyUzRyWTFxTkxEX01sMVlMVU5qWFN3VTBFSmRvOVRDdlBrc3pUa0hIX3d1eEUyVWlUMXYx",
+          "source": "NDTV",
+          "author": "",
+          "publishedAt": "2021-04-30T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "مشاهدة ‎تيفا في ورطة",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KZnNLbmd1N0FVYmJmX1ZZMF9YcWRRQ3A0N283bGRicTcxcXdUZkJsQnpoeVpPMmphd2hPQ2NUUkRHcHd5X08wNDVEcUpuczB2RlRZ",
+          "source": "Netflix",
+          "author": "",
+          "publishedAt": "2018-12-03T01:02:41.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "SPIMACO eyes 10% market share in 2 years",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UR2NjOUNBaDJRTTl3NS1KX1gtTnhCREEwV19jT3hIdEFpZnM4NTh6Zm9faFhQU19PQkEzeHZrOVlWQ280ZlZvVDNEYXlFODFxaHN5OHhZNmJoRnZFVkota3FsbjJ2VWh2",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2018-03-12T07:00:00.000Z",
+          "entity": "Spimaco"
+        }
+      ]
+    },
     {
       "id": "r_1798527494983",
       "createdAt": "2026-12-29T06:58:14.983Z",
