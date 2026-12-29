@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always start from the latest data, not the version from when the run was queued
 
       - uses: actions/setup-node@v4
         with:

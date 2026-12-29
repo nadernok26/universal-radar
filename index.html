@@ -1422,11 +1422,15 @@ async function loadJIndex(fresh){
   if(fresh) for(const k of Object.keys(JSHARD)) delete JSHARD[k];
   return JIDX;
 }
+const JSHARDV={};
 async function loadShard(region,fresh){
-  if(JSHARD[region]&&!fresh) return JSHARD[region];
+  if(JSHARD[region]&&!fresh&&(!JIDX||!JIDX.updatedAt||JSHARDV[region]===JIDX.updatedAt)) return JSHARD[region];
   if(JIDX&&Array.isArray(JIDX.journalists)){ JSHARD[region]=JIDX.journalists.filter(j=>j.region===region); return JSHARD[region]; }   // older single-file format
   const f=JIDX&&JIDX.shards&&JIDX.shards[region]; if(!f){ JSHARD[region]=[]; return []; }
-  const d=await rawJSON(f.file||('data/jdb/'+slugR(region)+'.json'),fresh); JSHARD[region]=(d&&d.journalists)||[]; return JSHARD[region];
+  const path=f.file||('data/jdb/'+slugR(region)+'.json');
+  let d=await rawJSON(path,fresh);
+  for(let i=0;i<2&&d&&JIDX.updatedAt&&d.updatedAt&&d.updatedAt<JIDX.updatedAt;i++){ await new Promise(r=>setTimeout(r,1500)); d=await rawJSON(path,true)||d; }   // an older cached copy: fetch again
+  JSHARD[region]=(d&&d.journalists)||[]; JSHARDV[region]=JIDX&&JIDX.updatedAt; return JSHARD[region];
 }
 const regionOfC=c=>{ const R=(JIDX&&JIDX.regions)||{}; for(const [r,cs] of Object.entries(R)) if(cs.includes(c)) return r; return ''; };
 function scopeParse(){ const v=$('jScope').value||'world'; if(v==='world') return {kind:'world',label:'all countries'}; const [k,...rest]=v.split(':'); const n=rest.join(':'); return k==='r'?{kind:'region',region:n,label:n}:{kind:'country',country:n,region:regionOfC(n),label:n}; }
@@ -1466,9 +1470,12 @@ function mineRows(){
 function renderJStatus(){
   const sc=scopeParse(), st=(JIDX&&JIDX.stats)||{}, BC=(JIDX&&JIDX.byCountry)||{};
   let t='';
-  if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.reachable||0)+' reachable of '+(b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a personal email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
+  const inScope=JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&jTopicsOf(j).length+Object.keys(j.covers||{}).length>0);
+  const live=JALL.length?{journalists:inScope.length,reachable:inScope.filter(jReach).length,withEmail:inScope.filter(j=>j.email).length}:null;
+  if(sc.kind==='country'){ const b=BC[sc.country]&&Object.assign({},BC[sc.country],live||{}); t=b?((b.reachable||0)+' reachable of '+(b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a personal email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
   else { const cs=sc.kind==='world'?[...new Set(Object.values(JIDX.regions||{}).flat())]:((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; let rc=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; rc+=b.reachable||0; cr+=b.crawled||0; kn+=b.known||0; });
     if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
+    if(live){ jn=live.journalists; rc=live.reachable; we=live.withEmail; }
     t=rc.toLocaleString()+' reachable of '+jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a personal email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
   const f=jFilterNote(); const shown=(jSrc!=='mine'&&f&&typeof JSHOWN==='number')?JSHOWN.toLocaleString()+' shown below ('+f+') · all of '+sc.label+': ':'';
   $('jStatus').textContent=shown+t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
