@@ -913,6 +913,8 @@ function sanitizeState() {
     if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
   }
   state.topicsV = 2;
+  // one time: sites that never gave a writer's name are read again under the plain-text byline rule ("By …", "كتب: …")
+  if (state.textBylineV !== 1) { let n = 0; for (const o of Object.values(state.outlets)) if (!o.lastWithAuthor && o.seen && o.seen.length) { o.seen = []; n++; } state.textBylineV = 1; if (n) console.log(`Plain-text bylines: ${n} outlets with no writer found so far will be read again.`); }
   for (const j of Object.values(state.journalists)) {
     if (j.phone) j.phone = normPhone(j.phone, canonCountry(j.country));
     if (j.outletPhone) j.outletPhone = normPhone(j.outletPhone, canonCountry(j.country));
