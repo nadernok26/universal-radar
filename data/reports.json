@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-12-29T18:30:52.497Z",
+  "updatedAt": "2026-12-29T21:39:18.242Z",
   "reports": [
+    {
+      "id": "r_1798580358242",
+      "createdAt": "2026-12-29T21:39:18.242Z",
+      "fromISO": "2026-12-29T18:30:52.497Z",
+      "toISO": "2026-12-29T21:39:18.242Z",
+      "topic": "EVA Pharma",
+      "total": 8,
+      "summary": "8 new mentions of EVA Pharma were collected across 8 outlets. Coverage was led by بوابة دار المعارف (1), pharma.economictimes.indiatimes.com (1), Dawaa News MENA (1). By entity — Pharco: 2, EVA Pharma: 2, Spimaco: 2, Teva: 2. 3 competitor moves detected.",
+      "ai": {
+        "summary": "Recent monitoring collected 8 mentions across 8 outlets, but direct coverage of EVA Pharma in the provided headlines is exceptionally thin. The majority of tracked items relate to competitor announcements from Spimaco, Exedia Pharma, and Lilly, alongside off-target noise regarding sports and footwear. Overall, substantive media presence specifically highlighting EVA Pharma's core operations is absent in this set.",
+        "stoodOut": [
+          "Spimaco highlighted its 40th anniversary with a Kingdom Tower campaign for Fevadol Extra and published updated 2025 guidance.",
+          "Lilly entered a major cancer research agreement with Stipple Bio valued at up to $5.9 billion.",
+          "Exedia Pharma organized a scientific day in Egypt on lipid disorder treatments involving 250 professors."
+        ],
+        "risks": [
+          "Absence of brand-led news creates a visibility deficit relative to active competitors like Spimaco and Exedia Pharma.",
+          "Monitoring feed includes significant noise from irrelevant keywords, such as Teva footwear fashion pieces and Pharco professional league sports results."
+        ],
+        "nextSteps": [
+          "Refine media-tracking search filters to exclude footwear brands (Teva) and sports league reporting (Pharco football).",
+          "Evaluate Spimaco's anniversary campaign and Exedia's scientific symposia to inform EVA Pharma's own upcoming PR and HCP engagement initiatives.",
+          "Deploy proactive corporate communications to secure dedicated earned-media coverage and increase brand share of voice."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "بوابة دار المعارف",
+          1
+        ],
+        [
+          "pharma.economictimes.indiatimes.com",
+          1
+        ],
+        [
+          "Dawaa News MENA",
+          1
+        ],
+        [
+          "المصري اليوم",
+          1
+        ],
+        [
+          "Argaam",
+          1
+        ],
+        [
+          "Web",
+          1
+        ],
+        [
+          "متصدقش",
+          1
+        ],
+        [
+          "فوشيا",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          2
+        ],
+        [
+          "EVA Pharma",
+          2
+        ],
+        [
+          "Spimaco",
+          2
+        ],
+        [
+          "Teva",
+          2
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO updates 2025 guidance",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuSkR4OER2T2dZakxjck44QWlpcFhwOVZSNDNwS2NoWjlIcExaZkVNbEEzV2c3a1o5VzQwd1ZlRko5bFVtS1hUZDFhYkNNU0lubngwZmc3bWkzRnhwRDFnaDhrdEVjdFNTa3c",
+          "source": "Argaam",
+          "publishedAt": "2025-05-28T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "طرح علاج كورونا في مصر٣٠ يونيو",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWUlLckxobFZFQ04tMkZKZ3lpdEhVT3JoSVFoVFg0VDR6dkFzQXRoQVFyWlVXZkdNb2V3QUtuY05UMVlmZkFJdTV1OEFsYUZ1ejFyeTFzU056NEhGYXRvblBaN0JJbUtBNFpNdTJ4emR2aUhITVZPWVRYcW8xTmprMDI1dU5veERmNGlpdmdTM2U5NTFMTTVnV1NpRmpqTl9yRlB3ajRaQkh0ZndUb1ctX2l4N0FBcVRmSkVOT05sclFlS3BEN0xXcTNlTFZNMDZtTjRvOE9Mc1BtS3ZrbExFWndRNDlkR2MxczhPZ0hNbGFZa2lUZzdLMjI4VjV4Nlhlc05ESEFfOERJcERjNGh2OHBNT1FlQkc5V0E",
+          "source": "متصدقش",
+          "publishedAt": "2020-06-14T07:00:00.000Z",
+          "themes": [
+            "Product & launches"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "علامتا Ugg وTeva تطلقان تشكيلة أحذية بموديلات غريبة وفريدة..!",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xem9BZmpuREQ4bk1peVJKbGRSV05MMkZZSjRlc2dOYkVzZDhxd3VpaGZtaHYwZkNUczBTSWNEbHJ5Y1hjUFhFQkd5VFZ1UVk",
+          "source": "فوشيا",
+          "publishedAt": "2017-05-28T23:48:08.000Z",
+          "themes": [
+            "Product & launches"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "الشواكيش والمنصورة وفاركو يحققون الفوز في دوري المحترفين",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3cUJUdW5PS2Jfd3N1SU5KS2RTWEtzbVAwR0Uyei0wYmZaZXhRV09qVHdvamZpMGV0WFJGOU5ubFF0dEtGMzFGOG9rTl9lOFlIY1E",
+          "source": "بوابة دار المعارف",
+          "author": "",
+          "publishedAt": "2026-12-25T16:30:51.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Lilly signs cancer research deal with Stipple Bio worth up to $5.9 billion",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ29USkR6X1RTVEw0TEJ3cTg4UXdsa3hxU1kzY3FnS2xtZ1VyMFp1OUhVYVNlTWpBV3lCMUplMk9fMndGbHdvRkNsc1N3OEVJOFBDYTdEUzJINGNYRnpBckFwaWcyVXRhZDlWQkNSNWUwY2s0RE5uMnRDUi1SSUxOTU9DOThsQmJEUUFvcWNwdklpNlVPTGxsZEw4eDBXeEh6WjBoUnpHdzJSQjVma0Y3T1B4dEI3a2YxcDVHaE5BUWxwR3k4TVJ3Ym50SmF4ekY1QW90WHNCbTUzLUE5YWxVODFn0gHnAUFVX3lxTE9qbE5OZzFaWFhOODF0NmFibjM0Mmx6a2tYM1BiYmc5akJPQllPVFpwSDJMd2p6c0JhMXdGVGZCcXVzLWprdkhfNnhBN1JPQnVKQ0RzVV8zZnlKOTFxRE5hN0ZkT0xmbjJaZWl5V0Rtdm9nUU84QTJkYTY3UEtfLXo0N2N4cDloNUVBV19tMVZFUWtKa282NmM4RnQ3SkFORTNUQVp1MS1qWk1QbE56U2xrNURvY3lGWmtfclFlQWhKTVNoRlh0NTYxbldnMlpuWXJ0OGVVeTUycjZaYnp5R1A5Ri1CRms0Yw",
+          "source": "pharma.economictimes.indiatimes.com",
+          "author": "",
+          "publishedAt": "2026-11-18T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "سبيماكو تحتفل بـ40 عامًا و«فيفادول إكسترا» يعتلي شاشات برج المملكة ضمن حملة تعزز حضور العلامة في السعودية",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzFwYXM1SFJxcmxpdGIyQlUzSnNKTHJVZEU3bk9fWDRkWjdlTGNmSVBRQzY5bWwtZDJJeXhjTnM5bDFOUUdUQVg0NFBKekRFU2k5SXNOcGtrLTY5dnlvYmRWY3lDOXp0dUdCcDAwdER3bFRubUpud3ZyMHo0Tm80dFNGSEZJSHY0OUJJ",
+          "source": "Dawaa News MENA",
+          "author": "",
+          "publishedAt": "2026-05-02T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "«إكسيديا فارما» تنظم يومًا علميًا بمشاركة 250 أستاذا لبحث الجديد فى علاج اضطراب الدهون فى مصر",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mS1l0ZElnQ0dCbXBjT1lFcXYyNUl4WklQZDYyS0ZjSUtvN0ZsVnVoWGI5Y3NJNUtHVEUyaTdzMDNzaTdNbDlPNU5pczVhcTlkalplSG13dzU1RVEyUXRz",
+          "source": "المصري اليوم",
+          "author": "",
+          "publishedAt": "2025-11-23T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "SPIMACO updates 2025 guidance",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuSkR4OER2T2dZakxjck44QWlpcFhwOVZSNDNwS2NoWjlIcExaZkVNbEEzV2c3a1o5VzQwd1ZlRko5bFVtS1hUZDFhYkNNU0lubngwZmc3bWkzRnhwRDFnaDhrdEVjdFNTa3c",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2025-05-28T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Chloé Just Gave These $75 Teva Sandals a $500 Makeover for Festival Season",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3419c8a4db4693b77c635370db02ac&url=https%3A%2F%2Fwww.hollywoodreporter.com%2Flifestyle%2Fshopping%2Fchloe-teva-sandals-collection-review-1235492852%2F&c=17379756342863788237&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2023-05-16T04:05:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "طرح علاج كورونا في مصر٣٠ يونيو",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWUlLckxobFZFQ04tMkZKZ3lpdEhVT3JoSVFoVFg0VDR6dkFzQXRoQVFyWlVXZkdNb2V3QUtuY05UMVlmZkFJdTV1OEFsYUZ1ejFyeTFzU056NEhGYXRvblBaN0JJbUtBNFpNdTJ4emR2aUhITVZPWVRYcW8xTmprMDI1dU5veERmNGlpdmdTM2U5NTFMTTVnV1NpRmpqTl9yRlB3ajRaQkh0ZndUb1ctX2l4N0FBcVRmSkVOT05sclFlS3BEN0xXcTNlTFZNMDZtTjRvOE9Mc1BtS3ZrbExFWndRNDlkR2MxczhPZ0hNbGFZa2lUZzdLMjI4VjV4Nlhlc05ESEFfOERJcERjNGh2OHBNT1FlQkc5V0E",
+          "source": "متصدقش",
+          "author": "",
+          "publishedAt": "2020-06-14T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "علامتا Ugg وTeva تطلقان تشكيلة أحذية بموديلات غريبة وفريدة..!",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xem9BZmpuREQ4bk1peVJKbGRSV05MMkZZSjRlc2dOYkVzZDhxd3VpaGZtaHYwZkNUczBTSWNEbHJ5Y1hjUFhFQkd5VFZ1UVk",
+          "source": "فوشيا",
+          "author": "",
+          "publishedAt": "2017-05-28T23:48:08.000Z",
+          "entity": "Teva"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798569052497",
       "createdAt": "2026-12-29T18:30:52.497Z",
