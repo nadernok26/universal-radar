@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T02:31:12.974Z",
-  "total": 1047,
+  "updatedAt": "2026-12-29T04:42:15.959Z",
+  "total": 1049,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -12167,6 +12167,24 @@
       "themes": []
     },
     {
+      "id": "m_2KfZhNin2YfZhNmJINmJ2LbZhSDZidin2LPZidmGINmF",
+      "title": "الأهلي يضم ياسين مرعي لمدة خمس مواسم من فاركو | كووورة",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxONXF5ZmVhbjc5U0UzTy1sTW9jd0hXMEo2cE9hZHEyYmRxWVlzYUM0UjNDU1lfcFRzM0RkTUZlZmU5aUM1LXpRRm9NeXVmNElaRTJIYUdiWmVKWUI4cW5yNFJwZFFVbS1YNnpqWmw2MUdfV2lJTXFHbXc3TWVqTGkwVG5URG5tdU00cU9SNGhhZ3RGZXB0dHRBdFFadE1YNnFSUW1fMG0yTjdMaXdBMmN0ZnFDeUFqMUtjVnp0NmVjLWRBTThhU2ctTGo1OUtfalJOLXNVRy15S2pZWFJpNEF4TV9ncHptNERTckZaTFEtSUt3Rjl0aVZHbHFvTzczdTR3VVNiRmZLYzZJTmZuZzhxRWljdExWYzNScTFUWHFSVTZ5QmNKRXBhdG9FWU5wX3JqYUpTNDVDTXd4ZTFFNzl3N3FVbk5NUEoweDlqNE56RFlLdENVZVlsQ2Z3eWJ5WmRPY0JKTExBTnp4WS16ejJwUUpXcGdsbEJUWDRQTFMxYy00UmZDMGx3Nw",
+      "source": "Kooora",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2025-07-06T07:00:00.000Z",
+      "summary": "الأهلي يضم ياسين مرعي لمدة خمس مواسم من فاركو | كووورة  Kooora",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T04:42:15.519Z"
+    },
+    {
       "id": "m_2LTYsdmD2KfYqiDYr9mI2KfYoSDZhdi12LHZidmHINiq",
       "title": "شركات دواء مصرية تتجه إلى السعودية.. انطلاقة عالمية أم بحث عن الدولار؟",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKWURXandhaE44bkhpVVo4dzhJZWNpMUdoMm13Q2JueXdrT3ZJMDY3NHE2bjFWUWhzeVltTkwwVFU2ejIybGtULTlDWDZnMVF2aGp1R0d2TQ",
@@ -19355,6 +19373,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KrYrdiz2KjYpyDZhNmF2K3Yp9mI2YTYp9iqINi52KjZ",
+      "title": "تحسبا لمحاولات عبور جماعي ليلة رأس السنة.. تعزيزات أمنية على الحدود مع سبتة",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMTlVLXRiMVdpbXdCNDhlMGstR3hSRThGV0ZRNzNoX1kwcXMzOVg2UFMtRFg4NWJnQXk1ZjRCeXhnaHNidjlRVy1qYkJlQi1zbkl5SkpiaUNKVG5MM0Z5eEFvTDJ1MU5Ha3VnR2NCcWhEd29uNGcyODRDS19JWngxQ3Q5OHJQTlN4ZU1DTk0xUVFOVEVPUnZPSm5yam03Z3Q0dWhXcjZXNWE3UnJ1cW05VjgwV1I1YjJGb3U4RnpNZE42dUNiNE8xdm1DSncwUU05empha0F4QTh0akdOUlVpekdBQUxUUGwyZFRkd3JQc3VzalJrQXlwYURROHNFNGR1ZEQweF83QjRBbFRBWkhnLTVKdlFDaGZpM0xOZUE1a2NEdWVNOHZEUzZQZmFQUklBTS1UQ2w0OVM4eUdyYl9SdGhB",
+      "source": "تيل كيل عربي",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2018-06-19T07:00:00.000Z",
+      "summary": "تحسبا لمحاولات عبور جماعي ليلة رأس السنة.. تعزيزات أمنية على الحدود مع سبتة  تيل كيل عربي",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2026-12-29T04:42:15.052Z"
     },
     {
       "id": "m_2KjYsdin2KHZhyDYp9iu2KrYsdin2Lkg2YXZiNix2YnY",
