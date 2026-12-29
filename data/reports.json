@@ -1,6 +1,332 @@
 {
-  "updatedAt": "2026-12-29T12:35:22.067Z",
+  "updatedAt": "2026-12-29T18:30:52.497Z",
   "reports": [
+    {
+      "id": "r_1798569052497",
+      "createdAt": "2026-12-29T18:30:52.497Z",
+      "fromISO": "2026-12-29T12:35:22.067Z",
+      "toISO": "2026-12-29T18:30:52.497Z",
+      "topic": "EVA Pharma",
+      "total": 20,
+      "summary": "20 new mentions of EVA Pharma were collected across 14 outlets. Coverage was led by اليوم السابع (4), Web (3), مباشر (2). By entity — Pharco: 10, Rameda: 7, EVA Pharma: 2, Gennvax: 1. 7 competitor moves detected.",
+      "ai": {
+        "summary": "Direct media coverage of EVA Pharma is exceptionally thin, accounting for only 2 of the 20 monitored mentions across 14 outlets. The sole direct headline highlights student perks and training stipends at the EVA Pharma International School for Applied Technology. The broader media landscape was dominated by competitors—principally Rameda's financial results and Pharco, alongside partnership moves by Gennvax.",
+        "stoodOut": [
+          "EVA Pharma's presence was confined to CSR/education news regarding incentives at its Applied Technology School.",
+          "Pharco engaged in high-level diplomacy, with the Foreign Minister discussing African health sector cooperation.",
+          "Middle East Pharmaceutical Industries signed a strategic MoU with Gennvax Egypt.",
+          "Rameda generated steady financial press covering multiple quarters of earnings reports and stock fluctuations."
+        ],
+        "risks": [
+          "Extremely low corporate share of voice for EVA Pharma compared to active competitors.",
+          "Competitors are securing high-visibility positioning in strategic growth areas, notably Pharco's African market initiatives.",
+          "Media monitoring clutter caused by heavy sports coverage of Pharco FC diluting industry intelligence."
+        ],
+        "nextSteps": [
+          "Refine media-monitoring search parameters with negative keywords to filter out Pharco FC football coverage.",
+          "Amplify proactive corporate, operational, and commercial announcements to counterbalance competitor prominence.",
+          "Track developments and outcomes from the Gennvax-Middle East Pharmaceutical Industries MoU and Pharco's Africa outreach."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "اليوم السابع",
+          4
+        ],
+        [
+          "Web",
+          3
+        ],
+        [
+          "مباشر",
+          2
+        ],
+        [
+          "winwin.com",
+          1
+        ],
+        [
+          "Transfermarkt",
+          1
+        ],
+        [
+          "BetMines",
+          1
+        ],
+        [
+          "https://www.youlyou.com/",
+          1
+        ],
+        [
+          "صحيفة اخبارنا",
+          1
+        ],
+        [
+          "Drug Store News",
+          1
+        ],
+        [
+          "آراب فاينانس",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          10
+        ],
+        [
+          "Rameda",
+          7
+        ],
+        [
+          "EVA Pharma",
+          2
+        ],
+        [
+          "Gennvax",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Rameda",
+          "title": "المؤشرات المالية العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53U0t3aWNUZWNrSHExM1R5OWQ4bzFRcTdZdXEzam4zZ3NvUFNzZ182WFdNMWxSUzlVSnR5TDMzRk9HVGpNLXFMM2ljanJZUlpmVmhHSy1YM1plcWJFTU4zREtrbFhzTGs",
+          "source": "مباشر",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Gennvax",
+          "title": "Middle East Pharmaceutical Industries Co. Announces Signing of A Memorandum of Understanding with Gennvax Egypt on Exploring and Evaluating Cooperation",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00814124aff93df9008cb267b7f&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fmiddle-east-pharmaceutical-industries-co-announces-signing-of-a-memorandum-of-understanding-with-ge-ce7959d8da81fe23&c=5686900833794501899&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-12-22T20:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "وزير الخارجية يبحث مع « فاركو» للأدوية تعزيز التعاون لدعم القطاع الصحي في أفريقيا",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFMTlyREZRZTZrdThPeXNVb3h2LThYRE5PNTVYaU10cmpkLThLYXhUT1g5NGN0SXBSVzkwd2d1T3ZyV1FW",
+          "source": "https://www.youlyou.com/",
+          "publishedAt": "2026-12-09T16:01:21.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "راميدا تتراجع بأرباحها في تسعة أشهر",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNa2ducEMwNE53THlsbFFXRnBJZ0UxUm5KRlVQRHZSeXF1QVM1eHJQRms0M3NTTU5pRmExWnp6aTNub3BZZThDaU54Q2pZeEtKeF9vdW1sTS1iTlNXV3VQX2hYWkJodFo0eXJwNUI3UmZ0MlZiRmM5d0tpUXd5Nkxoa3M2NmhLd1BQdzNPcGF0VnRmN3VOTi1RYzJBeXA5N0NHU0RjWGFlc1FMRlZOS3dDYi1rbjdsUVVMVnc4X1J3V3o5cTJFZDZnQWljVUxURXAtNGswYXMwMEJwQm85ZHFmWTN3cWN3MFJsT1o4dDBkMWxHVkNXQlhmbmtTR0gwb3hlNzJQZHRKbmJISDlCTExCRkkwLVJJQ0RkMmtXbWJISFQ3bnQyR09zVENMWmtDMmtXRm5HTXJ2TF9OOXNCM096czVheTBvSWJDMjRCTGUzOHZVQQ",
+          "source": "آراب فاينانس",
+          "publishedAt": "2026-11-11T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "راميدا: صافي الربح المُعلن يصعد 20% إلى 103 ملايين جنيه الربع الأول و23% نموًا بالإيرادات",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQRm8zQVVicmpfcUQzYmNWT3QwOFAtVzFtZENGQzNUV0NNNF96ZTE3VDRCcnZvQ04tYzdlWVA2T2ZJOVBDT1lYb2FZZjlrd2lxdVBXd05WdlY4NEtkNV9yX2Jpai0wSnFmYkZGa3F3QVJCQ3Z1T3NfZHpzdEtXS1h5LXN5SThZdHZVeDBQZ2JyX05EMHliV01pQmlxcEhrdUI5UjB6QWNvcktYWVN2TUV2V0lzZHRDZU1MY0VYUFdIdUo1NTBHcDlaVnU2V0JsTFNOTFc2N1pjdGpESjZWZzJMRUcxbXZnT1p3YS0wamE0ZHJENl8tTWJzMjdWWU9wZzhZNS1HMmRQSFZOZEhOTlpMeU5OcGoxbVhkd25DamZiY3czaXkxX3BEWk1VTUU1NGF3eU1RMTllal9DU1R1ZVRZQTZDR1NSZGJuZDdHb2ZuTThaWHQydXc",
+          "source": "جريدة حابي",
+          "publishedAt": "2026-05-19T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "أرباح “راميدا” تنمو 15% خلال أول 9 أشهر",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00826af493d91c6b7583f70ec07&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25A7%25D8%25AD-%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25AA%25D9%2586%25D9%2585%25D9%2588-15-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25A3%25D9%2588%25D9%2584-9-%25D8%25A3%25D8%25B4%25D9%2587%25D8%25B1%2Far-AA1QdFE7&c=7672177901847272798&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2025-11-11T03:02:00.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "Elsewedy Electric, Fawry, Telecom Egypt, Rameda, and MM Group report 3Q earnings",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU1V0U2M1LWhIRjNiaFZYN2VIdHhPdVlkck52NFMxWVR0YTFRS2VJVml3RUxadVVSMWNYVWNRSnZkV2pBRk1JQnlkbHNjSnZrVEtqRG5kY1pOaXFtZ3NkRUY1b2Jnb3Axbk1MeWFJSVZhTkdJcnpiUzNscnpCWjVTQ3BnSTcyWFRqRkNxeURncnNqclJ3MlVEN3ZaREQ4dENuYUIzZWZ0RjFkMVJmQ2w5bTdib2F0MHNRUUtF",
+          "source": "EnterpriseAM",
+          "publishedAt": "2024-11-17T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "مباراة فاركو ضد لا فيينا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQN01WSWhJMnNvV1B3TXM2MUt6M1VKdndWbEFMRldYYmNVYzZBek9RNUFvQXlLLS1iQkFhdm96REpYdVZkbG5NalJIQWYwU3Z4aDRZRktQRkRVSHBZbEsyUXQ2c0J1VkVyNUpVaGpzZEtzUEpJMU43M0lYMFA3Mk5UZ0l3ZHpEZE1pVlVfdzFkNmJMSVJHVHJDeEl3SmVtRVFsS3JDc09DVk1ubExLaDNiRjQySVpKTENrRXhJaWtsMUU4ZmpkdHhXVGNtdjhmUUJ1RURrQThOVEY1U2J6QTRQZERRNVJwU2dkNVdYWm4tdHhBVnVuYnd5R21vN0RaYktmT1ZVMk03UnpEaGlQMWZXQldEdUxpcGt1VTRpMlllbmo3Zw",
+          "source": "winwin.com",
+          "author": "",
+          "publishedAt": "2026-12-29T15:13:40.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "مجلس لافيينا يدعم اللاعبين قبل مواجهة فاركو",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33c6d02a4345318c10d27a4e22010b&url=https%3A%2F%2Fwww.youm7.com%2Fstory%2F2026%2F12%2F29%2F%25D9%2585%25D8%25AC%25D9%2584%25D8%25B3-%25D9%2584%25D8%25A7%25D9%2581%25D9%258A%25D9%258A%25D9%2586%25D8%25A7-%25D9%258A%25D8%25AF%25D8%25B9%25D9%2585-%25D8%25A7%25D9%2584%25D9%2584%25D8%25A7%25D8%25B9%25D8%25A8%25D9%258A%25D9%2586-%25D9%2582%25D8%25A8%25D9%2584-%25D9%2585%25D9%2588%25D8%25A7%25D8%25AC%25D9%2587%25D8%25A9-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588%2F7673265&c=15298209213024053333&mkt=en-us",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-29T13:46:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Abdelaziz El Sayed - Balance sheet at Pharco FC matches (Detailed view)",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOHFwNDNVMW1HUUlqdnhlOW1SOG9wR2s2LTBHYlZYYWdzREg5LXRkWE85b3lXaEFrbTc3RVFrM2JXSWotSTJqRG0ybExtXzhLWHEwV3FLSkN1dXU3R2hMclFBUzZtMkpVU19ZckZxaWlQNTZvSFBUamNRZVhyZEFESTIteDdQUWdvaDdrUlhIb2JNNWZTVGZYQTZhamFJbnlUNS1FOW55SzI5eHh2WFRxek5QQ2lwX2czZ1BtWEJfaHYtajd4aVBiS2w2bnVtbEVUWVh3RGNZWFdHNG9pT1F0VGVIWGl2WkFSUHR4aTJPTlN1Y1Y1ZWc",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-12-29T08:17:18.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco vs National Bank of Egypt: match statistics and data",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjJkN0pmYjVTcWttNWZrRjFNWm16ZGozdTRsNkVOREo3elJiQUd3aHpnYUV4UHFDbUlTNmt3UWpRQ3NGQ1Z1QUlraGtiWXVwYlZWeUxwNnhQb0djR28yYkREYVhBb0RiUW5LVFZybkgzb0R3Tm5CMkhNSFF4ZDB3LXIyVDFQZw",
+          "source": "BetMines",
+          "author": "",
+          "publishedAt": "2026-12-27T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "آخر الأخبار/الإعلانات",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6YnNxSDB2V2hVTlZsOG03TTlFRUZ0TzkxQWFKMGNwdVBCY2dUVkstaHhfeTFRSDczNmRURFJMd19Db3Rrdm9SMmpFcTZfd3FRLXpkOGFoN2NMNFhIWHFVVlNmYkl6U0tzRGRaUk1EZ2Y",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "المؤشرات المالية العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53U0t3aWNUZWNrSHExM1R5OWQ4bzFRcTdZdXEzam4zZ3NvUFNzZ182WFdNMWxSUzlVSnR5TDMzRk9HVGpNLXFMM2ljanJZUlpmVmhHSy1YM1plcWJFTU4zREtrbFhzTGs",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Middle East Pharmaceutical Industries Co. Announces Signing of A Memorandum of Understanding with Gennvax Egypt on Exploring and Evaluating Cooperation",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00814124aff93df9008cb267b7f&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fmiddle-east-pharmaceutical-industries-co-announces-signing-of-a-memorandum-of-understanding-with-ge-ce7959d8da81fe23&c=5686900833794501899&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-22T20:00:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "وزير الخارجية يبحث مع « فاركو» للأدوية تعزيز التعاون لدعم القطاع الصحي في أفريقيا",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFMTlyREZRZTZrdThPeXNVb3h2LThYRE5PNTVYaU10cmpkLThLYXhUT1g5NGN0SXBSVzkwd2d1T3ZyV1FW",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-09T16:01:21.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "فاركو يهزم الإسماعيلي بهدفين دون رد في دوري المحترفين",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUVhicVlRNWRnenRxUjA2UGpRZFlvWEFXbzM4MWVlWjBLd1ZHdVhXdVFqcDB0VWZldUtGRDB1WWhBNnZpcWVaelBNZktMa2JXOTdVSk1XR0ZwVXRZY0JYOGpHVlRnSGY4cjBwZTBibGJOY0JvR1E",
+          "source": "صحيفة اخبارنا",
+          "author": "",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Gilead expands access to investigational obeldesivir for Ebola Bundibugyo",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSW11ck8yOF90YVlmNG9RTGhRdWJBUFRBeDFLWGpxUkNSRGpzSHlodGFuZDlUblJ0TzhYd0RkZW52SHFiYlVzSjBHMDNjN2xtTmFWTHVoUWF2ZmhheUxDTUNwaE1ja0h5NkJYaWR2OWJRLUQtOEp2WEtiOUFvODJONFpYS2w0MG54TE5QRjltcTd1VVRVd1JJ",
+          "source": "Drug Store News",
+          "author": "",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "راميدا تتراجع بأرباحها في تسعة أشهر",
+          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNa2ducEMwNE53THlsbFFXRnBJZ0UxUm5KRlVQRHZSeXF1QVM1eHJQRms0M3NTTU5pRmExWnp6aTNub3BZZThDaU54Q2pZeEtKeF9vdW1sTS1iTlNXV3VQX2hYWkJodFo0eXJwNUI3UmZ0MlZiRmM5d0tpUXd5Nkxoa3M2NmhLd1BQdzNPcGF0VnRmN3VOTi1RYzJBeXA5N0NHU0RjWGFlc1FMRlZOS3dDYi1rbjdsUVVMVnc4X1J3V3o5cTJFZDZnQWljVUxURXAtNGswYXMwMEJwQm85ZHFmWTN3cWN3MFJsT1o4dDBkMWxHVkNXQlhmbmtTR0gwb3hlNzJQZHRKbmJISDlCTExCRkkwLVJJQ0RkMmtXbWJISFQ3bnQyR09zVENMWmtDMmtXRm5HTXJ2TF9OOXNCM096czVheTBvSWJDMjRCTGUzOHZVQQ",
+          "source": "آراب فاينانس",
+          "author": "",
+          "publishedAt": "2026-11-11T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "بعد إلغاء المباراة.. تقرير حكم فاركو والمنصورة يحسم النتيجة",
+          "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNZWEySnowODJCTkdSN2VxNkRoSVlxRTd5dVNWTXF5Ymg2QmRSekZlT3VYTVYwcXo4S01tNUNWV1VFSEpoTnRCR2N3cWJvUEdBWnJYRmpnX29saG5jb21SY0ZiaVlJQ0VtTk9TZ1g2N1ZDdHlhSGgxTXNWM1NlMHFGMzVvc1RrbkpPSFFlbVI4cm1zY2t1TEpYclUzT3BrZlhJSnBudVFqVmVfVGJrQU52bG1XcHc3Q2JaSG9EMUhhSnB6TTQ3RUwtVVh2ZEloRWJJWHZPblFEQlg2c2ZzTGhHRzg0eGNtYVpCaWR1Z2Jvd3dCazgtaXdHalFBMzZ2aXlMZlViWE1NOUZCcHBQU1laSEdFaFptRklOdFZhbW1ZQVAzMEVCMlgzZnprUFBRV2VIcG1kRlFVY0I1eDBBclJBR1V6Z2E3aXF0MVlRcUMzUjNUUkRnaDhWc0NreXptTmowRFZ1T1NydV9CaklFTnN2SnRjLTVDNUtkek5WNnRvSnRWaVZyTjd4SzBVc09fVE9iOHNjbzFWUXY2Wk4tY0o2ZHBBNWFwcl9lVE1fcFQxemVaR2Q5OGVWWTB2bThDb0d2R0Q3aGR1ZWE0QVZRM0hYNFhodjFYYXdscnhKR1cwNzlyc01RWlZYVlIyV1PSAecDQVVfeXFMTkY4RVJCRzlMTEhMTnZRc0gwUEI1ckJSdjNyTU9XZzA1dGpPU1hzWkR4Sk1CUTBWZXBCVk1KUklSeUhMeWJLZU1IaU5vLVJaRFVaVlo0NUNydW9mV1BsZkRtVlVtZGhiV3Zzb0xGZjVVYW1oTzZmdXNuZVh0SVdEbC1iblRaRjFBSlZkZFgtNjRLRklaRTJHNkxDMi02RnJPOHNpTGFRd2FWT0xLMVhoZEI0U3IxZWg5SjBFcEwzaW10bzIzRDNZUVdTU3NIWnY2cldCQ2Y3WFFfOWlKUzVVVzZkdVV6NTBPN3p5QjBKNi1rc3QxY3cxZmc5UzZoSlMzVlB0QjZ3cnFtSFhUZHpSWmQ5V2NjTVlOUGpmWEVXTkJCRkF3aVlqVVpHdGx1UWtOSUFZbXo1dllQOWdyQnVBZVdiNWZrWjFtMnB0NFJldGVZZE5PZUlvN3lBZzI5S0RPYlZud0ZGYjdXOVF6XzYtVGdJdGJQdFdtMzRWdE5xMktqZTNNZThhNTJOaDA2NkptT1VibkF6YkpQLVFOYXFUSzR0SzllY1c1X1IyLU5uckpoTlV4ZUc0NXNGcDN2bDdyRnFndk9ORnFJZTN3TGZmV25RTUp2eHN4QjNjQkFNa3RvN2pXQWtJTQ",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-08-28T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "El Entag El Harby vs Pharco: Scores, Results Lineups, H2H & Odds",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnZtRHFhNWZoNWc1ODU0aV90SkJSODFHbWNmaS1hX21nY3BRZzFaQVRmVm9NUEtSRDd3a2RJZVBwZkMxSEVvTnBPY1B0TnZoU21yUmJCVWJDM3o2UWhveS11TVc5bklPdXFDb2x2Y1I3RlI1Y3h6Umk1YWVfc0x0cHR1clJmNlBQbC13YWxILW82VXFFWi11eDdCcEpDdkp6aDBJUXFabUFsSTdp",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2026-07-17T18:02:54.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "راميدا: صافي الربح المُعلن يصعد 20% إلى 103 ملايين جنيه الربع الأول و23% نموًا بالإيرادات",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQRm8zQVVicmpfcUQzYmNWT3QwOFAtVzFtZENGQzNUV0NNNF96ZTE3VDRCcnZvQ04tYzdlWVA2T2ZJOVBDT1lYb2FZZjlrd2lxdVBXd05WdlY4NEtkNV9yX2Jpai0wSnFmYkZGa3F3QVJCQ3Z1T3NfZHpzdEtXS1h5LXN5SThZdHZVeDBQZ2JyX05EMHliV01pQmlxcEhrdUI5UjB6QWNvcktYWVN2TUV2V0lzZHRDZU1MY0VYUFdIdUo1NTBHcDlaVnU2V0JsTFNOTFc2N1pjdGpESjZWZzJMRUcxbXZnT1p3YS0wamE0ZHJENl8tTWJzMjdWWU9wZzhZNS1HMmRQSFZOZEhOTlpMeU5OcGoxbVhkd25DamZiY3czaXkxX3BEWk1VTUU1NGF3eU1RMTllal9DU1R1ZVRZQTZDR1NSZGJuZDdHb2ZuTThaWHQydXc",
+          "source": "جريدة حابي",
+          "author": "",
+          "publishedAt": "2026-05-19T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "أرباح “راميدا” تنمو 15% خلال أول 9 أشهر",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00826af493d91c6b7583f70ec07&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25A7%25D8%25AD-%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25AA%25D9%2586%25D9%2585%25D9%2588-15-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25A3%25D9%2588%25D9%2584-9-%25D8%25A3%25D8%25B4%25D9%2587%25D8%25B1%2Far-AA1QdFE7&c=7672177901847272798&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2025-11-11T03:02:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "مكافآت مالية أثناء التدريب.. تعرف على مزايا مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZ2RiWHA1R1l4NnBfdkpINGRIOUJXclZjWFNrYl9EUG1qODA0cmYtbDZURXNqWXJia2xJVzFlWS1LNmRQamt5akQxT3FzZGdVdFZEdE05NDZuOXo0dkw0",
+          "source": "المصري اليوم",
+          "author": "",
+          "publishedAt": "2025-04-15T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "الأهلي بمن حضر #في_السوكة مع نورهان طمان",
+          "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNcEZRTGRZUnRQUEgxNkUyUmkxWjJSVGpTcGs0eF8zY2dZdWUzLUl4U1R2SkV6UWQwaFNmN2RmWjFvUGdqZWo3R2kzbGRYTkZjUlFDajdkS2FZWnN6bzlYTl9qaHVPVDVfWVpwMGdoajVuV0FIRjM0MkwyY09UcXlwdWZqc19Lbm5VZ2MzY2thd2NSaEp4RmZNS2Y3Xy11WVlsNFo2dFVTNFd1cVNMZHBYWnhtR3pBT1NPSDZRY3M1dFdaVURCWGR4MU9yXzZRbXRFUV81T1BvNUxfd3JKZUI4NVNjdUlCVVlfVloxU1RQRFNjajNRdi1md0F0MXhFLUdFNGJ3aXVhblA1bzNIYUVpN29yN3VoSlRIN3lvQW9sUEFaS2k0X1ZvX3o5OUhEdFZRdW9MUHV4cHRkZjFqRmxNNDJiTHRPTnlDYjRyd21lSEpudDFmWkdkNDl0RUlINzA5emtj0gHeAkFVX3lxTE1hS3lvXzU0cU1zNGFtVGVJVlhNVTVSeFdpUGY5bVh6b1B6V2g5WER2U2hNY0hoSEF4bHAtWlJWaksxNEE2ZURPVVk1YjZUeTFIZWZQSlpIR3ZxV0VJVHd5djRSZUZidjF6ZFVnYW9iVkRqRjZrR1RLZEUxdzdobmcwbXd2dy0ySDdYTmlxeWxpUVpyelljZ2M5MmcwbTEwdVVZUGladS1hMkh3SDlvOC13R3hXWnh5NS1mQzhrcVNLZGNfOXhWVjVkSy15QnE5S3I2VXk5MU1JdVdLeGQyRkgtUHprZ2lLS2piMmNOOGhsd2lWajlIdkhoZ2tsZFpFTGNOTlJQVWVPV2dUTEVJYTU1Zk5lOWRPQUVOZlBBcmxXRWxsZU9WQXdKaFprc09ub0J2OW1uNHBKOUVDTl9ScXlhc1JGSDQ4b09OcWZmVW5HRU93YmpyZ3BacFdqbzdR",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-01-23T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Elsewedy Electric, Fawry, Telecom Egypt, Rameda, and MM Group report 3Q earnings",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU1V0U2M1LWhIRjNiaFZYN2VIdHhPdVlkck52NFMxWVR0YTFRS2VJVml3RUxadVVSMWNYVWNRSnZkV2pBRk1JQnlkbHNjSnZrVEtqRG5kY1pOaXFtZ3NkRUY1b2Jnb3Axbk1MeWFJSVZhTkdJcnpiUzNscnpCWjVTQ3BnSTcyWFRqRkNxeURncnNqclJ3MlVEN3ZaREQ4dENuYUIzZWZ0RjFkMVJmQ2w5bTdib2F0MHNRUUtF",
+          "source": "EnterpriseAM",
+          "author": "",
+          "publishedAt": "2024-11-17T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "هل تعرض الأهلي للظلم التحكيمي أمام فاركو؟",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33e2c9d62845a7992733e87099c012&url=https%3A%2F%2Fwww.goal.com%2Far%2F%25D8%25A3%25D8%25AE%25D8%25A8%25D8%25A7%25D8%25B1%2F%25D9%2587%25D9%2584-%25D8%25AA%25D8%25B9%25D8%25B1%25D8%25B6-%25D8%25A7%25D9%2584%25D8%25A7%25D9%2594%25D9%2587%25D9%2584%25D9%258A-%25D9%2584%25D9%2584%25D8%25B8%25D9%2584%25D9%2585-%25D8%25A7%25D9%2584%25D8%25AA%25D8%25AD%25D9%2583%25D9%258A%25D9%2585%25D9%258A-%25D8%25A7%25D9%2594%25D9%2585%25D8%25A7%25D9%2585-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588%2Fbltd960eb21c79492e8&c=11405561454926776760&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2022-08-03T14:30:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "5 أسباب وراء خسارة سهم \"راميدا\" أكثر من 10% خلال جلستين فقط",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOS0tZTjQwM0p5UEZIOUZPM0hrX2xGSGFBVHV6QnE1LUZqNTR6U3dWZWpHRzRGMDVDalVEZHVlN2JKSmEtY19OdUtZeW9OUkp3d2Fyd3h2dFNUVDJMVUh6c0tib3Z0WC10ZW4zcEdFajJsdGhPY2hSeW1Ga0h3dFptNGpjSEdad2VSOTNJX3IycVo1VzNZU2RjbVk1dlJaMWlQN19KSjdKaUd0YjZGZnBtLVd5dmZaV0E3MkdkdGs3RXBQUk92WEt0ZzJydjhMSnZxV0ZUSlk3NzB4M0xYQldfWVpoenVzamlJUVRUWjdrc3c4amVsY3BYU3oxNkNabEViVWR1TU92M3pZbjcxQ2xCUlBSa1pTckNuVmhKSE1PRUswRHVmdDhCamtHeFdlRVExa2poMXlhVGVQQnlGSUk5UGl6eWg3YVlDR2hYamFCMGFJam1JYlpjcE9WUXlFcmZLNDMzRE90VVRUcld2NWxhTFRkb9IB7gJBVV95cUxNWlpSa3dTSWY5ZFN6aTdOZnBkd3NqTW11c1JyVzluMkNYLUNrUEpuVWxsZzVYZi1FdWRraHJXcjNFanNiQ0p4WUgwTE5iSzRTVnY4dVQxVGNQMVlUMlZFYTlwamJkZnM2c3RFSHljUEhjbkZWWFBuRkt6ZC1zWVdScmIwZW4tTWJYamdMVFltUEZCRjEwcGZhc085eksxOGZNMGVPXzNUNzBqRWNuWGxIOGtMMXFFOXo1Qk56SkpwVTVCTzVsdkdZZHQ0ZXZoTjFJNk4yenFkclVoR0tsSHB0eE5sMmpsQVJjOXA1NVFRNUs1anBpcVphMVh5Y2QydS1YOWhkTXFoSWxEamFQeWRSeHhNdlBxQmk1aVJ5aktNNVB1dFNvWjJUTFhiczNpNm1EYl9HZHBNelZFVGNQa05zMzhjd1M0Q1VVZWZGd0U1UklkNEl4TGcxeWFiQl85VlpFU1BlS1pQbkw1ZGJlY2c",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2019-12-13T08:00:00.000Z",
+          "entity": "Rameda"
+        }
+      ]
+    },
     {
       "id": "r_1798547722067",
       "createdAt": "2026-12-29T12:35:22.067Z",
