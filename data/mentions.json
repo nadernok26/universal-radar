@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T12:45:29.583Z",
-  "total": 1081,
+  "updatedAt": "2026-12-29T13:53:23.501Z",
+  "total": 1084,
   "items": [
+    {
+      "id": "m_2YXYrNmE2LMg2YTYp9mB2YnZidmG2Kcg2YnYr9i52YUg",
+      "title": "مجلس لافيينا يدعم اللاعبين قبل مواجهة فاركو",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPNEhuRjlkMTdOUFFaXzBWcVhYOTdrRElZVHQyT1UtNldGTXR1dmw1Zk1yYmFMR1U3cm0xQ2VTTVJEUGhEYm5BSTAyZ003WE0yQVhaa2luR1h4Nm1vMG91OWRITGdyVmN3RWdiS1FOQmpCcEoySVdBOWVnR1FyZTZYM3NYUWFRTk94djdXLXUtRGpPWEhGYXBOTVZfR2RqMDYxbWg3dHZaZzd0RXY0d0thR0xnWlZ0bDFPR0NSN29TRU03QlZzdXIwbGpnemdCaTQ4MFZyOUNZcmhCUmVYNGtTdjQzNzUyNXdMOWl0VE50SWNqbmVUSG9JQWVXbTlRZlFNUk5MRnQxRVQtVmRNb0FlQkpEekM0aVNqSXEyNS13Mmh4T2tCOXN1NlB6T1J0NDZldUlsLXQ0U19tcndqQ05Bc2FLcHdFVUoway11enpSejJPQnotbVVURmFTUExDa3hjdlVqWXJXaVBzZ0Z2N3BsR0FKN2JmS1QtOG4xTmxpQUFhT0d0SDIxYmxoWdIBhgNBVV95cUxPaFAtcXhnTUFkLV9MU2xGYlR5NTNUWUk5Sm1NNDdlbXNiQVptaFBJQldWM3poMXcxMnEtR1Ata0hlQmZ1SnQzbFFLbWtQT2VJcF80X2RYa0g1TWtlRHNNbzJhM2s1RnpWeXJSMzhLUWxXTllrWm5Zc0pWSExhTmJYMVZzN1BDTU9DYnN2R2tUSmlia3lPT3pXb25jc1hpeXhCR216NDdnTERsb21zamN3WjFudEIzMGdYaV9TMVk5OFdmNHFZaGtGQ01YSmxxVnVqYV9hLTRRc2lZM3RCVERVdlo4NUp3cUFaeEN0WW5CMGdKTkpJS1AtTEl2TUhQT1JROWk1UzgzQk1MRkJjNjFDQklDZUhUUnhsR05uMERVMmtTRkJWSC1KTnBQUDc2SE9uQzFyTm1vcWhlX21Xelk3Xy1JSnZnT2xxQWxtZ3JrajI5Z2NCX1BNZmtTMlJfYmx6b1E1ZkFXWUVBLUxDVm9FcGk1dEg3ZFlmWTBBU0h0aWV0bnozTUE",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-29T13:46:00.000Z",
+      "summary": "مجلس لافيينا يدعم اللاعبين قبل مواجهة فاركو  اليوم السابع",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T13:53:21.338Z"
+    },
     {
       "id": "m_YWJkZWxheml6IGVsIHNheWVkIC0gYmFsYW5jZSBzaGVl",
       "title": "Abdelaziz El Sayed - Balance sheet at Pharco FC matches (Detailed view)",
@@ -10836,7 +10854,7 @@
       ],
       "collectedAt": "2026-12-28T17:55:50.803Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 5,
       "risk": [],
       "themes": []
     },
@@ -13057,6 +13075,25 @@
       "themes": [
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2YXZg9in2YHYp9iqINmF2KfZhNmJ2Ycg2KfYq9mG2KfY",
+      "title": "مكافآت مالية أثناء التدريب.. تعرف على مزايا مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZ2RiWHA1R1l4NnBfdkpINGRIOUJXclZjWFNrYl9EUG1qODA0cmYtbDZURXNqWXJia2xJVzFlWS1LNmRQamt5akQxT3FzZGdVdFZEdE05NDZuOXo0dkw0",
+      "source": "المصري اليوم",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-04-15T07:00:00.000Z",
+      "summary": "مكافآت مالية أثناء التدريب.. تعرف على مزايا مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية  المصري اليوم",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-29T13:52:29.616Z"
     },
     {
       "id": "m_Imdsb2JhbCBuYXBpIiDYqtmG2KrYuNixINix2K7YtdmH",
@@ -19503,6 +19540,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_NSDYp9iz2KjYp9ioINmI2LHYp9ihINiu2LPYp9ix2Ycg",
+      "title": "5 أسباب وراء خسارة سهم \"راميدا\" أكثر من 10% خلال جلستين فقط",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOS0tZTjQwM0p5UEZIOUZPM0hrX2xGSGFBVHV6QnE1LUZqNTR6U3dWZWpHRzRGMDVDalVEZHVlN2JKSmEtY19OdUtZeW9OUkp3d2Fyd3h2dFNUVDJMVUh6c0tib3Z0WC10ZW4zcEdFajJsdGhPY2hSeW1Ga0h3dFptNGpjSEdad2VSOTNJX3IycVo1VzNZU2RjbVk1dlJaMWlQN19KSjdKaUd0YjZGZnBtLVd5dmZaV0E3MkdkdGs3RXBQUk92WEt0ZzJydjhMSnZxV0ZUSlk3NzB4M0xYQldfWVpoenVzamlJUVRUWjdrc3c4amVsY3BYU3oxNkNabEViVWR1TU92M3pZbjcxQ2xCUlBSa1pTckNuVmhKSE1PRUswRHVmdDhCamtHeFdlRVExa2poMXlhVGVQQnlGSUk5UGl6eWg3YVlDR2hYamFCMGFJam1JYlpjcE9WUXlFcmZLNDMzRE90VVRUcld2NWxhTFRkb9IB7gJBVV95cUxNWlpSa3dTSWY5ZFN6aTdOZnBkd3NqTW11c1JyVzluMkNYLUNrUEpuVWxsZzVYZi1FdWRraHJXcjNFanNiQ0p4WUgwTE5iSzRTVnY4dVQxVGNQMVlUMlZFYTlwamJkZnM2c3RFSHljUEhjbkZWWFBuRkt6ZC1zWVdScmIwZW4tTWJYamdMVFltUEZCRjEwcGZhc085eksxOGZNMGVPXzNUNzBqRWNuWGxIOGtMMXFFOXo1Qk56SkpwVTVCTzVsdkdZZHQ0ZXZoTjFJNk4yenFkclVoR0tsSHB0eE5sMmpsQVJjOXA1NVFRNUs1anBpcVphMVh5Y2QydS1YOWhkTXFoSWxEamFQeWRSeHhNdlBxQmk1aVJ5aktNNVB1dFNvWjJUTFhiczNpNm1EYl9HZHBNelZFVGNQa05zMzhjd1M0Q1VVZWZGd0U1UklkNEl4TGcxeWFiQl85VlpFU1BlS1pQbkw1ZGJlY2c",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2019-12-13T08:00:00.000Z",
+      "summary": "5 أسباب وراء خسارة سهم \"راميدا\" أكثر من 10% خلال جلستين فقط  اليوم السابع",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-29T13:53:21.501Z"
     },
     {
       "id": "m_2YfYqNmI2Lcg2LPZh9mFINix2KfZhdmJ2K/YpyDYp9mE",
