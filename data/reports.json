@@ -1,6 +1,387 @@
 {
-  "updatedAt": "2026-12-28T18:29:49.537Z",
+  "updatedAt": "2026-12-29T06:58:14.983Z",
   "reports": [
+    {
+      "id": "r_1798527494983",
+      "createdAt": "2026-12-29T06:58:14.983Z",
+      "fromISO": "2026-12-28T18:29:49.537Z",
+      "toISO": "2026-12-29T06:58:14.983Z",
+      "topic": "EVA Pharma",
+      "total": 37,
+      "summary": "37 new mentions of EVA Pharma were collected across 25 outlets. Coverage was led by Web (9), Argaam (4), جريدة حابي (2). By entity — Teva: 10, Pharco: 8, EVA Pharma: 8, Spimaco: 5, Rameda: 3, Gennvax: 2, Apex Pharma: 1.",
+      "ai": null,
+      "aiError": "HTTP 404 — [{ \"error\": { \"code\": 404, \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-fla",
+      "byOutlet": [
+        [
+          "Web",
+          9
+        ],
+        [
+          "Argaam",
+          4
+        ],
+        [
+          "جريدة حابي",
+          2
+        ],
+        [
+          "Simply Wall St",
+          1
+        ],
+        [
+          "اليوم السابع",
+          1
+        ],
+        [
+          "مباشر",
+          1
+        ],
+        [
+          "العالم اليوم",
+          1
+        ],
+        [
+          "بوابة بلوم",
+          1
+        ],
+        [
+          "Seeking Alpha",
+          1
+        ],
+        [
+          "winwin.com",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Teva",
+          10
+        ],
+        [
+          "Pharco",
+          8
+        ],
+        [
+          "EVA Pharma",
+          8
+        ],
+        [
+          "Spimaco",
+          5
+        ],
+        [
+          "Rameda",
+          3
+        ],
+        [
+          "Gennvax",
+          2
+        ],
+        [
+          "Apex Pharma",
+          1
+        ]
+      ],
+      "headlines": [
+        {
+          "title": "Did Denosumab Biosimilar Launches Just Shift Teva Stock Investment Narrative?",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVm1KY3p2dDVuT2djZV84eTd0elJOQ3hjMXFtSHNGYXRwdTk3NGZuSDdDS0ZGVml5Y2lYSTBsQ29JSThyQmhuSFJzTExicTkyS0FPdnRKQm51WkdCZXdCNlZ1VndZOEFRcVBsa1ljbF9CSEk5emxoMUdQZU43bE9PVl9EcGpsSUJLUV9pcGtLVzJxb0lVZEFmQVVRazdyRjU4bEFlajRBWTFPWlA0QW1XeFE2cUJpekFBTFFHMGU0X3FkQmFJVGRLVXlYSTl0QV9PQkhLMWVGM28wcTB0ZjRzc2NxTmFZLThYQnUxUlg3cDJ5LWdG0gH6AUFVX3lxTFBSbV9rS0dBTFRldnJ4OEZYUTRqVU83WFZ4ZjVmSXFxS0g4LTVmQkZTLUNYS2ZjS2dKbXlyNTgyUnljTGFGZEVfd1I4NFN0Z3JjM0lfY1NlVW84M2EtZ2pCMy1rZTA3b2ZNbGl1MTlsZ0lBWFBYWUdZbThQNUNmMFprMGx4R2c1VElWaHRDVzNUZkh3V1A2N2FkYU44YXZna1N4TGU0RWxKYU9KaV9IVGoyd0I2RlBKRkZDUzB1UURGMElOZ3lEU2xteUZTNTYzZXJuQUs2bDIxZzJIMW85QVFYeEhtMElOYWFtZURnTWxFQi1GdlNMRjFiTlE",
+          "source": "Simply Wall St",
+          "author": "",
+          "publishedAt": "2026-12-28T21:09:25.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Stock Price History",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32c8c1c4564a40a8325edc14e27877&url=https%3A%2F%2Fwww.investing.com%2Fequities%2Fteva-pharm-historical-data&c=403465556748682481&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-28T07:29:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "بعد 500 يوم.. زيزو يكرر ثنائية فاركو مع الأهلي في الدوري",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32c707f69541a1b1b6136791aa663d&url=https%3A%2F%2Fwww.msn.com%2Far-eg%2Fsports%2Fother%2F%25D8%25A8%25D8%25B9%25D8%25AF-500-%25D9%258A%25D9%2588%25D9%2585-%25D8%25B2%25D9%258A%25D8%25B2%25D9%2588-%25D9%258A%25D9%2583%25D8%25B1%25D8%25B1-%25D8%25AB%25D9%2586%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D9%2585%25D8%25B9-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2587%25D9%2584%25D9%258A-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25B1%25D9%258A%2Far-AA2kuVhq&c=6036944708799948633&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-27T23:59:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "اليوم.. 4 مواجهات قوية فى استكمال الجولة الـ18 بدورى المحترفين",
+          "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxOdlUtcG4yWlhPQ3hoNzk3ZmR5YTd3bEg3aE5wUFNkMi13REROOFZnckM4QkZmOWY1QlBKSHZEdGVsSkFkN3NuVXpvWHQ0YmpHbjRFX0FjdVlGbHFRTktEc3hOdUlaRkt2VEM5YzdkNGZjaXVBSGo2OWhSQWRrQi1Na0h0RDRCaTBZS2FzRG1LYXhXN1VZdmhIa3dXZ2FJRjBCUmpmWEpUaWwwSEJEdV9HMThaSTJTY1VodVJTWEpHWlVTdl8wYjhqa04tekFGdjJTYVhLVFh0WkU3bDdjMWEzdjc5TlJ6cllHTDFheW5GdHp2Qmg5cmNYamJlLVNvdWRFYkFaMkpaMzVjWmlyb3VPMUd4N1hQQUlXcG04UGpUSml4eUdzSWVyNFBIeWFqckh3NEJ6V2l3LS1jMUxBMnZfc3lPcnlNcUlvbDlFSnd4NzQ5NVUzZTlMN05SVFdOc0pONld6Z0xWVXI0SHlLU2lpMk96cnBjTk1CY29lOS1ILUFRRmI0MllENjY4NkxUc1Y4a0l0VjNEMzVTdUxhWFgxR3NMLURqbWljSF9OMWlkU1NmXzJkanNmNHZJaWJDcHRVLUVaNUlhSnlaMS1kdUQ1cVQ5akhaWDBmcjlwVk5CNzZFWllFMzlRdVhza9IB5gNBVV95cUxNRUlISVc0MWFVdEs5SFpwUnBmejIybjlXS3NDT0I1enVSWEM3eHY5M1A3MC1GM0ZZYk1oRjNESVJrbXhsT3hIeExQTEJMZ1JTTnE0eFdwbGRmdDAtd2xWZEJfQ3pENmpkTzNRUndqcnBubkxDQzd3YmJ5VUpUN1Q0TDE1VXprbHdrT1RaZGZMT05HVDhFUHZzdi1QOWR3dlliS1ZqUXZKZXlSZ0ctUW9yUEpQNXE0R292TUFraUt2UzRPa19qQWF3QXRwUzlsWjNTMjRSVk5DTGE2OUpvRG45bzNkWVdyUV9EWGVWMmNWcG1CWExaUUx1VmFwbHR1WEZoSW1hU1FGbGpoMFY3Ml9vUmtGNkIxZGI3Qk1ZTWdZc3d3UHQ4NF9oaE9MQWlCclJ4TW1ZVENoSzRHUW5LOWhCWWI4RHVVMTZ3SEN1UTZ1NFZtYzgwRFJzLXgyczRVQzBlRUhtMW8tc2ZmblRqalRndFdWNEd3YnJxZENfaFQ1SUtoS29NUzVRb0l0Y1ZTemgzSXlDR3k3NUxEYm1vdzZlWkVleDVtbDlJT1dTRnNLb0dwaW5fZWVtQWJKcUhqTk9IOXBXMS1EdG5jZmlhenpQcW1QSTRSVTJEaWcwT2RXYnppd3FVOGc",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-25T06:30:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "الدعم والمقاومة لسهم العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM1I4R0xhbHRudnpPQnpzSThCUnl0ZFhlbGdPQXYtV0Vta1dmRHNhZHZUSjROSlI5dWN2bWNtSXVPN1huRXBHbjh5UTdzWUgtTnZwcEdmUkZKOEptbzU2UktsODB3NXhFZlpQTU9oZ1NuX2hveVJ3",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "تحذير رسمي من 7 أدوية مغشوشة وغير مسجلة.. تعرف عليها",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32acb6c04e470cacd059103ce64e10&url=https%3A%2F%2Fwww.masrawy.com%2Fnews%2Fnews_egypt%2Fdetails%2F2026%2F12%2F24%2F3098619%2F%25D8%25AA%25D8%25AD%25D8%25B0%25D9%258A%25D8%25B1-%25D8%25B1%25D8%25B3%25D9%2585%25D9%258A-%25D9%2585%25D9%2586-7-%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D9%2585%25D8%25BA%25D8%25B4%25D9%2588%25D8%25B4%25D8%25A9-%25D9%2588%25D8%25BA%25D9%258A%25D8%25B1-%25D9%2585%25D8%25B3%25D8%25AC%25D9%2584%25D8%25A9-%25D8%25AA%25D8%25B9%25D8%25B1%25D9%2581-%25D8%25B9%25D9%2584%25D9%258A%25D9%2587%25D8%25A7&c=955321625066124748&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-24T01:57:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "خامات الدواء.. معركة مصر للاستقلال الصناعى",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32acb6c04e470cacd059103ce64e10&url=https%3A%2F%2Falborsaanews.com%2F2026%2F12%2F23%2F2015647&c=2736095680064779669&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-23T12:46:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "تحالف سعودي مصري استراتيجي: أفالون فارما وجينفاكس إيجيبت توقّعان مذكرة تفاهم استراتيجية لتوطين تكنولوجيا اللقاحات وتعزيز الأمن الصحي والدوائي العربي",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DRTdjbUJKSUlKTGtEbjdmdk43V1Z0QmQtMGd4NEJ0TnVLUkp2c2FOcHE1aGxZOFQwOGNEOEZOTmpUZ0ViWlE",
+          "source": "العالم اليوم",
+          "author": "",
+          "publishedAt": "2026-12-23T11:16:51.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Teva to Present at the 9th Annual Evercore Healthcare Conference, the Piper Sandler 38th Annual Healthcare Conference and Citi’s 2026 Global Healthcare Conference",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f8d991de490c9f1c58bd0171518d&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA%2Fpressreleases%2F8943161%2Fteva-to-present-at-the-9th-annual-evercore-healthcare-conference-the-piper-sandler-38th-annual-healthcare-conference-and-citis-2026-global-healthcare-conference%2F&c=1846334412019452892&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-11-30T05:30:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "إيفا فارما توقع اتفاقية مع جلياد لتوسيع إتاحة علاجات الإيبولا في أفريقيا",
+          "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPcjBVLVFobzVDektyVlcyVFU5MTBTdkxvMjJEbUR4cGExMldHNDBWNWZaaFcxMHN2dUxycFk2OEFIZUpGalJYMXF5SEhmOEl1a0RBZktfbHUwMjRpbzNMWlpFWHpEN2JkUHQ5Nl9GRnNSWURQT0pYN3pqdm03MzVFYWg0ZTU5Z1I3MHRyUm51a3RfZjF5YmY4UVJ4eTV5b3dsTEpxc3JaamQ3QXNLYzJKVjRoekpzUzdvbjdMZ3dXRk5lNGdMSzRXQ0JORVFPZkhBZUpJUWxURkVscW5UWm51N2M5bFJJU0FIcktUZjEyRTRyYTZEdDJwNFQtbnBhUXctb1czSFdqQ0dFMmNDRENkREJ1U3Y5NUNBdjRHV1R2bHlUaVlQMVE0NkVtWlo5TF9TVExpVW1aMW5EcDhzcXk4QVRBeW9pejEzc1JrZDlJdlBfcGNiSEs4X1BrT3ZtRkoxOUhOVVhySHVRdG1SWmlfaVAwcnNjaGhiSlhGNTRR",
+          "source": "بوابة بلوم",
+          "author": "",
+          "publishedAt": "2026-11-27T08:50:14.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "Teva's Mixed SMA Signals: Should You Stay Invested or Exit the Stock?",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32c707cb564a05b42b8f6c37a610ee&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA%2Fpressreleases%2F8965651%2Ftevas-mixed-sma-signals-should-you-stay-invested-or-exit-the-stock%2F&c=12373781959277919264&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-11-23T06:29:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva falls as R&D head exits amid shift to innovative medicines",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54am9YM01xRGNMUVFKMFRYaTlyMEw5MEdrNTFnQV80OU1pTmpFcUVNSHUteTBFWDA5aXFkTXdqUkRFanpMNmwwaUJEN21TSnF3SEtZVzhYS1lrZmRlTWFjQjFtUlZGZW9GTnN1NzNld0ppb2xwbWhB",
+          "source": "Seeking Alpha",
+          "author": "",
+          "publishedAt": "2026-11-19T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "مباراة النصر ضد فاركو : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOX2NCYnJ1TE9tXzY3aDJLMmljTXgxT2t1NFozMUZnMVNEYlZqNDdIWklWeUFCSmk2S2hoWlY4WVdhUjZTVVE4aFg1eDA1VDAyelVDN3RpTGJkWTRxQWJvenJzWkRVUUp1M2NuMWh5bVh1RlhhcDg2YVFkRlpjWkd2cEIyUWUxSUtsd0plT2d6cXVIOUpKUGFIV3plZFVtX18wWUxvYTN2Y3hzM0NhYjM0WWdBdTZJLUF1OTJuUFBaYmxsV1Q2cmJLYTNUcEFLcWdRczJBT1lYandhaWRKMTJIdnN4TVNCLXZmYXJXVl9vSHZuQ25vQ09mMmpQZXZPVkxJYmNGVW9ZLXBlUDEwNWFzbQ",
+          "source": "winwin.com",
+          "author": "",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "What Analyst Projections for Key Metrics Reveal About Teva Pharmaceutical Industries (TEVA) Q3 Earnings",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejJqaDhLQkdhS3JZLWZHcmo4VmRBWEhIRGlHN2xxOFlKNndrODF3cldHeUZ1QjVNOWpPSFZzejRtRGlLX2tNWXA4OVVrX0V3T0prV2h3SmhnbkdaMlFqNlgycVhZc2h4NkY2RXF1aTYySlBDYTNKdjVsOXRVUFFaQTJKSnFkZkdUR2pvRGNTX3hreEp5SDJSbk9wSnBySDBr",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-10-29T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "دوري المحترفين - مسار يتصدر برباعية في فاركو.. والإسماعيلي يخسر أمام لافيينا",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4WHhPNEZSU2ZzQmhsd3dwSXRqWThvNlEwZkRUSEVNWVFFcGFleTRLU0prUzZydDdUaEZ6dU5ELVZubXlLRWVUV3lPb1Fvc2Z50gHUBEFVX3lxTFBabGhCZkcwQnBoemgyQXU5ZjhVeEY0YWI0NEFHLTJ0b0JUNXl6NE1RMGZmZU9mQmdCS0ZzeUFKVlk2UHdDZlJlNzFwNVBVRzFQbW5kMUV0bXFDUnh4ZlREN0lnWmlDUFRHdS00OGotM3M4TGlXZWkwMVk1N2N6VWpack9YY2E1cDJDOG0wTUU0WHJpTmVOOTF2cmVXSy1hZi13TlU2NjFDY3J3VWh3cERtQmZycVczZlNid1JBTTZpT0FFSVdSUnUwUVBMOGt1bkdONFQxN2dBRlNhS2p2YXFqbm4tdUprNTFhdGNNM241dmVmMk9BRWJILW5LRVVvVnJRWTNZZ3BTVllUYzdhcGpoNlVyOF9Lcmh2ZlhvWHJiQ3pIcXhHVzY2RjdVOE9vanZrdmFhWDhmV1RNbXhqSjRUODhaMVo5TUkwME1vS0MybmVZNC1qT05NQ0gzZVk2cC1FOWUxeHhTU0JkaV9CbjAybm5yZktCZ2hIZnF0YmlxS0pad21Sdklhb1VOS1lUUGY0MWNWUEZjenhra3BVRFpSTkp6V0xZVWJodEU1eDlWWm0zcHZFdjVIM0ctb0VKVUdPaDJyX1BOWmxjeGZZOWlSUVNodUVEcmVGWVpDTUZSTnV1b0J0ZUFVS3l2cFB1b3ZyV3ltaEYzVW8xS29IaXRiS0RyYi1HRmFJNFJpQnRweDdOUWtPMUlyZjA0cFUtX01ZMHJMS0loQ25Ca0dIblBFMHBZSlpLTU1jRmZ2VGdpNHlQaWd5N0JFcXExVWZpSjF3MGtX",
+          "source": "FilGoal",
+          "author": "",
+          "publishedAt": "2026-10-23T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Mahmoud Gehad",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05YmNvMnVLQ1VGR21iaDNIMDRyRWxHMXAtTEM5RzhXWnBKU0F4cW1XLXFiQkVTWS1wcFlycGYxMExsWnJsVWRwSWRxMkN0UzBGX2thRXA2OHJOXzczOXZ3dHVqdk5rcGJHdTNfLWR3QXp6dHY5RThXT3E2d0w1Zw",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-09-30T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "زيتا فارما تستهدف دخول أكبر 5 شركات دواء في مصر بعد الوصول للمركز 29",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MREp3Unk4ZzJnWDIzM3pXSHJ1ZC1qRGliSkszOHNXQVZwNUtfRmlpNmZKaXhSRVlqYnpuenI3RWVJRDF2YUduZWppdWFXLWtLcTd2V2tLUFZzdWktMHY5Zkt6c2FFTnkyRmcxTzZFNzdLMVlRQW5NX1drWQ",
+          "source": "Dawaa News MENA",
+          "author": "",
+          "publishedAt": "2026-08-11T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "فاركو ضد نادي طنطا النتيجة المباشرة, المواجهات المباشرة والتشكيلات",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pNlpBQllZcWZBRlN4NXF1Vnpsc2VCajB2aUJVX09qNlJPdUN4bzB6cWhCenN1ajduR2MydFhpQ0lsZUZjdUtSUzkxcU5GZng0dGtsdjZ5cnJGR1RNb0JjX2t6R3pYQTl4Z09HVGkzbS1hWGpzelh6NA",
+          "source": "Sofascore",
+          "author": "",
+          "publishedAt": "2026-07-23T13:07:02.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "قرة تفوز بتنفيذ الأعمال المتكاملة لمصنع GennVax Egypt باستثمارات 470.7 مليون جنيه",
+          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYnU5c2FMSDBkQ1Ryc2lpRlhTZlF4TkVDNVJNajdPc0g5ZGFaVm5zcE9LeUs1a1dmYnNxOHFWTVJDb05wTVpiWEN2cUhmQ1RZSnJYSmswZEhKeHBZU0ZYd1JpWm9kdV9qRE1tSmpGOFJ3bHhwekJxSkQyZUpFN3hackJDVVRqNFY2NHUzX1paT0xnYldkN2o0ZS0zLXBJSHYzUFE5YjFzdUVtc25yci1JdllGZEduU3pwYnZUejVad0xrMHFqYTNzbEpYWGp0VlJpZERja0J6X19ERzNiNzJVSnZHbGY4dEJ5ajZkZVRRLWFJTGJQZzVYS1hvaVRkN1pUcE9aOEw3VEVEME9QUTRsQmpabEYyWUtmS2hxbFB5cEJXLWlyS0o2dy1vTHppaG5LaFdGOGdaY2xXbW51VmdDVUd5VWdxMHZnOEdKMEtpY3J6RHM",
+          "source": "جريدة حابي",
+          "author": "",
+          "publishedAt": "2026-06-28T07:00:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "مصير شكوى فاركو ضد الزمالك بسبب صفقتي شريف وناصر",
+          "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOTXhqb3FlX1hVWThsQjNYLVA4MnBiSmF5eHluckdOWkdCZ3pIeU9UX0hVX0VVMkNucHRURlVtQWJnXzFWbnBpY3o4WWNEZnVubVRyU2Q2YzlWcWhRdDR0TlFKMFdhekVSMUVhWEp1azFKd3c4LUpBWVNGQmFKREpGVktKNEJQaUplRU54N0txRzdrM1FqUi1wUVZUa055QXJQV21tMjNnLVhPYXFocHdBTUVRa3ZoYU5vVmk3WFlYQzZLeHNTWm16Y01aY0dtZEFFdU0yRy1DbFNidTlUMkQwVmxlN0dKOTFaaXdHQjI3YXVzN1RTMkxnOGVvNTBlZlF4RFBoMTR2WlZQeXBfNmJoN2Q1VTR1aHU1RGE1NUlCTnJRbjluSXpFUzJtWVBhQ3RQOW5yZTNKUWFRMEpPQ0pXLUlIb2tQTEp5NkJZN2g4UUJOUndNWHJqQXFKVEJSLU16WEozZzhoLWVjdlJRdlFPTlBjWFlhR1o4TjhqQ0Z1V0drc0tKS2JnRFdPZ3VVaHN5ZVl0OG9RRTJTb2M2eU9OeVNVdjh4b09Pa0lIVUJ5STdjcU1vdHhyTmlVZWZ0Rlk",
+          "source": "winwin",
+          "author": "",
+          "publishedAt": "2026-06-11T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "لايم ڤست تعتزم إنشاء مصنع أدوية في السعودية باستثمارات 70 مليون دولار",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQM0FEYzZ4Ul84MVM3WHlSWWlMcWlzampkU05jajlJNEduQlBCU24wcU5PUzdtakZNMXJ1ZWYyeVR1WG9wOXBlSHpPVFc2QWhmZ01JRUxnRXBRQ3ozanlBc2o1TUc1Uk1zWm9SVHVtelZkYU9YbnV4X21OQi1oQTZhY3dCaWJoWFBBQWR6RDB4Rnh3OUF6aV9fNnhCdWk5amFWNk1ON0lITDlfMklNYU43a016aVlsdEJyVnJJZXlxaDVYNFZ2NU1XeW9vYW5GbEFpZ25xTlRtT09zR1FCN01jVEdLZDAzT1JSenkwUV9kMlVRM1dDUG5semdWU05VcXR2OXQ2VmVGRmZzN0ozRU9hdXpXbENpZnVuWmo0NGY5Y21XSUd4ODdvNkMwWWhuSjRVVS01cFB0NExkX3hmYUxySnhQRDBzU3NHQ1BSRUdDMWQ2YWdYM0E",
+          "source": "جريدة حابي",
+          "author": "",
+          "publishedAt": "2026-06-10T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "مدبولي من مصنع “إيفا فارما”: حريصون على توفير التيسيرات والحوافز لمشروعات الدواء",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxObUg0TXRTd3QwajVORlpSa3c0U0VhN2oyb1c0cnNubVhUUHk5cWYzcWtSOEo4aXBveWNGQkV5c2dBWEV4b2h5Z0w3Q2ZJQi0yc2kzdm43Mlh4NFBpLV9WNUR6LXg4ZWNaV2hWeFhYMGJYaF9jbzY4Nm02WXVGR2lRcDR6cnp2UXRZRlN4aE5mM0JBWTI1M2F1ODJjYi1BQ1V4WkxUdjFFcTFuZWNUdDlHVzRLZDVDbVd2RjhYVzd2dWxtamZIWXVYY1RTdF9uQklJWndxUWZZRUtZVHE3NVZlUVgzb2hFUUhuak13NVN4NktHaDJESWo5UHVDQUxPTjdXZlZUeUkxM3ZiMk1FdXpIa1I3b3p0eUstdkNGQkRYeEdoX3dzLUlKZl9mUV9TSVg4YVY4M29IWF9iWkY0LUVyckN0NGQ1ZHZGX1JoSEw0al80VS1tZ0E",
+          "source": "جريدة المال",
+          "author": "",
+          "publishedAt": "2026-05-23T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "هيئة الدواء تحذر: شامبو مغشوش بالأسواق وسحب عبوات إيفا فارما لعلاج البروستاتا",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YWEdTV3JCY1dHN2VPaXhtUHBfR2F1SjdxQTNDNkZFV3hnSUl5VmZrbHlyamluX3ZVV0o2Nk1FUmhhUQ",
+          "source": "موقع الصفحة الأولى",
+          "author": "",
+          "publishedAt": "2026-04-16T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "Rasha Aboelhassan: Proudly Learning the History of EVA Pharma with Riad Armanious",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BYUFLZllyOU9wS0R6TldCTGRKRTUybW4xX0o3R1VyWmNSbXJKQ21yajJLU1pDMWhVdTdHYkFuRWlxS1Jnb0J4T2xoZEpHZUNlc1ZjeU92V0FXeVZUTTV5U2xCNA",
+          "source": "Oncodaily",
+          "author": "",
+          "publishedAt": "2025-12-05T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "الأهلي يضم ياسين مرعي لمدة خمس مواسم من فاركو | كووورة",
+          "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxONXF5ZmVhbjc5U0UzTy1sTW9jd0hXMEo2cE9hZHEyYmRxWVlzYUM0UjNDU1lfcFRzM0RkTUZlZmU5aUM1LXpRRm9NeXVmNElaRTJIYUdiWmVKWUI4cW5yNFJwZFFVbS1YNnpqWmw2MUdfV2lJTXFHbXc3TWVqTGkwVG5URG5tdU00cU9SNGhhZ3RGZXB0dHRBdFFadE1YNnFSUW1fMG0yTjdMaXdBMmN0ZnFDeUFqMUtjVnp0NmVjLWRBTThhU2ctTGo1OUtfalJOLXNVRy15S2pZWFJpNEF4TV9ncHptNERTckZaTFEtSUt3Rjl0aVZHbHFvTzczdTR3VVNiRmZLYzZJTmZuZzhxRWljdExWYzNScTFUWHFSVTZ5QmNKRXBhdG9FWU5wX3JqYUpTNDVDTXd4ZTFFNzl3N3FVbk5NUEoweDlqNE56RFlLdENVZVlsQ2Z3eWJ5WmRPY0JKTExBTnp4WS16ejJwUUpXcGdsbEJUWDRQTFMxYy00UmZDMGx3Nw",
+          "source": "Kooora",
+          "author": "",
+          "publishedAt": "2025-07-06T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Nasim Manzur, Tapan Chowdhury, Zareen Mahmud elected to MTB Board",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1NtUzFiZzc3Uk56dG5yT05JeXM2QzNrU1JTcEpxaG96VHJyNE9fRlFNWUpUWjJnc0pyOHNWcTJING5LNzRlRGFOOHpManlDZVB1Nl92WHgwQ1poYzhJemFINVlPTGtzOU9vT1RQbTdjQUJaRjZ2UVduMUROQzFRWGt2em9jS2NzckpONl9nakd0ejdBR1Q5WmxROVNud1Z0bmgyeWc4Yjhwd3NLaHNhbE55bXJIQ1U0X21CcVp6Qi1TLVVDWlBhaGR1TdIB1wFBVV95cUxQTnpLSi0weWtGbmRJbjh3YXNnemxmM013N0lqWjA5ZVlOWEZvanF3VnJrZWtid1FERF9PMm9mbDVUNjU1alhOMGVCUGJyZEphY21OTnRGVUJqaktQaDJiMWhVRmdiOG5ZeVVrVFhBUmd1T2Vnc3NIUmh4aEhSMkRMUEhfYjM0OUVEZ1FZdmlqcmFEbkFEaU1TY1UtemhwdTJ5bl9kVDR3R0U2bXpNbHBXQ0FtS19nNWQxOEM4M0lwX0t2VUdSMW1udWQtTksyMmJaRHhPemhxTQ",
+          "source": "The Financial Express",
+          "author": "",
+          "publishedAt": "2025-06-24T07:00:00.000Z",
+          "entity": "Apex Pharma"
+        },
+        {
+          "title": "الدوائية تمدد موعد النظر في الاستحواذ على حصة من أوزموفارم والتخارج من سبيماكو مصر",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xMDFCRllCdXl0TS00Z3NxOVo3cHl3bGpheWh0S202R0lKRHRuNlFjVDRqRUpyOE9fOFBqQlNZQnpLa2xmT2o2QjVqLWV1U2FOVDFTVmlQM3hqRE5WWV9qNEJmLVdocTFHUnc",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2024-11-14T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "\"الدوائية\" توقع اتفاقيات للاستحواذ على 68% من رأسمال \"أوزموفارم\" بـ 16.1 مليون ريال .. والتخارج من حصة 76.4% في \"سبيماكو مصر\"",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdW80TTVnbF9Wa3g2akpweUdtaUU1V2ZFbmZkU09kMk40Uk1iODQ0bzlLREhDQy01TlRQZWtabWs5QzQyNF9jbFNJel9TQkhWUEs5ZEY2UGk4NjdYTjRjSGctdEJrOUpSZEFTdVVxQ0lWdk1sa3B3SS14RWpTeHIyS3FocjEzS1lwV2V3RkZDTVVqRTBiRG9xNEotNWdSblkxQzN0RDJUVlFITWZ6VnVCanFNclZBcTJoU2RVS3NjbE5BNHhRZkVZNnUxQXhVcGhEalFPdG5SOUYtb0xFMkdNekFKY09uc0RKR0xOdXRfYzVRV1o3YVpfcG5VN25FZmVWZTNVVldNRmZScU5yRW1oZ3dWMA",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2023-11-14T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "شركة مصرية تساعد الهند في مجابهة كورونا",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYktKcGJtU1hDVy1HWkt5bGVvWVIyTnRnampKYTFQd2NJQ0lqRE1iOXY3QWJPSUlWNmI5QUxqZnlMSDFWVURHU1p4MHI5Z0RIeDc0enBrZWdrU0VvLUd3LVZDSDdFSnFaYklQTGpDbmttOS1wbWtMX05LdHhaY1U0VnZlZHpMWHRQeDBIeXlCMzZOcV85YWRZVFJYN2UyMEVwU2tKaktsd3JJZUExWWZBV1BTVnRPc1ZYc2IzemNDNXQ4cUxvMlR4cGVOdElDM1ZZWi1IRVdBNEtJdXZmeHdDQjhhM3U2T0Zna2tEb0RPdVlCV1o0cGExV3JKaE9KVTc5d3pGSjY0bGg3N2JldVVNc1pTYjJ1amJXM3NnZjlkb3ZWa2l4VU53cUhJVkxrSkxIbzU4VG15N1FOdUY0RjhMR2ZZcG4tNm5JeUhFdmFlVjA2Z2o0dS03SkdvSU5yMGtIRFlQRFJWSDNGenh5S0JMcHJKZnRTZzRfRjRxTG1iZVZ6MFdOajZheXVhQmd6QjRxSjVRRzB3SkVELXEzazR6RmVDeDZwT0dfMEc3Xzd4Zw",
+          "source": "الصباح نيوز",
+          "author": "",
+          "publishedAt": "2021-06-02T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "المحكمة الجنائية في ليون تنظر في قضية ناشطة تدعو إلى مقاطعة منتجات شركة \"تيفا\" الإسرائيلية",
+          "link": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxQNm1uNTI1YTBiZXNaY3BTZ1d2LXN0b1B5NjdLY1VISURhSWQ5TW5zaFVTT1RlZDZVeXY5TU1Fa1ltZDZ4QkJWTDBqN2szRlFDaF9uQ0o0M3RSUUJDZWpoZkIxdmpBNzB0cjhPcWFDRlpIbm9ULTM1Rmh3bjZELXdjZ3d1Z0JmOVNPMVZBaXp5VG51d28tQi0yWS0yOHRGLTdPMWlvSGJydEZ2R3ZTQ0FnZHk2ajduYWV0NUZCcVVUWXBZZVhhbjVHNEhLdHIzT3lFTVZORGg5MFNqVlY5dXBCOWp2N0VoMUFuMEQxcjJoY3lYX3Azc0t0N3VMdGI2blEzdDRLYmFaaXNKRXVONGhDY1E5Z1BGdm9KeWY0d3d3RGRTLW9lb3F6ZmNGUmhYODFxeXFHdUY5eVRQMkFXTGtCbkY5WmtOcW1tR0VFYTNyWnE4ajlIWU54dlBBd0M3QVlxTm4teV9JZ01fV29ZYVZxMzFzRTk0NFBvazU3dnVKcDNXYlhtYTltSEJjM29RTnE0LUZqOVNadE5TYnFhSDdzcmxjZGIyeVl2YXVtaGZmeVZwYzYteGU0NGtmWHdXdEQ4YU4yT2M5X1U5TnJXQkRIR0xoY3pELU1iTzdPUGZBT2JOdjJIdkJPY1pyZUlBX2tUejRsRlVNcEZNRE5RRHF5R2c3RG5YdlpfZUZQaHVZeHE2eE1CMnM3OXFVRWNEQTd5d3JBT1FHZ1dHcWdIbEVITERsX3NNejhfaEtoaG5yZG5IWVVENGtRQXF1dlp6UVcwTVZIQjVFRHhtS21Ma2IzQXA5UVpJX1BUbzRoUDktNUE5RUh1NS02UWRXbG1HSmY3c0hqcEVudnRLNTFpRXY4dFlZVG1LaVd4N016M1lmb1FnYTN1ck9sS3NoR1hSUkI5NG9SRHl3U285RVVZY2JrX0E5bFJldmVDSF8zZlBjN083Q1laODlzVjdn",
+          "source": "France 24",
+          "author": "",
+          "publishedAt": "2021-03-16T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "SPIMACO likely to maintain profitability, improves production efficiency, says CEO",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90UkpvVl9xeGtwbmM4eTN0aDA0SmZ5ZzQxSG1wMzM3RkJmT0pWUTdabnI4cFJnTUhZMm05c05nZGItQmRyaW54SEdyWnFrazRvTGlTNzEtaDFOMHJxVzZqWWEzNkNyV0l5UEE",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2020-08-16T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "كيف نجحت شركة راميدا المصرية في مواجهة كورونا وتنمية أرباحها في الربع الاول من 2020؟",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32dc024020464c97d7e6000d5c528d&url=https%3A%2F%2Fwww.zawya.com%2Far%2F%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B9%25D9%2585%25D8%25A7%25D9%2584%2F%25D9%2583%25D9%258A%25D9%2581-%25D9%2586%25D8%25AC%25D8%25AD%25D8%25AA-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B5%25D8%25B1%25D9%258A%25D8%25A9-%25D9%2581%25D9%258A-%25D9%2585%25D9%2588%25D8%25A7%25D8%25AC%25D9%2587%25D8%25A9-%25D9%2583%25D9%2588%25D8%25B1%25D9%2588%25D9%2586%25D8%25A7-%25D9%2588%25D8%25AA%25D9%2586%25D9%2585%25D9%258A%25D8%25A9-%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25A7%25D8%25AD%25D9%2587%25D8%25A7-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25B1%25D8%25A8%25D8%25B9-%25D8%25A7%25D9%2584%25D8%25A7%25D9%2588%25D9%2584-%25D9%2585%25D9%2586-2020%25D8%259F-da5txvnu&c=12680180435787822822&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2020-05-18T04:14:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "تحسبا لمحاولات عبور جماعي ليلة رأس السنة.. تعزيزات أمنية على الحدود مع سبتة",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMTlVLXRiMVdpbXdCNDhlMGstR3hSRThGV0ZRNzNoX1kwcXMzOVg2UFMtRFg4NWJnQXk1ZjRCeXhnaHNidjlRVy1qYkJlQi1zbkl5SkpiaUNKVG5MM0Z5eEFvTDJ1MU5Ha3VnR2NCcWhEd29uNGcyODRDS19JWngxQ3Q5OHJQTlN4ZU1DTk0xUVFOVEVPUnZPSm5yam03Z3Q0dWhXcjZXNWE3UnJ1cW05VjgwV1I1YjJGb3U4RnpNZE42dUNiNE8xdm1DSncwUU05empha0F4QTh0akdOUlVpekdBQUxUUGwyZFRkd3JQc3VzalJrQXlwYURROHNFNGR1ZEQweF83QjRBbFRBWkhnLTVKdlFDaGZpM0xOZUE1a2NEdWVNOHZEUzZQZmFQUklBTS1UQ2w0OVM4eUdyYl9SdGhB",
+          "source": "تيل كيل عربي",
+          "author": "",
+          "publishedAt": "2018-06-19T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "SPIMACO to produce cancer medicines by 2020, says CEO",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FMUhZRTdnT2RETkdJcUpWenAtdjE5bmRodnJqWktlODlMUGRzS0oxcWRzNExQLUQ3TjJtTk1mZmVxbFRPbWExbjdNdUVMM1h3LUFOOFBDUWlXU09IX1dIR2ZBeEFPdHRF",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2018-04-17T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "SPIMACO approves capital hike for subsidiary",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2ZDcWtKVlFzdnZHbktDYUd6SDVzS1FkaWQ5VWhvVm81QTZyTjdadE5kWWlHcVkyV09QNXR1Vm9TTXdKUXIzWHBqYnFyM0NMR0R3MXRJcXVDSkFFeWNTYW1VckZNUk9j",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2018-03-22T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Why Teva Pharmaceuticals (TEVA) Stock Is Surging Today",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32dd7db389400e839b985405120ea7&url=https%3A%2F%2Fwww.thestreet.com%2Fmarkets%2Fwhy-teva-pharmaceuticals-teva-stock-is-gaining-today-13638060&c=3879899753040081930&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2016-07-13T06:32:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Pharmaceutical Agrees to Acquire Sicor for $3.4 Billion",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32dd7db389400e839b985405120ea7&url=https%3A%2F%2Fwww.thestreet.com%2Ftechnology%2Fteva-pharmaceutical-agrees-to-acquire-sicor-for-34-billion-10123936&c=13893114588628408048&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2003-10-31T13:39:00.000Z",
+          "entity": "Teva"
+        }
+      ]
+    },
     {
       "id": "r_1798482589537",
       "createdAt": "2026-12-28T18:29:49.537Z",
