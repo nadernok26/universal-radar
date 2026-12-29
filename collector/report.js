@@ -76,12 +76,18 @@ function digestHtml(cfg, report) {
     ? `<div style="margin-top:18px"><div style="font-weight:700;font-size:13px;color:#b45309;text-transform:uppercase">Competitor moves (${moves.length})</div>${moves.slice(0, 8).map(m => `<p style="margin:8px 0 0;font-size:13px"><b>${esc(m.entity)}</b> — ${m.link ? `<a href="${esc(m.link)}" style="color:#1a56db;text-decoration:none">${esc(m.title)}</a>` : esc(m.title)}<br><span style="color:#888;font-size:12px">${esc(m.source || 'Web')} · ${esc(m.themes.join(', '))}</span></p>`).join('')}</div>`
     : '';
   const heads = (report.headlines || []).slice(0, 12).map(row).join('');
+  const TN = { health: 'Health', medical: 'Medical', pharma: 'Pharma', invest: 'Pharma manufacturing investment', sports: 'Sports' };
+  const rq = report.requests || [];
+  const rqBlock = rq.length
+    ? `<div style="margin-top:18px"><div style="font-weight:700;font-size:13px;color:#047857;text-transform:uppercase">Journalists looking for sources (${rq.length})</div>${rq.map(q => `<p style="margin:8px 0 0;font-size:13px"><b>${esc(q.summary)}</b><br><span style="color:#555">${esc(q.outlet || 'Outlet not named')}${q.journalist ? ' · ' + esc(q.journalist) : ''} · ${esc((q.topics || []).map(t => TN[t] || t).join(', '))}${q.deadlineText ? ' · deadline ' + esc(q.deadlineText) : ''}</span>${q.replyTo ? `<br><a href="mailto:${esc(q.replyTo)}?subject=${encodeURIComponent('Re: ' + q.summary)}" style="color:#1a56db;text-decoration:none">Reply to the journalist</a>` : ''}</p>`).join('')}</div>`
+    : '';
   const foot = `<p style="color:#999;font-size:12px;margin:22px 0 0;border-top:1px solid #eee;padding-top:10px">Universal Radar · automated media intelligence · digest</p>`;
-  return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111;max-width:660px"><h2 style="margin:0 0 2px;font-size:19px">${topic} — Media digest</h2><p style="color:#555;margin:0 0 16px;font-size:13px">${report.total} new mention(s) this window · ${new Date(report.createdAt).toUTCString().slice(0, 22)}</p>${summaryBlock}${movesBlock}<div style="margin-top:18px;font-weight:700;font-size:13px;color:#334155;text-transform:uppercase">Headlines</div>${heads}${foot}</div>`;
+  return `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#111;max-width:660px"><h2 style="margin:0 0 2px;font-size:19px">${topic} — Media digest</h2><p style="color:#555;margin:0 0 16px;font-size:13px">${report.total} new mention(s) this window · ${new Date(report.createdAt).toUTCString().slice(0, 22)}</p>${summaryBlock}${rqBlock}${movesBlock}<div style="margin-top:18px;font-weight:700;font-size:13px;color:#334155;text-transform:uppercase">Headlines</div>${heads}${foot}</div>`;
 }
 function digestText(report) {
   const L = [`${report.topic || 'Universal Radar'} — Media digest`, `${report.total} new mention(s)`, '', (report.ai ? report.ai.summary : report.summary) || ''];
   if ((report.competitorMoves || []).length) { L.push('', 'Competitor moves:'); report.competitorMoves.slice(0, 8).forEach(m => L.push(`- ${m.entity}: ${m.title} (${m.themes.join(', ')}) ${m.link || ''}`)); }
+  if ((report.requests || []).length) { L.push('', 'Journalists looking for sources:'); report.requests.forEach(q => L.push(`- ${q.summary} — ${q.outlet || ''}${q.deadlineText ? ' (deadline ' + q.deadlineText + ')' : ''} reply: ${q.replyTo || ''}`)); }
   L.push('', 'Headlines:');
   (report.headlines || []).slice(0, 12).forEach(h => L.push(`- ${h.title} — ${h.source || 'Web'} ${h.link || ''}`));
   return L.join('\n');
@@ -153,10 +159,14 @@ async function run() {
     if (res.ok) { ai = res.data; aiModel = res.model; } else aiError = res.error;
   }
 
+  // journalist requests (HARO by Featured etc.) that match the app's topics and are still open
+  const RQ = readJSON('data/requests.json', { items: [] });
+  const requests = (RQ.items || []).filter(q => q.relevant && Date.parse(q.receivedAt) > from.getTime() - 864e5 && (!q.deadline || Date.parse(q.deadline) > now.getTime()))
+    .slice(0, 10).map(q => ({ summary: q.summary, outlet: q.outlet, journalist: q.journalist, replyTo: q.replyTo, deadline: q.deadline, deadlineText: q.deadlineText, topics: q.topics, source: q.source }));
   const report = {
     id: 'r_' + now.getTime(), createdAt: now.toISOString(), fromISO: from.toISOString(), toISO: now.toISOString(),
     topic: data.topic || '', total: fresh.length, summary, ai, aiError, aiModel,
-    byOutlet: topEntries(byOutlet, 10), byEntity: entEntries, competitorMoves: moves, headlines
+    byOutlet: topEntries(byOutlet, 10), byEntity: entEntries, competitorMoves: moves, headlines, requests
   };
 
   store.reports = [report, ...(store.reports || [])].slice(0, 90);
@@ -165,7 +175,7 @@ async function run() {
   console.log(`Report ${report.id}: ${fresh.length} new mentions since ${from.toISOString()}.${ai ? ' (AI brief via ' + aiModel + ')' : ''} ${moves.length} competitor move(s).`);
 
   // 3x/day email digest — only when there is something to report.
-  if (fresh.length) await sendDigest(cfg, report);
+  if (fresh.length || requests.length) await sendDigest(cfg, report);
   else console.log('Digest skipped: no new coverage this window.');
 }
 
