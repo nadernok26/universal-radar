@@ -1,0 +1,58 @@
+name: Find journalists (AI)
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: 'Region (e.g. Middle East & North Africa)'
+        required: false
+        default: ''
+      country:
+        description: 'Country (leave empty to search the whole region)'
+        required: false
+        default: ''
+      count:
+        description: 'How many journalists to look for (max 40)'
+        required: false
+        default: '15'
+      beat:
+        description: 'Beat (optional; default health, medicine and pharma)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journalists
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Find and verify journalists
+        run: node collector/journalists.js
+        env:
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_MODEL: ${{ secrets.AI_MODEL }}
+          JR_REGION: ${{ inputs.region }}
+          JR_COUNTRY: ${{ inputs.country }}
+          JR_COUNT: ${{ inputs.count }}
+          JR_BEAT: ${{ inputs.beat }}
+      - name: Commit results
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/journalists.json
+          if git diff --staged --quiet; then
+            echo "No change."
+          else
+            git commit -m "Journalists: ${{ inputs.country || inputs.region }} ($(date -u +%FT%TZ))"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+          fi
