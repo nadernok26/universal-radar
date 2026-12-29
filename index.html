@@ -1258,6 +1258,12 @@ $('cExport').addEventListener('click',()=>downloadBlob('universal-radar-'+cType+
 $('cTemplate').addEventListener('click',()=>downloadBlob('contacts-template.csv',toCSV([{name:'Jane Doe',outlet:'Example Daily',country:'Egypt',email:'',phone:'',notes:'Health reporter'}]),'text/csv'));
 
 /* ---------- JOURNALIST FINDER (bylines, no AI) ---------- */
+function refreshCountryFilter(){
+  const sel=$('cCountry'); if(!sel) return; const cur=sel.value;
+  const cs=[...new Set(CONTACTS.filter(c=>c.type===cType).map(c=>(c.country||'').trim()).filter(Boolean))].sort();
+  sel.replaceChildren(el('option',{value:''},'All countries'),...cs.map(c=>el('option',{value:c},c)));
+  sel.value=cs.includes(cur)?cur:'';
+}
 let JDB=null, fdShown=60; const fdSel=new Set();
 async function loadJDB(force){
   if(JDB&&!force) return JDB;
@@ -1339,6 +1345,7 @@ function addJournalists(list){
 }
 async function initFinder(force){ await loadJDB(force); fillFinderPickers(); renderFinder(); }
 ['fdCountry','fdMin','fdCovers'].forEach(id=>$(id).addEventListener('change',()=>{ fdShown=60; renderFinder(); }));
+$('cCountry').addEventListener('change',renderContacts);
 $('fdQ').addEventListener('input',()=>{ fdShown=60; renderFinder(); });
 $('fdAddSel').addEventListener('click',()=>addJournalists(((JDB&&JDB.journalists)||[]).filter(j=>fdSel.has(j.id))));
 $('fdCsv').addEventListener('click',()=>{

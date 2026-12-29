@@ -50,6 +50,7 @@ function decodeEntities(s) {
   return String(s || '')
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&(laquo|raquo|hellip|mdash|ndash|rsquo|lsquo|ldquo|rdquo|bull|middot|shy|zwnj|zwj|lrm|rlm);/g, (_, n) => ({ laquo: '«', raquo: '»', hellip: '…', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', bull: '•', middot: '·', shy: '', zwnj: '', zwj: '', lrm: '', rlm: '' })[n])
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 }
@@ -258,6 +259,20 @@ function extractArticle(html, url, outlet) {
     }
     for (const m of html.matchAll(/itemprop\s*=\s*["']author["'][\s\S]{0,400}?itemprop\s*=\s*["']name["'][^>]*?(?:content\s*=\s*["']([^"']+)["'][^>]*>|>([^<]{2,80})<)/gi)) authorCands.push(m[1] || m[2] || '');
   }
+  // 3b) author block linking to the writer's page: <div class="author"><a href="/writer/123" title="Name">Name</a>
+  if (!good()) {
+    const AUTH_HREF = /\/(?:writer|writers|author|authors|journalist|journalists|profile|columnist|columnists|reporter|reporters|kuttab|katib|staff)\/[^"'#?]+/i;
+    for (const blk of html.matchAll(/class\s*=\s*["'][^"']*\b(?:authors?|byline|writer|writers|article-writer|news-writer)\b[^"']*["'][^>]*>([\s\S]{0,700}?)<\/(?:div|span|p|section|ul)>/gi)) {
+      for (const a of blk[1].matchAll(/<a\b([^>]*)>([\s\S]{0,300}?)<\/a>/gi)) {
+        const href = (a[1].match(/href\s*=\s*["']([^"']+)["']/i) || [])[1] || '';
+        if (!AUTH_HREF.test(href)) continue;
+        const ttl = (a[1].match(/title\s*=\s*["']([^"']+)["']/i) || [])[1];
+        authorCands.push(decodeEntities(ttl || stripTags(a[2])));
+        const abs = absUrl(href, url); if (!authorUrl && sameSite(abs, outlet.host)) authorUrl = abs;
+      }
+      if (good()) break;
+    }
+  }
   // 4) visible byline classes (last resort)
   if (!good()) {
     for (const m of html.matchAll(/<(?:span|div|p|a|address)\b[^>]*class\s*=\s*["'][^"']*\b(?:byline__name|author-name|author__name|authorName|article-author|writer-name|byline-name|c-byline__author|story-byline|news-author)\b[^"']*["'][^>]*>([\s\S]{1,240}?)<\/(?:span|div|p|a|address)>/gi)) authorCands.push(stripTags(m[1]));
@@ -381,8 +396,10 @@ async function enrichAuthor(j) {
 }
 
 /* ---------------- state ---------------- */
-const state = readJSON(ST_FILE, { outlets: {}, journalists: {}, titleIndex: {}, titleOrder: [], mentionDone: {} });
-const MA = readJSON(MA_FILE, { updatedAt: null, map: {} });
+const STATE_VERSION = 3;
+let state = readJSON(ST_FILE, null);
+if (!state || state.version !== STATE_VERSION) { console.log('Starting a fresh journalist database (rules version ' + STATE_VERSION + ').'); state = { version: STATE_VERSION, outlets: {}, journalists: {}, titleIndex: {}, titleOrder: [], mentionDone: {} }; }
+const MA = (state.journalists && Object.keys(state.journalists).length) ? readJSON(MA_FILE, { updatedAt: null, map: {} }) : { updatedAt: null, map: {} };
 const jKey = (name, host) => norm(name) + '|' + host;
 
 function record(name, outlet, art, opts = {}) {
