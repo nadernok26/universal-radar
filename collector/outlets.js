@@ -77,7 +77,15 @@ async function run() {
   let editionsOk = 0, newOnes = 0;
   for (const [country, hl, gl, ceid, terms] of EDITIONS) {
     const q = `hl=${encodeURIComponent(hl)}&gl=${gl}&ceid=${encodeURIComponent(ceid)}`;
-    const urls = [`https://news.google.com/rss/headlines/section/topic/HEALTH?${q}`, `https://news.google.com/rss/search?q=${encodeURIComponent(terms + ' when:30d')}&${q}`];
+    const lang = hl.slice(0, 2);
+    const PHARMA = { ar: 'أدوية OR "صناعة الدواء" OR "شركة أدوية" OR لقاحات', fr: 'pharmaceutique OR médicaments OR laboratoire', de: 'Pharma OR Arzneimittel OR Pharmaindustrie', es: 'farmacéutica OR medicamentos OR laboratorio', pt: 'farmacêutica OR medicamentos', it: 'farmaceutica OR farmaci', nl: 'farmaceutisch OR geneesmiddelen', tr: 'ilaç OR farmasötik', ru: 'фармацевтика OR лекарства', ja: '製薬 OR 医薬品', ko: '제약 OR 의약품', zh: '制药 OR 医药', id: 'farmasi OR obat', pl: 'farmaceutyczny OR leki' }[lang] || 'pharmaceutical OR pharma OR drugmaker OR vaccine';
+    const urls = [
+      `https://news.google.com/rss/headlines/section/topic/HEALTH?${q}`,
+      `https://news.google.com/rss/search?q=${encodeURIComponent(terms + ' when:30d')}&${q}`,
+      `https://news.google.com/rss/search?q=${encodeURIComponent('(' + PHARMA + ') when:30d')}&${q}`,
+      `https://news.google.com/rss/headlines/section/topic/SPORTS?${q}`,
+      `https://news.google.com/rss/headlines/section/topic/BUSINESS?${q}`
+    ];
     const found = new Map();
     for (const u of urls) {
       let xml = await get(u); await sleep(1500);

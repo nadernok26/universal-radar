@@ -453,6 +453,18 @@
       <div id="healthBody"></div>
     </div>
     <div class="panel" style="margin-bottom:14px">
+      <div class="ph"><h2>Outlets to read for journalists</h2><span class="meta">your sites are read first</span></div>
+      <div class="small muted" style="margin-bottom:10px">Add any news, health, pharma or sports website — for example a specialist Egyptian pharma site or a newspaper you work with. Universal Radar reads its health, pharma, business and sports pages, collects the authors and their published contacts, and adds them to the journalist database. You can paste several addresses at once.</div>
+      <div id="outList" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"></div>
+      <div class="row" style="margin-bottom:6px">
+        <input id="outUrl" type="text" placeholder="Website(s), e.g. dawaanews.com, https://www.youm7.com" style="flex:2;min-width:240px">
+        <input id="outName" type="text" placeholder="Name (optional)" style="flex:1;min-width:140px">
+        <select id="outCountry" style="min-width:170px"><option value="">Country…</option></select>
+        <button class="btn primary sm" id="outAdd">+ Add</button>
+      </div>
+      <div class="row" style="margin:8px 0 0;align-items:center;gap:10px"><button class="btn sm" id="outSave">💾 Save &amp; read them now</button><span class="small muted" id="outNote"></span></div>
+    </div>
+    <div class="panel" style="margin-bottom:14px">
       <div class="ph"><h2>Competitors</h2><span class="meta">tracked for Share of Voice &amp; Influence</span></div>
       <div id="compList" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"></div>
       <div class="row" style="margin-bottom:6px">
@@ -1123,7 +1135,7 @@ function renderSettings(){
   const eL=$('cfgEditLink'),rL=$('cfgRunLink');
   if(repo){ eL.href=repo+'/edit/main/config.json'; rL.href=repo+'/actions'; eL.classList.remove('hide'); rL.classList.remove('hide'); }
   else{ eL.classList.add('hide'); rL.classList.add('hide'); }
-  renderCompetitors(); renderKeywords(); renderSrcToggles();
+  renderCompetitors(); renderOutlets(); fillOutCountries(); renderKeywords(); renderSrcToggles();
 }
 /* ---- source toggles ---- */
 const SOURCE_FLAGS=[['useGoogleNews','Google News'],['useBingNews','Bing News'],['useReddit','Reddit'],['useYouTube','YouTube (needs API key)']];
@@ -1139,6 +1151,7 @@ function renderSrcToggles(){
 /* ---- competitor manager ---- */
 function compName(c){ return typeof c==='string'?c:(c&&c.name)||''; }
 function syncCfgEditor(){ const t=$('cfgEdit'); if(t) t.value=JSON.stringify(CFG,null,2); }
+function renderCompetitorsAndOutlets(){ renderCompetitors(); renderOutlets(); fillOutCountries(); }
 function renderCompetitors(){
   const box=$('compList'); if(!box) return;
   const comps=CFG.competitors||[];
@@ -1179,6 +1192,40 @@ async function saveConfigToGitHub(thenScan, noteId){
     return true;
   }catch(e){ note.textContent='Save error: '+e.message; return false; }
 }
+
+
+/* ---- outlets you add for the journalist database ---- */
+function hostOfUrl(u){ try{ return new URL(/^https?:/i.test(u)?u:'https://'+u).hostname.replace(/^www\d?\./,'').toLowerCase(); }catch(_){ return ''; } }
+async function fillOutCountries(){
+  const sel=$('outCountry'); if(!sel||sel.options.length>1) return;
+  try{ await loadJIndex(false); }catch(_){}
+  const R=(JIDX&&JIDX.regions)||{};
+  sel.append(...Object.entries(R).map(([r,cs])=>el('optgroup',{label:r},...cs.map(c=>el('option',{value:c},c)))));
+}
+function renderOutlets(){
+  const box=$('outList'); if(!box) return; const list=CFG.extraOutlets||[];
+  if(!list.length){ box.replaceChildren(el('span',{class:'small muted'},'No outlets added yet.')); return; }
+  box.replaceChildren(...list.map((o,i)=>el('span',{class:'chip',style:'display:inline-flex;align-items:center;gap:7px;font-size:12.5px;padding:5px 6px 5px 11px'},
+    el('b',{style:'font-weight:650'},(o.name||hostOfUrl(o.website))+(o.country?' · '+o.country:'')),
+    el('button',{class:'btn sm',style:'padding:0 7px;line-height:1.6',title:'Remove',onclick:()=>{ CFG.extraOutlets.splice(i,1); syncCfgEditor(); renderOutlets(); $('outNote').textContent='Removed — click “Save & read them now” to apply.'; }},'✕'))));
+}
+$('outAdd').addEventListener('click',()=>{
+  const raw=($('outUrl').value||'').split(/[\s,;]+/).map(x=>x.trim()).filter(Boolean); const country=$('outCountry').value; const name=($('outName').value||'').trim();
+  if(!raw.length){ $('outNote').textContent='Enter a website first.'; return; }
+  if(!country){ $('outNote').textContent='Choose the country the outlet is in.'; return; }
+  if(!Array.isArray(CFG.extraOutlets)) CFG.extraOutlets=[];
+  let added=0, bad=0;
+  for(const u of raw){ const h=hostOfUrl(u); if(!h||!h.includes('.')){ bad++; continue; } if(CFG.extraOutlets.some(o=>hostOfUrl(o.website)===h)) continue; CFG.extraOutlets.push({name:raw.length===1?name:'',website:'https://'+h,country}); added++; }
+  $('outUrl').value=''; $('outName').value=''; syncCfgEditor(); renderOutlets();
+  $('outNote').textContent=(added?'Added '+added+' outlet'+(added===1?'':'s')+' — click “Save & read them now”.':'Already in the list.')+(bad?' '+bad+' entr'+(bad===1?'y was':'ies were')+' not a website address.':'');
+});
+$('outSave').addEventListener('click',async()=>{
+  const ok=await saveConfigToGitHub(false,'outNote'); if(!ok) return;
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
+  const H={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  const d=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main',inputs:{region:'world',country:'',max_outlets:'80'}})});
+  $('outNote').textContent=d.status===204?'✓ Saved. Reading your outlets now — their journalists appear in Contacts within about 15 minutes.':'✓ Saved. They will be read in the next hourly run.';
+});
 
 /* ---- keyword manager ---- */
 function renderKeywords(){

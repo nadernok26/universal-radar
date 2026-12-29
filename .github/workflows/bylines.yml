@@ -2,8 +2,8 @@ name: Journalist database (bylines)
 
 on:
   schedule:
-    # every 3 hours: works through all outlets worldwide in rotation, oldest-read first
-    - cron: '37 */3 * * *'
+    # every hour: works through all outlets worldwide in rotation (your own outlets first, then oldest-read)
+    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       region:
@@ -33,7 +33,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

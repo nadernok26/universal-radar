@@ -17,14 +17,23 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import Parser from 'rss-parser';
-import { regionOf, canonCountry, REGIONS, normPhone } from './geo.js';
+import { regionOf, canonCountry, REGIONS, normPhone, countryFromHost } from './geo.js';
 
+function hostOfSite(u) { try { return new URL(u).hostname.replace(/^www\d?\./, '').toLowerCase(); } catch { return ''; } }
 const SITES = (() => {
   // original outlet list + outlets discovered in Google News health coverage worldwide; regions from real geography
   const seen = new Set(), out = [];
   const add = (name, website, country) => { let h = ''; try { h = new URL(website).hostname.replace(/^www\d?\./, '').toLowerCase(); } catch {} if (!h || seen.has(h)) return; seen.add(h); const c = canonCountry(country); out.push({ name, website, country: c, region: regionOf(c) }); };
   for (const s of readJSON('data/sites.json', [])) if (s.website) add(s.name, s.website, s.country);
+  for (const o of (readJSON('config.json', {}).extraOutlets || [])) { if (o && o.website) { const w = /^https?:/i.test(o.website) ? o.website : 'https://' + o.website; add(o.name || hostOfSite(w), w, o.country || countryFromHost(hostOfSite(w)) || ''); const x = out.find(y => y.website === w); if (x) x.mine = true; } }
   for (const o of (readJSON('data/outlets-discovered.json', { outlets: [] }).outlets || [])) add(o.name, o.website, o.country);
+  // sites that already write about your brand and competitors (from your mentions)
+  for (const m of (readJSON('data/mentions.json', { items: [] }).items || [])) {
+    let h = '';
+    try { const u = new URL(m.link || ''); if (/bing\.com$/.test(u.hostname)) h = hostOfSite(u.searchParams.get('url') || ''); } catch {}
+    if (!h && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(String(m.source || ''))) h = String(m.source).toLowerCase().replace(/^www\./, '');
+    const c = h && countryFromHost(h); if (h && c) add(h, 'https://' + h, c);
+  }
   return out;
 })();
 const FEEDS = readJSON('data/feeds.json', { feeds: [] }).feeds || [];
@@ -361,6 +370,18 @@ function extractArticle(html, url, outlet) {
   // 4) visible byline classes (last resort)
   if (!good()) {
     for (const m of html.matchAll(/<(?:span|div|p|a|address)\b[^>]*class\s*=\s*["'][^"']*\b(?:byline__name|author-name|author__name|authorName|article-author|writer-name|byline-name|c-byline__author|story-byline|news-author)\b[^"']*["'][^>]*>([\s\S]{1,240}?)<\/(?:span|div|p|a|address)>/gi)) authorCands.push(stripTags(m[1]));
+  }
+  // 5) byline printed as plain text just under the headline
+  if (!good()) {
+    const i = html.search(/<h1[\s>]/i);
+    const zone = (i >= 0 ? html.slice(i, i + 9000) : html.slice(0, 12000)).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<br\s*\/?>|<\/(p|div|span|li|h\d|time|a)>/gi, '\n').replace(/<[^>]+>/g, ' ');
+    const text = decodeEntities(zone).replace(/[ \t]+/g, ' ');
+    const pats = [
+      /(?:^|\n)\s*(?:[Bb]y|[Ww]ritten [Bb]y|[Rr]eported [Bb]y|[Ww]ords [Bb]y|BY|[Pp]ar|[Pp]or|[Vv]on|[Dd]i|[Dd]oor)\s+([A-ZÀ-Ý][\p{L}'’.-]+(?:\s+(?:[A-ZÀ-Ý][\p{L}'’.-]+|de|da|del|van|von|al|el|bin|ibn)){1,4})\s*(?:\n|,|\||·|•|$)/u,
+      /(?:^|\n)\s*(?:كتب|كتبت|بقلم|كتب ـ|كتبت ـ|إعداد|اعداد|تقرير|متابعة)\s*[:：\-–ـ]?\s*([\u0600-\u06FF]+(?:\s+[\u0600-\u06FF]+){1,3})\s*(?:\n|،|\||·|•|$)/u
+    ];
+    for (const rx of pats) { const m = text.match(rx); if (m) { authorCands.push(m[1]); if (good()) break; } }
   }
   // author page link from visible markup if still unknown
   if (!authorUrl) {
@@ -737,7 +758,7 @@ async function crawlOutlet(site) {
     let cands = [];
     if (home.ok) {
       const base = home.url || site.website;
-      const secs = findHealthSections(home.body, base, host);
+      const secs = findHealthSections(home.body, base, host).concat(findSections(home.body, base, host, ['pharma', 'الدواء', 'ادويه', 'صيدله', 'طب', 'medicine', 'pharmaceuticals'], /(^|[\/_.-])(pharma|pharmaceuticals?|medicine|medical|dawaa|adwia)([\/_.-]|$)/i, 1));
       const spo = findSections(home.body, base, host, SPORTS_NAV, SPORTS_PATH, 1);
       const biz = findSections(home.body, base, host, BIZ_NAV, BIZ_PATH, 1);
       log.sections = [...secs, ...spo, ...biz];
@@ -762,7 +783,7 @@ async function crawlOutlet(site) {
     if (!home.ok && !uniq.length) return log;
     const people = new Set();
     const pre = c => (c.via === 'sports' || isSports(c.title || '')) ? 'sports' : (c.via === 'biz' || investText(c.title || '')) ? 'invest' : 'health';
-    const quota = { health: 16, invest: 6, sports: 8 }; const take = [];
+    const quota = { health: 28, invest: 10, sports: 12 }; const take = [];
     for (const c of uniq) { const k = pre(c); if (quota[k] > 0) { quota[k]--; take.push(c); } }
     for (const c of take) {
       if (outOfTime()) break;
@@ -910,7 +931,7 @@ async function run() {
   else if (REGION && !WORLD) { const rs = list(REGION); sites = sites.filter(s => rs.includes((s.region || '').toLowerCase())); }
   const seenHosts = new Set();
   sites = sites.filter(s => { const h = hostOf(s.website); if (!h || seenHosts.has(h)) return false; seenHosts.add(h); return true; });
-  sites.sort((a, b) => ((state.outlets[hostOf(a.website)] || {}).lastCrawled || '').localeCompare((state.outlets[hostOf(b.website)] || {}).lastCrawled || ''));
+  sites.sort((a, b) => (+!!b.mine - +!!a.mine) * (+!((state.outlets[hostOf(a.website)] || {}).lastCrawled) | +!((state.outlets[hostOf(b.website)] || {}).lastCrawled)) || ((state.outlets[hostOf(a.website)] || {}).lastCrawled || '').localeCompare((state.outlets[hostOf(b.website)] || {}).lastCrawled || ''));
   const batch = sites.slice(0, MAX_OUTLETS);
   console.log(`Byline harvest: ${batch.length} of ${sites.length} outlets${COUNTRY ? ' in ' + COUNTRY : REGION ? ' in ' + REGION : ''}.`);
 
