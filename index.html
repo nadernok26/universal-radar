@@ -186,7 +186,36 @@
     body.printing-one .printing-target{position:absolute;left:0;top:0;width:100%;box-shadow:none}
     body.printing-one .printing-target .kx,body.printing-one .printing-target .phtools{display:none !important}
   }
-#fdTable td .btn{white-space:nowrap}#fdTable td:first-child{width:28px}
+
+  .jtwo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:14px;align-items:start}
+  @media(max-width:980px){.jtwo{grid-template-columns:1fr}}
+  .jtwo>.panel+.panel{margin-top:0}
+  #jList{display:flex;flex-direction:column;gap:8px;max-height:68vh;overflow-y:auto;padding-right:2px}
+  .jitem{display:grid;gap:3px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+  .jitem:hover{border-color:#a5b4fc}
+  .jitem.on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(67,56,202,.14)}
+  .jitem b{font-weight:650;overflow-wrap:anywhere}
+  .jline{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--muted)}
+  .jtag{font-size:11px;font-weight:650;border-radius:999px;padding:1px 8px;background:var(--chip);color:var(--muted);white-space:nowrap}
+  .jtag.ok{background:var(--posbg);color:var(--pos)}
+  .jtag.acc{background:var(--soft);color:var(--accent)}
+  .jtag.star{background:#fef3c7;color:#92400e}
+  .jhead{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+  .javatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:18px;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));flex:0 0 auto}
+  .jhead h2{font-size:19px;margin:0;overflow-wrap:anywhere}
+  .jsect{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+  .jsect h3{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 8px}
+  .jrow{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline;font-size:14px;padding:4px 0}
+  .jrow>span:first-child{color:var(--muted);font-size:13px}
+  .jform{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+  .jform label{display:grid;gap:4px;font-weight:600;font-size:13px}
+  .jform label.full{grid-column:1/-1}
+  .jform input,.jform select,.jform textarea{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;color:inherit;background:#fff;min-width:0}
+  .jeng{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .jengrow{display:grid;grid-template-columns:auto auto 1fr auto;gap:8px;align-items:baseline;font-size:13px;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+  .jengtype{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.03em;color:var(--accent);background:var(--soft);border-radius:999px;padding:1px 8px;white-space:nowrap}
+  .jengrow .x{border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:15px;line-height:1;padding:0 4px}
+  .jengrow .x:hover{color:var(--red)}
 </style>
 </head>
 <body>
@@ -329,33 +358,44 @@
         <input id="cFile" type="file" accept=".csv,text/csv" hidden>
       </div>
     </div>
-    <div class="panel" id="finderPanel" style="margin:12px 0">
-      <div class="ph"><h2>🔎 Journalist finder</h2><span class="meta" id="fdMeta">health · medical · pharma reporters, from real bylines</span></div>
-      <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap">
-        <label class="small">Region<br><select id="fdRegion" style="min-width:150px"></select></label>
-        <label class="small">Country<br><select id="fdCountry" style="min-width:190px"></select></label>
-        <label class="small">Health articles<br><select id="fdMin"><option value="1">1 or more</option><option value="2" selected>2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select></label>
-        <label class="small" style="flex:1;min-width:170px">Search<br><input id="fdQ" type="text" placeholder="Name or outlet" style="width:100%"></label>
-        <label class="small" style="display:flex;align-items:center;gap:6px;padding-bottom:7px"><input type="checkbox" id="fdCovers"> Covers your brand / competitors</label>
-      </div>
-      <div class="row" style="justify-content:space-between;align-items:center;margin-top:10px;gap:8px;flex-wrap:wrap">
-        <div class="small muted" id="fdStatus">Loading the journalist database…</div>
-        <div class="row" style="margin:0;gap:8px">
-          <button class="btn sm" id="fdScan">🔄 Scan this country now</button>
-          <button class="btn sm" id="fdCsv">↓ CSV</button>
-          <button class="btn primary sm" id="fdAddSel" disabled>+ Add selected to Contacts</button>
+    <div id="jPane">
+      <div class="panel" style="margin:12px 0">
+        <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap;margin:0">
+          <label class="small">Scope<br><select id="jScope" style="min-width:250px"></select></label>
+          <div class="small">Show<br><div class="seg" id="jSrc"><button data-s="db" class="active">🌐 All journalists</button><button data-s="mine">⭐ My contacts</button></div></div>
+          <label class="small" style="flex:1;min-width:160px">Search<br><input id="jQ" type="text" placeholder="Name or outlet" style="width:100%"></label>
+          <label class="small" id="jMinWrap">Health articles<br><select id="jMin"><option value="1">1 or more</option><option value="2" selected>2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select></label>
         </div>
+        <div class="row" style="justify-content:space-between;align-items:center;margin:10px 0 0;gap:8px;flex-wrap:wrap">
+          <div class="row" style="margin:0;gap:14px" id="jChecks">
+            <label class="small" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="jHasEmail"> Has a published email</label>
+            <label class="small" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="jCovers"> Covers your brand / competitors</label>
+          </div>
+          <div class="row" style="margin:0;gap:8px">
+            <button class="btn sm" id="jScan">🔄 Scan now</button>
+            <button class="btn sm" id="jCsv">↓ CSV</button>
+          </div>
+        </div>
+        <div class="small muted" id="jStatus" style="margin-top:8px">Loading the journalist database…</div>
       </div>
-      <div id="fdTable" style="margin-top:10px"></div>
-      <div class="small muted" style="margin-top:10px">How this works: every 6 hours Universal Radar reads the health sections, news sitemaps and feeds of 1,800 news sites and records who wrote each health article, from the author details the site itself publishes. News agencies, desks and outlet names are filtered out. An email or X/LinkedIn profile appears only when it is printed on the journalist’s own author page on that outlet. No AI is used.</div>
+      <div class="jtwo">
+        <div class="panel jlistp">
+          <div class="ph"><h2 id="jListTitle">Journalists</h2><span class="meta" id="jCount"></span></div>
+          <div id="jList"></div>
+          <div id="jMore"></div>
+        </div>
+        <div class="panel jprofp"><div id="jProfile"></div></div>
+      </div>
+      <div class="small muted" style="margin-top:12px;max-width:110ch">How this works: every 3 hours Universal Radar reads the health sections, news sitemaps and feeds of news sites worldwide — your outlet list plus every outlet that appears in Google News health coverage in 70+ countries — and records who wrote each health article, from the author details the site itself publishes. Agencies, desks and outlet names are filtered out. An email appears only when it is printed on the journalist’s own author page, on the outlet’s staff or contact page next to their name, or on their article; otherwise the outlet’s newsroom address is shown as the way to reach them. Emails are never guessed. No AI is used.</div>
     </div>
-    <h2 class="small muted" style="margin:18px 0 8px;text-transform:uppercase;letter-spacing:.06em">Your contacts</h2>
-    <div class="row" style="justify-content:space-between;margin:0 0 8px">
-      <div class="note" style="margin:0">Stored in <b>this browser</b>. Columns auto-detect from your media-DB CSV (Meltwater, Cision, Muck Rack…).</div>
-      <label class="small">Country <select id="cCountry"><option value="">All countries</option></select></label>
+    <div id="joPane">
+      <div class="row" style="justify-content:space-between;margin:12px 0 8px">
+        <div class="note" style="margin:0">Stored in <b>this browser</b>. Columns auto-detect from your media-DB CSV (Meltwater, Cision, Muck Rack…).</div>
+        <label class="small">Country <select id="cCountry"><option value="">All countries</option></select></label>
+      </div>
+      <div id="contacts"></div>
     </div>
-    <div class="small muted" id="cNote" style="margin-bottom:10px"></div>
-    <div id="contacts"></div>
+    <div class="small muted" id="cNote" style="margin-top:10px"></div>
   </section>
 
   <section class="view hide" id="view-occasions">
@@ -1219,11 +1259,12 @@ function loadContacts(){ try{ CONTACTS=JSON.parse(localStorage.getItem(CKEY)||'[
 function saveContacts(){ try{ localStorage.setItem(CKEY,JSON.stringify(CONTACTS)); }catch(_){} }
 function renderContacts(){
   const box=$('contacts');
-  const fp=$('finderPanel'); if(fp) fp.style.display=cType==='journalist'?'':'none';
+  const jp=$('jPane'), op=$('joPane'); if(jp) jp.style.display=cType==='journalist'?'':'none'; if(op) op.style.display=cType==='journalist'?'none':'';
+  if(cType==='journalist'){ if(typeof renderJList==='function'&&JIDX) renderJList(); return; }
   refreshCountryFilter();
   const cf=($('cCountry')||{}).value||'';
   const list=CONTACTS.filter(c=>c.type===cType && (!cf || (c.country||'')===cf));
-  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No '+(cType==='journal'?'journals':'journalists')+(cf?' for '+cf:'')+' yet — add from the finder above, import a CSV or add one.')); return; }
+  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No journals'+(cf?' for '+cf:'')+' yet — import a CSV or add one.')); return; }
   const head=el('tr',{},...COLS.map(c=>el('th',{},c==='outlet'&&cType==='journal'?'outlet / website':c)),el('th',{},''));
   const rows=list.map(r=>{ const idx=CONTACTS.indexOf(r); return el('tr',{},
     ...COLS.map(c=>el('td',{},el('div',{contenteditable:'true',oninput:e=>{ CONTACTS[idx][c]=e.target.textContent; saveContacts(); }},r[c]||''),
@@ -1248,142 +1289,208 @@ function importCSV(text){
   let added=0;
   for(let r=1;r<rows.length;r++){ const row=rows[r]; const o={id:'c_'+Math.random().toString(36).slice(2,9),type:cType};
     COLS.forEach(c=>o[c]=map[c]>=0?(row[map[c]]||'').trim():''); if(!o.name&&!o.outlet&&!o.email) continue; CONTACTS.push(o); added++; }
-  saveContacts(); renderContacts(); renderMatrix(); $('cNote').textContent='Imported '+added+' '+(cType==='journal'?'journal':'journalist')+(added===1?'':'s')+'.';
+  saveContacts(); renderMatrix(); if(cType==='journalist'){ jSrc='mine'; setSrcBtn(); } renderContacts(); $('cNote').textContent='Imported '+added+' '+(cType==='journal'?'journal':'journalist')+(added===1?'':'s')+'.';
 }
 function toCSV(rows){ return [COLS.join(','),...rows.map(r=>COLS.map(c=>csvCell(r[c])).join(','))].join('\n'); }
-document.querySelectorAll('#cType button').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('#cType button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); cType=b.dataset.t; renderContacts(); }));
+document.querySelectorAll('#cType button').forEach(b=>b.addEventListener('click',()=>{ document.querySelectorAll('#cType button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); cType=b.dataset.t; renderContacts(); if(cType==='journalist') initJournalists(false); }));
 $('cImport').addEventListener('click',()=>$('cFile').click());
 $('cFile').addEventListener('change',e=>{ const f=e.target.files&&e.target.files[0]; if(f) f.text().then(importCSV); e.target.value=''; });
-$('cAdd').addEventListener('click',()=>{ CONTACTS.unshift({id:'c_'+Math.random().toString(36).slice(2,9),type:cType,name:'',outlet:'',country:'',email:'',phone:'',notes:''}); saveContacts(); renderContacts(); renderMatrix(); });
+$('cAdd').addEventListener('click',()=>{ const c={id:'c_'+Math.random().toString(36).slice(2,9),type:cType,name:cType==='journalist'?'New journalist':'',outlet:'',country:'',email:'',phone:'',notes:'',engagements:[]}; CONTACTS.unshift(c); saveContacts(); renderMatrix();
+  if(cType==='journalist'){ jSrc='mine'; setSrcBtn(); $('jScope').value='world'; jSel=c.id; loadScopeData(false).then(renderJList); } else renderContacts(); });
 $('cExport').addEventListener('click',()=>downloadBlob('universal-radar-'+cType+'s.csv',toCSV(CONTACTS.filter(c=>c.type===cType)),'text/csv'));
 $('cTemplate').addEventListener('click',()=>downloadBlob('contacts-template.csv',toCSV([{name:'Jane Doe',outlet:'Example Daily',country:'Egypt',email:'',phone:'',notes:'Health reporter'}]),'text/csv'));
 
-/* ---------- JOURNALIST FINDER (bylines, no AI) ---------- */
+/* ---------- JOURNALISTS: database + my contacts (EVA-style cards) ---------- */
 function refreshCountryFilter(){
   const sel=$('cCountry'); if(!sel) return; const cur=sel.value;
   const cs=[...new Set(CONTACTS.filter(c=>c.type===cType).map(c=>(c.country||'').trim()).filter(Boolean))].sort();
   sel.replaceChildren(el('option',{value:''},'All countries'),...cs.map(c=>el('option',{value:c},c)));
   sel.value=cs.includes(cur)?cur:'';
 }
-let JDB=null, fdShown=60; const fdSel=new Set();
-async function loadJDB(force){
-  if(JDB&&!force) return JDB;
-  const rp=repoParts(); let d=null; const tok=localStorage.getItem(GHKEY);
-  if(rp&&tok&&force){ try{ const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/contents/data/journalist-db.json?ref=main`,{headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github.raw+json'},cache:'no-store'}); if(r.ok) d=await r.json(); }catch(_){} }
-  if(!d&&rp) d=await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/journalist-db.json?t=${Date.now()}`);
-  if(!d) d=await fetchJSON('./data/journalist-db.json'+bust());
-  JDB=d||{journalists:[],regions:{},byCountry:{},stats:{}};
-  return JDB;
+let JIDX=null; const JSHARD={}; let JALL=[]; let jSrc='db', jSel=null, jShown=80;
+const JHELP='Health articles found = how many health, medical or pharma articles by this journalist Universal Radar has read so far. It is not their lifetime total — it grows as more articles are scanned.';
+function slugR(r){ return r.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
+async function rawJSON(path,fresh){
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
+  if(rp&&tok&&fresh){ try{ const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/contents/${path}?ref=main`,{headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github.raw+json'},cache:'no-store'}); if(r.ok) return await r.json(); }catch(_){} }
+  if(rp){ const d=await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/${path}?t=${Date.now()}`); if(d) return d; }
+  return await fetchJSON('./'+path+bust());
 }
-function fdRegions(){
-  const r=Object.assign({}, (JDB&&JDB.regions)||{});
-  return Object.keys(r).length?r:{'Egypt':['Egypt']};
+async function loadJIndex(fresh){
+  if(JIDX&&!fresh) return JIDX;
+  JIDX=await rawJSON('data/journalist-db.json',fresh)||{regions:{},byCountry:{},stats:{},shards:{}};
+  if(fresh) for(const k of Object.keys(JSHARD)) delete JSHARD[k];
+  return JIDX;
 }
-function fillFinderPickers(){
-  const R=fdRegions(), rs=$('fdRegion'), cs=$('fdCountry'); if(!rs) return;
-  const curR=rs.value, curC=cs.value;
-  rs.replaceChildren(el('option',{value:''},'All regions'),...Object.keys(R).sort().map(k=>el('option',{value:k},k)));
-  rs.value=R[curR]?curR:(R['Egypt']?'Egypt':'');
-  const fillC=()=>{ const list=rs.value?R[rs.value]:[...new Set(Object.values(R).flat())].sort();
-    cs.replaceChildren(el('option',{value:''},rs.value?'All countries in region':'All countries'),...list.map(x=>el('option',{value:x},x))); };
-  fillC();
-  if(curC&&[...cs.options].some(o=>o.value===curC)) cs.value=curC; else if(rs.value==='Egypt') cs.value='Egypt';
-  rs.onchange=()=>{ fillC(); fdShown=60; renderFinder(); };
+async function loadShard(region,fresh){
+  if(JSHARD[region]&&!fresh) return JSHARD[region];
+  if(JIDX&&Array.isArray(JIDX.journalists)){ JSHARD[region]=JIDX.journalists.filter(j=>j.region===region); return JSHARD[region]; }   // older single-file format
+  const f=JIDX&&JIDX.shards&&JIDX.shards[region]; if(!f){ JSHARD[region]=[]; return []; }
+  const d=await rawJSON(f.file||('data/jdb/'+slugR(region)+'.json'),fresh); JSHARD[region]=(d&&d.journalists)||[]; return JSHARD[region];
 }
-function inContacts(j){ const k=norm(j.name+'|'+j.outlet); return CONTACTS.some(c=>c.jid===j.id||norm((c.name||'')+'|'+(c.outlet||''))===k); }
-function finderRows(){
-  const R=fdRegions(), reg=$('fdRegion').value, ctry=$('fdCountry').value, min=+$('fdMin').value||1, q=norm($('fdQ').value||''), cov=$('fdCovers').checked;
-  const inReg=reg?new Set(R[reg]||[]):null;
-  return ((JDB&&JDB.journalists)||[]).filter(j=>
-    (ctry?j.country===ctry:(!inReg||inReg.has(j.country))) &&
-    (cov ? Object.keys(j.covers||{}).length>0 : (j.health||0)>=min) &&
-    (!q || norm(j.name+' '+j.outlet).includes(q)));
+const regionOfC=c=>{ const R=(JIDX&&JIDX.regions)||{}; for(const [r,cs] of Object.entries(R)) if(cs.includes(c)) return r; return ''; };
+function scopeParse(){ const v=$('jScope').value||'world'; if(v==='world') return {kind:'world',label:'Worldwide'}; const [k,...rest]=v.split(':'); const n=rest.join(':'); return k==='r'?{kind:'region',region:n,label:n}:{kind:'country',country:n,region:regionOfC(n),label:n}; }
+async function loadScopeData(fresh){
+  const sc=scopeParse(); const R=Object.keys((JIDX&&JIDX.regions)||{});
+  const regs=sc.kind==='world'?R:[sc.region].filter(Boolean);
+  const parts=await Promise.all(regs.map(r=>loadShard(r,fresh)));
+  JALL=parts.flat();
 }
-function ago(iso){ if(!iso) return 'never'; const h=(Date.now()-Date.parse(iso))/36e5; return h<1?'under an hour ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'; }
-function renderFinder(){
-  const box=$('fdTable'); if(!box||!JDB) return;
-  const rows=finderRows(); const ctry=$('fdCountry').value, reg=$('fdRegion').value, place=ctry||reg||'all regions';
-  const bc=(JDB.byCountry||{})[ctry]; const st=JDB.stats||{};
-  const total=(JDB.journalists||[]).length;
-  $('fdMeta').textContent=total+' journalists · '+(st.outletsCrawled||0)+' of '+(st.outletsKnown||0)+' outlets read · no AI';
-  $('fdStatus').textContent = rows.length+' journalist'+(rows.length===1?'':'s')+' in '+place+
-    (ctry ? (bc ? ' · '+bc.crawled+(bc.known?' of '+bc.known:'')+' outlets checked'+(bc.refused?' ('+bc.refused+' refuse automated reading)':'')+', last '+ago(bc.lastCrawled) : ' · not scanned yet — click “Scan this country now”') : '')+
-    (JDB.updatedAt?' · database updated '+ago(JDB.updatedAt):'');
-  $('fdScan').textContent=ctry?'🔄 Scan '+ctry+' now':(reg?'🔄 Scan '+reg+' now':'🔄 Scan now');
-  if(!rows.length){ box.replaceChildren(el('div',{class:'empty'}, total?'No journalists match these filters yet. Try “1 or more” health articles, another country, or scan this country now.':'The journalist database is being built — the first results appear after the next scan.')); updateSelBtn(); return; }
-  const topic=DATA.topic||CFG.topic||'';
-  const head=el('tr',{},el('th',{},''),el('th',{},'Journalist'),el('th',{},'Outlet'),el('th',{},'Country'),el('th',{title:'Health articles found'},'Health'),el('th',{},'Latest article'),el('th',{},'Contact'),el('th',{},''));
-  const body=rows.slice(0,fdShown).map(j=>{
-    const have=inContacts(j); const s0=(j.samples||[])[0];
-    const covers=Object.keys(j.covers||{}); const coversTopic=covers.includes(topic);
-    const cb=el('input',{type:'checkbox',disabled:have?'':null}); cb.checked=fdSel.has(j.id); if(have) cb.disabled=true;
-    cb.addEventListener('change',()=>{ cb.checked?fdSel.add(j.id):fdSel.delete(j.id); updateSelBtn(); });
-    const links=[]; if(j.authorUrl) links.push(el('a',{href:j.authorUrl,target:'_blank',rel:'noopener'},'profile')); if(j.x) links.push(el('a',{href:'https://x.com/'+j.x.replace(/^@/,''),target:'_blank',rel:'noopener'},j.x)); if(j.linkedin) links.push(el('a',{href:j.linkedin,target:'_blank',rel:'noopener'},'LinkedIn'));
-    const linkRow=el('div',{class:'small'}); links.forEach((l,i)=>{ if(i) linkRow.append(' · '); linkRow.append(l); });
-    return el('tr',{},
-      el('td',{},cb),
-      el('td',{},el('div',{style:'font-weight:600'},j.name), covers.length?el('div',{class:'small'},el('span',{class:'pill theme',title:'Has written about: '+covers.join(', ')},coversTopic?'★ covers '+topic:'covers '+covers.slice(0,2).join(', '))):'', links.length?linkRow:''),
-      el('td',{},j.outlet||j.host||''),
-      el('td',{},j.country||''),
-      el('td',{},String(j.health||0)),
-      el('td',{style:'max-width:320px'}, s0?el('div',{},el('a',{href:s0.url,target:'_blank',rel:'noopener'},s0.title||s0.url),el('div',{class:'small muted'},fmtDate(s0.date))):''),
-      el('td',{}, j.email?el('a',{href:'mailto:'+j.email},j.email):el('span',{class:'small muted'},'—')),
-      el('td',{}, have?el('span',{class:'small muted'},'✓ in contacts'):el('button',{class:'btn sm',onclick:()=>{ addJournalists([j]); }},'+ Add')));
+function fillScope(){
+  const sel=$('jScope'); const cur=sel.value; const R=(JIDX&&JIDX.regions)||{}; const BC=(JIDX&&JIDX.byCountry)||{}; const SH=(JIDX&&JIDX.shards)||{};
+  const n=v=>v?(' ('+v.toLocaleString()+')'):'';
+  const total=Object.values(SH).reduce((s,x)=>s+(x.journalists||0),0)||((JIDX&&JIDX.journalists)||[]).length;
+  const opts=[el('option',{value:'world'},'🌍 Worldwide'+n(total))];
+  for(const [r,cs] of Object.entries(R)){
+    opts.push(el('optgroup',{label:r},el('option',{value:'r:'+r},'All of '+r+n((SH[r]||{}).journalists)),...cs.map(c=>el('option',{value:'c:'+c},c+n((BC[c]||{}).journalists)))));
+  }
+  sel.replaceChildren(...opts);
+  sel.value=[...sel.options].some(o=>o.value===cur)?cur:([...sel.options].some(o=>o.value==='c:Egypt')?'c:Egypt':'world');
+}
+function initials(n){ const t=String(n||'?').replace(/[()]/g,'').trim().split(/\s+/).filter(Boolean); return ((t[0]||'?')[0]+(t.length>1?t[t.length-1][0]:'')).toUpperCase(); }
+function inMine(j){ const k=norm(j.name+'|'+j.outlet); return CONTACTS.find(c=>c.type==='journalist'&&(c.jid===j.id||norm((c.name||'')+'|'+(c.outlet||''))===k)); }
+function dbRows(){
+  const sc=scopeParse(), min=+$('jMin').value||1, q=norm($('jQ').value||''), cov=$('jCovers').checked, em=$('jHasEmail').checked;
+  return JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&(cov?Object.keys(j.covers||{}).length>0:(j.health||0)>=min)&&(!em||j.email)&&(!q||norm(j.name+' '+j.outlet).includes(q)))
+    .sort((a,b)=>(b.health||0)-(a.health||0)||(a.name||'').localeCompare(b.name||''));
+}
+function mineRows(){
+  const sc=scopeParse(), q=norm($('jQ').value||''), em=$('jHasEmail').checked;
+  return CONTACTS.filter(c=>c.type==='journalist'&&(sc.kind==='world'||(sc.kind==='country'?c.country===sc.country:regionOfC(c.country)===sc.region||!c.country))&&(!em||c.email)&&(!q||norm((c.name||'')+' '+(c.nameEn||'')+' '+(c.outlet||'')).includes(q)))
+    .sort((a,b)=>(a.name||'').localeCompare(b.name||''));
+}
+function renderJStatus(){
+  const sc=scopeParse(), st=(JIDX&&JIDX.stats)||{}, BC=(JIDX&&JIDX.byCountry)||{};
+  let t='';
+  if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a published email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
+  else { const cs=sc.kind==='world'?Object.keys(BC):((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; cr+=b.crawled||0; kn+=b.known||0; });
+    t=jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a published email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
+  $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
+  $('jScan').textContent='🔄 Scan '+(sc.kind==='world'?'worldwide':sc.label)+' now';
+}
+function agoIso(iso){ if(!iso) return 'never'; const h=(Date.now()-Date.parse(iso))/36e5; return h<1?'under an hour ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'; }
+function renderJList(){
+  const mine=jSrc==='mine'; $('jMinWrap').style.display=mine?'none':''; $('jCovers').parentElement.style.display=mine?'none':'';
+  const rows=mine?mineRows():dbRows();
+  $('jListTitle').textContent=mine?'My contacts':'Journalists';
+  $('jCount').textContent=rows.length.toLocaleString()+' '+(mine?'saved':'found');
+  if(!rows.length){ $('jList').replaceChildren(el('div',{class:'empty'},mine?'No saved journalists in this scope yet. Add them from “All journalists”, import a CSV, or click + Add.':'No journalists match. Try “1 or more” health articles, untick the filters, or scan this scope now.')); $('jMore').replaceChildren(); if(!jSel) renderJProfile(); return; }
+  if(!jSel||!rows.some(r=>r.id===jSel)) jSel=rows[0].id;
+  const items=rows.slice(0,jShown).map(r=>{
+    const tags=[];
+    if(mine){ if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); if((r.engagements||[]).length) tags.push(el('span',{class:'jtag acc'},(r.engagements.length)+' engagement'+(r.engagements.length===1?'':'s'))); }
+    else { tags.push(el('span',{class:'jtag acc',title:JHELP},'🩺 '+(r.health||0)+' health article'+(r.health===1?'':'s'))); if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); else if(r.newsroom) tags.push(el('span',{class:'jtag'},'✉ newsroom')); const cv=Object.keys(r.covers||{}); if(cv.length) tags.push(el('span',{class:'jtag star',title:'Has written about '+cv.join(', ')},'★ '+cv[0])); if(inMine(r)) tags.push(el('span',{class:'jtag'},'⭐ saved')); }
+    return el('div',{class:'jitem'+(r.id===jSel?' on':''),role:'button',tabindex:'0',onclick:()=>{ jSel=r.id; renderJList(); },onkeydown:e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); jSel=r.id; renderJList(); } }},
+      el('b',{dir:'auto'},r.name||'Unnamed'), el('div',{class:'jline',dir:'auto'},(r.outlet||'No outlet')+(r.country?' · '+r.country:'')), el('div',{class:'jline'},...tags));
   });
-  const parts=[el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...body)))];
-  if(rows.length>fdShown) parts.push(el('div',{style:'margin-top:8px'},el('button',{class:'btn sm',onclick:()=>{ fdShown+=100; renderFinder(); }},'Show more ('+(rows.length-fdShown)+' more)')));
-  box.replaceChildren(...parts); updateSelBtn();
+  $('jList').replaceChildren(...items);
+  $('jMore').replaceChildren(rows.length>jShown?el('button',{class:'btn sm',style:'margin-top:10px',onclick:()=>{ jShown+=150; renderJList(); }},'Show more ('+(rows.length-jShown).toLocaleString()+' more)'):'');
+  renderJProfile();
 }
-function updateSelBtn(){ const b=$('fdAddSel'); if(!b) return; b.disabled=!fdSel.size; b.textContent='+ Add selected to Contacts'+(fdSel.size?' ('+fdSel.size+')':''); }
-function addJournalists(list){
-  let n=0;
-  list.forEach(j=>{ if(inContacts(j)) return; const s0=(j.samples||[])[0];
-    CONTACTS.unshift({id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:'',
-      notes:(j.health||0)+' health article'+(j.health===1?'':'s')+' found'+(s0?'; latest: '+s0.title:'')+(j.x?' · X '+j.x:''),
-      sourceUrl:j.authorUrl||(s0&&s0.url)||'',verified:j.authorUrl?'byline page':'article byline'}); n++; fdSel.delete(j.id); });
-  saveContacts(); renderContacts(); renderMatrix(); renderFinder();
-  $('cNote').textContent=n?('Added '+n+' journalist'+(n===1?'':'s')+' to your contacts.'):'Already in your contacts.';
+function jRow(label,...val){ return el('div',{class:'jrow'},el('span',{},label),el('div',{},...val)); }
+function copyBtn(text){ return el('button',{class:'btn sm',style:'margin-left:8px;padding:2px 8px',onclick:e=>{ try{ navigator.clipboard.writeText(text); e.target.textContent='Copied'; setTimeout(()=>e.target.textContent='Copy',1500); }catch(_){} }},'Copy'); }
+function renderJProfile(){
+  const box=$('jProfile');
+  if(jSrc==='mine'){ const c=CONTACTS.find(x=>x.id===jSel); return c?renderMineCard(box,c):box.replaceChildren(el('div',{class:'empty'},'Select a journalist on the left, or click + Add.')); }
+  const j=JALL.find(x=>x.id===jSel); if(!j){ box.replaceChildren(el('div',{class:'empty'},'Select a journalist on the left to see their card.')); return; }
+  const SRC={'author page':'published on their author page','outlet staff page':'published on the outlet’s staff / contact page','article byline':'published on their article'};
+  const cv=Object.entries(j.covers||{});
+  const saved=inMine(j);
+  const contact=[];
+  if(j.email) contact.push(jRow('Email',el('a',{href:'mailto:'+j.email},j.email),copyBtn(j.email),el('div',{class:'small muted'},SRC[j.emailSource]||'published on the outlet’s site')));
+  else contact.push(jRow('Email',el('span',{class:'muted'},'Not published by the journalist'),el('div',{class:'small muted'},'Universal Radar only shows addresses that are printed publicly — it never guesses one.')));
+  if(!j.email&&j.newsroom) contact.push(jRow('Newsroom',el('a',{href:'mailto:'+j.newsroom},j.newsroom),copyBtn(j.newsroom),el('div',{class:'small muted'},(j.outlet||'The outlet')+'’s published newsroom address — ask for '+j.name+' or the health desk.')));
+  if(j.authorUrl) contact.push(jRow('Author page',el('a',{href:j.authorUrl,target:'_blank',rel:'noopener'},'Open profile on '+(j.outlet||j.host))));
+  if(j.x) contact.push(jRow('X',el('a',{href:'https://x.com/'+j.x.replace(/^@/,''),target:'_blank',rel:'noopener'},j.x)));
+  if(j.linkedin) contact.push(jRow('LinkedIn',el('a',{href:j.linkedin,target:'_blank',rel:'noopener'},'Open LinkedIn profile')));
+  const head=el('div',{class:'jhead'},el('div',{class:'javatar'},initials(j.name)),el('div',{},el('h2',{dir:'auto'},j.name),el('div',{class:'small muted',dir:'auto'},(j.outlet||j.host)+(j.country?' · '+j.country:'')+(j.region?' · '+j.region:''))));
+  const badges=el('div',{class:'jline',style:'margin-bottom:4px'},el('span',{class:'jtag acc',title:JHELP},'🩺 '+(j.health||0)+' health article'+(j.health===1?'':'s')+' found'),...cv.map(([e,n])=>el('span',{class:'jtag star'},'★ wrote about '+e+(n>1?' ('+n+')':''))));
+  const cover=el('div',{class:'jsect'},el('h3',{},'Coverage'),
+    jRow('Beat','Health · medical · pharma'),
+    jRow('Health articles',String(j.health||0),el('div',{class:'small muted'},JHELP)),
+    j.firstSeen?jRow('Active',fmtDate(j.firstSeen)+' → '+fmtDate(j.lastSeen)):'' );
+  const acts=el('div',{class:'row',style:'margin:16px 0 0;gap:8px'},
+    saved?el('button',{class:'btn primary',onclick:()=>{ jSrc='mine'; setSrcBtn(); jSel=saved.id; renderJList(); }},'⭐ Open in my contacts'):el('button',{class:'btn primary',onclick:()=>{ const c=saveFromDb(j); jSrc='mine'; setSrcBtn(); jSel=c.id; renderJList(); }},'+ Add to my contacts'),
+    (j.email||j.newsroom)?el('a',{class:'btn',href:'mailto:'+(j.email||j.newsroom)},'✉ Write an email'):'');
+  box.replaceChildren(head,badges,el('div',{class:'jsect'},el('h3',{},'Contact'),...contact),cover,acts);
 }
-async function initFinder(force){ await loadJDB(force); fillFinderPickers(); renderFinder(); }
-['fdCountry','fdMin','fdCovers'].forEach(id=>$(id).addEventListener('change',()=>{ fdShown=60; renderFinder(); }));
+function saveFromDb(j){
+  const c={id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,nameEn:/[a-z]/i.test(j.name)?j.name:'',outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:'',
+    notes:'Health/medical/pharma reporter'+(j.email?'':(j.newsroom?' · newsroom: '+j.newsroom:''))+(j.x?' · X '+j.x:''),sourceUrl:j.authorUrl||'',engagements:[]};
+  CONTACTS.unshift(c); saveContacts(); renderMatrix(); return c;
+}
+const ENG_TYPES=['Email','Call','Meeting','Interview','Event','Gift','Press release','Note'];
+function allCountries(){ const R=(JIDX&&JIDX.regions)||{}; return Object.entries(R); }
+function renderMineCard(box,c){
+  const field=(key,label,full,ph)=>el('label',{class:full?'full':''},label,el('input',{'data-k':key,type:'text',value:c[key]||'',dir:'auto',autocomplete:'off',placeholder:ph||''}));
+  const csel=el('select',{'data-k':'country'},el('option',{value:''},'— Select country —'),...allCountries().map(([r,cs])=>el('optgroup',{label:r},...cs.map(x=>el('option',{value:x},x)))));
+  if(c.country&&![...csel.querySelectorAll('option')].some(o=>o.value===c.country)) csel.append(el('option',{value:c.country},c.country));
+  csel.value=c.country||'';
+  const form=el('div',{class:'jform'},
+    field('name','Name (Arabic / native)'),field('nameEn','Name (English)'),
+    field('outlet','Outlet / journal'),el('label',{},'Country',csel),
+    field('phone','Phone number',false,'e.g. +20 10 1234 5678'),field('email','Email',false,'name@outlet.com'),
+    el('label',{class:'full'},'Notes',el('textarea',{'data-k':'notes',rows:'3',dir:'auto'},c.notes||'')));
+  const msg=el('span',{class:'small muted'});
+  const del=el('button',{class:'btn',onclick:e=>{ const b=e.currentTarget; if(b.dataset.arm!=='1'){ b.dataset.arm='1'; b.textContent='Click again to remove'; setTimeout(()=>{ b.dataset.arm=''; b.textContent='Remove'; },3500); return; } const i=CONTACTS.findIndex(x=>x.id===c.id); if(i>=0) CONTACTS.splice(i,1); saveContacts(); renderMatrix(); jSel=null; renderJList(); }},'Remove');
+  const save=el('button',{class:'btn primary',onclick:()=>{ box.querySelectorAll('[data-k]').forEach(i=>{ c[i.dataset.k]=i.value.trim(); }); if(!c.name){ msg.textContent='Add a name first.'; return; } saveContacts(); renderMatrix(); msg.textContent='Saved.'; renderJList(); }},'Save journalist');
+  // engagement log
+  const eng=Array.isArray(c.engagements)?c.engagements:(c.engagements=[]);
+  const tSel=el('select',{},...ENG_TYPES.map(t=>el('option',{value:t},t)));
+  const dIn=el('input',{type:'date',value:new Date().toISOString().slice(0,10)});
+  const nIn=el('input',{type:'text',placeholder:'What happened? e.g. Sent the Q4 press release',style:'flex:1;min-width:160px',dir:'auto'});
+  const addE=el('button',{class:'btn sm',onclick:()=>{ const note=nIn.value.trim(); if(!note){ nIn.focus(); return; } eng.unshift({type:tSel.value,date:dIn.value,note}); eng.splice(80); c.lastContact=dIn.value; saveContacts(); renderJProfile(); }},'+ Log');
+  const engList=el('div',{class:'jeng'},...(eng.length?eng.map((e,i)=>el('div',{class:'jengrow'},el('span',{class:'jengtype'},e.type),el('span',{class:'small muted'},e.date),el('span',{dir:'auto'},e.note),el('button',{class:'x',title:'Delete',onclick:()=>{ eng.splice(i,1); saveContacts(); renderJProfile(); }},'×'))):[el('div',{class:'small muted'},'No engagements logged yet.')]));
+  const dbj=c.jid?JALL.find(x=>x.id===c.jid):null;
+  const extra=[];
+  if(c.sourceUrl) extra.push(jRow('Author page',el('a',{href:c.sourceUrl,target:'_blank',rel:'noopener'},'Open profile')));
+  if(dbj) extra.push(jRow('Health articles',String(dbj.health||0)+' found'+(dbj.newsroom&&!c.email?' · newsroom '+dbj.newsroom:'')));
+  box.replaceChildren(
+    el('div',{class:'jhead'},el('div',{class:'javatar'},initials(c.name)),el('div',{},el('h2',{dir:'auto'},c.name||'New journalist'),el('div',{class:'small muted',dir:'auto'},(c.outlet||'No outlet')+(c.country?' · '+c.country:'')))),
+    form,el('div',{class:'row',style:'margin:12px 0 0;gap:8px;align-items:center'},save,del,msg),
+    extra.length?el('div',{class:'jsect'},el('h3',{},'From the journalist database'),...extra):'',
+    el('div',{class:'jsect'},el('h3',{},'Engagement log'),el('div',{class:'row',style:'margin:0;gap:8px;flex-wrap:wrap'},tSel,dIn,nIn,addE),engList));
+}
+function setSrcBtn(){ document.querySelectorAll('#jSrc button').forEach(b=>b.classList.toggle('active',b.dataset.s===jSrc)); }
+document.querySelectorAll('#jSrc button').forEach(b=>b.addEventListener('click',()=>{ jSrc=b.dataset.s; setSrcBtn(); jSel=null; jShown=80; renderJList(); }));
+$('jScope').addEventListener('change',async()=>{ jSel=null; jShown=80; renderJStatus(); $('jList').replaceChildren(el('div',{class:'empty'},'Loading…')); await loadScopeData(false); renderJList(); });
+['jMin','jCovers','jHasEmail'].forEach(id=>$(id).addEventListener('change',()=>{ jSel=null; jShown=80; renderJList(); }));
+$('jQ').addEventListener('input',()=>{ jSel=null; jShown=80; renderJList(); });
 $('cCountry').addEventListener('change',renderContacts);
-$('fdQ').addEventListener('input',()=>{ fdShown=60; renderFinder(); });
-$('fdAddSel').addEventListener('click',()=>addJournalists(((JDB&&JDB.journalists)||[]).filter(j=>fdSel.has(j.id))));
-$('fdCsv').addEventListener('click',()=>{
-  const rows=finderRows(); const H=['name','outlet','country','health_articles','email','x','linkedin','author_page','latest_article','latest_article_url','latest_date','covers'];
-  const csv=[H.join(','),...rows.map(j=>{ const s0=(j.samples||[])[0]||{}; return [j.name,j.outlet,j.country,j.health,j.email,j.x,j.linkedin,j.authorUrl,s0.title,s0.url,s0.date?s0.date.slice(0,10):'',Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','); })].join('\n');
-  downloadBlob('journalists-'+(($('fdCountry').value||$('fdRegion').value||'all').replace(/\s+/g,'-').toLowerCase())+'.csv',csv,'text/csv');
+$('jCsv').addEventListener('click',()=>{
+  const sc=scopeParse(), name='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+'.csv';
+  if(jSrc==='mine'){ const H=['name','nameEn','outlet','country','email','phone','notes','engagements']; downloadBlob(name,[H.join(','),...mineRows().map(c=>[c.name,c.nameEn,c.outlet,c.country,c.email,c.phone,c.notes,(c.engagements||[]).map(e=>e.date+' '+e.type+': '+e.note).join(' | ')].map(csvCell).join(','))].join('\n'),'text/csv'); return; }
+  const H=['name','outlet','country','region','health_articles_found','email','email_source','newsroom_email','author_page','x','linkedin','covers'];
+  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,j.health,j.email,j.emailSource,j.newsroom,j.authorUrl,j.x,j.linkedin,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
 });
-$('fdScan').addEventListener('click',async()=>{
-  const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('fdStatus');
-  const country=$('fdCountry').value, region=country?'':$('fdRegion').value, place=country||region||'the next outlets';
+$('jScan').addEventListener('click',async()=>{
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('jStatus'); const sc=scopeParse();
+  const inputs={region:sc.kind==='world'?'Worldwide':(sc.kind==='region'?sc.region:''),country:sc.kind==='country'?sc.country:'',max_outlets:''};
   if(!rp) return;
-  if(!tok){ st.innerHTML=''; st.append('Connect your GitHub token in Settings to scan in one click — or ',el('a',{href:(CFG.repoUrl||'').replace(/\/+$/,'')+'/actions/workflows/bylines.yml',target:'_blank',rel:'noopener'},'run it on GitHub'),' and enter “'+place+'”.'); return; }
-  const btn=$('fdScan'); const label=btn.textContent; btn.disabled=true; btn.textContent='Scanning…';
+  if(!tok){ st.innerHTML=''; st.append('Connect your GitHub token in Settings to scan in one click — or ',el('a',{href:(CFG.repoUrl||'').replace(/\/+$/,'')+'/actions/workflows/bylines.yml',target:'_blank',rel:'noopener'},'run it on GitHub'),' and enter “'+sc.label+'”.'); return; }
+  const btn=$('jScan'); const label=btn.textContent; btn.disabled=true; btn.textContent='Scanning…';
   const H={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}; const started=Date.now();
   try{
-    const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main',inputs:{region,country,max_outlets:''}})});
+    const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main',inputs})});
     if(r.status!==204){ st.textContent='Could not start the scan (HTTP '+r.status+'). The token needs Actions: Read and write.'; return; }
     let run=null;
-    for(let i=0;i<120;i++){
+    for(let i=0;i<200;i++){
       await new Promise(res=>setTimeout(res,10000));
       const rr=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/runs?per_page=3&event=workflow_dispatch`,{headers:H,cache:'no-store'});
       const j=await rr.json().catch(()=>({})); const wr=(j.workflow_runs||[]).find(w=>new Date(w.created_at).getTime()>=started-60000);
       const secs=Math.round((Date.now()-started)/1000);
-      st.textContent='Reading health bylines from '+place+' outlets… '+Math.floor(secs/60)+'m '+(secs%60)+'s (usually 5–10 minutes; you can leave this page)';
+      st.textContent='Reading health bylines in '+sc.label+'… '+Math.floor(secs/60)+'m '+(secs%60)+'s ('+(sc.kind==='world'?'a worldwide scan takes about 25–30 minutes':'usually 5–15 minutes')+'; you can leave this page)';
       if(wr){ run=wr; if(wr.status==='completed') break; }
     }
-    if(!run||run.status!=='completed'){ st.textContent='Still scanning on GitHub — results will be in the finder next time you open Contacts.'; return; }
+    if(!run||run.status!=='completed'){ st.textContent='Still scanning on GitHub — results will be here next time you open Contacts.'; return; }
     if(run.conclusion!=='success'){ st.innerHTML=''; st.append('The scan run failed. ',el('a',{href:run.html_url,target:'_blank',rel:'noopener'},'See the log')); return; }
-    const before=((JDB&&JDB.journalists)||[]).filter(j=>!country||j.country===country).length;
-    await new Promise(res=>setTimeout(res,4000)); await initFinder(true);
-    const after=((JDB&&JDB.journalists)||[]).filter(j=>!country||j.country===country).length;
-    const lr=(JDB.stats||{}).lastRun||{};
-    $('fdStatus').textContent='✓ Scan finished: '+(lr.outlets||0)+' outlets, '+(lr.read||0)+' articles read, '+(lr.withAuthor||0)+' with a named author. '+(after-before)+' new journalist'+((after-before)===1?'':'s')+' in '+place+'.';
+    await new Promise(res=>setTimeout(res,4000)); await initJournalists(true);
+    const lr=(JIDX.stats||{}).lastRun||{};
+    st.textContent='✓ Scan finished: '+(lr.outlets||0)+' outlets, '+(lr.read||0)+' articles read, '+(lr.withAuthor||0)+' with a named author. '+$('jStatus').textContent;
   }catch(e){ st.textContent='Scan request failed: '+e.message; }
   finally{ btn.disabled=false; btn.textContent=label; }
 });
-
+async function initJournalists(fresh){ await loadJIndex(fresh); fillScope(); renderJStatus(); await loadScopeData(fresh); renderJList(); }
 /* ---------- OCCASIONS ---------- */
 const OKEY='ur_occasions_v1', PKEY='ur_plan_v1';
 let OCC=[], PLAN={};
@@ -1413,7 +1520,7 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
   const v0=b.dataset.view; const st=$('secTitle'); if(st) st.textContent=SEC_TITLE[v0]||'';
   ['overview','mentions','reports','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
   if(b.dataset.view==='occasions') renderMatrix();
-  if(b.dataset.view==='contacts'){ renderContacts(); initFinder(false); }
+  if(b.dataset.view==='contacts'){ renderContacts(); if(cType==='journalist') initJournalists(false); }
   if(b.dataset.view==='reports') renderReports();
   if(b.dataset.view==='trends') renderTrends();
 }));

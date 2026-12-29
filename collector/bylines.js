@@ -17,8 +17,16 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import Parser from 'rss-parser';
+import { regionOf, canonCountry, REGIONS } from './geo.js';
 
-const SITES = readJSON('data/sites.json', []);
+const SITES = (() => {
+  // original outlet list + outlets discovered in Google News health coverage worldwide; regions from real geography
+  const seen = new Set(), out = [];
+  const add = (name, website, country) => { let h = ''; try { h = new URL(website).hostname.replace(/^www\d?\./, '').toLowerCase(); } catch {} if (!h || seen.has(h)) return; seen.add(h); const c = canonCountry(country); out.push({ name, website, country: c, region: regionOf(c) }); };
+  for (const s of readJSON('data/sites.json', [])) if (s.website) add(s.name, s.website, s.country);
+  for (const o of (readJSON('data/outlets-discovered.json', { outlets: [] }).outlets || [])) add(o.name, o.website, o.country);
+  return out;
+})();
 const FEEDS = readJSON('data/feeds.json', { feeds: [] }).feeds || [];
 const CFG = readJSON('config.json', {});
 const MENTIONS = readJSON('data/mentions.json', { items: [] });
@@ -26,9 +34,10 @@ const DB_FILE = 'data/journalist-db.json', MA_FILE = 'data/mention-authors.json'
 
 const REGION = (process.env.BY_REGION || '').trim();
 const COUNTRY = (process.env.BY_COUNTRY || '').trim();
+const WORLD = /^(world|worldwide|all|global)$/i.test(REGION);
 const TARGETED = !!(REGION || COUNTRY);
 const ENRICH_ONLY = String(process.env.BY_MAX_OUTLETS || '').trim() === '0';
-const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 320 : 100));
+const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED && !/^(world|worldwide|all|global)$/i.test((process.env.BY_REGION || '').trim()) ? 320 : 170));
 const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
 const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
@@ -313,6 +322,7 @@ function extractArticle(html, url, outlet) {
   const O3 = { ...O2, aliases: [...O2.aliases, ...ldPublishers] };
   res.authors = [...new Set(authorCands.flatMap(a => cleanNames(a, O3)))].slice(0, 4);
   res.siteAliases = O3.aliases;
+  res.emails = emailsWithContext(html).slice(0, 30);
   res.authorUrl = authorUrl;
   return res;
 }
@@ -397,6 +407,122 @@ async function feedHealth(feedUrls, host, outlet) {
   return out;
 }
 
+/* ---------------- email discovery (only addresses published on the outlet's own pages) ---------------- */
+const MAIL_RX = /[A-Z0-9._%+-]+@[A-Z0-9-]+(?:\.[A-Z0-9-]+)*\.[A-Z]{2,}/gi;
+const NEWSROOM_PREF = ['newsroom', 'news', 'editor', 'editors', 'editorial', 'desk', 'tips', 'health', 'redaction', 'redaccion', 'redazione', 'redaktion', 'redacao', 'contact', 'info'];
+function emailsWithContext(html) {
+  const out = new Map();
+  const clean = String(html || '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
+  for (const m of clean.matchAll(MAIL_RX)) {
+    const e = m[0].toLowerCase().replace(/^mailto:/, '');
+    if (/\.(png|jpe?g|gif|webp|svg|css|js)$/.test(e) || /example\.|sentry|wixpress|@2x|domain\.com|email\.com|yourname|u00/.test(e)) continue;
+    const ctx = norm(stripTags(clean.slice(Math.max(0, m.index - 600), m.index + 300)));
+    if (!out.has(e)) out.set(e, ctx); else out.set(e, out.get(e) + ' ' + ctx);
+  }
+  return [...out].map(([email, ctx]) => ({ email, ctx }));
+}
+const local = e => e.split('@')[0].toLowerCase();
+const isGeneric = e => new RegExp('^(' + NEWSROOM_PREF.join('|') + '|hello|support|press|admin|webmaster|ads|advert|advertising|marketing|sales|letters|feedback|noreply|no-reply|subscriptions?|office|media|pr|team|mail|web|online|digital|social)\\d*@', 'i').test(e);
+function latSkel(s) {
+  return String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '')
+    .replace(/kh/g, 'k').replace(/gh/g, 'g').replace(/sh/g, 's').replace(/ch/g, 's').replace(/th/g, 't').replace(/dh/g, 'd').replace(/ph/g, 'f')
+    .replace(/j/g, 'g').replace(/q/g, 'k').replace(/c/g, 'k').replace(/x/g, 'ks').replace(/v/g, 'f').replace(/[aeiouyw]/g, '').replace(/(.)\1+/g, '$1');
+}
+const AR2L = { 'ب': 'b', 'ت': 't', 'ث': 't', 'ج': 'g', 'ح': 'h', 'خ': 'k', 'د': 'd', 'ذ': 'z', 'ر': 'r', 'ز': 'z', 'س': 's', 'ش': 's', 'ص': 's', 'ض': 'd', 'ط': 't', 'ظ': 'z', 'غ': 'g', 'ف': 'f', 'ق': 'k', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n', 'ه': 'h', 'ة': '' };
+const arLight = s => String(s || '').replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[إأآٱ]/g, 'ا').replace(/ى/g, 'ي');
+function arSkel(word) {
+  let w = arLight(word).replace(/\s/g, ''); if (w.startsWith('ال') && w.length > 4) w = w.slice(2);
+  return [...w].map(ch => AR2L[ch] ?? '').join('').replace(/(.)\1+/g, '$1');
+}
+function nameSkels(name) {
+  const toks = norm(name).split(' ').filter(t => t.length > 1);
+  return toks.map(t => /[\u0600-\u06ff]/.test(t) ? arSkel(t) : latSkel(t.replace(/^(el|al)(?=[a-z]{4,})/, ''))).filter(k => k.length >= 2);
+}
+// how strongly an email's local part belongs to a person: 2 = first+last (or initial+last), 1 = one name, 0 = none
+function localScore(name, email) {
+  const loc = local(email);
+  const segs = loc.split(/[._\-+0-9]+/).filter(Boolean);
+  if (!segs.length) return 0;
+  const single = segs.length === 1;
+  const segSk = segs.map(sg => latSkel(sg.replace(/^(el|al)(?=[a-z]{3,})/, '')));
+  const toks = arLight(name).toLowerCase().split(/\s+/).map(t => t.replace(/[^\p{L}]/gu, '')).filter(t => t.length > 1 && !/^(al|el|bin|ibn|de|da|di|van|von|le|la)$/.test(t));
+  if (!toks.length) return 0;
+  const isAr = t => /[\u0600-\u06ff]/.test(t);
+  // where (which segment / position) a name part appears; -1 = not found
+  const pos = t => {
+    let k, rawT = '';
+    if (isAr(t)) k = arSkel(t);
+    else { rawT = t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/^(el|al)(?=[a-z]{4,})/, ''); k = latSkel(rawT); }
+    if (rawT && rawT.length >= 3) {
+      for (let i = 0; i < segs.length; i++) {
+        const sg = segs[i].replace(/^(el|al)(?=[a-z]{3,})/, '');
+        if (sg === rawT) return i * 100;
+        if (rawT.length >= 4) { const at = segs[i].indexOf(rawT); if (at >= 0 && (single || segs[i].length - rawT.length <= 2)) return i * 100 + at; }
+      }
+    }
+    if (!k || k.length < 2) return -1;
+    for (let i = 0; i < segs.length; i++) {
+      if (rawT && rawT.length >= 3 && segs[i].replace(/^(el|al)(?=[a-z]{3,})/, '') === rawT) return i * 100;
+      if (segSk[i] === k) return i * 100;
+      if (single && k.length >= 3) { const at = segSk[i].indexOf(k); if (at >= 0) return at; }
+    }
+    return -1;
+  };
+  const first = toks[0], last = toks[toks.length - 1];
+  const pf = pos(first), pl = pos(last);
+  const initialOk = () => {
+    if (single) return false;
+    if (segs[0].length !== 1) return false;
+    if (isAr(first)) { const k = arSkel(first); return !k || /^[اعأإآ]/.test(arLight(first)) || k[0] === latSkel(segs[0] + 'x')[0]; }
+    return segs[0] === first[0];
+  };
+  if (toks.length > 1 && pl >= 0 && ((pf >= 0 && pf < pl) || initialOk())) return 2;
+  if (toks.length > 1 && pl >= 0 && !isAr(first)) {          // initial glued to the surname: nlacsina, jhilotin_fl, kalamir
+    const seg = segs[Math.floor(pl / 100)], at = pl % 100;
+    if (at > 0 && seg.startsWith(first[0]) && (at <= 2 || /^.(al|el)$/.test(seg.slice(0, at)))) return 2;
+  }
+  if (single && toks.length > 1 && !toks.some(isAr)) {          // annalee, hassanali
+    const plain = toks.map(t => t.normalize('NFKD').replace(/[\u0300-\u036f]/g, ''));
+    if (segs[0] === plain.join('') || segs[0] === [...plain].reverse().join('')) return 2;
+  }
+  return (pl >= 0 || pf >= 0) ? 1 : 0;
+}
+function ctxHasName(name, ctx) { const n = norm(name); if (!n || !ctx) return false; if (ctx.includes(n)) return true; const t = n.split(' ').filter(x => x.length > 1); return t.length >= 2 && ctx.includes(t[0]) && ctx.includes(t[t.length - 1]); }
+// choose this person's email from a page; ownPage = the page is theirs (verified author page)
+function pickEmail(name, found, ownPage) {
+  const personal = found.filter(f => !isGeneric(f.email));
+  const scored = personal.map(f => ({ ...f, s: localScore(name, f.email) + (ctxHasName(name, f.ctx) ? 2 : 0) }));
+  const need = ownPage ? 1 : 3;          // on shared pages (staff lists, articles) need name next to the address AND a matching address, or a very strong address match
+  const best = scored.filter(f => f.s >= need).sort((a, b) => b.s - a.s);
+  if (!best.length) return '';
+  if (best.length > 1 && best[0].s === best[1].s) return '';   // ambiguous: never guess
+  return best[0].email;
+}
+function newsroomOf(found, host) {
+  const cand = found.filter(f => isGeneric(f.email) && (f.email.endsWith('@' + host) || f.email.split('@')[1].endsWith('.' + host) || host.endsWith(f.email.split('@')[1])));
+  cand.sort((a, b) => { const ia = NEWSROOM_PREF.indexOf(local(a.email).replace(/\d+$/, '')), ib = NEWSROOM_PREF.indexOf(local(b.email).replace(/\d+$/, '')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
+  return cand.length ? cand[0].email : '';
+}
+const CONTACT_TEXT = /(contact|about|our team|team|staff|editorial|masthead|who we are|our people|newsroom|impressum|redaction|rédaction|redacción|redação|redaktion|chi siamo|contatti|من نحن|اتصل بنا|اتصل|هيئة التحرير|أسرة التحرير|اسرة التحرير|فريق التحرير|فريق العمل|الهيئة التحريرية|للتواصل)/i;
+const CONTACT_HREF = /\/(contact|contact-us|contactus|about|about-us|aboutus|team|our-team|staff|editorial|editorial-team|masthead|who-we-are|newsroom|impressum|redaction|redaccion|redazione|redaktion|chi-siamo|contatti)(\/|\.|$|\?)/i;
+async function outletMailbox(st, homeHtml, base, host) {
+  if (st.mail && st.mail.checked && Date.now() - Date.parse(st.mail.checked) < 30 * 864e5) return st.mail;
+  const pages = []; const seenU = new Set();
+  for (const l of linksIn(homeHtml || '', base)) {
+    if (!sameSite(l.url, host) || seenU.has(l.url)) continue;
+    let path = ''; try { path = decodeURIComponent(new URL(l.url).pathname); } catch { continue; }
+    if (CONTACT_HREF.test(path) || (l.text.length < 40 && CONTACT_TEXT.test(l.text))) { seenU.add(l.url); pages.push(l.url); }
+    if (pages.length >= 4) break;
+  }
+  let found = emailsWithContext(homeHtml || '');
+  for (const u of pages) { if (!(await allowed(u))) continue; const r = await politeFetch(u); if (r.ok) found = found.concat(emailsWithContext(r.body)); }
+  const merged = new Map(); for (const f of found) merged.set(f.email, (merged.get(f.email) || '') + ' ' + f.ctx);
+  const list = [...merged].map(([email, ctx]) => ({ email, ctx: ctx.slice(0, 2500) }));
+  st.mail = { checked: new Date().toISOString(), pages: pages.length, newsroom: newsroomOf(list, host), people: list.filter(f => !isGeneric(f.email)).slice(0, 120) };
+  return st.mail;
+}
+function setEmail(j, email, source) { if (email && !j.email) { j.email = email; j.emailSource = source; } }
+
 /* ---------------- author page enrichment ---------------- */
 const GENERIC_MAIL = /^(info|news|newsroom|editor|editors|editorial|contact|hello|support|press|admin|webmaster|ads|advert|advertising|marketing|sales|letters|feedback|desk|noreply|no-reply|subscriptions?|tips|office|media|pr)@/i;
 async function enrichAuthor(j) {
@@ -408,15 +534,12 @@ async function enrichAuthor(j) {
   const toks = norm(j.name).split(' ').filter(t => t.length > 1);
   if (!(toks.length && toks.every(t => text.includes(t)))) return;   // page must actually be theirs
   const latin = norm(j.name).split(' ').filter(t => /^[a-z]{3,}$/.test(t));
-  const mails = [...new Set((r.body.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || []).map(x => x.toLowerCase()))]
-    .filter(m => !GENERIC_MAIL.test(m) && !/\.(png|jpe?g|gif|webp|svg)$/.test(m) && !/example\.|sentry|wixpress|@2x/.test(m));
-  const mine = mails.filter(m => latin.some(t => m.split('@')[0].includes(t)));
-  if (mine.length === 1) j.email = mine[0];
+  setEmail(j, pickEmail(j.name, emailsWithContext(r.body), true), 'author page');
   const socials = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{2,15}))["'\/?]/gi)]
-    .map(m => ({ url: m[1], handle: m[2] })).filter(s => latin.some(t => s.handle.toLowerCase().includes(t.slice(0, 4))));
+    .map(m => ({ url: m[1], handle: m[2] })).filter(s => latin.some(t => s.handle.toLowerCase().includes(t.slice(0, 4))) || localScore(j.name, s.handle + '@x') >= 2);
   if (socials.length) j.x = '@' + socials[0].handle;
   const li = (r.body.match(/href\s*=\s*["'](https?:\/\/(?:[a-z]{2,3}\.)?linkedin\.com\/in\/([A-Za-z0-9_-]{3,100}))["'\/?]/i) || []);
-  if (li[1] && latin.some(t => li[2].toLowerCase().includes(t.slice(0, 4)))) j.linkedin = li[1];
+  if (li[1] && (latin.some(t => li[2].toLowerCase().includes(t.slice(0, 4))) || localScore(j.name, li[2].replace(/-/g, '.') + '@x') >= 2)) j.linkedin = li[1];
 }
 
 /* ---------------- state ---------------- */
@@ -500,17 +623,28 @@ async function crawlOutlet(site) {
           log.read++;
           const x = extractArticle(r.body, r.url || c.url, outlet);
           art = { ...art, url: r.url || c.url, title: x.title || art.title, date: x.date || art.date, authors: x.authors.length ? x.authors : art.authors, authorUrl: x.authorUrl,
-            health: healthOf(x.title || art.title, x.section, r.url || c.url, c.via) };
+            health: healthOf(x.title || art.title, x.section, r.url || c.url, c.via), emails: x.emails };
         }
       }
       if (art.health === true && c.via !== 'fetched') art.health = art.health && healthOf(art.title, '', art.url, c.via);
       if (!art.authors.length) continue;
       log.withAuthor++;
-      const keys = art.authors.map(a => { const j = record(a, outlet, art, { authorUrl: art.authors.length === 1 ? art.authorUrl : '' }); people.add(j.id); return jKey(a, host); });
+      const keys = art.authors.map(a => { const j = record(a, outlet, art, { authorUrl: art.authors.length === 1 ? art.authorUrl : '' }); people.add(j.id);
+        if (art.emails && art.emails.length && !j.email) setEmail(j, pickEmail(a, art.emails, false), 'article byline');
+        return jKey(a, host); });
       indexTitle(art.title, keys);
     }
     if (st.seen.length > 600) st.seen = st.seen.slice(-600);
     log.people = people.size;
+    // the outlet's contact / staff / masthead pages: personal addresses printed next to names, plus the newsroom address
+    if (home.ok && !outOfTime()) {
+      const mb = await withTimeout(outletMailbox(st, home.body, home.url || site.website, host), 90000, st.mail || null);
+      if (mb) for (const j of Object.values(state.journalists)) {
+        if (j.host !== host) continue;
+        if (mb.newsroom) j.newsroom = mb.newsroom;
+        if (!j.email && mb.people.length) setEmail(j, pickEmail(j.name, mb.people, false), 'outlet staff page');
+      }
+    }
   } catch (e) { log.status = 'error ' + (e.message || e).toString().slice(0, 80); }
   finally {
     st.lastCrawled = new Date().toISOString(); st.crawls++; st.status = log.status; st.sections = log.sections;
@@ -596,7 +730,7 @@ async function run() {
   let sites = SITES.filter(s => s.website && /^https?:/.test(s.website));
   const list = v => v.split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
   if (COUNTRY) { const cs = list(COUNTRY); sites = sites.filter(s => cs.includes((s.country || '').toLowerCase())); }
-  else if (REGION) { const rs = list(REGION); sites = sites.filter(s => rs.includes((s.region || '').toLowerCase())); }
+  else if (REGION && !WORLD) { const rs = list(REGION); sites = sites.filter(s => rs.includes((s.region || '').toLowerCase())); }
   const seenHosts = new Set();
   sites = sites.filter(s => { const h = hostOf(s.website); if (!h || seenHosts.has(h)) return false; seenHosts.add(h); return true; });
   sites.sort((a, b) => ((state.outlets[hostOf(a.website)] || {}).lastCrawled || '').localeCompare((state.outlets[hostOf(b.website)] || {}).lastCrawled || ''));
@@ -613,7 +747,7 @@ async function run() {
 
   // author pages: contact details only from the journalist's own page on that outlet
   const inScope = j => { const cs = COUNTRY ? COUNTRY.split(',').map(x => x.trim().toLowerCase()) : null; const rs = REGION ? REGION.split(',').map(x => x.trim().toLowerCase()) : null;
-    return cs ? cs.includes((j.country || '').toLowerCase()) : rs ? rs.includes((j.region || '').toLowerCase()) : true; };
+    return cs ? cs.includes((j.country || '').toLowerCase()) : (rs && !WORLD) ? rs.includes(regionOf(j.country).toLowerCase()) : true; };
   const toEnrich = Object.values(state.journalists)
     .filter(j => j.authorUrl && (j.health >= 1 || Object.keys(j.covers || {}).length) && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
     .filter(inScope).sort((a, b) => b.health - a.health).slice(0, ENRICH_ONLY ? 1000 : 300);
@@ -624,11 +758,13 @@ async function run() {
 
   // write outputs
   const js = Object.values(state.journalists);
+  for (const j of js) { if (!j.newsroom) { const o = state.outlets[j.host]; if (o && o.mail && o.mail.newsroom) j.newsroom = o.mail.newsroom; } }
   const pub = js.filter(j => j.health >= 1 || Object.keys(j.covers).length).map(j => ({
-    id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: j.country, region: j.region,
+    id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: canonCountry(j.country), region: regionOf(j.country),
     health: j.health, total: j.total, firstSeen: j.firstSeen, lastSeen: j.lastSeen,
-    authorUrl: j.authorUrl, email: j.email || '', x: j.x || '', linkedin: j.linkedin || '',
-    covers: j.covers, samples: j.samples
+    authorUrl: j.authorUrl, email: j.email || '', emailSource: j.email ? (j.emailSource || 'author page') : '', newsroom: j.newsroom || '',
+    x: j.x || '', linkedin: j.linkedin || '',
+    covers: j.covers, samples: (j.samples || []).slice(0, 3)
   })).sort((a, b) => b.health - a.health || (b.lastSeen || '').localeCompare(a.lastSeen || ''));
   const outletsAll = Object.values(state.outlets);
   const stats = {
@@ -640,15 +776,29 @@ async function run() {
       blocked: logs.filter(l => /blocked|homepage/.test(l.status)).length, ownFetched: own.fetched, ownMatched: own.matched }
   };
   const byCountry = {};
-  const known = {}; for (const s of SITES) { const c = s.country || '—'; known[c] = (known[c] || 0) + 1; }
+  const known = {}; for (const s of SITES) { const c = canonCountry(s.country) || '—'; known[c] = (known[c] || 0) + 1; }
   for (const o of outletsAll) {
-    const c = o.country || '—'; const b = byCountry[c] || (byCountry[c] = { known: known[c] || 0, crawled: 0, refused: 0, withAuthors: 0, lastCrawled: '' });
+    const c = canonCountry(o.country) || '—'; const b = byCountry[c] || (byCountry[c] = { known: known[c] || 0, crawled: 0, refused: 0, withAuthors: 0, lastCrawled: '' });
     b.crawled++; if (/^(homepage (401|403|429|503)|blocked)/.test(o.status || '') && !o.lastRead) b.refused++; if (o.lastWithAuthor > 0) b.withAuthors++;
     if ((o.lastCrawled || '') > b.lastCrawled) b.lastCrawled = o.lastCrawled;
   }
   const regions = {};
-  for (const s of SITES) { const r = s.region || 'Other'; (regions[r] = regions[r] || new Set()).add(s.country); }
-  fs.writeFileSync(DB_FILE, JSON.stringify({ updatedAt: stats.lastRun.at, stats, byCountry, regions: Object.fromEntries(Object.entries(regions).map(([k, v]) => [k, [...v].sort()])), journalists: pub }));
+  for (const s of SITES) { const r = regionOf(s.country); (regions[r] = regions[r] || new Set()).add(canonCountry(s.country)); }
+  const ordered = Object.fromEntries([...REGIONS, 'Other'].filter(r => regions[r]).map(r => [r, [...regions[r]].sort()]));
+  // one file per region keeps the app fast as the database grows
+  const slug = r => r.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  fs.mkdirSync('data/jdb', { recursive: true });
+  const shards = {};
+  for (const r of Object.keys(ordered)) {
+    const list = pub.filter(j => j.region === r);
+    shards[r] = { file: 'data/jdb/' + slug(r) + '.json', journalists: list.length, withEmail: list.filter(j => j.email).length };
+    fs.writeFileSync(shards[r].file, JSON.stringify({ updatedAt: stats.lastRun.at, region: r, journalists: list }));
+  }
+  const perCountry = {}; for (const j of pub) { const c = perCountry[j.country] || (perCountry[j.country] = { journalists: 0, withEmail: 0 }); c.journalists++; if (j.email) c.withEmail++; }
+  for (const [c, v] of Object.entries(perCountry)) Object.assign(byCountry[c] || (byCountry[c] = { known: known[c] || 0, crawled: 0, refused: 0, withAuthors: 0, lastCrawled: '' }), v);
+  stats.withNewsroom = pub.filter(j => !j.email && j.newsroom).length;
+  stats.outletsDiscovered = (readJSON('data/outlets-discovered.json', { outlets: [] }).outlets || []).length;
+  fs.writeFileSync(DB_FILE, JSON.stringify({ updatedAt: stats.lastRun.at, version: 2, stats, byCountry, regions: ordered, shards }));
   MA.updatedAt = stats.lastRun.at;
   fs.writeFileSync(MA_FILE, JSON.stringify(MA));
   fs.writeFileSync(ST_FILE, JSON.stringify(state));

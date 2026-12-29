@@ -2,12 +2,12 @@ name: Journalist database (bylines)
 
 on:
   schedule:
-    # every 6 hours: works through all outlets in rotation, oldest-scanned first
-    - cron: '37 */6 * * *'
+    # every 3 hours: works through all outlets worldwide in rotation, oldest-read first
+    - cron: '37 */3 * * *'
   workflow_dispatch:
     inputs:
       region:
-        description: 'Region to scan now (optional)'
+        description: 'Scope to scan now: Worldwide, or a region (e.g. Middle East & North Africa)'
         required: false
         default: ''
       country:
@@ -33,7 +33,7 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -41,6 +41,10 @@ jobs:
           node-version: '20'
       - name: Install dependencies
         run: npm install --no-audit --no-fund
+      - name: Discover health news outlets worldwide (daily, or now for a Worldwide scan)
+        run: node collector/outlets.js
+        env:
+          OUT_FORCE: ${{ (inputs.region == 'Worldwide' && inputs.country == '') && '1' || '0' }}
       - name: Read bylines and update the journalist database
         run: node collector/bylines.js
         env:
@@ -52,7 +56,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/journalist-db.json data/mention-authors.json data/bylines-state.json
+          git add data/journalist-db.json data/mention-authors.json data/bylines-state.json data/outlets-discovered.json data/jdb
           if git diff --staged --quiet; then
             echo "No change."
           else
