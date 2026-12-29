@@ -979,5 +979,13 @@
       "ملكية فكرية"
     ]
   },
-  "industry": "Healthcare & Pharma"
+  "industry": "Healthcare & Pharma",
+  "aiModel": "gemini-flash-latest",
+  "moveThemes": [
+    "Product & launches",
+    "Regulatory & quality",
+    "Partnerships & deals",
+    "R&D & clinical",
+    "Financial"
+  ]
 }

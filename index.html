@@ -247,13 +247,19 @@
         <div id="riskPanel"></div>
       </div>
       <div class="panel">
+        <div class="ph"><h2>🏃 Competitor moves</h2><span class="meta">launches · approvals · deals · 14 days</span></div>
+        <div id="movesPanel"></div>
+      </div>
+    </div>
+    <div class="two" style="margin-top:14px">
+      <div class="panel">
         <div class="ph"><h2>Coverage themes</h2><span class="meta">what's being said</span></div>
         <div id="themesPanel"></div>
       </div>
-    </div>
-    <div class="panel" style="margin-top:14px">
-      <div class="ph"><h2>Top sources</h2><span class="meta">by mentions</span></div>
-      <div id="leaderboard"></div>
+      <div class="panel">
+        <div class="ph"><h2>Top sources</h2><span class="meta">by mentions</span></div>
+        <div id="leaderboard"></div>
+      </div>
     </div>
   </section>
 
@@ -583,7 +589,23 @@ function renderOverview(){
       el('div',{},el('div',{style:'font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'},t.label),
         el('div',{class:'lead-bar'},el('div',{class:'lead-fill',style:`width:${Math.round(100*t.value/max)}%`}))),
       el('div',{class:'muted',style:'text-align:right;font-weight:600'},String(t.value))))); }
-  renderSpikeBanner(); renderRiskPanel(); renderThemes();
+  renderSpikeBanner(); renderRiskPanel(); renderThemes(); renderCompetitorMoves();
+}
+function renderCompetitorMoves(){
+  const box=$('movesPanel'); if(!box) return;
+  const items=DATA.items||[]; const topic=DATA.topic||CFG.topic||'';
+  const moveThemes=CFG.moveThemes||['Product & launches','Regulatory & quality','Partnerships & deals','R&D & clinical','Financial'];
+  const since=Date.now()-14*86400000;
+  const moves=items.filter(i=>i.entity&&i.entity!==topic && new Date(i.publishedAt).getTime()>=since && (themesOf(i)||[]).some(t=>moveThemes.includes(t)))
+    .sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
+  if(!moves.length){ box.replaceChildren(el('div',{style:'padding:16px 2px;color:var(--muted)'},'No notable competitor moves in the last 14 days.')); return; }
+  const byEnt={}; moves.forEach(m=>byEnt[m.entity]=(byEnt[m.entity]||0)+1);
+  const chips=el('div',{class:'chips',style:'margin-bottom:12px'}, ...Object.entries(byEnt).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([e,c])=>el('span',{class:'pill theme'},e+' · '+c)));
+  const list=el('div',{}, ...moves.slice(0,6).map(i=>{ const th=(themesOf(i)||[]).filter(t=>moveThemes.includes(t));
+    return el('div',{style:'padding:9px 0;border-top:1px solid var(--line)'},
+      el('div',{class:'small muted'}, i.entity+' · '+(i.source||'Web')+' · '+fmtDate(i.publishedAt)+' · '+th.join(', ')),
+      i.link?el('a',{href:i.link,target:'_blank',rel:'noopener',style:'font-weight:600'},i.title):el('span',{style:'font-weight:600'},i.title)); }));
+  box.replaceChildren(chips,list);
 }
 function sentCounts(items){ const c={positive:0,neutral:0,negative:0}; items.forEach(i=>{ c[sentOf(i)]=(c[sentOf(i)]||0)+1; }); return c; }
 
