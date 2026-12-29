@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T17:38:17.268Z",
-  "total": 1095,
+  "updatedAt": "2026-12-29T18:41:15.214Z",
+  "total": 1097,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -13038,6 +13038,26 @@
       "collectedAt": "2026-12-29T10:44:01.905Z"
     },
     {
+      "id": "m_c3BpbWFjbyB1cGRhdGVzIDIwMjUgZ3VpZGFuY2U=",
+      "title": "SPIMACO updates 2025 guidance",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuSkR4OER2T2dZakxjck44QWlpcFhwOVZSNDNwS2NoWjlIcExaZkVNbEEzV2c3a1o5VzQwd1ZlRko5bFVtS1hUZDFhYkNNU0lubngwZmc3bWkzRnhwRDFnaDhrdEVjdFNTa3c",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-05-28T07:00:00.000Z",
+      "summary": "SPIMACO updates 2025 guidance  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T18:41:14.938Z"
+    },
+    {
       "id": "m_2LXYsdin2Lkg2K/Ysdin2YXZiSDYqNmJ2YYg2KfZhNin",
       "title": "صراع درامي بين الأهلي وبيراميدز في ليلة الختام",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32a51ed99b46af904c975e6a26f07d&url=https%3A%2F%2F24.ae%2Farticle%2F897472%2F&c=7966812300731521728&mkt=en-us",
@@ -20522,6 +20542,26 @@
       "themes": [
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2LnZhNin2YXYqtinIHVnZyDZiHRldmEg2KrYt9mE2YLY",
+      "title": "علامتا Ugg وTeva تطلقان تشكيلة أحذية بموديلات غريبة وفريدة..!",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xem9BZmpuREQ4bk1peVJKbGRSV05MMkZZSjRlc2dOYkVzZDhxd3VpaGZtaHYwZkNUczBTSWNEbHJ5Y1hjUFhFQkd5VFZ1UVk",
+      "source": "فوشيا",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2017-05-28T23:48:08.000Z",
+      "summary": "علامتا Ugg وTeva تطلقان تشكيلة أحذية بموديلات غريبة وفريدة..!  فوشيا",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Product & launches"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-29T18:41:14.527Z"
     },
     {
       "id": "m_cGhhcmNvIGFuZCBtZWRpY2luZXMgY2hhcml0eSByZWFj",
