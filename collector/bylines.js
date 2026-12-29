@@ -175,7 +175,7 @@ async function allowed(url) {
 
 /* ---------------- author extraction ---------------- */
 const AGENCIES = ['reuters', 'afp', 'ap', 'associated press', 'bloomberg', 'xinhua', 'pti', 'ians', 'ani', 'tnn', 'uni', 'wam', 'spa', 'kuna', 'qna', 'bna', 'ona', 'mena', 'petra', 'sana', 'aps', 'efe', 'dpa', 'ansa', 'anadolu', 'aa', 'apa', 'bernama', 'kyodo', 'yonhap', 'cna', 'ips', 'irna', 'reuters health', 'healthday', 'medpage', 'pa media', 'press association', 'rtt news', 'business wire', 'pr newswire', 'globe newswire', 'zawya', 'ا ش ا', 'وكاله', 'وكالات', 'رويترز', 'فرانس برس', 'ا ف ب', 'د ب ا', 'شينخوا', 'الاناضول', 'واس', 'وام', 'كونا', 'قنا', 'بنا'];
-const JUNK_WORDS = /\b(undefined|null|unknown|redazione|redaktion|redaction|rédaction|redaccion|redacción|redacao|redação|zeitung|nachrichten|presse|agentur|quotidiano|giornale|gazzetta|periodico|periódico|diario|diário|equipe|équipe|view all|all articles|all posts|more articles|more from|read more|follow|articles|posts|staff|team|desk|editors?|editorial|admin|administrator|newsroom|bureau|services?|agency|agencies|online|digital|web|webdesk|correspondents?|reporters?|contributors?|guest|sponsored|partner|content|studio|brand|marketing|press release|media|news|newsdesk|report|writer|anonymous|unknown|author|edited|compiled|updated|published|copyright|photo|photos|video|wire|feeds?|rss|syndicat\w*|tribune|times|daily|gazette|post|journal|magazine|herald|express|network|channel|tv|radio|online|portal|group|limited|ltd|inc|corp|foundation|ministry|government)\b/i;
+const JUNK_WORDS = /\b(focus|euronews|undefined|null|unknown|redazione|redaktion|redaction|rédaction|redaccion|redacción|redacao|redação|zeitung|nachrichten|presse|agentur|quotidiano|giornale|gazzetta|periodico|periódico|diario|diário|equipe|équipe|view all|all articles|all posts|more articles|more from|read more|follow|articles|posts|staff|team|desk|editors?|editorial|admin|administrator|newsroom|bureau|services?|agency|agencies|online|digital|web|webdesk|correspondents?|reporters?|contributors?|guest|sponsored|partner|content|studio|brand|marketing|press release|media|news|newsdesk|report|writer|anonymous|unknown|author|edited|compiled|updated|published|copyright|photo|photos|video|wire|feeds?|rss|syndicat\w*|tribune|times|daily|gazette|post|journal|magazine|herald|express|network|channel|tv|radio|online|portal|group|limited|ltd|inc|corp|foundation|ministry|government)\b/i;
 const JUNK_AR = ['نيوز', 'تايمز', 'بوست', 'نت', 'الاخباريه', 'الاخباري', 'مقالات', 'الكاتب', 'الكتاب', 'جميع', 'عرض', 'المزيد', 'محرر', 'المحرر', 'التحرير', 'فريق', 'قسم', 'اخبار', 'الاخبار', 'بوابه', 'موقع', 'مصادر', 'خاص', 'متابعات', 'اداره', 'الاداره', 'وكاله', 'وكالات', 'صحيفه', 'جريده', 'مجله', 'قناه', 'شبكه', 'مكتب', 'مراسل', 'مراسلنا', 'مندوب', 'وحده', 'ديسك', 'اونلاين', 'الكتروني', 'رسمي', 'بيان', 'الوزاره', 'وزاره', 'هيئه', 'مستشفي'];
 const PREFIX = /^(by|written by|reported by|story by|words by|text by|posted by|par|por|von|di|door|av|af|بواسطة|بواسطه|بقلم|كتب|كتبت|كتب ـ|كتبت ـ|اعداد|إعداد|تقرير|حوار|متابعة|ترجمة|تحرير|مراسل|from|with)\s*[:\-–—]?\s*/i;
 function titleCase(s) { return s.replace(/\S+/g, w => w[0].toUpperCase() + w.slice(1).toLowerCase()); }
@@ -193,7 +193,7 @@ function stripPlace(p) {
   }
   return p;
 }
-const HONORIFIC = /^(dr|dr\.|prof|prof\.|professor|mr|mr\.|mrs|mrs\.|ms|ms\.|eng|eng\.|الدكتور|الدكتوره|دكتور|دكتوره|د\.|د|ا\.د|أ\.د|المهندس|م\.)\s+/i;
+const HONORIFIC = /^(dr|dr\.|prof|prof\.|professor|mr|mr\.|mrs|mrs\.|ms|ms\.|eng|eng\.|الدكتور|الدكتوره|الدكتورة|دكتور|دكتوره|دكتورة|الأستاذ|الاستاذ|الأستاذة|الاستاذة|أ\.|د\.|د|ا\.د|أ\.د|المهندس|م\.)\s+/i;
 function cleanNames(raw, outlet) {
   const out = [];
   if (/https?:\/\/|www\./i.test(String(raw || ''))) return out;
@@ -202,6 +202,7 @@ function cleanNames(raw, outlet) {
   const outletN = norm(outlet.name || ''), hostLabel = (outlet.host || '').split('.')[0];
   for (let p of pieces) {
     p = decodeEntities(p).replace(PREFIX, '').replace(PREFIX, '').replace(/^[\s:\-–—.]+|[\s:\-–—.]+$/g, '').replace(/\s+/g, ' ').trim();
+    p = p.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').replace(/[«»"“”„]/g, ' ').replace(/^[\s\-\u2010-\u2015\u0640:.|]+|[\s\-\u2010-\u2015\u0640:.|]+$/g, '').replace(/\s+/g, ' ').trim();
     p = p.replace(/[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, '').replace(/^(?:د|م|أ\.د|ا\.د|Dr|Prof)\.\s*/i, '');
     p = stripPlace(p.replace(HONORIFIC, '').replace(HONORIFIC, '').trim()); p = p.replace(HONORIFIC, '').trim();
     if (!p || /https?:|www\.|@|\d|[<>{}=_#]|[A-Za-z]\.[A-Za-z]{2,}/.test(p)) continue;
@@ -213,6 +214,7 @@ function cleanNames(raw, outlet) {
     if (!isCJK && (toks.length < 2 || toks.length > 5)) continue;
     if (AGENCIES.includes(n) || toks.some(t => AGENCIES.includes(t) && t.length >= 3 && toks.length <= 2)) continue;
     if (JUNK_WORDS.test(p) || JUNK_AR.some(w => (' ' + n + ' ').includes(' ' + w + ' '))) continue;
+    if (/نيوز|يورو|ار تي|سكاي|بي بي سي|سي ان ان/.test(n) || [' مصر ', ' السعوديه ', ' الامارات ', ' الكويت ', ' قطر ', ' البحرين ', ' عمان '].some(w => (' ' + n + ' ').includes(w))) continue;
     if (outletN && (n === outletN || n.includes(outletN) || outletN.includes(n))) continue;
     if (hostLabel && hostLabel.length > 3 && n.replace(/\s/g, '').includes(hostLabel)) continue;
     if (toks.every(t => t.length <= 1)) continue;
@@ -500,7 +502,7 @@ function pickEmail(name, found, ownPage) {
   return best[0].email;
 }
 function newsroomOf(found, host) {
-  const cand = found.filter(f => isGeneric(f.email) && (f.email.endsWith('@' + host) || f.email.split('@')[1].endsWith('.' + host) || host.endsWith(f.email.split('@')[1])));
+  const cand = found.filter(f => NEWSROOM_PREF.includes(local(f.email).replace(/\d+$/, '')) && (f.email.endsWith('@' + host) || f.email.split('@')[1].endsWith('.' + host) || host.endsWith(f.email.split('@')[1])));
   cand.sort((a, b) => { const ia = NEWSROOM_PREF.indexOf(local(a.email).replace(/\d+$/, '')), ib = NEWSROOM_PREF.indexOf(local(b.email).replace(/\d+$/, '')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
   return cand.length ? cand[0].email : '';
 }
@@ -731,11 +733,14 @@ function sanitizeState() {
   let names = 0, mails = 0;
   for (const [k, j] of Object.entries(state.journalists)) {
     const ok = cleanNames(j.name, { name: j.outlet, host: j.host });
-    if (!ok.length || norm(ok[0]) !== norm(j.name)) { delete state.journalists[k]; names++; continue; }
+    if (!ok.length) { delete state.journalists[k]; names++; continue; }
+    if (ok[0] !== j.name) { j.name = ok[0]; names++; }
+    if (j.newsroom && !NEWSROOM_PREF.includes(local(j.newsroom).replace(/\d+$/, ''))) j.newsroom = '';
     if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
   }
+  for (const o of Object.values(state.outlets)) if (o.mail && o.mail.newsroom && !NEWSROOM_PREF.includes(local(o.mail.newsroom).replace(/\d+$/, ''))) { o.mail.newsroom = ''; o.mail.checked = ''; }
   for (const [id, list] of Object.entries(MA.map)) MA.map[id] = (list || []).filter(n => cleanNames(n, { name: '', host: '' }).length);
-  if (names || mails) console.log(`Clean-up: removed ${names} non-person names, cleared ${mails} emails that do not carry the person's name.`);
+  if (names || mails) console.log(`Clean-up: tidied or removed ${names} names, cleared ${mails} emails that do not carry the person's name.`);
 }
 async function run() {
   sanitizeState();
