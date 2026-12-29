@@ -27,7 +27,8 @@ const DB_FILE = 'data/journalist-db.json', MA_FILE = 'data/mention-authors.json'
 const REGION = (process.env.BY_REGION || '').trim();
 const COUNTRY = (process.env.BY_COUNTRY || '').trim();
 const TARGETED = !!(REGION || COUNTRY);
-const MAX_OUTLETS = parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 320 : 100);
+const ENRICH_ONLY = String(process.env.BY_MAX_OUTLETS || '').trim() === '0';
+const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 320 : 100));
 const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
 const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
@@ -611,9 +612,12 @@ async function run() {
   });
 
   // author pages: contact details only from the journalist's own page on that outlet
+  const inScope = j => { const cs = COUNTRY ? COUNTRY.split(',').map(x => x.trim().toLowerCase()) : null; const rs = REGION ? REGION.split(',').map(x => x.trim().toLowerCase()) : null;
+    return cs ? cs.includes((j.country || '').toLowerCase()) : rs ? rs.includes((j.region || '').toLowerCase()) : true; };
   const toEnrich = Object.values(state.journalists)
-    .filter(j => j.authorUrl && j.health >= 1 && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
-    .filter(j => !COUNTRY || j.country === COUNTRY).slice(0, 80);
+    .filter(j => j.authorUrl && (j.health >= 1 || Object.keys(j.covers || {}).length) && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
+    .filter(inScope).sort((a, b) => b.health - a.health).slice(0, ENRICH_ONLY ? 1000 : 300);
+  console.log(`Checking ${toEnrich.length} author pages for published contact details.`);
   await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await withTimeout(enrichAuthor(j), 60000, null); return 1; });
 
   const own = await withTimeout(ownCoverage(), 6 * 60000, { fetched: 0, matched: 0 });
