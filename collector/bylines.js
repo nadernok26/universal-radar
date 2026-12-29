@@ -74,7 +74,7 @@ function sameSite(u, host) { const h = hostOf(u); return h === host || h.endsWit
 
 /* ---------------- health lexicon ---------------- */
 const HEALTH_LATIN = /\b(health|healthcare|medical|medicine|medicines|hospitals?|pharma|pharmaceuticals?|drugs?|drugmakers?|vaccines?|vaccination|diseases?|cancer|diabetes|doctors?|patients?|clinics?|clinical|wellness|virus|viral|outbreak|epidemic|pandemic|surgery|surgeons?|therapy|treatments?|biotech|nutrition|mental health|obesity|cardiac|heart disease|stroke|alzheimer|dementia|hiv|aids|malaria|tuberculosis|antibiotics?|fda|ema|who|nhs|insulin|oncology|biosimilars?|generics?|generic drugs?|pharmacy|pharmacies|pharmacists?|prescriptions?|therapeutics|medications?|medtech|healthtech|medical devices?|pediatric|paediatric|nursing|nurses|sante|santé|medicale?|médicale?|médecins?|hôpital|hopital|médicaments?|medicaments?|vaccins?|maladies?|pharmaceutique|salud|saude|saúde|médicos?|medicos?|hospitales?|medicamentos?|vacunas?|enfermedad|gesundheit|medizin|krankenhaus|arzneimittel|impfung|salute|medicina|farmaci|ospedale)\b/i;
-const HEALTH_AR = [' صحه ', ' الصحه ', 'صحي ', 'صحيه', ' طبي', ' الطب ', 'اطباء', 'طبيب', 'مستشفي', 'دواء', 'الدواء', 'ادويه', 'لقاح', ' مرض ', ' المرض ', 'امراض', 'سرطان',  ' السكري ', 'مرضي السكر', ' علاج', 'مريض', ' مرضي ', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء', 'الكلي', 'القلب', 'الضغط', 'السمنه', 'التغذيه', 'الانسولين', 'مناعه', 'المناعه', 'عدوي', 'اعراض'];
+const HEALTH_AR = [' صحه ', ' الصحه ', 'صحي ', 'صحيه', ' طبي', ' الطب ', 'اطباء', 'طبيب', 'مستشفي', 'دواء', 'الدواء', 'ادويه', 'لقاح', ' مرض ', ' المرض ', 'امراض', 'سرطان',  ' السكري ', 'مرضي السكر', ' علاج', 'مريض', ' مرضي ', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء', 'الكلي', 'القلب', 'الضغط', 'السمنه', 'التغذيه', 'الانسولين', 'مناعه', 'المناعه', 'عدوي', 'اعراض', 'الانفلونزا', 'نزلات البرد', 'الصداع', 'الاسنان', 'المعده', 'الكبد', 'الرئه', 'العظام', 'المفاصل', 'فيتامين', 'الكوليسترول', 'الحمل ', 'الولاده', 'الدوره الشهريه', 'الجهاز الهضمي', 'الشيخوخه', 'متحور', 'كورونا', 'الرعايه الصحيه', 'هيئه الدواء', 'الصيادله', 'الصيدليات'];
 const SPORTS = /\b(sports?|football|soccer|match|matches|league|cup|coach|striker|midfielder|goalkeeper|fifa|uefa|transfer|squad|club|player|players|season|fixture|cricket|tennis|nba|nfl|olympics?|al hilal|al nassr|al ittihad|al ahly|zamalek)\b/i;
 const SPORTS_AR = ['رياضه', 'الرياضه', 'مباراه', 'الدوري', 'منتخب', 'لاعب', 'اللاعب', 'المدرب', 'الزمالك', 'الاهلي', 'كاس', 'بطوله', 'هدف', 'نادي', 'الكره', 'الفيفا', 'كرة القدم'];
 function isSports(t) { if (SPORTS.test(t)) return true; const n = ' ' + norm(t) + ' '; return SPORTS_AR.some(w => n.includes(' ' + w + ' ') || n.includes(' ال' + w + ' ')); }
@@ -90,18 +90,18 @@ const HEALTH_NAV = ['health', 'الصحه', 'صحه', 'صحتك', 'صحه وطب
 
 // an article counts as health when its own headline or section says so (and it is not sport);
 // coming from a health section counts only when the article does not declare another section
+const OTHER_LATIN = /\b(horoscope|zodiac|recipe|fashion|celebrity|election|stocks?|bourse|series|movie|film|concert|album|court|trial of|arrested|police)\b/i;
+const OTHER_AR = ['برج ', 'الابراج', 'توقعات برج', 'طريقه عمل', 'وصفه', 'فستان', 'البورصه', 'الانتخابات', 'مسلسل', 'فيلم', 'الفنان', 'الفنانه', 'حفل', 'الاغنيه', 'اغنيه', 'المتهمين', 'المتهم', 'قضيه', 'ضبط', 'النيابه', 'جنايات', 'الجمارك'];
 function healthOf(title, section, url, via) {
   const t = String(title || ''), sec = String(section || '');
   let path = ''; try { path = decodeURIComponent(new URL(url).pathname); } catch {}
   if (isSports(t) || (sec && isSports(sec)) || /(^|\/)(sports?|riyada|riyadah|kora|football)(\/|$)/i.test(path)) return false;
+  const nt = ' ' + norm(t) + ' ';
+  if (OTHER_LATIN.test(t) || OTHER_AR.some(w => nt.includes(w))) return false;
   if (isHealthText(t)) return true;
   if (sec && (isHealthText(sec) || HEALTH_NAV.includes(norm(sec)))) return true;
   if (HEALTH_PATH.test(path)) return true;
-  if (via !== 'section' || sec) return false;
-  // came from a strong health section and declares no other section: accept unless the headline is clearly another topic
-  const OTHER = /\b(horoscope|zodiac|recipe|fashion|celebrity|football|election|stocks?|bourse)\b/i;
-  const n = ' ' + norm(t) + ' ';
-  return !OTHER.test(t) && !['برج ', 'الابراج', 'توقعات برج', 'طريقه عمل', 'وصفه', 'فستان', 'البورصه', 'الانتخابات'].some(w => n.includes(w));
+  return false;   // a health headline, health section label or health URL is required
 }
 
 /* ---------------- polite fetching ---------------- */
@@ -419,7 +419,7 @@ async function enrichAuthor(j) {
 }
 
 /* ---------------- state ---------------- */
-const STATE_VERSION = 4;
+const STATE_VERSION = 5;
 let state = readJSON(ST_FILE, null);
 if (!state || state.version !== STATE_VERSION) { console.log('Starting a fresh journalist database (rules version ' + STATE_VERSION + ').'); state = { version: STATE_VERSION, outlets: {}, journalists: {}, titleIndex: {}, titleOrder: [], mentionDone: {} }; }
 const MA = (state.journalists && Object.keys(state.journalists).length) ? readJSON(MA_FILE, { updatedAt: null, map: {} }) : { updatedAt: null, map: {} };
@@ -593,8 +593,9 @@ async function debugHosts(hosts) {
 async function run() {
   if (process.env.BY_DEBUG_HOSTS) { await debugHosts(process.env.BY_DEBUG_HOSTS.split(',').map(x => x.trim()).filter(Boolean)); return; }
   let sites = SITES.filter(s => s.website && /^https?:/.test(s.website));
-  if (COUNTRY) sites = sites.filter(s => (s.country || '').toLowerCase() === COUNTRY.toLowerCase());
-  else if (REGION) sites = sites.filter(s => (s.region || '').toLowerCase() === REGION.toLowerCase());
+  const list = v => v.split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
+  if (COUNTRY) { const cs = list(COUNTRY); sites = sites.filter(s => cs.includes((s.country || '').toLowerCase())); }
+  else if (REGION) { const rs = list(REGION); sites = sites.filter(s => rs.includes((s.region || '').toLowerCase())); }
   const seenHosts = new Set();
   sites = sites.filter(s => { const h = hostOf(s.website); if (!h || seenHosts.has(h)) return false; seenHosts.add(h); return true; });
   sites.sort((a, b) => ((state.outlets[hostOf(a.website)] || {}).lastCrawled || '').localeCompare((state.outlets[hostOf(b.website)] || {}).lastCrawled || ''));
