@@ -80,7 +80,8 @@ async function run() {
     const urls = [`https://news.google.com/rss/headlines/section/topic/HEALTH?${q}`, `https://news.google.com/rss/search?q=${encodeURIComponent(terms + ' when:30d')}&${q}`];
     const found = new Map();
     for (const u of urls) {
-      const xml = await get(u); await sleep(1500);
+      let xml = await get(u); await sleep(1500);
+      if (!sources(xml).length) { await sleep(6000); xml = await get(u.replace('hl=' + encodeURIComponent(hl), 'hl=' + encodeURIComponent(hl.includes('-') ? hl : hl + '-' + gl))); await sleep(1500); }
       for (const s of sources(xml)) {
         const host = hostOf(s.url); if (!host || SKIP_HOST.test(host) || SKIP_TLD.test(host)) continue;
         const f = found.get(host) || { name: s.name, url: new URL(s.url).origin, hits: 0 }; f.hits++; found.set(host, f);

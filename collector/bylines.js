@@ -37,7 +37,7 @@ const COUNTRY = (process.env.BY_COUNTRY || '').trim();
 const WORLD = /^(world|worldwide|all|global)$/i.test(REGION);
 const TARGETED = !!(REGION || COUNTRY);
 const ENRICH_ONLY = String(process.env.BY_MAX_OUTLETS || '').trim() === '0';
-const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED && !/^(world|worldwide|all|global)$/i.test((process.env.BY_REGION || '').trim()) ? 320 : 170));
+const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED && !/^(world|worldwide|all|global)$/i.test((process.env.BY_REGION || '').trim()) ? 320 : 400));
 const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
 const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
@@ -175,7 +175,7 @@ async function allowed(url) {
 
 /* ---------------- author extraction ---------------- */
 const AGENCIES = ['reuters', 'afp', 'ap', 'associated press', 'bloomberg', 'xinhua', 'pti', 'ians', 'ani', 'tnn', 'uni', 'wam', 'spa', 'kuna', 'qna', 'bna', 'ona', 'mena', 'petra', 'sana', 'aps', 'efe', 'dpa', 'ansa', 'anadolu', 'aa', 'apa', 'bernama', 'kyodo', 'yonhap', 'cna', 'ips', 'irna', 'reuters health', 'healthday', 'medpage', 'pa media', 'press association', 'rtt news', 'business wire', 'pr newswire', 'globe newswire', 'zawya', 'ا ش ا', 'وكاله', 'وكالات', 'رويترز', 'فرانس برس', 'ا ف ب', 'د ب ا', 'شينخوا', 'الاناضول', 'واس', 'وام', 'كونا', 'قنا', 'بنا'];
-const JUNK_WORDS = /\b(view all|all articles|all posts|more articles|more from|read more|follow|articles|posts|staff|team|desk|editors?|editorial|admin|administrator|newsroom|bureau|services?|agency|agencies|online|digital|web|webdesk|correspondents?|reporters?|contributors?|guest|sponsored|partner|content|studio|brand|marketing|press release|media|news|newsdesk|report|writer|anonymous|unknown|author|edited|compiled|updated|published|copyright|photo|photos|video|wire|feeds?|rss|syndicat\w*|tribune|times|daily|gazette|post|journal|magazine|herald|express|network|channel|tv|radio|online|portal|group|limited|ltd|inc|corp|foundation|ministry|government)\b/i;
+const JUNK_WORDS = /\b(undefined|null|unknown|redazione|redaktion|redaction|rédaction|redaccion|redacción|redacao|redação|zeitung|nachrichten|presse|agentur|quotidiano|giornale|gazzetta|periodico|periódico|diario|diário|equipe|équipe|view all|all articles|all posts|more articles|more from|read more|follow|articles|posts|staff|team|desk|editors?|editorial|admin|administrator|newsroom|bureau|services?|agency|agencies|online|digital|web|webdesk|correspondents?|reporters?|contributors?|guest|sponsored|partner|content|studio|brand|marketing|press release|media|news|newsdesk|report|writer|anonymous|unknown|author|edited|compiled|updated|published|copyright|photo|photos|video|wire|feeds?|rss|syndicat\w*|tribune|times|daily|gazette|post|journal|magazine|herald|express|network|channel|tv|radio|online|portal|group|limited|ltd|inc|corp|foundation|ministry|government)\b/i;
 const JUNK_AR = ['نيوز', 'تايمز', 'بوست', 'نت', 'الاخباريه', 'الاخباري', 'مقالات', 'الكاتب', 'الكتاب', 'جميع', 'عرض', 'المزيد', 'محرر', 'المحرر', 'التحرير', 'فريق', 'قسم', 'اخبار', 'الاخبار', 'بوابه', 'موقع', 'مصادر', 'خاص', 'متابعات', 'اداره', 'الاداره', 'وكاله', 'وكالات', 'صحيفه', 'جريده', 'مجله', 'قناه', 'شبكه', 'مكتب', 'مراسل', 'مراسلنا', 'مندوب', 'وحده', 'ديسك', 'اونلاين', 'الكتروني', 'رسمي', 'بيان', 'الوزاره', 'وزاره', 'هيئه', 'مستشفي'];
 const PREFIX = /^(by|written by|reported by|story by|words by|text by|posted by|par|por|von|di|door|av|af|بواسطة|بواسطه|بقلم|كتب|كتبت|كتب ـ|كتبت ـ|اعداد|إعداد|تقرير|حوار|متابعة|ترجمة|تحرير|مراسل|from|with)\s*[:\-–—]?\s*/i;
 function titleCase(s) { return s.replace(/\S+/g, w => w[0].toUpperCase() + w.slice(1).toLowerCase()); }
@@ -492,7 +492,8 @@ function ctxHasName(name, ctx) { const n = norm(name); if (!n || !ctx) return fa
 function pickEmail(name, found, ownPage) {
   const personal = found.filter(f => !isGeneric(f.email));
   const scored = personal.map(f => ({ ...f, s: localScore(name, f.email) + (ctxHasName(name, f.ctx) ? 2 : 0) }));
-  const need = ownPage ? 1 : 3;          // on shared pages (staff lists, articles) need name next to the address AND a matching address, or a very strong address match
+  const need = ownPage ? 1 : 3;
+  for (const f of scored) if (localScore(name, f.email) < 1) f.s = Math.min(f.s, ownPage ? 0 : 2);   // the address itself must carry the person's name          // on shared pages (staff lists, articles) need name next to the address AND a matching address, or a very strong address match
   const best = scored.filter(f => f.s >= need).sort((a, b) => b.s - a.s);
   if (!best.length) return '';
   if (best.length > 1 && best[0].s === best[1].s) return '';   // ambiguous: never guess
@@ -725,7 +726,19 @@ async function debugHosts(hosts) {
     }
   }
 }
+// re-apply the current rules to everything already stored, so improvements also clean old records
+function sanitizeState() {
+  let names = 0, mails = 0;
+  for (const [k, j] of Object.entries(state.journalists)) {
+    const ok = cleanNames(j.name, { name: j.outlet, host: j.host });
+    if (!ok.length || norm(ok[0]) !== norm(j.name)) { delete state.journalists[k]; names++; continue; }
+    if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
+  }
+  for (const [id, list] of Object.entries(MA.map)) MA.map[id] = (list || []).filter(n => cleanNames(n, { name: '', host: '' }).length);
+  if (names || mails) console.log(`Clean-up: removed ${names} non-person names, cleared ${mails} emails that do not carry the person's name.`);
+}
 async function run() {
+  sanitizeState();
   if (process.env.BY_DEBUG_HOSTS) { await debugHosts(process.env.BY_DEBUG_HOSTS.split(',').map(x => x.trim()).filter(Boolean)); return; }
   let sites = SITES.filter(s => s.website && /^https?:/.test(s.website));
   const list = v => v.split(',').map(x => x.trim().toLowerCase()).filter(Boolean);
