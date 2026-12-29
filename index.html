@@ -600,7 +600,7 @@ function renderCompetitorMoves(){
     .sort((a,b)=>new Date(b.publishedAt)-new Date(a.publishedAt));
   if(!moves.length){ box.replaceChildren(el('div',{style:'padding:16px 2px;color:var(--muted)'},'No notable competitor moves in the last 14 days.')); return; }
   const byEnt={}; moves.forEach(m=>byEnt[m.entity]=(byEnt[m.entity]||0)+1);
-  const chips=el('div',{class:'chips',style:'margin-bottom:12px'}, ...Object.entries(byEnt).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([e,c])=>el('span',{class:'pill theme'},e+' · '+c)));
+  const chips=el('div',{class:'chips',style:'margin-bottom:12px'}, ...Object.entries(byEnt).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([e])=>el('span',{class:'pill theme'},e)));
   const list=el('div',{}, ...moves.slice(0,6).map(i=>{ const th=(themesOf(i)||[]).filter(t=>moveThemes.includes(t));
     return el('div',{style:'padding:9px 0;border-top:1px solid var(--line)'},
       el('div',{class:'small muted'}, i.entity+' · '+(i.source||'Web')+' · '+fmtDate(i.publishedAt)+' · '+th.join(', ')),
