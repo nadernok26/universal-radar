@@ -18,6 +18,10 @@ on:
         description: 'Max outlets this run'
         required: false
         default: ''
+      debug_hosts:
+        description: 'Diagnostics only: comma-separated hosts to inspect (no database changes)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -43,6 +47,7 @@ jobs:
           BY_REGION: ${{ inputs.region }}
           BY_COUNTRY: ${{ inputs.country }}
           BY_MAX_OUTLETS: ${{ inputs.max_outlets }}
+          BY_DEBUG_HOSTS: ${{ inputs.debug_hosts }}
       - name: Commit database
         run: |
           git config user.name "radar-bot"

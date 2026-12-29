@@ -59,8 +59,11 @@ function absUrl(href, base) { try { const u = new URL(decodeEntities(href), base
 function sameSite(u, host) { const h = hostOf(u); return h === host || h.endsWith('.' + host) || host.endsWith('.' + h); }
 
 /* ---------------- health lexicon ---------------- */
-const HEALTH_LATIN = /\b(health|healthcare|medical|medicine|medicines|hospitals?|pharma|pharmaceuticals?|drugs?|drugmakers?|vaccines?|vaccination|diseases?|cancer|diabetes|doctors?|patients?|clinics?|clinical|wellness|virus|viral|outbreak|epidemic|pandemic|surgery|surgeons?|therapy|treatments?|biotech|nutrition|mental health|obesity|cardiac|heart disease|stroke|alzheimer|dementia|hiv|aids|malaria|tuberculosis|antibiotics?|fda|ema|who|nhs|insulin|oncology|pediatric|paediatric|nursing|nurses|sante|santé|medicale?|médicale?|médecins?|hôpital|hopital|médicaments?|medicaments?|vaccins?|maladies?|pharmaceutique|salud|saude|saúde|médicos?|medicos?|hospitales?|medicamentos?|vacunas?|enfermedad|gesundheit|medizin|krankenhaus|arzneimittel|impfung|salute|medicina|farmaci|ospedale)\b/i;
-const HEALTH_AR = ['صحه', 'الصحه', 'صحي', 'طبي', 'الطب ', 'اطباء', 'طبيب', 'مستشفي', 'مستشفيات', 'دواء', 'الدواء', 'ادويه', 'الادويه', 'لقاح', 'مرض', 'امراض', 'سرطان', 'السكري', 'علاج', 'مريض', 'مرضي', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء'];
+const HEALTH_LATIN = /\b(health|healthcare|medical|medicine|medicines|hospitals?|pharma|pharmaceuticals?|drugs?|drugmakers?|vaccines?|vaccination|diseases?|cancer|diabetes|doctors?|patients?|clinics?|clinical|wellness|virus|viral|outbreak|epidemic|pandemic|surgery|surgeons?|therapy|treatments?|biotech|nutrition|mental health|obesity|cardiac|heart disease|stroke|alzheimer|dementia|hiv|aids|malaria|tuberculosis|antibiotics?|fda|ema|who|nhs|insulin|oncology|biosimilars?|generics?|generic drugs?|pharmacy|pharmacies|pharmacists?|prescriptions?|therapeutics|medications?|medtech|healthtech|medical devices?|pediatric|paediatric|nursing|nurses|sante|santé|medicale?|médicale?|médecins?|hôpital|hopital|médicaments?|medicaments?|vaccins?|maladies?|pharmaceutique|salud|saude|saúde|médicos?|medicos?|hospitales?|medicamentos?|vacunas?|enfermedad|gesundheit|medizin|krankenhaus|arzneimittel|impfung|salute|medicina|farmaci|ospedale)\b/i;
+const HEALTH_AR = [' صحه ', ' الصحه ', 'صحي ', 'صحيه', ' طبي', ' الطب ', 'اطباء', 'طبيب', 'مستشفي', 'دواء', 'الدواء', 'ادويه', 'لقاح', ' مرض ', ' المرض ', 'امراض', 'سرطان', 'السكري', 'السكر ', ' علاج', 'مريض', ' مرضي ', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء', 'الكلي', 'القلب', 'الضغط', 'السمنه', 'التغذيه', 'الانسولين', 'مناعه', 'المناعه', 'عدوي', 'اعراض'];
+const SPORTS = /\b(sports?|football|soccer|match|matches|league|cup|coach|striker|midfielder|goalkeeper|fifa|uefa|transfer|squad|club|player|players|season|fixture|cricket|tennis|nba|nfl|olympics?|al hilal|al nassr|al ittihad|al ahly|zamalek)\b/i;
+const SPORTS_AR = ['رياضه', 'الرياضه', 'مباراه', 'الدوري', 'منتخب', 'لاعب', 'اللاعب', 'المدرب', 'الزمالك', 'الاهلي', 'كاس', 'بطوله', 'هدف', 'نادي', 'الكره', 'الفيفا', 'كرة القدم'];
+function isSports(t) { if (SPORTS.test(t)) return true; const n = ' ' + norm(t) + ' '; return SPORTS_AR.some(w => n.includes(' ' + w + ' ') || n.includes(' ال' + w + ' ')); }
 const HEALTH_OTHER = ['健康', '医疗', '医院', '药品', '医药', '疫苗', '疾病', '癌症', 'स्वास्थ्य', 'दवा', 'अस्पताल', 'चिकित्सा', 'बीमारी', 'वैक्सीन'];
 function isHealthText(t) {
   if (!t) return false;
@@ -70,6 +73,18 @@ function isHealthText(t) {
 }
 const HEALTH_PATH = /(^|[\/_.-])(health|healthcare|sante|salud|saude|gesundheit|salute|medical|medicine|wellness|pharma|sehha|seha|sahha|tibb|health-news|health-and-wellness|lifestyle\/health)([\/_.-]|$)/i;
 const HEALTH_NAV = ['health', 'الصحه', 'صحه', 'صحتك', 'صحه وطب', 'طب وصحه', 'صحه وجمال', 'الصحه والجمال', 'health wellness', 'health and wellness', 'medicine', 'wellness', 'sante', 'salud', 'saude', 'gesundheit', 'salute', 'healthcare', 'pharma', '健康', 'स्वास्थ्य'];
+
+// an article counts as health when its own headline or section says so (and it is not sport);
+// coming from a health section counts only when the article does not declare another section
+function healthOf(title, section, url, via) {
+  const t = String(title || ''), sec = String(section || '');
+  let path = ''; try { path = decodeURIComponent(new URL(url).pathname); } catch {}
+  if (isSports(t) || (sec && isSports(sec)) || /(^|\/)(sports?|riyada|riyadah|kora|football)(\/|$)/i.test(path)) return false;
+  if (isHealthText(t)) return true;
+  if (sec && (isHealthText(sec) || HEALTH_NAV.includes(norm(sec)))) return true;
+  if (HEALTH_PATH.test(path)) return true;
+  return via === 'section' && !sec;
+}
 
 /* ---------------- polite fetching ---------------- */
 const hostQueue = new Map();
@@ -133,6 +148,19 @@ const JUNK_AR = ['محرر', 'المحرر', 'التحرير', 'فريق', 'قس
 const PREFIX = /^(by|written by|reported by|story by|words by|text by|par|por|von|di|door|av|af|بقلم|كتب|كتبت|كتب ـ|كتبت ـ|اعداد|إعداد|تقرير|حوار|متابعة|ترجمة|تحرير|مراسل|from|with)\s*[:\-–—]?\s*/i;
 function titleCase(s) { return s.replace(/\S+/g, w => w[0].toUpperCase() + w.slice(1).toLowerCase()); }
 
+const PLACES = ['القاهره','الجيزه','الاسكندريه','الدقهليه','الشرقيه','القليوبيه','كفر الشيخ','الغربيه','المنوفيه','البحيره','الاسماعيليه','بورسعيد','بور سعيد','السويس','دمياط','الفيوم','بني سويف','المنيا','اسيوط','سوهاج','قنا','الاقصر','اسوان','البحر الاحمر','الوادي الجديد','مطروح','مرسي مطروح','شمال سيناء','جنوب سيناء','سيناء','العريش','طنطا','المنصوره','الزقازيق','بنها','شبين الكوم','دمنهور','دبي','ابوظبي','ابو ظبي','الشارقه','عجمان','الرياض','جده','الدمام','مكه','المدينه','الدوحه','الكويت','المنامه','مسقط','عمان','بيروت','دمشق','بغداد','الخرطوم','تونس','الجزائر','الرباط','طرابلس','غزه','القدس','رام الله','واشنطن','لندن','باريس','جنيف','نيويورك','cairo','giza','alexandria','dubai','abu dhabi','sharjah','riyadh','jeddah','doha','kuwait','manama','muscat','amman','beirut','london','washington','new york','geneva','paris'];
+function stripPlace(p) {
+  if (/[:：]/.test(p)) p = p.split(/[:：]/).pop().trim();
+  let n = norm(p), changed = true;
+  while (changed) {
+    changed = false;
+    for (const pl of PLACES) {
+      if (n === pl) return '';
+      if (n.startsWith(pl + ' ')) { const words = pl.split(' ').length; p = p.split(/\s+/).slice(words).join(' '); n = norm(p); changed = true; break; }
+    }
+  }
+  return p;
+}
 const HONORIFIC = /^(dr|dr\.|prof|prof\.|professor|mr|mr\.|mrs|mrs\.|ms|ms\.|eng|eng\.|الدكتور|الدكتوره|دكتور|دكتوره|د\.|د|ا\.د|أ\.د|المهندس|م\.)\s+/i;
 function cleanNames(raw, outlet) {
   const out = [];
@@ -142,7 +170,7 @@ function cleanNames(raw, outlet) {
   const outletN = norm(outlet.name || ''), hostLabel = (outlet.host || '').split('.')[0];
   for (let p of pieces) {
     p = decodeEntities(p).replace(PREFIX, '').replace(PREFIX, '').replace(/^[\s:\-–—.]+|[\s:\-–—.]+$/g, '').replace(/\s+/g, ' ').trim();
-    p = p.replace(HONORIFIC, '').replace(HONORIFIC, '').trim();
+    p = stripPlace(p.replace(HONORIFIC, '').replace(HONORIFIC, '').trim()); p = p.replace(HONORIFIC, '').trim();
     if (!p || /https?:|www\.|@|\d|[<>{}=_#]|[A-Za-z]\.[A-Za-z]{2,}/.test(p)) continue;
     const isCJK = /^[\u4e00-\u9fff]{2,4}$/.test(p.replace(/\s/g, ''));
     if ((!isCJK && p.length < 4) || p.length > 42) continue;
@@ -431,9 +459,10 @@ async function crawlOutlet(site) {
           log.read++;
           const x = extractArticle(r.body, r.url || c.url, outlet);
           art = { ...art, url: r.url || c.url, title: x.title || art.title, date: x.date || art.date, authors: x.authors.length ? x.authors : art.authors, authorUrl: x.authorUrl,
-            health: c.health || isHealthText([x.title, x.section, x.keywords].join(' ')) };
+            health: healthOf(x.title || art.title, x.section, r.url || c.url, c.via) };
         }
       }
+      if (art.health === true && c.via !== 'fetched') art.health = art.health && healthOf(art.title, '', art.url, c.via);
       if (!art.authors.length) continue;
       log.withAuthor++;
       const keys = art.authors.map(a => { const j = record(a, outlet, art, { authorUrl: art.authors.length === 1 ? art.authorUrl : '' }); people.add(j.id); return jKey(a, host); });
@@ -453,6 +482,7 @@ async function crawlOutlet(site) {
 function bingTarget(link) {
   try { const u = new URL(link); if (!/bing\.com$/.test(u.hostname)) return ''; const t = u.searchParams.get('url'); return t && /^https?:/.test(t) ? t : ''; } catch { return ''; }
 }
+function prettyHost(h) { const b = h.replace(/\.(com|net|org|news|info|co|gov|edu)(\.[a-z]{2})?$|\.[a-z]{2}$/i, ''); return b.split('.').pop().replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase()); }
 function siteForHost(host) { return SITES.find(s => hostOf(s.website) === host); }
 async function ownCoverage() {
   const items = (MENTIONS.items || []).slice().sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''));
@@ -477,7 +507,8 @@ async function ownCoverage() {
     if (!(await allowed(target))) continue;
     const host = hostOf(target);
     const site = siteForHost(host);
-    const outlet = { name: site?.name || m.source || host, host, country: site?.country || '', region: site?.region || '' };
+    const src = (m.source && !/^web$/i.test(m.source)) ? m.source : '';
+    const outlet = { name: site?.name || src || prettyHost(host), host, country: site?.country || '', region: site?.region || '' };
     const r = await politeFetch(target); fetched++;
     if (!r.ok) continue;
     const x = extractArticle(r.body, r.url || target, outlet);
@@ -498,7 +529,29 @@ async function pool(list, n, fn) {
   await Promise.all(Array.from({ length: n }, async () => { while (i < list.length && !outOfTime()) { const k = i++; out[k] = await fn(list[k]); } }));
   return out.filter(Boolean);
 }
+async function debugHosts(hosts) {
+  for (const host of hosts) {
+    const site = SITES.find(s => hostOf(s.website) === host) || { name: host, website: 'https://' + host };
+    const outlet = { name: site.name, host };
+    const feeds = feedsForHost(host); console.log(`\n=== DEBUG ${host} feeds: ${feeds.join(' ')}`);
+    const items = await feedHealth(feeds, host, outlet).catch(() => []);
+    let urls = items.map(i => i.url);
+    if (!urls.length) for (const f of feeds.slice(0, 1)) { const r = await politeFetch(f, { accept: '*/*' }); if (r.ok) urls = [...r.body.matchAll(/<link>\s*(?:<!\[CDATA\[)?([^<\]]+)/gi)].map(m => m[1].trim()).filter(u => sameSite(u, host)).slice(1, 3); }
+    for (const u of urls.slice(0, 2)) {
+      const r = await politeFetch(u); console.log(`--- ${u} -> ${r.status} ${r.ok ? r.body.length + ' bytes' : ''}`);
+      if (!r.ok) continue;
+      const x = extractArticle(r.body, u, outlet); console.log('extracted:', JSON.stringify({ title: x.title, authors: x.authors, section: x.section, authorUrl: x.authorUrl }));
+      console.log('ld+json types:', [...r.body.matchAll(/"@type"\s*:\s*"([^"]+)"/g)].map(m => m[1]).slice(0, 12).join(','));
+      console.log('author-ish meta:', (r.body.match(/<meta[^>]*(author|creator)[^>]*>/gi) || []).slice(0, 5).join(' '));
+      const plain = r.body.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
+      for (const kw of ['كتب', 'كتبت', 'بقلم', 'author', 'writer', 'byline', 'editor']) {
+        const i = plain.indexOf(kw); if (i >= 0) console.log(`near "${kw}":`, plain.slice(Math.max(0, i - 220), i + 260).replace(/\s+/g, ' '));
+      }
+    }
+  }
+}
 async function run() {
+  if (process.env.BY_DEBUG_HOSTS) { await debugHosts(process.env.BY_DEBUG_HOSTS.split(',').map(x => x.trim()).filter(Boolean)); return; }
   let sites = SITES.filter(s => s.website && /^https?:/.test(s.website));
   if (COUNTRY) sites = sites.filter(s => (s.country || '').toLowerCase() === COUNTRY.toLowerCase());
   else if (REGION) sites = sites.filter(s => (s.region || '').toLowerCase() === REGION.toLowerCase());

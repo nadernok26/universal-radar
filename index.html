@@ -328,17 +328,27 @@
         <input id="cFile" type="file" accept=".csv,text/csv" hidden>
       </div>
     </div>
-    <div class="panel" id="aiPanel" style="margin:12px 0">
-      <div class="ph"><h2>✨ AI-build journalist list</h2><span class="meta">health · medical · pharma reporters</span></div>
-      <div class="row" style="align-items:flex-end;gap:10px">
-        <label class="small">Region<br><select id="aiRegion" style="min-width:210px"></select></label>
-        <label class="small">Country<br><select id="aiCountry" style="min-width:190px"></select></label>
-        <label class="small">How many<br><select id="aiCount"><option>10</option><option selected>15</option><option>25</option><option>40</option></select></label>
-        <button class="btn primary" id="aiFind">✨ Find journalists</button>
+    <div class="panel" id="finderPanel" style="margin:12px 0">
+      <div class="ph"><h2>🔎 Journalist finder</h2><span class="meta" id="fdMeta">health · medical · pharma reporters, from real bylines</span></div>
+      <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap">
+        <label class="small">Region<br><select id="fdRegion" style="min-width:150px"></select></label>
+        <label class="small">Country<br><select id="fdCountry" style="min-width:190px"></select></label>
+        <label class="small">Health articles<br><select id="fdMin"><option value="1">1 or more</option><option value="2" selected>2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select></label>
+        <label class="small" style="flex:1;min-width:170px">Search<br><input id="fdQ" type="text" placeholder="Name or outlet" style="width:100%"></label>
+        <label class="small" style="display:flex;align-items:center;gap:6px;padding-bottom:7px"><input type="checkbox" id="fdCovers"> Covers your brand / competitors</label>
       </div>
-      <div class="small muted" style="margin-top:10px">Searches the web for real, publicly bylined reporters. Each one is checked against their own byline page (or a Google-backed source) before it's added, and an email appears only when it's published on their byline. Usually takes 1–4 minutes.</div>
-      <div class="small" id="aiStatus" style="margin-top:8px"></div>
+      <div class="row" style="justify-content:space-between;align-items:center;margin-top:10px;gap:8px;flex-wrap:wrap">
+        <div class="small muted" id="fdStatus">Loading the journalist database…</div>
+        <div class="row" style="margin:0;gap:8px">
+          <button class="btn sm" id="fdScan">🔄 Scan this country now</button>
+          <button class="btn sm" id="fdCsv">↓ CSV</button>
+          <button class="btn primary sm" id="fdAddSel" disabled>+ Add selected to Contacts</button>
+        </div>
+      </div>
+      <div id="fdTable" style="margin-top:10px"></div>
+      <div class="small muted" style="margin-top:10px">How this works: every 6 hours Universal Radar reads the health sections, news sitemaps and feeds of 1,800 news sites and records who wrote each health article, from the author details the site itself publishes. News agencies, desks and outlet names are filtered out. An email or X/LinkedIn profile appears only when it is printed on the journalist’s own author page on that outlet. No AI is used.</div>
     </div>
+    <h2 class="small muted" style="margin:18px 0 8px;text-transform:uppercase;letter-spacing:.06em">Your contacts</h2>
     <div class="row" style="justify-content:space-between;margin:0 0 8px">
       <div class="note" style="margin:0">Stored in <b>this browser</b>. Columns auto-detect from your media-DB CSV (Meltwater, Cision, Muck Rack…).</div>
       <label class="small">Country <select id="cCountry"><option value="">All countries</option></select></label>
@@ -553,6 +563,9 @@ async function load(){
   if(!rep) rep = await fetchJSON('./data/reports.json'+bust());
   if(!hl) hl = await fetchJSON('./data/feed-health.json'+bust());
   if(d) DATA = d;
+  let ma = rp ? await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/mention-authors.json?t=${Date.now()}`) : null;
+  if(!ma) ma = await fetchJSON('./data/mention-authors.json'+bust());
+  if(ma&&ma.map) (DATA.items||[]).forEach(i=>{ const a=ma.map[i.id]; if(!i.author&&a&&a.length) i.author=a.join(', '); });
   if(rep) REPORTS = rep;
   if(hl) HEALTH = hl;
   $('brand').textContent=DATA.title||CFG.title||'Universal Radar';
@@ -1205,16 +1218,16 @@ function loadContacts(){ try{ CONTACTS=JSON.parse(localStorage.getItem(CKEY)||'[
 function saveContacts(){ try{ localStorage.setItem(CKEY,JSON.stringify(CONTACTS)); }catch(_){} }
 function renderContacts(){
   const box=$('contacts');
-  const ap=$('aiPanel'); if(ap) ap.style.display=cType==='journalist'?'':'none';
+  const fp=$('finderPanel'); if(fp) fp.style.display=cType==='journalist'?'':'none';
   refreshCountryFilter();
   const cf=($('cCountry')||{}).value||'';
   const list=CONTACTS.filter(c=>c.type===cType && (!cf || (c.country||'')===cf));
-  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No '+(cType==='journal'?'journals':'journalists')+(cf?' for '+cf:'')+' yet — use ✨ AI-build, import a CSV or add one.')); return; }
+  if(!list.length){ box.replaceChildren(el('div',{class:'empty'},'No '+(cType==='journal'?'journals':'journalists')+(cf?' for '+cf:'')+' yet — add from the finder above, import a CSV or add one.')); return; }
   const head=el('tr',{},...COLS.map(c=>el('th',{},c==='outlet'&&cType==='journal'?'outlet / website':c)),el('th',{},''));
   const rows=list.map(r=>{ const idx=CONTACTS.indexOf(r); return el('tr',{},
     ...COLS.map(c=>el('td',{},el('div',{contenteditable:'true',oninput:e=>{ CONTACTS[idx][c]=e.target.textContent; saveContacts(); }},r[c]||''),
-      (c==='name'&&r.sourceUrl)?el('div',{class:'small'},el('a',{href:r.sourceUrl,target:'_blank',rel:'noopener'},'🔗 '+(r.verified==='byline page'?'byline':'source')),r.src==='ai'?el('span',{class:'muted'},' · AI-found'):''):'')),
-    el('td',{},el('button',{class:'btn sm',onclick:()=>{ if(CONTACTS[idx].aiId) dismissAI(CONTACTS[idx].aiId); CONTACTS.splice(idx,1); saveContacts(); renderContacts(); renderMatrix(); }},'✕'))); });
+      (c==='name'&&r.sourceUrl)?el('div',{class:'small'},el('a',{href:r.sourceUrl,target:'_blank',rel:'noopener'},'🔗 '+(r.verified==='byline page'?'profile':'article')),r.src==='bylines'?el('span',{class:'muted'},' · from finder'):''):'')),
+    el('td',{},el('button',{class:'btn sm',onclick:()=>{ CONTACTS.splice(idx,1); saveContacts(); renderContacts(); renderMatrix(); }},'✕'))); });
   box.replaceChildren(el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...rows))));
 }
 function parseCSV(text){
@@ -1244,93 +1257,124 @@ $('cAdd').addEventListener('click',()=>{ CONTACTS.unshift({id:'c_'+Math.random()
 $('cExport').addEventListener('click',()=>downloadBlob('universal-radar-'+cType+'s.csv',toCSV(CONTACTS.filter(c=>c.type===cType)),'text/csv'));
 $('cTemplate').addEventListener('click',()=>downloadBlob('contacts-template.csv',toCSV([{name:'Jane Doe',outlet:'Example Daily',country:'Egypt',email:'',phone:'',notes:'Health reporter'}]),'text/csv'));
 
-/* ---------- AI JOURNALIST FINDER ---------- */
-const REGIONS={
- 'Middle East & North Africa':['Egypt','Saudi Arabia','United Arab Emirates','Kuwait','Qatar','Bahrain','Oman','Jordan','Lebanon','Iraq','Syria','Palestine','Yemen','Libya','Tunisia','Algeria','Morocco','Sudan','Iran','Israel','Turkey'],
- 'Sub-Saharan Africa':['Nigeria','Kenya','South Africa','Ghana','Ethiopia','Tanzania','Uganda','Rwanda','Senegal','Ivory Coast','Cameroon','Zambia','Zimbabwe','Angola','Mozambique','Botswana','Namibia'],
- 'Europe':['United Kingdom','Ireland','France','Germany','Italy','Spain','Portugal','Netherlands','Belgium','Switzerland','Austria','Sweden','Norway','Denmark','Finland','Poland','Czech Republic','Hungary','Romania','Greece','Ukraine','Russia'],
- 'North America':['United States','Canada','Mexico'],
- 'Latin America':['Brazil','Argentina','Chile','Colombia','Peru','Ecuador','Venezuela','Uruguay','Paraguay','Bolivia','Costa Rica','Panama','Guatemala','Dominican Republic','Cuba'],
- 'South Asia':['India','Pakistan','Bangladesh','Sri Lanka','Nepal','Afghanistan'],
- 'East & Southeast Asia':['China','Japan','South Korea','Taiwan','Hong Kong','Singapore','Malaysia','Indonesia','Philippines','Thailand','Vietnam'],
- 'Central Asia':['Kazakhstan','Uzbekistan','Azerbaijan','Georgia','Armenia'],
- 'Oceania':['Australia','New Zealand']
-};
-const AIDKEY='ur_ai_dismissed';
-function dismissAI(id){ try{ const d=JSON.parse(localStorage.getItem(AIDKEY)||'[]'); if(!d.includes(id)){ d.push(id); localStorage.setItem(AIDKEY,JSON.stringify(d)); } }catch(_){} }
-function refreshCountryFilter(){
-  const sel=$('cCountry'); if(!sel) return; const cur=sel.value;
-  const cs=[...new Set(CONTACTS.filter(c=>c.type===cType).map(c=>(c.country||'').trim()).filter(Boolean))].sort();
-  sel.replaceChildren(el('option',{value:''},'All countries'),...cs.map(c=>el('option',{value:c},c)));
-  sel.value=cs.includes(cur)?cur:'';
+/* ---------- JOURNALIST FINDER (bylines, no AI) ---------- */
+let JDB=null, fdShown=60; const fdSel=new Set();
+async function loadJDB(force){
+  if(JDB&&!force) return JDB;
+  const rp=repoParts(); let d=null; const tok=localStorage.getItem(GHKEY);
+  if(rp&&tok&&force){ try{ const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/contents/data/journalist-db.json?ref=main`,{headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github.raw+json'},cache:'no-store'}); if(r.ok) d=await r.json(); }catch(_){} }
+  if(!d&&rp) d=await fetchJSON(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/journalist-db.json?t=${Date.now()}`);
+  if(!d) d=await fetchJSON('./data/journalist-db.json'+bust());
+  JDB=d||{journalists:[],regions:{},byCountry:{},stats:{}};
+  return JDB;
 }
-function fillAIPickers(){
-  const r=$('aiRegion'), c=$('aiCountry'); if(!r||!c) return;
-  r.replaceChildren(...Object.keys(REGIONS).map(k=>el('option',{value:k},k)));
-  const fillC=()=>{ c.replaceChildren(el('option',{value:''},'All countries in region'),...REGIONS[r.value].map(x=>el('option',{value:x},x))); };
-  r.addEventListener('change',fillC); fillC();
-  if(REGIONS['Middle East & North Africa']){ r.value='Middle East & North Africa'; fillC(); c.value='Egypt'; }
+function fdRegions(){
+  const r=Object.assign({}, (JDB&&JDB.regions)||{});
+  return Object.keys(r).length?r:{'Egypt':['Egypt']};
 }
-function mergeAIJournalists(data){
-  if(!data||!Array.isArray(data.items)) return 0;
-  let dismissed=[]; try{ dismissed=JSON.parse(localStorage.getItem(AIDKEY)||'[]'); }catch(_){}
-  const key=c=>norm((c.name||'')+'|'+(c.outlet||''));
-  const have=new Set(CONTACTS.map(key)); const haveId=new Set(CONTACTS.map(c=>c.aiId).filter(Boolean));
-  let added=0;
-  data.items.forEach(j=>{
-    if(dismissed.includes(j.id)||haveId.has(j.id)||have.has(key(j))) return;
-    CONTACTS.push({id:'c_'+Math.random().toString(36).slice(2,9),aiId:j.id,src:'ai',type:'journalist',
-      name:j.nameNative&&j.nameNative!==j.name?j.name+' ('+j.nameNative+')':j.name,
-      outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:'',
-      notes:[j.beat,j.notes].filter(Boolean).join(' — '),sourceUrl:j.sourceUrl||'',verified:j.verified||''});
-    added++;
+function fillFinderPickers(){
+  const R=fdRegions(), rs=$('fdRegion'), cs=$('fdCountry'); if(!rs) return;
+  const curR=rs.value, curC=cs.value;
+  rs.replaceChildren(el('option',{value:''},'All regions'),...Object.keys(R).sort().map(k=>el('option',{value:k},k)));
+  rs.value=R[curR]?curR:(R['Egypt']?'Egypt':'');
+  const fillC=()=>{ const list=rs.value?R[rs.value]:[...new Set(Object.values(R).flat())].sort();
+    cs.replaceChildren(el('option',{value:''},rs.value?'All countries in region':'All countries'),...list.map(x=>el('option',{value:x},x))); };
+  fillC();
+  if(curC&&[...cs.options].some(o=>o.value===curC)) cs.value=curC; else if(rs.value==='Egypt') cs.value='Egypt';
+  rs.onchange=()=>{ fillC(); fdShown=60; renderFinder(); };
+}
+function inContacts(j){ const k=norm(j.name+'|'+j.outlet); return CONTACTS.some(c=>c.jid===j.id||norm((c.name||'')+'|'+(c.outlet||''))===k); }
+function finderRows(){
+  const R=fdRegions(), reg=$('fdRegion').value, ctry=$('fdCountry').value, min=+$('fdMin').value||1, q=norm($('fdQ').value||''), cov=$('fdCovers').checked;
+  const inReg=reg?new Set(R[reg]||[]):null;
+  return ((JDB&&JDB.journalists)||[]).filter(j=>
+    (ctry?j.country===ctry:(!inReg||inReg.has(j.country))) &&
+    (cov ? Object.keys(j.covers||{}).length>0 : (j.health||0)>=min) &&
+    (!q || norm(j.name+' '+j.outlet).includes(q)));
+}
+function ago(iso){ if(!iso) return 'never'; const h=(Date.now()-Date.parse(iso))/36e5; return h<1?'under an hour ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'; }
+function renderFinder(){
+  const box=$('fdTable'); if(!box||!JDB) return;
+  const rows=finderRows(); const ctry=$('fdCountry').value, reg=$('fdRegion').value, place=ctry||reg||'all regions';
+  const bc=(JDB.byCountry||{})[ctry]; const st=JDB.stats||{};
+  const total=(JDB.journalists||[]).length;
+  $('fdMeta').textContent=total+' journalists · '+(st.outletsCrawled||0)+' of '+(st.outletsKnown||0)+' outlets read · no AI';
+  $('fdStatus').textContent = rows.length+' journalist'+(rows.length===1?'':'s')+' in '+place+
+    (ctry ? (bc ? ' · '+bc.crawled+' outlets read here, last '+ago(bc.lastCrawled) : ' · not scanned yet — click “Scan this country now”') : '')+
+    (JDB.updatedAt?' · database updated '+ago(JDB.updatedAt):'');
+  $('fdScan').textContent=ctry?'🔄 Scan '+ctry+' now':(reg?'🔄 Scan '+reg+' now':'🔄 Scan now');
+  if(!rows.length){ box.replaceChildren(el('div',{class:'empty'}, total?'No journalists match these filters yet. Try “1 or more” health articles, another country, or scan this country now.':'The journalist database is being built — the first results appear after the next scan.')); updateSelBtn(); return; }
+  const topic=DATA.topic||CFG.topic||'';
+  const head=el('tr',{},el('th',{},''),el('th',{},'Journalist'),el('th',{},'Outlet'),el('th',{},'Country'),el('th',{title:'Health articles found'},'Health'),el('th',{},'Latest article'),el('th',{},'Contact'),el('th',{},''));
+  const body=rows.slice(0,fdShown).map(j=>{
+    const have=inContacts(j); const s0=(j.samples||[])[0];
+    const covers=Object.keys(j.covers||{}); const coversTopic=covers.includes(topic);
+    const cb=el('input',{type:'checkbox',disabled:have?'':null}); cb.checked=fdSel.has(j.id); if(have) cb.disabled=true;
+    cb.addEventListener('change',()=>{ cb.checked?fdSel.add(j.id):fdSel.delete(j.id); updateSelBtn(); });
+    const links=[]; if(j.authorUrl) links.push(el('a',{href:j.authorUrl,target:'_blank',rel:'noopener'},'profile')); if(j.x) links.push(el('a',{href:'https://x.com/'+j.x.replace(/^@/,''),target:'_blank',rel:'noopener'},j.x)); if(j.linkedin) links.push(el('a',{href:j.linkedin,target:'_blank',rel:'noopener'},'LinkedIn'));
+    const linkRow=el('div',{class:'small'}); links.forEach((l,i)=>{ if(i) linkRow.append(' · '); linkRow.append(l); });
+    return el('tr',{},
+      el('td',{},cb),
+      el('td',{},el('div',{style:'font-weight:600'},j.name), covers.length?el('div',{class:'small'},el('span',{class:'pill theme',title:'Has written about: '+covers.join(', ')},coversTopic?'★ covers '+topic:'covers '+covers.slice(0,2).join(', '))):'', links.length?linkRow:''),
+      el('td',{},j.outlet||j.host||''),
+      el('td',{},j.country||''),
+      el('td',{},String(j.health||0)),
+      el('td',{style:'max-width:320px'}, s0?el('div',{},el('a',{href:s0.url,target:'_blank',rel:'noopener'},s0.title||s0.url),el('div',{class:'small muted'},fmtDate(s0.date))):''),
+      el('td',{}, j.email?el('a',{href:'mailto:'+j.email},j.email):el('span',{class:'small muted'},'—')),
+      el('td',{}, have?el('span',{class:'small muted'},'✓ in contacts'):el('button',{class:'btn sm',onclick:()=>{ addJournalists([j]); }},'+ Add')));
   });
-  if(added){ saveContacts(); }
-  return added;
+  const parts=[el('div',{class:'tbl'},el('table',{},el('thead',{},head),el('tbody',{},...body)))];
+  if(rows.length>fdShown) parts.push(el('div',{style:'margin-top:8px'},el('button',{class:'btn sm',onclick:()=>{ fdShown+=100; renderFinder(); }},'Show more ('+(rows.length-fdShown)+' more)')));
+  box.replaceChildren(...parts); updateSelBtn();
 }
-async function fetchJournalistsFile(){
-  const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
-  if(rp&&tok){ try{ const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/contents/data/journalists.json?ref=main`,{headers:{'Authorization':'Bearer '+tok,'Accept':'application/vnd.github.raw+json'},cache:'no-store'}); if(r.ok) return await r.json(); }catch(_){} }
-  const urls=[]; if(rp) urls.push(`https://raw.githubusercontent.com/${rp.owner}/${rp.repo}/main/data/journalists.json?t=${Date.now()}`); urls.push('data/journalists.json?t='+Date.now());
-  for(const u of urls){ try{ const r=await fetch(u,{cache:'no-store'}); if(r.ok) return await r.json(); }catch(_){} }
-  return null;
+function updateSelBtn(){ const b=$('fdAddSel'); if(!b) return; b.disabled=!fdSel.size; b.textContent='+ Add selected to Contacts'+(fdSel.size?' ('+fdSel.size+')':''); }
+function addJournalists(list){
+  let n=0;
+  list.forEach(j=>{ if(inContacts(j)) return; const s0=(j.samples||[])[0];
+    CONTACTS.unshift({id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:'',
+      notes:(j.health||0)+' health article'+(j.health===1?'':'s')+' found'+(s0?'; latest: '+s0.title:'')+(j.x?' · X '+j.x:''),
+      sourceUrl:j.authorUrl||(s0&&s0.url)||'',verified:j.authorUrl?'byline page':'article byline'}); n++; fdSel.delete(j.id); });
+  saveContacts(); renderContacts(); renderMatrix(); renderFinder();
+  $('cNote').textContent=n?('Added '+n+' journalist'+(n===1?'':'s')+' to your contacts.'):'Already in your contacts.';
 }
-async function syncAIJournalists(){ const d=await fetchJournalistsFile(); const n=mergeAIJournalists(d); if(n){ renderContacts(); renderMatrix(); } return {d,n}; }
-$('aiFind').addEventListener('click',async()=>{
-  const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('aiStatus');
-  const region=$('aiRegion').value, country=$('aiCountry').value, count=$('aiCount').value;
-  const place=country||region;
-  if(!rp){ st.textContent='Repository URL missing in settings.'; return; }
-  if(!tok){ st.innerHTML=''; st.append('Connect your GitHub token in Settings to run this in one click — or ',el('a',{href:(CFG.repoUrl||'').replace(/\/+$/,'')+'/actions/workflows/journalists.yml',target:'_blank',rel:'noopener'},'run it on GitHub'),' and enter “'+place+'”.'); return; }
-  const btn=$('aiFind'); btn.disabled=true; btn.textContent='Searching…';
-  const H={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
-  const started=Date.now();
-  try{
-    const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/journalists.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main',inputs:{region,country,count:String(count),beat:''}})});
-    if(r.status!==204){ st.textContent='Could not start the search (HTTP '+r.status+'). The token needs Actions: Read and write on this repository.'; return; }
-    st.textContent='Searching '+place+' and checking each journalist’s byline…';
-    let run=null;
-    for(let i=0;i<40;i++){
-      await new Promise(res=>setTimeout(res,10000));
-      const rr=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/journalists.yml/runs?per_page=1&event=workflow_dispatch`,{headers:H,cache:'no-store'});
-      const j=await rr.json().catch(()=>({})); const wr=(j.workflow_runs||[])[0];
-      if(wr&&new Date(wr.created_at).getTime()>=started-60000){ run=wr; st.textContent='Searching '+place+'… ('+Math.round((Date.now()-started)/1000)+'s)'; if(wr.status==='completed') break; }
-    }
-    if(!run||run.status!=='completed'){ st.textContent='Still running on GitHub — the results will appear here automatically when it finishes.'; return; }
-    if(run.conclusion!=='success'){ st.innerHTML=''; st.append('The search run failed. ',el('a',{href:run.html_url,target:'_blank',rel:'noopener'},'See the log')); return; }
-    await new Promise(res=>setTimeout(res,3000));
-    const {d,n}=await syncAIJournalists();
-    const last=d&&d.runs&&d.runs[0];
-    if(last&&last.status==='error'){ st.textContent=/quota|billing/i.test(last.error||'')
-      ? 'Web search is not switched on for your Gemini key yet. Google only allows search on paid-tier keys: turn on billing for the key\u2019s project in Google AI Studio (5,000 searches a month are free there), then try again.'
-      : 'Search error: '+(last.error||'unknown')+'.'; return; }
-    st.textContent='✓ Added '+n+' new journalist'+(n===1?'':'s')+' for '+place+(last?(' — '+last.suggested+' suggested, '+last.verified+' verified, '+(last.suggested-last.verified)+' dropped because they couldn’t be verified.'):'.');
-    if(n&&country){ $('cCountry').value=country; renderContacts(); }
-  }catch(e){ st.textContent='Search request failed: '+e.message; }
-  finally{ btn.disabled=false; btn.textContent='✨ Find journalists'; }
+async function initFinder(force){ await loadJDB(force); fillFinderPickers(); renderFinder(); }
+['fdCountry','fdMin','fdCovers'].forEach(id=>$(id).addEventListener('change',()=>{ fdShown=60; renderFinder(); }));
+$('fdQ').addEventListener('input',()=>{ fdShown=60; renderFinder(); });
+$('fdAddSel').addEventListener('click',()=>addJournalists(((JDB&&JDB.journalists)||[]).filter(j=>fdSel.has(j.id))));
+$('fdCsv').addEventListener('click',()=>{
+  const rows=finderRows(); const H=['name','outlet','country','health_articles','email','x','linkedin','author_page','latest_article','latest_article_url','latest_date','covers'];
+  const csv=[H.join(','),...rows.map(j=>{ const s0=(j.samples||[])[0]||{}; return [j.name,j.outlet,j.country,j.health,j.email,j.x,j.linkedin,j.authorUrl,s0.title,s0.url,s0.date?s0.date.slice(0,10):'',Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','); })].join('\n');
+  downloadBlob('journalists-'+(($('fdCountry').value||$('fdRegion').value||'all').replace(/\s+/g,'-').toLowerCase())+'.csv',csv,'text/csv');
 });
-$('cCountry').addEventListener('change',renderContacts);
-fillAIPickers();
+$('fdScan').addEventListener('click',async()=>{
+  const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('fdStatus');
+  const country=$('fdCountry').value, region=country?'':$('fdRegion').value, place=country||region||'the next outlets';
+  if(!rp) return;
+  if(!tok){ st.innerHTML=''; st.append('Connect your GitHub token in Settings to scan in one click — or ',el('a',{href:(CFG.repoUrl||'').replace(/\/+$/,'')+'/actions/workflows/bylines.yml',target:'_blank',rel:'noopener'},'run it on GitHub'),' and enter “'+place+'”.'); return; }
+  const btn=$('fdScan'); const label=btn.textContent; btn.disabled=true; btn.textContent='Scanning…';
+  const H={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}; const started=Date.now();
+  try{
+    const r=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/dispatches`,{method:'POST',headers:H,body:JSON.stringify({ref:'main',inputs:{region,country,max_outlets:''}})});
+    if(r.status!==204){ st.textContent='Could not start the scan (HTTP '+r.status+'). The token needs Actions: Read and write.'; return; }
+    let run=null;
+    for(let i=0;i<120;i++){
+      await new Promise(res=>setTimeout(res,10000));
+      const rr=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/runs?per_page=3&event=workflow_dispatch`,{headers:H,cache:'no-store'});
+      const j=await rr.json().catch(()=>({})); const wr=(j.workflow_runs||[]).find(w=>new Date(w.created_at).getTime()>=started-60000);
+      const secs=Math.round((Date.now()-started)/1000);
+      st.textContent='Reading health bylines from '+place+' outlets… '+Math.floor(secs/60)+'m '+(secs%60)+'s (usually 5–10 minutes; you can leave this page)';
+      if(wr){ run=wr; if(wr.status==='completed') break; }
+    }
+    if(!run||run.status!=='completed'){ st.textContent='Still scanning on GitHub — results will be in the finder next time you open Contacts.'; return; }
+    if(run.conclusion!=='success'){ st.innerHTML=''; st.append('The scan run failed. ',el('a',{href:run.html_url,target:'_blank',rel:'noopener'},'See the log')); return; }
+    const before=((JDB&&JDB.journalists)||[]).filter(j=>!country||j.country===country).length;
+    await new Promise(res=>setTimeout(res,4000)); await initFinder(true);
+    const after=((JDB&&JDB.journalists)||[]).filter(j=>!country||j.country===country).length;
+    const lr=(JDB.stats||{}).lastRun||{};
+    $('fdStatus').textContent='✓ Scan finished: '+(lr.outlets||0)+' outlets, '+(lr.read||0)+' articles read, '+(lr.withAuthor||0)+' with a named author. '+(after-before)+' new journalist'+((after-before)===1?'':'s')+' in '+place+'.';
+  }catch(e){ st.textContent='Scan request failed: '+e.message; }
+  finally{ btn.disabled=false; btn.textContent=label; }
+});
 
 /* ---------- OCCASIONS ---------- */
 const OKEY='ur_occasions_v1', PKEY='ur_plan_v1';
@@ -1361,7 +1405,7 @@ document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()
   const v0=b.dataset.view; const st=$('secTitle'); if(st) st.textContent=SEC_TITLE[v0]||'';
   ['overview','mentions','reports','contacts','occasions','settings'].forEach(v=>$('view-'+v).classList.toggle('hide',v!==b.dataset.view));
   if(b.dataset.view==='occasions') renderMatrix();
-  if(b.dataset.view==='contacts'){ renderContacts(); syncAIJournalists(); }
+  if(b.dataset.view==='contacts'){ renderContacts(); initFinder(false); }
   if(b.dataset.view==='reports') renderReports();
   if(b.dataset.view==='trends') renderTrends();
 }));
@@ -1436,7 +1480,7 @@ $('ghSave').addEventListener('click',()=>{ const v=$('ghToken').value.trim(); if
 $('ghClear').addEventListener('click',()=>{ localStorage.removeItem(GHKEY); $('ghToken').value=''; $('ghToken').placeholder='github_pat_…'; refreshGhNote(); });
 
 /* ---------- GO ---------- */
-loadContacts(); loadOcc(); renderContacts(); Promise.resolve(load()).then(syncAIJournalists); refreshGhNote();
+loadContacts(); loadOcc(); renderContacts(); load(); refreshGhNote();
 setInterval(load,5*60*1000);
 </script>
 </body>
