@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T20:36:25.194Z",
-  "total": 1102,
+  "updatedAt": "2026-12-29T21:32:39.382Z",
+  "total": 1103,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -10138,6 +10138,24 @@
         "Exports & expansion",
         "Financial"
       ]
+    },
+    {
+      "id": "m_2LPYqNmJ2YXYp9mD2Ygg2KrYrdiq2YHZhCDYqDQwINi5",
+      "title": "سبيماكو تحتفل بـ40 عامًا و«فيفادول إكسترا» يعتلي شاشات برج المملكة ضمن حملة تعزز حضور العلامة في السعودية",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzFwYXM1SFJxcmxpdGIyQlUzSnNKTHJVZEU3bk9fWDRkWjdlTGNmSVBRQzY5bWwtZDJJeXhjTnM5bDFOUUdUQVg0NFBKekRFU2k5SXNOcGtrLTY5dnlvYmRWY3lDOXp0dUdCcDAwdER3bFRubUpud3ZyMHo0Tm80dFNGSEZJSHY0OUJJ",
+      "source": "Dawaa News MENA",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-05-02T07:00:00.000Z",
+      "summary": "سبيماكو تحتفل بـ40 عامًا و«فيفادول إكسترا» يعتلي شاشات برج المملكة ضمن حملة تعزز حضور العلامة في السعودية  Dawaa News MENA",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-29T21:32:39.036Z"
     },
     {
       "id": "m_cGhhcmNvIGZjIC0gZW5wcGkgc2MsIDEwLzA4LzIwMjUg",
