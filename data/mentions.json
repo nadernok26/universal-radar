@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T19:15:32.224Z",
-  "total": 1097,
+  "updatedAt": "2026-12-29T19:43:04.341Z",
+  "total": 1099,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -685,6 +685,24 @@
       "reach": 4,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KfZhNi02YjYp9mD2YnYtCDZiNin2YTZhdmG2LXZiNix",
+      "title": "الشواكيش والمنصورة وفاركو يحققون الفوز في دوري المحترفين",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3cUJUdW5PS2Jfd3N1SU5KS2RTWEtzbVAwR0Uyei0wYmZaZXhRV09qVHdvamZpMGV0WFJGOU5ubFF0dEtGMzFGOG9rTl9lOFlIY1E",
+      "source": "بوابة دار المعارف",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-25T16:30:51.000Z",
+      "summary": "الشواكيش والمنصورة وفاركو يحققون الفوز في دوري المحترفين  بوابة دار المعارف",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T19:43:03.762Z"
     },
     {
       "id": "m_2YbYqtin2KbYrCDZhdir2YnYsdmHINmB2Ykg2KfZhNis",
@@ -19538,6 +19556,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LfYsditINi52YTYp9isINmD2YjYsdmI2YbYpyDZgdmJ",
+      "title": "طرح علاج كورونا في مصر٣٠ يونيو",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWUlLckxobFZFQ04tMkZKZ3lpdEhVT3JoSVFoVFg0VDR6dkFzQXRoQVFyWlVXZkdNb2V3QUtuY05UMVlmZkFJdTV1OEFsYUZ1ejFyeTFzU056NEhGYXRvblBaN0JJbUtBNFpNdTJ4emR2aUhITVZPWVRYcW8xTmprMDI1dU5veERmNGlpdmdTM2U5NTFMTTVnV1NpRmpqTl9yRlB3ajRaQkh0ZndUb1ctX2l4N0FBcVRmSkVOT05sclFlS3BEN0xXcTNlTFZNMDZtTjRvOE9Mc1BtS3ZrbExFWndRNDlkR2MxczhPZ0hNbGFZa2lUZzdLMjI4VjV4Nlhlc05ESEFfOERJcERjNGh2OHBNT1FlQkc5V0E",
+      "source": "متصدقش",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2020-06-14T07:00:00.000Z",
+      "summary": "طرح علاج كورونا في مصر٣٠ يونيو  متصدقش",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "Product & launches"
+      ],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-29T19:43:03.247Z"
     },
     {
       "id": "m_2LTYsdmD2YcgItiq2YnZgdinIiDYp9mE2KfYs9ix2KfY",
