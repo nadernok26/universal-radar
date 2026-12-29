@@ -861,10 +861,12 @@ function sanitizeState() {
     const ok = cleanNames(j.name, { name: j.outlet, host: j.host });
     if (!ok.length) { delete state.journalists[k]; names++; continue; }
     if (ok[0] !== j.name) { j.name = ok[0]; names++; }
+    if (state.topicsV !== 2) j.topics = null;   // one-time recount under the corrected topic rules
     if (!j.topics) { j.topics = {}; for (const sm of j.samples || []) for (const t of topicsOf(sm.title, '', sm.url)) j.topics[t] = (j.topics[t] || 0) + 1; if (!Object.keys(j.topics).length && j.health) j.topics.health = j.health; }
     if (j.newsroom && !NEWSROOM_PREF.includes(local(j.newsroom).replace(/\d+$/, ''))) j.newsroom = '';
     if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
   }
+  state.topicsV = 2;
   for (const o of Object.values(state.outlets)) if (o.mail && o.mail.newsroom && !NEWSROOM_PREF.includes(local(o.mail.newsroom).replace(/\d+$/, ''))) { o.mail.newsroom = ''; o.mail.checked = ''; }
   for (const [id, list] of Object.entries(MA.map)) MA.map[id] = (list || []).filter(n => cleanNames(n, { name: '', host: '' }).length);
   if (names || mails) console.log(`Clean-up: tidied or removed ${names} names, cleared ${mails} emails that do not carry the person's name.`);
@@ -929,7 +931,7 @@ async function run() {
     authorUrl: j.authorUrl, email: j.email || '', emailSource: j.email ? (j.emailSource || 'author page') : '', newsroom: j.newsroom || '',
     x: j.x || '', linkedin: j.linkedin || '',
     topics: (() => { const t = j.topics || {}; const tot = TOPIC_KEYS.reduce((a, k) => a + (t[k] || 0), 0);
-      return Object.fromEntries(TOPIC_KEYS.filter(k => t[k] > 0 && (tot <= 1 || t[k] >= 2 && t[k] / tot >= 0.2 || t[k] / tot >= 0.34)).map(k => [k, t[k]])); })(),
+      return Object.fromEntries(TOPIC_KEYS.filter(k => t[k] > 0 && (k === 'invest' || tot <= 1 || t[k] >= 2 && t[k] / tot >= 0.2 || t[k] / tot >= 0.34)).map(k => [k, t[k]])); })(),
     phone: j.phone || '', website: j.website || '', facebook: j.facebook || '', instagram: j.instagram || '',
     covers: j.covers, samples: (j.samples || []).slice(0, 3)
   })).sort((a, b) => (b.health + (b.topics.sports || 0)) - (a.health + (a.topics.sports || 0)) || (b.lastSeen || '').localeCompare(a.lastSeen || ''));
