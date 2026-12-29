@@ -369,7 +369,7 @@
         </div>
         <div class="row" style="justify-content:space-between;align-items:center;margin:10px 0 0;gap:8px;flex-wrap:wrap">
           <div class="row" style="margin:0;gap:14px" id="jChecks">
-            <label class="small" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="jHasEmail"> Has a published email</label>
+            <label class="small" style="display:flex;align-items:center;gap:6px">Contact <select id="jHasEmail"><option value="any" selected>Reachable — any contact route</option><option value="direct">Direct contact (email, phone or social)</option><option value="email">Personal email only</option><option value="all">Everyone, including no contact</option></select></label>
             <label class="small" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="jCovers"> Covers your brand / competitors</label>
           </div>
           <div class="row" style="margin:0;gap:8px">
@@ -1312,6 +1312,9 @@ let JIDX=null; const JSHARD={}; let JALL=[]; let jSrc='db', jSel=null, jShown=80
 const TOPICS={health:'Health',medical:'Medical',pharma:'Pharma',invest:'Investment in pharma manufacturing',sports:'Sports'};
 const jTopicsOf=j=>{ const t=Object.keys(j.topics||{}).filter(k=>TOPICS[k]&&j.topics[k]>0); return t.length?t:((j.health||0)>0?['health']:[]); };
 const jTopicNames=j=>jTopicsOf(j).map(k=>TOPICS[k]);
+const jDirect=j=>!!(j.email||j.phone||j.x||j.linkedin||j.facebook||j.instagram);
+const jReach=j=>jDirect(j)||!!(j.newsroom||j.outletPhone);
+const jContactOk=(j,m)=>m==='all'?true:m==='email'?!!j.email:m==='direct'?jDirect(j):jReach(j);
 function slugR(r){ return r.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
 async function rawJSON(path,fresh){
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
@@ -1353,23 +1356,23 @@ function fillScope(){
 function initials(n){ const t=String(n||'?').replace(/[()]/g,'').trim().split(/\s+/).filter(Boolean); return ((t[0]||'?')[0]+(t.length>1?t[t.length-1][0]:'')).toUpperCase(); }
 function inMine(j){ const k=norm(j.name+'|'+j.outlet); return CONTACTS.find(c=>c.type==='journalist'&&(c.jid===j.id||norm((c.name||'')+'|'+(c.outlet||''))===k)); }
 function dbRows(){
-  const sc=scopeParse(), tp=$('jTopic').value, q=norm($('jQ').value||''), cov=$('jCovers').checked, em=$('jHasEmail').checked;
+  const sc=scopeParse(), tp=$('jTopic').value, q=norm($('jQ').value||''), cov=$('jCovers').checked, em=$('jHasEmail').value;
   const rel=j=>tp?((j.topics||{})[tp]||(tp==='health'&&!j.topics?j.health:0)||0):((j.health||0)+((j.topics||{}).sports||0));
-  return JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&(!tp||jTopicsOf(j).includes(tp))&&(!cov||Object.keys(j.covers||{}).length>0)&&jTopicsOf(j).length+Object.keys(j.covers||{}).length>0&&(!em||j.email)&&(!q||norm(j.name+' '+j.outlet).includes(q)))
-    .sort((a,b)=>rel(b)-rel(a)||(a.name||'').localeCompare(b.name||''));
+  return JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&(!tp||jTopicsOf(j).includes(tp))&&(!cov||Object.keys(j.covers||{}).length>0)&&jTopicsOf(j).length+Object.keys(j.covers||{}).length>0&&jContactOk(j,em)&&(!q||norm(j.name+' '+j.outlet).includes(q)))
+    .sort((a,b)=>(+!!b.email-+!!a.email)||(+jDirect(b)-+jDirect(a))||rel(b)-rel(a)||(a.name||'').localeCompare(b.name||''));
 }
 function mineRows(){
-  const sc=scopeParse(), q=norm($('jQ').value||''), em=$('jHasEmail').checked;
+  const sc=scopeParse(), q=norm($('jQ').value||''), em=$('jHasEmail').value==='email';
   return CONTACTS.filter(c=>c.type==='journalist'&&(sc.kind==='world'||(sc.kind==='country'?c.country===sc.country:regionOfC(c.country)===sc.region||!c.country))&&(!em||c.email)&&(!q||norm((c.name||'')+' '+(c.nameEn||'')+' '+(c.outlet||'')).includes(q)))
     .sort((a,b)=>(a.name||'').localeCompare(b.name||''));
 }
 function renderJStatus(){
   const sc=scopeParse(), st=(JIDX&&JIDX.stats)||{}, BC=(JIDX&&JIDX.byCountry)||{};
   let t='';
-  if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a published email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
-  else { const cs=sc.kind==='world'?Object.keys(BC):((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; cr+=b.crawled||0; kn+=b.known||0; });
+  if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.reachable||0)+' reachable of '+(b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a personal email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
+  else { const cs=sc.kind==='world'?Object.keys(BC):((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; let rc=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; rc+=b.reachable||0; cr+=b.crawled||0; kn+=b.known||0; });
     if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
-    t=jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a published email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
+    t=rc.toLocaleString()+' reachable of '+jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a personal email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
   $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
   $('jScan').textContent='🔄 Scan '+sc.label+' now';
 }
@@ -1384,7 +1387,7 @@ function renderJList(){
   const items=rows.slice(0,jShown).map(r=>{
     const tags=[];
     if(mine){ if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); if((r.engagements||[]).length) tags.push(el('span',{class:'jtag acc'},(r.engagements.length)+' engagement'+(r.engagements.length===1?'':'s'))); }
-    else { jTopicNames(r).slice(0,3).forEach(t=>tags.push(el('span',{class:'jtag acc'},t))); if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); else if(r.newsroom) tags.push(el('span',{class:'jtag'},'✉ newsroom')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); if(r.x||r.linkedin||r.facebook||r.instagram) tags.push(el('span',{class:'jtag'},'social')); const cv=Object.keys(r.covers||{}); if(cv.length) tags.push(el('span',{class:'jtag star',title:'Has written about '+cv.join(', ')},'★ '+cv[0])); if(inMine(r)) tags.push(el('span',{class:'jtag'},'⭐ saved')); }
+    else { jTopicNames(r).slice(0,3).forEach(t=>tags.push(el('span',{class:'jtag acc'},t))); if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); else if(r.newsroom) tags.push(el('span',{class:'jtag'},'✉ newsroom')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); else if(r.outletPhone) tags.push(el('span',{class:'jtag'},'☎ outlet')); if(r.x||r.linkedin||r.facebook||r.instagram) tags.push(el('span',{class:'jtag'},'social')); const cv=Object.keys(r.covers||{}); if(cv.length) tags.push(el('span',{class:'jtag star',title:'Has written about '+cv.join(', ')},'★ '+cv[0])); if(inMine(r)) tags.push(el('span',{class:'jtag'},'⭐ saved')); }
     return el('div',{class:'jitem'+(r.id===jSel?' on':''),role:'button',tabindex:'0',onclick:()=>{ jSel=r.id; renderJList(); },onkeydown:e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); jSel=r.id; renderJList(); } }},
       el('b',{dir:'auto'},r.name||'Unnamed'), el('div',{class:'jline',dir:'auto'},(r.outlet||'No outlet')+(r.country?' · '+r.country:'')), el('div',{class:'jline'},...tags));
   });
@@ -1404,7 +1407,9 @@ function renderJProfile(){
   const contact=[];
   if(j.email) contact.push(jRow('Email',el('a',{href:'mailto:'+j.email},j.email),copyBtn(j.email),el('div',{class:'small muted'},SRC[j.emailSource]||'published on the outlet’s site')));
   else contact.push(jRow('Email',el('span',{class:'muted'},'Not published by the journalist'),el('div',{class:'small muted'},'Universal Radar only shows addresses that are printed publicly — it never guesses one.')));
-  if(!j.email&&j.newsroom) contact.push(jRow('Newsroom',el('a',{href:'mailto:'+j.newsroom},j.newsroom),copyBtn(j.newsroom),el('div',{class:'small muted'},(j.outlet||'The outlet')+'’s published newsroom address — ask for '+j.name+' or the health desk.')));
+  if(!j.email&&!jDirect(j)&&!j.newsroom&&!j.outletPhone) contact.push(jRow('Route',el('span',{class:'muted'},'No published contact route yet — it is re-checked as outlets are re-read.')));
+  if(!j.email&&j.newsroom) contact.push(jRow('Outlet email',el('a',{href:'mailto:'+j.newsroom},j.newsroom),copyBtn(j.newsroom),el('div',{class:'small muted'},(j.outlet||'The outlet')+'’s published editorial address — address it to '+j.name+'.')));
+  if(!j.phone&&j.outletPhone) contact.push(jRow('Outlet phone',el('a',{href:'tel:'+j.outletPhone.replace(/[^+0-9]/g,'')},j.outletPhone),copyBtn(j.outletPhone.replace(/ \(WhatsApp\)/,'')),el('div',{class:'small muted'},(j.outlet||'The outlet')+'’s published phone — ask for '+j.name+'.')));
   if(j.authorUrl) contact.push(jRow('Author page',el('a',{href:j.authorUrl,target:'_blank',rel:'noopener'},'Open profile on '+(j.outlet||j.host))));
   if(j.x) contact.push(jRow('X',el('a',{href:'https://x.com/'+j.x.replace(/^@/,''),target:'_blank',rel:'noopener'},j.x)));
   if(j.linkedin) contact.push(jRow('LinkedIn',el('a',{href:j.linkedin,target:'_blank',rel:'noopener'},'Open LinkedIn profile')));
@@ -1424,7 +1429,7 @@ function renderJProfile(){
 }
 function saveFromDb(j){
   const c={id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,nameEn:/[a-z]/i.test(j.name)?j.name:'',outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:j.phone||'',
-    notes:'Covers: '+(jTopicNames(j).join(', ')||'health')+(j.email?'':(j.newsroom?' · newsroom: '+j.newsroom:''))+(j.x?' · X '+j.x:'')+(j.linkedin?' · LinkedIn '+j.linkedin:'')+(j.website?' · '+j.website:''),sourceUrl:j.authorUrl||'',engagements:[]};
+    notes:'Covers: '+(jTopicNames(j).join(', ')||'health')+(j.email?'':(j.newsroom?' · outlet email: '+j.newsroom:''))+(j.phone?'':(j.outletPhone?' · outlet phone: '+j.outletPhone:''))+(j.x?' · X '+j.x:'')+(j.linkedin?' · LinkedIn '+j.linkedin:'')+(j.website?' · '+j.website:''),sourceUrl:j.authorUrl||'',engagements:[]};
   CONTACTS.unshift(c); saveContacts(); renderMatrix(); return c;
 }
 const ENG_TYPES=['Email','Call','Meeting','Interview','Event','Gift','Press release','Note'];
@@ -1468,8 +1473,8 @@ $('cCountry').addEventListener('change',renderContacts);
 $('jCsv').addEventListener('click',()=>{
   const sc=scopeParse(), tp=$('jTopic').value, name='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+(tp&&jSrc!=='mine'?'-'+tp:'')+'.csv';
   if(jSrc==='mine'){ const H=['name','nameEn','outlet','country','email','phone','notes','engagements']; downloadBlob(name,[H.join(','),...mineRows().map(c=>[c.name,c.nameEn,c.outlet,c.country,c.email,c.phone,c.notes,(c.engagements||[]).map(e=>e.date+' '+e.type+': '+e.note).join(' | ')].map(csvCell).join(','))].join('\n'),'text/csv'); return; }
-  const H=['name','outlet','country','region','topics','email','email_source','newsroom_email','phone','author_page','website','x','linkedin','facebook','instagram','covers'];
-  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,jTopicNames(j).join('; '),j.email,j.emailSource,j.newsroom,j.phone,j.authorUrl,j.website,j.x,j.linkedin,j.facebook,j.instagram,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
+  const H=['name','outlet','country','region','topics','email','email_source','outlet_email','outlet_phone','phone','author_page','website','x','linkedin','facebook','instagram','covers'];
+  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,jTopicNames(j).join('; '),j.email,j.emailSource,j.newsroom,j.outletPhone,j.phone,j.authorUrl,j.website,j.x,j.linkedin,j.facebook,j.instagram,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
 });
 $('jScan').addEventListener('click',async()=>{
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('jStatus'); const sc=scopeParse();

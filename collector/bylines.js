@@ -590,15 +590,30 @@ function pickEmail(name, found, ownPage) {
   if (best.length > 1 && best[0].s === best[1].s) return '';   // ambiguous: never guess
   return best[0].email;
 }
+const NOT_EDITORIAL = /^(sales|marketing|ads?|advert\w*|subscri\w*|webmaster|jobs?|careers?|hr|recruit\w*|privacy|legal|billing|accounts?|finance|noreply|no-reply|donotreply|abuse|dpo|gdpr|cookies?|unsubscribe|partners?|sponsor\w*|commercial|business|ecommerce|shop|store|admin|root|postmaster|hostmaster|security|tech|it|dev|wordpress|wp)\d*$/i;
 function newsroomOf(found, host) {
-  const cand = found.filter(f => NEWSROOM_PREF.includes(local(f.email).replace(/\d+$/, '')) && (f.email.endsWith('@' + host) || f.email.split('@')[1].endsWith('.' + host) || host.endsWith(f.email.split('@')[1])));
-  cand.sort((a, b) => { const ia = NEWSROOM_PREF.indexOf(local(a.email).replace(/\d+$/, '')), ib = NEWSROOM_PREF.indexOf(local(b.email).replace(/\d+$/, '')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
+  const own = f => { const d = f.email.split('@')[1] || ''; return f.email.endsWith('@' + host) || d.endsWith('.' + host) || host.endsWith(d); };
+  const label = host.split('.')[0];
+  const rank = f => { const l = local(f.email).replace(/\d+$/, ''); const i = NEWSROOM_PREF.indexOf(l); if (i >= 0) return i; if (l === label || /news|edit|desk|tahrir|akhbar|redac|redaz|readers?|letters|feedback|hello|office|mail|contact|info/.test(l)) return 50; return 99; };
+  const cand = found.filter(f => own(f) && !NOT_EDITORIAL.test(local(f.email)) && rank(f) < 99);
+  cand.sort((a, b) => rank(a) - rank(b));
   return cand.length ? cand[0].email : '';
+}
+// the outlet's published switchboard / WhatsApp number on its contact pages
+function phonesIn(html) {
+  const out = [];
+  for (const m of String(html || '').matchAll(/href\s*=\s*["']tel:([+0-9 ()\-.]{7,24})["']/gi)) out.push(m[1].trim());
+  for (const m of String(html || '').matchAll(/href\s*=\s*["']https?:\/\/(?:wa\.me|api\.whatsapp\.com\/send\?phone=)\/?(\d{8,15})/gi)) out.push('+' + m[1] + ' (WhatsApp)');
+  if (!out.length) {
+    const t = stripTags(String(html || '').replace(/<script[\s\S]*?<\/script>/gi, ' '));
+    for (const m of t.matchAll(/(?:tel|phone|telephone|hotline|هاتف|تليفون|تلفون|الهاتف|رقم الهاتف|للاتصال|الخط الساخن)\s*[:：\-]?\s*(\+?[0-9][0-9 ()\-]{6,20}[0-9])/gi)) out.push(m[1].trim());
+  }
+  return [...new Set(out)].filter(p => p.replace(/\D/g, '').length >= 7);
 }
 const CONTACT_TEXT = /(our writers|our journalists|authors|writers|columnists|contributors|meet the team|الكتاب|كتاب الموقع|الكتّاب|فريق الموقع|contact|about|our team|team|staff|editorial|masthead|who we are|our people|newsroom|impressum|redaction|rédaction|redacción|redação|redaktion|chi siamo|contatti|من نحن|اتصل بنا|اتصل|هيئة التحرير|أسرة التحرير|اسرة التحرير|فريق التحرير|فريق العمل|الهيئة التحريرية|للتواصل)/i;
 const CONTACT_HREF = /\/(authors|writers|columnists|contributors|journalists|reporters|kuttab|our-people|people|meet-the-team|the-team|staff-directory|contact|contact-us|contactus|about|about-us|aboutus|team|our-team|staff|editorial|editorial-team|masthead|who-we-are|newsroom|impressum|redaction|redaccion|redazione|redaktion|chi-siamo|contatti)(\/|\.|$|\?)/i;
 async function outletMailbox(st, homeHtml, base, host) {
-  if (st.mail && st.mail.checked && Date.now() - Date.parse(st.mail.checked) < 30 * 864e5) return st.mail;
+  if (st.mail && st.mail.v === 2 && st.mail.checked && Date.now() - Date.parse(st.mail.checked) < 30 * 864e5) return st.mail;
   const pages = []; const seenU = new Set();
   for (const l of linksIn(homeHtml || '', base)) {
     if (!sameSite(l.url, host) || seenU.has(l.url)) continue;
@@ -606,12 +621,21 @@ async function outletMailbox(st, homeHtml, base, host) {
     if (CONTACT_HREF.test(path) || (l.text.length < 40 && CONTACT_TEXT.test(l.text))) { seenU.add(l.url); pages.push(l.url); }
     if (pages.length >= 6) break;
   }
-  let found = emailsWithContext(homeHtml || '');
-  for (const u of pages) { if (!(await allowed(u))) continue; const r = await politeFetch(u); if (r.ok) found = found.concat(emailsWithContext(r.body)); }
+  let found = emailsWithContext(homeHtml || ''); let phones = [];
+  for (const u of pages) { if (!(await allowed(u))) continue; const r = await politeFetch(u); if (r.ok) { found = found.concat(emailsWithContext(r.body)); if (/contact|اتصل|تواصل|about|من نحن|impressum|contatti|kontakt/i.test(u + ' ' + r.body.slice(0, 3000))) phones = phones.concat(phonesIn(r.body)); } }
+  if (!phones.length) phones = phonesIn((homeHtml || '').slice(-60000));   // site footer
   const merged = new Map(); for (const f of found) merged.set(f.email, (merged.get(f.email) || '') + ' ' + f.ctx);
   const list = [...merged].map(([email, ctx]) => ({ email, ctx: ctx.slice(0, 2500) }));
-  st.mail = { checked: new Date().toISOString(), pages: pages.length, newsroom: newsroomOf(list, host), people: list.filter(f => !isGeneric(f.email)).slice(0, 120) };
+  st.mail = { v: 2, checked: new Date().toISOString(), pages: pages.length, newsroom: newsroomOf(list, host), phone: phones[0] || '', people: list.filter(f => !isGeneric(f.email)).slice(0, 120) };
   return st.mail;
+}
+function applyMailbox(host, mb) {
+  for (const j of Object.values(state.journalists)) {
+    if (j.host !== host) continue;
+    if (mb.newsroom) j.newsroom = mb.newsroom;
+    if (mb.phone) j.outletPhone = mb.phone;
+    if (!j.email && mb.people.length) setEmail(j, pickEmail(j.name, mb.people, false), 'outlet staff page');
+  }
 }
 function setEmail(j, email, source) { if (email && !j.email) { j.email = email; j.emailSource = source; } }
 
@@ -767,11 +791,7 @@ async function crawlOutlet(site) {
     // the outlet's contact / staff / masthead pages: personal addresses printed next to names, plus the newsroom address
     if (home.ok && !outOfTime()) {
       const mb = await withTimeout(outletMailbox(st, home.body, home.url || site.website, host), 90000, st.mail || null);
-      if (mb) for (const j of Object.values(state.journalists)) {
-        if (j.host !== host) continue;
-        if (mb.newsroom) j.newsroom = mb.newsroom;
-        if (!j.email && mb.people.length) setEmail(j, pickEmail(j.name, mb.people, false), 'outlet staff page');
-      }
+      if (mb) applyMailbox(host, mb);
     }
   } catch (e) { log.status = 'error ' + (e.message || e).toString().slice(0, 80); }
   finally {
@@ -920,15 +940,32 @@ async function run() {
   console.log(`Author pages: ${guessable.length} looked up from the outlet's address pattern; checking ${toEnrich.length} for published contact details.`);
   await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await withTimeout(enrichAuthor(j), 60000, null); return 1; });
 
+  {
+    const routeless = new Set(Object.values(state.journalists).filter(j => inScope(j) && !j.email && !j.phone && !j.newsroom && !j.outletPhone && !j.x && !j.linkedin && !j.facebook).map(j => j.host));
+    const hosts = [...routeless].filter(h => { const o = state.outlets[h]; return !o || !o.mail || o.mail.v !== 2; }).slice(0, ENRICH_ONLY ? 900 : 250);
+    let gained = 0;
+    await pool(hosts, PARALLEL, async h => {
+      if (outOfTime()) return 1;
+      const site = SITES.find(x => hostOf(x.website) === h) || { website: 'https://' + h };
+      const st = state.outlets[h] || (state.outlets[h] = { name: site.name || h, country: site.country, region: site.region, seen: [], crawls: 0 });
+      if (!(await allowed(site.website))) return 1;
+      const home = await withTimeout(politeFetch(site.website), 30000, { ok: false });
+      if (!home.ok) return 1;
+      const mb = await withTimeout(outletMailbox(st, home.body, home.url || site.website, h), 90000, null);
+      if (mb) { applyMailbox(h, mb); if (mb.newsroom || mb.phone) gained++; }
+      return 1;
+    });
+    console.log(`Outlet contact pages: re-read ${hosts.length} outlets whose journalists had no contact route; ${gained} gave a published editorial address or phone.`);
+  }
   const own = await withTimeout(ownCoverage(), 6 * 60000, { fetched: 0, matched: 0 });
 
   // write outputs
   const js = Object.values(state.journalists);
-  for (const j of js) { if (!j.newsroom) { const o = state.outlets[j.host]; if (o && o.mail && o.mail.newsroom) j.newsroom = o.mail.newsroom; } }
+  for (const j of js) { const o = state.outlets[j.host]; if (o && o.mail) { if (!j.newsroom && o.mail.newsroom) j.newsroom = o.mail.newsroom; if (!j.outletPhone && o.mail.phone) j.outletPhone = o.mail.phone; } }
   const pub = js.filter(j => Object.values(j.topics || {}).some(v => v > 0) || j.health >= 1 || Object.keys(j.covers).length).map(j => ({
     id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: canonCountry(j.country), region: regionOf(j.country),
     health: j.health, total: j.total, firstSeen: j.firstSeen, lastSeen: j.lastSeen,
-    authorUrl: j.authorUrl, email: j.email || '', emailSource: j.email ? (j.emailSource || 'author page') : '', newsroom: j.newsroom || '',
+    authorUrl: j.authorUrl, email: j.email || '', emailSource: j.email ? (j.emailSource || 'author page') : '', newsroom: j.newsroom || '', outletPhone: j.outletPhone || '',
     x: j.x || '', linkedin: j.linkedin || '',
     topics: (() => { const t = j.topics || {}; const tot = TOPIC_KEYS.reduce((a, k) => a + (t[k] || 0), 0);
       return Object.fromEntries(TOPIC_KEYS.filter(k => t[k] > 0 && (k === 'invest' || tot <= 1 || t[k] >= 2 && t[k] / tot >= 0.2 || t[k] / tot >= 0.34)).map(k => [k, t[k]])); })(),
@@ -963,9 +1000,10 @@ async function run() {
     shards[r] = { file: 'data/jdb/' + slug(r) + '.json', journalists: list.length, withEmail: list.filter(j => j.email).length };
     fs.writeFileSync(shards[r].file, JSON.stringify({ updatedAt: stats.lastRun.at, region: r, journalists: list }));
   }
-  const perCountry = {}; for (const j of pub) { const c = perCountry[j.country] || (perCountry[j.country] = { journalists: 0, withEmail: 0 }); c.journalists++; if (j.email) c.withEmail++; }
+  const perCountry = {}; for (const j of pub) { const c = perCountry[j.country] || (perCountry[j.country] = { journalists: 0, withEmail: 0, reachable: 0 }); c.journalists++; if (j.email) c.withEmail++; if (j.email || j.phone || j.x || j.linkedin || j.facebook || j.instagram || j.newsroom || j.outletPhone) c.reachable++; }
   for (const [c, v] of Object.entries(perCountry)) Object.assign(byCountry[c] || (byCountry[c] = { known: known[c] || 0, crawled: 0, refused: 0, withAuthors: 0, lastCrawled: '' }), v);
   stats.withNewsroom = pub.filter(j => !j.email && j.newsroom).length;
+  stats.reachable = pub.filter(j => j.email || j.phone || j.x || j.linkedin || j.facebook || j.instagram || j.newsroom || j.outletPhone).length;
   stats.outletsDiscovered = (readJSON('data/outlets-discovered.json', { outlets: [] }).outlets || []).length;
   fs.writeFileSync(DB_FILE, JSON.stringify({ updatedAt: stats.lastRun.at, version: 2, stats, byCountry, regions: ordered, shards }));
   MA.updatedAt = stats.lastRun.at;
