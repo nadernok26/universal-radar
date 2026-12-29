@@ -10,7 +10,7 @@ import fs from 'node:fs';
 const OUT = 'data/journalists.json';
 const CFG = readJSON('config.json', {});
 const KEY = process.env.AI_API_KEY || '';
-const MODELS = [...new Set([process.env.AI_MODEL, CFG.aiModel, 'gemini-flash-latest'].filter(Boolean))];
+const MODELS = [...new Set([process.env.AI_MODEL, CFG.aiModel, 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'].filter(Boolean))];
 const REGION = (process.env.JR_REGION || '').trim();
 const COUNTRY = (process.env.JR_COUNTRY || '').trim();
 const WANT = Math.max(1, Math.min(40, parseInt(process.env.JR_COUNT || '15', 10) || 15));
@@ -79,8 +79,13 @@ async function geminiSearchWith(MODEL, prompt) {
   const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }], tools: [{ google_search: {} }] };
   for (let attempt = 1; attempt <= 3; attempt++) {
     const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(body) });
-    if (r.status === 429 || r.status >= 500) { console.log(`Gemini HTTP ${r.status}, retry ${attempt}`); await sleep(8000 * attempt); continue; }
     const j = await r.json().catch(() => ({}));
+    if (r.status === 429 || r.status >= 500) {
+      const msg = String(j.error?.message || '').replace(/\s+/g, ' ');
+      console.log(`Gemini ${MODEL} HTTP ${r.status}, try ${attempt}: ${msg.slice(0, 260)}`);
+      if (/quota|limit: ?0|billing|exceeded your current quota/i.test(msg) && !/per minute|perminute/i.test(msg)) throw new Error(`quota (${MODEL}): ${msg.slice(0, 160)}`);
+      await sleep(12000 * attempt); continue;
+    }
     if (!r.ok) throw new Error(`Gemini HTTP ${r.status}: ${JSON.stringify(j).slice(0, 300)}`);
     const cand = (j.candidates || [])[0] || {};
     const text = (cand.content?.parts || []).map(p => p.text || '').join('');
