@@ -210,6 +210,7 @@
   .jform{display:grid;gap:12px;grid-template-columns:1fr 1fr}
   .jform label{display:grid;gap:4px;font-weight:600;font-size:13px}
   .jform label.full{grid-column:1/-1}
+  .jform textarea{min-height:72px!important;height:80px!important;resize:vertical}
   .jform input,.jform select,.jform textarea{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;color:inherit;background:#fff;min-width:0}
   .jeng{display:flex;flex-direction:column;gap:8px;margin-top:10px}
   .jengrow{display:grid;grid-template-columns:auto auto 1fr auto;gap:8px;align-items:baseline;font-size:13px;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
@@ -1364,6 +1365,7 @@ function renderJStatus(){
   let t='';
   if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a published email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
   else { const cs=sc.kind==='world'?Object.keys(BC):((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; cr+=b.crawled||0; kn+=b.known||0; });
+    if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
     t=jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a published email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
   $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
   $('jScan').textContent='🔄 Scan '+(sc.kind==='world'?'worldwide':sc.label)+' now';
