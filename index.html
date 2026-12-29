@@ -375,6 +375,7 @@
           </div>
           <div class="row" style="margin:0;gap:8px">
             <button class="btn sm" id="jScan">🔄 Scan now</button>
+            <button class="btn sm primary" id="jXlsx">↓ Excel</button>
             <button class="btn sm" id="jCsv">↓ CSV</button>
           </div>
         </div>
@@ -1519,12 +1520,24 @@ $('jScope').addEventListener('change',async()=>{ jSel=null; jShown=80; renderJSt
 ['jTopic','jCovers','jHasEmail'].forEach(id=>$(id).addEventListener('change',()=>{ jSel=null; jShown=80; renderJList(); }));
 $('jQ').addEventListener('input',()=>{ jSel=null; jShown=80; renderJList(); });
 $('cCountry').addEventListener('change',renderContacts);
-$('jCsv').addEventListener('click',()=>{
-  const sc=scopeParse(), tp=$('jTopic').value, name='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+(tp&&jSrc!=='mine'?'-'+tp:'')+'.csv';
-  if(jSrc==='mine'){ const H=['name','nameEn','outlet','country','email','phone','notes','engagements']; downloadBlob(name,[H.join(','),...mineRows().map(c=>[c.name,c.nameEn,c.outlet,c.country,c.email,c.phone,c.notes,(c.engagements||[]).map(e=>e.date+' '+e.type+': '+e.note).join(' | ')].map(csvCell).join(','))].join('\n'),'text/csv'); return; }
-  const H=['name','outlet','country','region','topics','email','email_source','outlet_email','outlet_phone','phone','author_page','website','x','linkedin','facebook','instagram','covers'];
-  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,jTopicNames(j).join('; '),j.email,j.emailSource,j.newsroom,j.outletPhone,j.phone,j.authorUrl,j.website,j.x,j.linkedin,j.facebook,j.instagram,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
-});
+function journalistTable(){
+  const sc=scopeParse(), tp=$('jTopic').value, base='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+(tp&&jSrc!=='mine'?'-'+tp:'');
+  if(jSrc==='mine'){ const H=['Name','Name (English)','Outlet','Country','Email','Phone','Notes','Engagements'];
+    return {base,H,rows:mineRows().map(c=>[c.name,c.nameEn,c.outlet,c.country,c.email,c.phone,c.notes,(c.engagements||[]).map(e=>e.date+' '+e.type+': '+e.note).join(' | ')])}; }
+  const H=['Name','Outlet','Country','Region','Topics','Email','Email source','Outlet email','Outlet phone','Phone','Author page','Website','X','LinkedIn','Facebook','Instagram','Wrote about'];
+  return {base,H,rows:dbRows().map(j=>[j.name,j.outlet,j.country,j.region,jTopicNames(j).join('; '),j.email,j.emailSource,j.newsroom,j.outletPhone,j.phone,j.authorUrl,j.website,j.x,j.linkedin,j.facebook,j.instagram,Object.keys(j.covers||{}).join('; ')])};
+}
+$('jCsv').addEventListener('click',()=>{ const t=journalistTable(); downloadBlob(t.base+'.csv',[t.H.map(csvCell).join(','),...t.rows.map(r=>r.map(csvCell).join(','))].join('\n'),'text/csv'); });
+// a real Excel workbook: opens correctly in any Excel, Arabic included
+let XLSXLIB=null;
+function loadXlsx(){ return XLSXLIB||(XLSXLIB=new Promise((res,rej)=>{ if(window.XLSX) return res(window.XLSX); const sc=document.createElement('script'); sc.src='vendor/xlsx.full.min.js'; sc.onload=()=>res(window.XLSX); sc.onerror=()=>{ XLSXLIB=null; rej(new Error('Excel library could not load')); }; document.head.append(sc); })); }
+async function downloadXlsx(base,H,rows,sheet){
+  const X=await loadXlsx(); const ws=X.utils.aoa_to_sheet([H,...rows.map(r=>r.map(v=>v==null?'':String(v)))]);
+  ws['!cols']=H.map((h,i)=>({wch:Math.min(48,Math.max(String(h).length+2,...rows.slice(0,300).map(r=>String(r[i]||'').length+2)))}));
+  ws['!autofilter']={ref:X.utils.encode_range({s:{r:0,c:0},e:{r:rows.length,c:H.length-1}})};
+  const wb=X.utils.book_new(); wb.Workbook={Views:[{RTL:false}]}; X.utils.book_append_sheet(wb,ws,(sheet||'Journalists').slice(0,31)); X.writeFile(wb,base+'.xlsx');
+}
+$('jXlsx').addEventListener('click',async e=>{ const b=e.currentTarget, l=b.textContent; b.disabled=true; b.textContent='Preparing…'; try{ const t=journalistTable(); await downloadXlsx(t.base,t.H,t.rows,jSrc==='mine'?'My contacts':'Journalists'); }catch(err){ $('jStatus').textContent='Excel export failed: '+err.message+' — use CSV instead.'; } finally{ b.disabled=false; b.textContent=l; } });
 $('jScan').addEventListener('click',async()=>{
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('jStatus'); const sc=scopeParse();
   const inputs={region:sc.kind==='world'?'Worldwide':(sc.kind==='region'?sc.region:''),country:sc.kind==='country'?sc.country:'',max_outlets:''};
