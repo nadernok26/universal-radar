@@ -362,10 +362,10 @@
     <div id="jPane">
       <div class="panel" style="margin:12px 0">
         <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap;margin:0">
-          <label class="small">Scope<br><select id="jScope" style="min-width:250px"></select></label>
+          <label class="small">Country<br><select id="jScope" style="min-width:240px"></select></label>
+          <label class="small">Topic<br><select id="jTopic" style="min-width:230px"><option value="">All topics</option><option value="health">Health</option><option value="medical">Medical</option><option value="pharma">Pharma</option><option value="invest">Investment in pharma manufacturing</option><option value="sports">Sports</option></select></label>
           <div class="small">Show<br><div class="seg" id="jSrc"><button data-s="db" class="active">🌐 All journalists</button><button data-s="mine">⭐ My contacts</button></div></div>
           <label class="small" style="flex:1;min-width:160px">Search<br><input id="jQ" type="text" placeholder="Name or outlet" style="width:100%"></label>
-          <label class="small" id="jMinWrap">Health articles<br><select id="jMin"><option value="1">1 or more</option><option value="2" selected>2 or more</option><option value="3">3 or more</option><option value="5">5 or more</option></select></label>
         </div>
         <div class="row" style="justify-content:space-between;align-items:center;margin:10px 0 0;gap:8px;flex-wrap:wrap">
           <div class="row" style="margin:0;gap:14px" id="jChecks">
@@ -387,7 +387,7 @@
         </div>
         <div class="panel jprofp"><div id="jProfile"></div></div>
       </div>
-      <div class="small muted" style="margin-top:12px;max-width:110ch">How this works: every 3 hours Universal Radar reads the health sections, news sitemaps and feeds of news sites worldwide — your outlet list plus every outlet that appears in Google News health coverage in 70+ countries — and records who wrote each health article, from the author details the site itself publishes. Agencies, desks and outlet names are filtered out. An email appears only when it is printed on the journalist’s own author page, on the outlet’s staff or contact page next to their name, or on their article; otherwise the outlet’s newsroom address is shown as the way to reach them. Emails are never guessed. No AI is used.</div>
+      <div class="small muted" style="margin-top:12px;max-width:110ch">How this works: every 3 hours Universal Radar reads the health, sports and business sections, news sitemaps and feeds of news sites worldwide — your outlet list plus every outlet that appears in Google News health coverage in 70+ countries — and records who wrote each health, medical, pharma, pharma-manufacturing-investment and sports article, from the author details the site itself publishes. Agencies, desks and outlet names are filtered out. Emails, phone numbers and social profiles appear only when they are published — on the journalist’s own author page or website, on the outlet’s writers, staff or contact pages next to their name, or in their article; otherwise the outlet’s newsroom address is shown as the way to reach them. Emails are never guessed. No AI is used.</div>
     </div>
     <div id="joPane">
       <div class="row" style="justify-content:space-between;margin:12px 0 8px">
@@ -1309,7 +1309,9 @@ function refreshCountryFilter(){
   sel.value=cs.includes(cur)?cur:'';
 }
 let JIDX=null; const JSHARD={}; let JALL=[]; let jSrc='db', jSel=null, jShown=80;
-const JHELP='Health articles found = how many health, medical or pharma articles by this journalist Universal Radar has read so far. It is not their lifetime total — it grows as more articles are scanned.';
+const TOPICS={health:'Health',medical:'Medical',pharma:'Pharma',invest:'Investment in pharma manufacturing',sports:'Sports'};
+const jTopicsOf=j=>{ const t=Object.keys(j.topics||{}).filter(k=>TOPICS[k]&&j.topics[k]>0); return t.length?t:((j.health||0)>0?['health']:[]); };
+const jTopicNames=j=>jTopicsOf(j).map(k=>TOPICS[k]);
 function slugR(r){ return r.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); }
 async function rawJSON(path,fresh){
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY);
@@ -1330,7 +1332,7 @@ async function loadShard(region,fresh){
   const d=await rawJSON(f.file||('data/jdb/'+slugR(region)+'.json'),fresh); JSHARD[region]=(d&&d.journalists)||[]; return JSHARD[region];
 }
 const regionOfC=c=>{ const R=(JIDX&&JIDX.regions)||{}; for(const [r,cs] of Object.entries(R)) if(cs.includes(c)) return r; return ''; };
-function scopeParse(){ const v=$('jScope').value||'world'; if(v==='world') return {kind:'world',label:'Worldwide'}; const [k,...rest]=v.split(':'); const n=rest.join(':'); return k==='r'?{kind:'region',region:n,label:n}:{kind:'country',country:n,region:regionOfC(n),label:n}; }
+function scopeParse(){ const v=$('jScope').value||'world'; if(v==='world') return {kind:'world',label:'all countries'}; const [k,...rest]=v.split(':'); const n=rest.join(':'); return k==='r'?{kind:'region',region:n,label:n}:{kind:'country',country:n,region:regionOfC(n),label:n}; }
 async function loadScopeData(fresh){
   const sc=scopeParse(); const R=Object.keys((JIDX&&JIDX.regions)||{});
   const regs=sc.kind==='world'?R:[sc.region].filter(Boolean);
@@ -1341,7 +1343,7 @@ function fillScope(){
   const sel=$('jScope'); const cur=sel.value; const R=(JIDX&&JIDX.regions)||{}; const BC=(JIDX&&JIDX.byCountry)||{}; const SH=(JIDX&&JIDX.shards)||{};
   const n=v=>v?(' ('+v.toLocaleString()+')'):'';
   const total=Object.values(SH).reduce((s,x)=>s+(x.journalists||0),0)||((JIDX&&JIDX.journalists)||[]).length;
-  const opts=[el('option',{value:'world'},'🌍 Worldwide'+n(total))];
+  const opts=[el('option',{value:'world'},'🌍 All countries'+n(total))];
   for(const [r,cs] of Object.entries(R)){
     opts.push(el('optgroup',{label:r},el('option',{value:'r:'+r},'All of '+r+n((SH[r]||{}).journalists)),...cs.map(c=>el('option',{value:'c:'+c},c+n((BC[c]||{}).journalists)))));
   }
@@ -1351,9 +1353,10 @@ function fillScope(){
 function initials(n){ const t=String(n||'?').replace(/[()]/g,'').trim().split(/\s+/).filter(Boolean); return ((t[0]||'?')[0]+(t.length>1?t[t.length-1][0]:'')).toUpperCase(); }
 function inMine(j){ const k=norm(j.name+'|'+j.outlet); return CONTACTS.find(c=>c.type==='journalist'&&(c.jid===j.id||norm((c.name||'')+'|'+(c.outlet||''))===k)); }
 function dbRows(){
-  const sc=scopeParse(), min=+$('jMin').value||1, q=norm($('jQ').value||''), cov=$('jCovers').checked, em=$('jHasEmail').checked;
-  return JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&(cov?Object.keys(j.covers||{}).length>0:(j.health||0)>=min)&&(!em||j.email)&&(!q||norm(j.name+' '+j.outlet).includes(q)))
-    .sort((a,b)=>(b.health||0)-(a.health||0)||(a.name||'').localeCompare(b.name||''));
+  const sc=scopeParse(), tp=$('jTopic').value, q=norm($('jQ').value||''), cov=$('jCovers').checked, em=$('jHasEmail').checked;
+  const rel=j=>tp?((j.topics||{})[tp]||(tp==='health'&&!j.topics?j.health:0)||0):((j.health||0)+((j.topics||{}).sports||0));
+  return JALL.filter(j=>(sc.kind!=='country'||j.country===sc.country)&&(!tp||jTopicsOf(j).includes(tp))&&(!cov||Object.keys(j.covers||{}).length>0)&&jTopicsOf(j).length+Object.keys(j.covers||{}).length>0&&(!em||j.email)&&(!q||norm(j.name+' '+j.outlet).includes(q)))
+    .sort((a,b)=>rel(b)-rel(a)||(a.name||'').localeCompare(b.name||''));
 }
 function mineRows(){
   const sc=scopeParse(), q=norm($('jQ').value||''), em=$('jHasEmail').checked;
@@ -1368,11 +1371,11 @@ function renderJStatus(){
     if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
     t=jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a published email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
   $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
-  $('jScan').textContent='🔄 Scan '+(sc.kind==='world'?'worldwide':sc.label)+' now';
+  $('jScan').textContent='🔄 Scan '+sc.label+' now';
 }
 function agoIso(iso){ if(!iso) return 'never'; const h=(Date.now()-Date.parse(iso))/36e5; return h<1?'under an hour ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'; }
 function renderJList(){
-  const mine=jSrc==='mine'; $('jMinWrap').style.display=mine?'none':''; $('jCovers').parentElement.style.display=mine?'none':'';
+  const mine=jSrc==='mine'; $('jTopic').parentElement.style.display=mine?'none':''; $('jCovers').parentElement.style.display=mine?'none':'';
   const rows=mine?mineRows():dbRows();
   $('jListTitle').textContent=mine?'My contacts':'Journalists';
   $('jCount').textContent=rows.length.toLocaleString()+' '+(mine?'saved':'found');
@@ -1381,7 +1384,7 @@ function renderJList(){
   const items=rows.slice(0,jShown).map(r=>{
     const tags=[];
     if(mine){ if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); if((r.engagements||[]).length) tags.push(el('span',{class:'jtag acc'},(r.engagements.length)+' engagement'+(r.engagements.length===1?'':'s'))); }
-    else { tags.push(el('span',{class:'jtag acc',title:JHELP},'🩺 '+(r.health||0)+' health article'+(r.health===1?'':'s'))); if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); else if(r.newsroom) tags.push(el('span',{class:'jtag'},'✉ newsroom')); const cv=Object.keys(r.covers||{}); if(cv.length) tags.push(el('span',{class:'jtag star',title:'Has written about '+cv.join(', ')},'★ '+cv[0])); if(inMine(r)) tags.push(el('span',{class:'jtag'},'⭐ saved')); }
+    else { jTopicNames(r).slice(0,3).forEach(t=>tags.push(el('span',{class:'jtag acc'},t))); if(r.email) tags.push(el('span',{class:'jtag ok'},'✉ email')); else if(r.newsroom) tags.push(el('span',{class:'jtag'},'✉ newsroom')); if(r.phone) tags.push(el('span',{class:'jtag ok'},'☎ phone')); if(r.x||r.linkedin||r.facebook||r.instagram) tags.push(el('span',{class:'jtag'},'social')); const cv=Object.keys(r.covers||{}); if(cv.length) tags.push(el('span',{class:'jtag star',title:'Has written about '+cv.join(', ')},'★ '+cv[0])); if(inMine(r)) tags.push(el('span',{class:'jtag'},'⭐ saved')); }
     return el('div',{class:'jitem'+(r.id===jSel?' on':''),role:'button',tabindex:'0',onclick:()=>{ jSel=r.id; renderJList(); },onkeydown:e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); jSel=r.id; renderJList(); } }},
       el('b',{dir:'auto'},r.name||'Unnamed'), el('div',{class:'jline',dir:'auto'},(r.outlet||'No outlet')+(r.country?' · '+r.country:'')), el('div',{class:'jline'},...tags));
   });
@@ -1395,7 +1398,7 @@ function renderJProfile(){
   const box=$('jProfile');
   if(jSrc==='mine'){ const c=CONTACTS.find(x=>x.id===jSel); return c?renderMineCard(box,c):box.replaceChildren(el('div',{class:'empty'},'Select a journalist on the left, or click + Add.')); }
   const j=JALL.find(x=>x.id===jSel); if(!j){ box.replaceChildren(el('div',{class:'empty'},'Select a journalist on the left to see their card.')); return; }
-  const SRC={'author page':'published on their author page','outlet staff page':'published on the outlet’s staff / contact page','article byline':'published on their article'};
+  const SRC={'author page':'published on their author page','outlet staff page':'published on the outlet’s writers / staff / contact page','article byline':'published on their article','article data':'published in their article’s author details','personal website':'published on their own website'};
   const cv=Object.entries(j.covers||{});
   const saved=inMine(j);
   const contact=[];
@@ -1405,11 +1408,14 @@ function renderJProfile(){
   if(j.authorUrl) contact.push(jRow('Author page',el('a',{href:j.authorUrl,target:'_blank',rel:'noopener'},'Open profile on '+(j.outlet||j.host))));
   if(j.x) contact.push(jRow('X',el('a',{href:'https://x.com/'+j.x.replace(/^@/,''),target:'_blank',rel:'noopener'},j.x)));
   if(j.linkedin) contact.push(jRow('LinkedIn',el('a',{href:j.linkedin,target:'_blank',rel:'noopener'},'Open LinkedIn profile')));
+  if(j.phone) contact.push(jRow('Phone',el('a',{href:'tel:'+j.phone.replace(/[^+0-9]/g,'')},j.phone),el('div',{class:'small muted'},'published on their author page')));
+  if(j.website) contact.push(jRow('Website',el('a',{href:j.website,target:'_blank',rel:'noopener'},j.website.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))));
+  if(j.facebook) contact.push(jRow('Facebook',el('a',{href:j.facebook,target:'_blank',rel:'noopener'},'Open Facebook profile')));
+  if(j.instagram) contact.push(jRow('Instagram',el('a',{href:j.instagram,target:'_blank',rel:'noopener'},'Open Instagram profile')));
   const head=el('div',{class:'jhead'},el('div',{class:'javatar'},initials(j.name)),el('div',{},el('h2',{dir:'auto'},j.name),el('div',{class:'small muted',dir:'auto'},(j.outlet||j.host)+(j.country?' · '+j.country:'')+(j.region?' · '+j.region:''))));
-  const badges=el('div',{class:'jline',style:'margin-bottom:4px'},el('span',{class:'jtag acc',title:JHELP},'🩺 '+(j.health||0)+' health article'+(j.health===1?'':'s')+' found'),...cv.map(([e,n])=>el('span',{class:'jtag star'},'★ wrote about '+e+(n>1?' ('+n+')':''))));
+  const badges=el('div',{class:'jline',style:'margin-bottom:4px'},...jTopicNames(j).map(t=>el('span',{class:'jtag acc'},t)),...cv.map(([e])=>el('span',{class:'jtag star'},'★ wrote about '+e)));
   const cover=el('div',{class:'jsect'},el('h3',{},'Coverage'),
-    jRow('Beat','Health · medical · pharma'),
-    jRow('Health articles',String(j.health||0),el('div',{class:'small muted'},JHELP)),
+    jRow('Topics',jTopicNames(j).join(' · ')||'—'),
     j.firstSeen?jRow('Active',fmtDate(j.firstSeen)+' → '+fmtDate(j.lastSeen)):'' );
   const acts=el('div',{class:'row',style:'margin:16px 0 0;gap:8px'},
     saved?el('button',{class:'btn primary',onclick:()=>{ jSrc='mine'; setSrcBtn(); jSel=saved.id; renderJList(); }},'⭐ Open in my contacts'):el('button',{class:'btn primary',onclick:()=>{ const c=saveFromDb(j); jSrc='mine'; setSrcBtn(); jSel=c.id; renderJList(); }},'+ Add to my contacts'),
@@ -1417,8 +1423,8 @@ function renderJProfile(){
   box.replaceChildren(head,badges,el('div',{class:'jsect'},el('h3',{},'Contact'),...contact),cover,acts);
 }
 function saveFromDb(j){
-  const c={id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,nameEn:/[a-z]/i.test(j.name)?j.name:'',outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:'',
-    notes:'Health/medical/pharma reporter'+(j.email?'':(j.newsroom?' · newsroom: '+j.newsroom:''))+(j.x?' · X '+j.x:''),sourceUrl:j.authorUrl||'',engagements:[]};
+  const c={id:'c_'+Math.random().toString(36).slice(2,9),jid:j.id,src:'bylines',type:'journalist',name:j.name,nameEn:/[a-z]/i.test(j.name)?j.name:'',outlet:j.outlet||'',country:j.country||'',email:j.email||'',phone:j.phone||'',
+    notes:'Covers: '+(jTopicNames(j).join(', ')||'health')+(j.email?'':(j.newsroom?' · newsroom: '+j.newsroom:''))+(j.x?' · X '+j.x:'')+(j.linkedin?' · LinkedIn '+j.linkedin:'')+(j.website?' · '+j.website:''),sourceUrl:j.authorUrl||'',engagements:[]};
   CONTACTS.unshift(c); saveContacts(); renderMatrix(); return c;
 }
 const ENG_TYPES=['Email','Call','Meeting','Interview','Event','Gift','Press release','Note'];
@@ -1446,7 +1452,7 @@ function renderMineCard(box,c){
   const dbj=c.jid?JALL.find(x=>x.id===c.jid):null;
   const extra=[];
   if(c.sourceUrl) extra.push(jRow('Author page',el('a',{href:c.sourceUrl,target:'_blank',rel:'noopener'},'Open profile')));
-  if(dbj) extra.push(jRow('Health articles',String(dbj.health||0)+' found'+(dbj.newsroom&&!c.email?' · newsroom '+dbj.newsroom:'')));
+  if(dbj) extra.push(jRow('Topics',jTopicNames(dbj).join(' · ')||'—')); if(dbj&&dbj.newsroom&&!c.email) extra.push(jRow('Newsroom',el('a',{href:'mailto:'+dbj.newsroom},dbj.newsroom)));
   box.replaceChildren(
     el('div',{class:'jhead'},el('div',{class:'javatar'},initials(c.name)),el('div',{},el('h2',{dir:'auto'},c.name||'New journalist'),el('div',{class:'small muted',dir:'auto'},(c.outlet||'No outlet')+(c.country?' · '+c.country:'')))),
     form,el('div',{class:'row',style:'margin:12px 0 0;gap:8px;align-items:center'},save,del,msg),
@@ -1456,14 +1462,14 @@ function renderMineCard(box,c){
 function setSrcBtn(){ document.querySelectorAll('#jSrc button').forEach(b=>b.classList.toggle('active',b.dataset.s===jSrc)); }
 document.querySelectorAll('#jSrc button').forEach(b=>b.addEventListener('click',()=>{ jSrc=b.dataset.s; setSrcBtn(); jSel=null; jShown=80; renderJList(); }));
 $('jScope').addEventListener('change',async()=>{ jSel=null; jShown=80; renderJStatus(); $('jList').replaceChildren(el('div',{class:'empty'},'Loading…')); await loadScopeData(false); renderJList(); });
-['jMin','jCovers','jHasEmail'].forEach(id=>$(id).addEventListener('change',()=>{ jSel=null; jShown=80; renderJList(); }));
+['jTopic','jCovers','jHasEmail'].forEach(id=>$(id).addEventListener('change',()=>{ jSel=null; jShown=80; renderJList(); }));
 $('jQ').addEventListener('input',()=>{ jSel=null; jShown=80; renderJList(); });
 $('cCountry').addEventListener('change',renderContacts);
 $('jCsv').addEventListener('click',()=>{
-  const sc=scopeParse(), name='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+'.csv';
+  const sc=scopeParse(), tp=$('jTopic').value, name='journalists-'+(jSrc==='mine'?'my-contacts-':'')+sc.label.replace(/\W+/g,'-').toLowerCase()+(tp&&jSrc!=='mine'?'-'+tp:'')+'.csv';
   if(jSrc==='mine'){ const H=['name','nameEn','outlet','country','email','phone','notes','engagements']; downloadBlob(name,[H.join(','),...mineRows().map(c=>[c.name,c.nameEn,c.outlet,c.country,c.email,c.phone,c.notes,(c.engagements||[]).map(e=>e.date+' '+e.type+': '+e.note).join(' | ')].map(csvCell).join(','))].join('\n'),'text/csv'); return; }
-  const H=['name','outlet','country','region','health_articles_found','email','email_source','newsroom_email','author_page','x','linkedin','covers'];
-  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,j.health,j.email,j.emailSource,j.newsroom,j.authorUrl,j.x,j.linkedin,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
+  const H=['name','outlet','country','region','topics','email','email_source','newsroom_email','phone','author_page','website','x','linkedin','facebook','instagram','covers'];
+  downloadBlob(name,[H.join(','),...dbRows().map(j=>[j.name,j.outlet,j.country,j.region,jTopicNames(j).join('; '),j.email,j.emailSource,j.newsroom,j.phone,j.authorUrl,j.website,j.x,j.linkedin,j.facebook,j.instagram,Object.keys(j.covers||{}).join('; ')].map(csvCell).join(','))].join('\n'),'text/csv');
 });
 $('jScan').addEventListener('click',async()=>{
   const rp=repoParts(); const tok=localStorage.getItem(GHKEY); const st=$('jStatus'); const sc=scopeParse();
@@ -1481,7 +1487,7 @@ $('jScan').addEventListener('click',async()=>{
       const rr=await fetch(`https://api.github.com/repos/${rp.owner}/${rp.repo}/actions/workflows/bylines.yml/runs?per_page=3&event=workflow_dispatch`,{headers:H,cache:'no-store'});
       const j=await rr.json().catch(()=>({})); const wr=(j.workflow_runs||[]).find(w=>new Date(w.created_at).getTime()>=started-60000);
       const secs=Math.round((Date.now()-started)/1000);
-      st.textContent='Reading health bylines in '+sc.label+'… '+Math.floor(secs/60)+'m '+(secs%60)+'s ('+(sc.kind==='world'?'a worldwide scan takes about 25–30 minutes':'usually 5–15 minutes')+'; you can leave this page)';
+      st.textContent='Reading bylines in '+sc.label+'… '+Math.floor(secs/60)+'m '+(secs%60)+'s ('+(sc.kind==='world'?'a worldwide scan takes about 25–30 minutes':'usually 5–15 minutes')+'; you can leave this page)';
       if(wr){ run=wr; if(wr.status==='completed') break; }
     }
     if(!run||run.status!=='completed'){ st.textContent='Still scanning on GitHub — results will be here next time you open Contacts.'; return; }

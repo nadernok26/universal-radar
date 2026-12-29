@@ -39,7 +39,7 @@ const TARGETED = !!(REGION || COUNTRY);
 const ENRICH_ONLY = String(process.env.BY_MAX_OUTLETS || '').trim() === '0';
 const MAX_OUTLETS = ENRICH_ONLY ? 0 : (parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED && !/^(world|worldwide|all|global)$/i.test((process.env.BY_REGION || '').trim()) ? 320 : 400));
 const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
-const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
+const PARALLEL = 8, PER_OUTLET_ARTICLES = 30, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
 const T0 = Date.now();
 const outOfTime = () => Date.now() - T0 > BUDGET_MS;
@@ -85,8 +85,8 @@ function sameSite(u, host) { const h = hostOf(u); return h === host || h.endsWit
 /* ---------------- health lexicon ---------------- */
 const HEALTH_LATIN = /\b(health|healthcare|medical|medicine|medicines|hospitals?|pharma|pharmaceuticals?|drugs?|drugmakers?|vaccines?|vaccination|diseases?|cancer|diabetes|doctors?|patients?|clinics?|clinical|wellness|virus|viral|outbreak|epidemic|pandemic|surgery|surgeons?|therapy|treatments?|biotech|nutrition|mental health|obesity|cardiac|heart disease|stroke|alzheimer|dementia|hiv|aids|malaria|tuberculosis|antibiotics?|fda|ema|who|nhs|insulin|oncology|biosimilars?|generics?|generic drugs?|pharmacy|pharmacies|pharmacists?|prescriptions?|therapeutics|medications?|medtech|healthtech|medical devices?|pediatric|paediatric|nursing|nurses|sante|santé|medicale?|médicale?|médecins?|hôpital|hopital|médicaments?|medicaments?|vaccins?|maladies?|pharmaceutique|salud|saude|saúde|médicos?|medicos?|hospitales?|medicamentos?|vacunas?|enfermedad|gesundheit|medizin|krankenhaus|arzneimittel|impfung|salute|medicina|farmaci|ospedale)\b/i;
 const HEALTH_AR = [' صحه ', ' الصحه ', 'صحي ', 'صحيه', ' طبي', ' الطب ', 'اطباء', 'طبيب', 'مستشفي', 'دواء', 'الدواء', 'ادويه', 'لقاح', ' مرض ', ' المرض ', 'امراض', 'سرطان',  ' السكري ', 'مرضي السكر', ' علاج', 'مريض', ' مرضي ', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء', 'الكلي', 'القلب', 'الضغط', 'السمنه', 'التغذيه', 'الانسولين', 'مناعه', 'المناعه', 'عدوي', 'اعراض', 'الانفلونزا', 'نزلات البرد', 'الصداع', 'الاسنان', 'المعده', 'الكبد', 'الرئه', 'العظام', 'المفاصل', 'فيتامين', 'الكوليسترول', 'الحمل ', 'الولاده', 'الدوره الشهريه', 'الجهاز الهضمي', 'الشيخوخه', 'متحور', 'كورونا', 'الرعايه الصحيه', 'هيئه الدواء', 'الصيادله', 'الصيدليات'];
-const SPORTS = /\b(sports?|football|soccer|match|matches|league|cup|coach|striker|midfielder|goalkeeper|fifa|uefa|transfer|squad|club|player|players|season|fixture|cricket|tennis|nba|nfl|olympics?|al hilal|al nassr|al ittihad|al ahly|zamalek)\b/i;
-const SPORTS_AR = ['رياضه', 'الرياضه', 'مباراه', 'الدوري', 'منتخب', 'لاعب', 'اللاعب', 'المدرب', 'الزمالك', 'الاهلي', 'كاس', 'بطوله', 'هدف', 'نادي', 'الكره', 'الفيفا', 'كرة القدم'];
+const SPORTS = /\b(goals?|goalscorer|scored|hat-?trick|tournament|championship|quarter-?finals?|semi-?finals?|grand prix|formula (1|one)|f1|rugby|basketball|volleyball|handball|athletics|marathon|medals?|stadium|premier league|la liga|serie a|bundesliga|ligue 1|champions league|world cup|afcon|sports?|football|soccer|match|matches|league|cup|coach|striker|midfielder|goalkeeper|fifa|uefa|transfer|squad|club|player|players|season|fixture|cricket|tennis|nba|nfl|olympics?|al hilal|al nassr|al ittihad|al ahly|zamalek)\b/i;
+const SPORTS_AR = ['يفوز', 'فوز', 'الفوز', 'هزيمه', 'تعادل', 'كاس العالم', 'المنتخب', 'ملعب', 'الملعب', 'دوري', 'الاولمبيه', 'اولمبياد', 'هدفين', 'اهداف', 'رياضه', 'الرياضه', 'مباراه', 'الدوري', 'منتخب', 'لاعب', 'اللاعب', 'المدرب', 'الزمالك', 'الاهلي', 'كاس', 'بطوله', 'هدف', 'نادي', 'الكره', 'الفيفا', 'كرة القدم'];
 function isSports(t) { if (SPORTS.test(t)) return true; const n = ' ' + norm(t) + ' '; return SPORTS_AR.some(w => n.includes(' ' + w + ' ') || n.includes(' ال' + w + ' ')); }
 const HEALTH_OTHER = ['健康', '医疗', '医院', '药品', '医药', '疫苗', '疾病', '癌症', 'स्वास्थ्य', 'दवा', 'अस्पताल', 'चिकित्सा', 'बीमारी', 'वैक्सीन'];
 function isHealthText(t) {
@@ -113,6 +113,56 @@ function healthOf(title, section, url, via) {
   if (HEALTH_PATH.test(path)) return true;
   return false;   // a health headline, health section label or health URL is required
 }
+
+/* ---------------- topics: Health · Medical · Pharma · Investment in pharma manufacturing · Sports ---------------- */
+const TOPIC_KEYS = ['health', 'medical', 'pharma', 'invest', 'sports'];
+const LX = {
+  pharma: /\b(pharma|pharmaceuticals?|drugs?|drugmakers?|medicines?|medications?|pharmacy|pharmacies|pharmacists?|biosimilars?|generics?|vaccines?|vaccination|fda|ema|drug approval|prescriptions?|antibiotics?|insulin|biotech|biopharma|api|active pharmaceutical|médicaments?|pharmaceutique|medicamentos?|farmac[eé]utic[ao]s?|farmaci|arzneimittel|impfstoff)\b/i,
+  medical: /\b(hospitals?|doctors?|physicians?|surgery|surgeons?|surgical|clinical|clinics?|patients?|treatments?|therapy|therapies|diagnosis|diagnostic|medical devices?|oncology|cardiology|icu|nurses?|nursing|transplant|hôpital|médecins?|chirurgie|hospital(es)?|médicos?|cirugía|krankenhaus|klinik|ärzte|arzt|ospedale|medico)\b/i,
+  health: /\b(health|healthcare|public health|wellness|nutrition|diet|diseases?|virus|viral|outbreak|epidemic|pandemic|mental health|obesity|diabetes|cancer|flu|influenza|covid|who|ministry of health|health insurance|santé|salud|saúde|gesundheit|salute|sanità)\b/i,
+  sports: SPORTS
+};
+const LX_AR = {
+  pharma: ['دواء', 'الدواء', 'ادويه', 'الادويه', 'الدوائي', 'الدوائيه', 'صيدل', 'لقاح', 'لقاحات', 'هيئه الدواء', 'المستحضرات', 'مستحضر', 'مضاد حيوي', 'الانسولين', 'البدائل الحيويه', 'المثائل الحيويه'],
+  medical: ['مستشفي', 'مستشفيات', 'طبيب', 'اطباء', 'الاطباء', 'جراحه', 'جراحيه', 'عمليه جراحيه', ' علاج', 'مريض', 'مرضي ', 'تشخيص', 'عياده', 'الاورام', 'القلب', 'التمريض', 'زراعه', 'الطوارئ', 'طبي', 'الطبيه'],
+  health: [' صحه ', ' الصحه ', 'وزاره الصحه', 'وزير الصحه', 'صحي ', 'صحيه', 'التغذيه', ' مرض ', 'امراض', 'فيروس', 'وباء', ' السكري ', 'السمنه', 'التامين الصحي', 'الرعايه الصحيه', 'الصحه النفسيه', 'فيتامين', 'الانفلونزا', 'كورونا', 'متحور', 'مناعه', 'عدوي'],
+  sports: SPORTS_AR
+};
+const INVEST_LATIN = /\b(manufactur\w*|factory|factories|plant|plants|facility|facilities|production line|production capacity|capacity|localis\w+|localiz\w+|investment|invests?|investing|expansion|greenfield|industrial zone|production)\b/i;
+const INVEST_AR = ['مصنع', 'مصانع', 'تصنيع', 'انتاج', 'الانتاج', 'استثمار', 'استثمارات', 'الاستثماري', 'توطين', 'خط انتاج', 'خطوط انتاج', 'طاقه انتاجيه', 'توسعات', 'منطقه صناعيه', 'المنطقه الصناعيه', 'صناعه الدواء', 'الصناعات الدوائيه'];
+function hitsTopic(k, text) {
+  if (!text) return false;
+  if (k === 'sports') return isSports(text);
+  if (LX[k].test(text)) return true;
+  const n = ' ' + norm(text) + ' ';
+  return LX_AR[k].some(w => n.includes(w));
+}
+function investText(text) {
+  if (!text) return false;
+  const n = ' ' + norm(text) + ' ';
+  const inv = INVEST_LATIN.test(text) || INVEST_AR.some(w => n.includes(w));
+  const ph = hitsTopic('pharma', text) || /صناعه الدواء|الصناعات الدوائيه|الادويه/.test(n);
+  return inv && ph;
+}
+// which of the five topics an article belongs to (from its own headline, declared section and URL)
+function topicsOf(title, section, url, via) {
+  const t = String(title || ''), sec = String(section || '');
+  let path = ''; try { path = decodeURIComponent(new URL(url).pathname); } catch {}
+  const sportsPath = /(^|\/)(sports?|riyada|riyadah|kora|football|deportes|calcio|fussball|fu%C3%9Fball)(\/|$)/i.test(path);
+  if (isSports(t) || (sec && isSports(sec)) || sportsPath) return ['sports'];
+  const nt = ' ' + norm(t) + ' ';
+  if (OTHER_LATIN.test(t) || OTHER_AR.some(w => nt.includes(w))) return [];
+  const out = new Set();
+  const both = t + ' ' + sec;
+  if (investText(t)) { out.add('invest'); out.add('pharma'); }
+  for (const k of ['pharma', 'medical', 'health']) if (hitsTopic(k, t)) out.add(k);
+  if (!out.size && sec) for (const k of ['pharma', 'medical', 'health']) if (hitsTopic(k, sec) || (k === 'health' && HEALTH_NAV.includes(norm(sec)))) out.add(k);
+  if (!out.size && HEALTH_PATH.test(path)) out.add(/pharma/i.test(path) ? 'pharma' : 'health');
+  if (!out.size && isHealthText(t)) out.add('health');
+  if (!out.size && via === 'sports') out.add('sports');   // from the site's own sports section
+  return [...out];
+}
+const anyTopicText = t => TOPIC_KEYS.some(k => k === 'invest' ? investText(t) : hitsTopic(k, t)) || isHealthText(t);
 
 /* ---------------- polite fetching ---------------- */
 const hostQueue = new Map();
@@ -249,7 +299,7 @@ function extractArticle(html, url, outlet) {
   const tparts = tt.split(/\s[|\-–—]\s/); if (tparts.length > 1) aliases.add(tparts[tparts.length - 1]);
   const ldPublishers = [];
   const O2 = { ...outlet, aliases: [...aliases] };
-  const authorCands = []; let authorUrl = '';
+  const authorCands = []; let authorUrl = ''; const ldAuthorMeta = [];
   const good = () => authorCands.flatMap(a => cleanNames(a, { ...O2, aliases: [...O2.aliases, ...ldPublishers] })).length > 0;
   // 1) JSON-LD
   for (const m of html.matchAll(/<script[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
@@ -269,6 +319,7 @@ function extractArticle(html, url, outlet) {
         if (typeof a === 'string') authorCands.push(a);
         else if (typeof a === 'object' && !/organization/i.test([].concat(a['@type'] || []).join(','))) {
           if (a.name) authorCands.push(toStr(a.name));
+          ldAuthorMeta.push({ name: toStr(a.name), email: toStr(a.email).replace(/^mailto:/i, ''), sameAs: [].concat(a.sameAs || [], a.url || []).map(toStr).filter(u => /^https?:/.test(u)) });
           const au = a.url || a['@id'] || (Array.isArray(a.sameAs) ? '' : '');
           if (!authorUrl && typeof au === 'string' && /^https?:/.test(au) && sameSite(au, outlet.host)) authorUrl = au;
         }
@@ -325,6 +376,23 @@ function extractArticle(html, url, outlet) {
   res.authors = [...new Set(authorCands.flatMap(a => cleanNames(a, O3)))].slice(0, 4);
   res.siteAliases = O3.aliases;
   res.emails = emailsWithContext(html).slice(0, 30);
+  // the author's own links and handle, as the article declares them (only when there is one author)
+  res.social = {};
+  if (res.authors.length === 1) {
+    const meta = ldAuthorMeta.find(m => m.name && norm(cleanNames(m.name, O3)[0] || '') === norm(res.authors[0])) || (ldAuthorMeta.length === 1 ? ldAuthorMeta[0] : null);
+    const links = meta ? meta.sameAs : [];
+    const site = ((metas['twitter:site'] || [])[0] || '').replace(/^@/, '').toLowerCase();
+    const cr = ((metas['twitter:creator'] || [])[0] || '').trim().replace(/^https?:\/\/(www\.)?(x|twitter)\.com\//i, '').replace(/^@/, '');
+    if (/^[A-Za-z0-9_]{2,15}$/.test(cr) && cr.toLowerCase() !== site) res.social.x = '@' + cr;
+    for (const u of links) {
+      const xm = u.match(/^https?:\/\/(www\.)?(x|twitter)\.com\/([A-Za-z0-9_]{2,15})\/?$/i); if (xm && !res.social.x && xm[3].toLowerCase() !== site) res.social.x = '@' + xm[3];
+      if (/linkedin\.com\/in\//i.test(u)) res.social.linkedin = res.social.linkedin || u;
+      if (/facebook\.com\/(?!sharer|share|dialog)[^/?#]+/i.test(u) && !sameSite(u, outlet.host)) res.social.facebook = res.social.facebook || u;
+      if (/instagram\.com\/[A-Za-z0-9_.]+/i.test(u)) res.social.instagram = res.social.instagram || u;
+      if (!/(x|twitter|linkedin|facebook|instagram|youtube|tiktok|threads|wikipedia)\.com|wikipedia\.org/i.test(u) && !sameSite(u, outlet.host)) res.social.website = res.social.website || u;
+    }
+    if (meta && /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(meta.email)) res.social.email = meta.email.toLowerCase();
+  }
   res.authorUrl = authorUrl;
   return res;
 }
@@ -343,6 +411,24 @@ function linksIn(html, base) {
   const out = [];
   for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]{0,300}?)<\/a>/gi)) out.push({ url: absUrl(m[1], base), text: stripTags(m[2]) });
   return out.filter(l => l.url);
+}
+const SPORTS_NAV = ['sport', 'sports', 'رياضه', 'الرياضه', 'كره القدم', 'كره', 'deportes', 'sports news', 'calcio', 'fussball', 'football', 'soccer'];
+const SPORTS_PATH = /(^|[\/_.-])(sport|sports|riyada|riyadah|kora|football|deportes|calcio|fussball)([\/_.-]|$)/i;
+const BIZ_NAV = ['business', 'economy', 'اقتصاد', 'الاقتصاد', 'اقتصاد وبورصه', 'بنوك واستثمار', 'استثمار', 'صناعه', 'economie', 'économie', 'economia', 'economía', 'wirtschaft', 'industry', 'companies', 'markets'];
+const BIZ_PATH = /(^|[\/_.-])(business|economy|economie|economia|wirtschaft|eqtisad|iqtisad|industry|companies|investment)([\/_.-]|$)/i;
+function findSections(html, base, host, NAV, PATH, n) {
+  const scored = [];
+  for (const l of linksIn(html, base)) {
+    if (!sameSite(l.url, host)) continue;
+    let path = ''; try { path = decodeURIComponent(new URL(l.url).pathname); } catch { continue; }
+    if (path.split('/').filter(Boolean).length > 3) continue;
+    const t = norm(l.text); let sc = 0;
+    if (NAV.includes(t)) sc += 3;
+    if (PATH.test(path)) sc += 2;
+    if (sc) scored.push({ url: l.url, s: sc });
+  }
+  const seen = new Set();
+  return scored.filter(x => x.s >= 2).sort((a, b) => b.s - a.s).filter(x => !seen.has(x.url) && seen.add(x.url)).slice(0, n).map(x => x.url);
 }
 function findHealthSections(html, base, host) {
   const scored = [];
@@ -382,8 +468,8 @@ async function sitemapHealth(origin, host, sitemaps) {
       const title = stripTags((m[1].match(/<news:title>([\s\S]*?)<\/news:title>/i) || [])[1] || '').replace(/^<!\[CDATA\[|\]\]>$/g, '');
       const kw = stripTags((m[1].match(/<news:keywords>([\s\S]*?)<\/news:keywords>/i) || [])[1] || '');
       let path = ''; try { path = decodeURIComponent(new URL(loc).pathname); } catch {}
-      if (isHealthText(title + ' ' + kw) || HEALTH_PATH.test(path)) out.push({ url: loc, title, health: true, via: 'sitemap' });
-      if (out.length >= 40) break;
+      if (anyTopicText(title + ' ' + kw) || HEALTH_PATH.test(path) || SPORTS_PATH.test(path)) out.push({ url: loc, title, health: true, via: 'sitemap' });
+      if (out.length >= 80) break;
     }
     if (out.length) break;
   }
@@ -402,8 +488,11 @@ async function feedHealth(feedUrls, host, outlet) {
       const link = toStr(it.link); if (!link || !sameSite(link, host)) continue;
       const title = stripTags(toStr(it.title));
       const text = [title, toStr(it.categories), toStr(it.contentSnippet).slice(0, 200)].join(' ');
-      if (!(feedIsHealth || isHealthText(text))) continue;
-      out.push({ url: link, title, date: toStr(it.isoDate || it.pubDate), health: true, via: 'rss', feedAuthors: cleanNames(toStr(it.dcCreator || it.creator || it.author), outlet) });
+      if (!(feedIsHealth || anyTopicText(text) || SPORTS_PATH.test(f))) continue;
+      const rawAuthor = toStr(it.dcCreator || it.creator || it.author);
+      const fm = rawAuthor.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
+      const feedAuthors = cleanNames(rawAuthor.replace(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/ig, ' '), outlet);
+      out.push({ url: link, title, date: toStr(it.isoDate || it.pubDate), health: true, via: 'rss', feedAuthors, feedEmail: fm && feedAuthors.length === 1 ? fm[0].toLowerCase() : '' });
     }
   }
   return out;
@@ -506,8 +595,8 @@ function newsroomOf(found, host) {
   cand.sort((a, b) => { const ia = NEWSROOM_PREF.indexOf(local(a.email).replace(/\d+$/, '')), ib = NEWSROOM_PREF.indexOf(local(b.email).replace(/\d+$/, '')); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
   return cand.length ? cand[0].email : '';
 }
-const CONTACT_TEXT = /(contact|about|our team|team|staff|editorial|masthead|who we are|our people|newsroom|impressum|redaction|rédaction|redacción|redação|redaktion|chi siamo|contatti|من نحن|اتصل بنا|اتصل|هيئة التحرير|أسرة التحرير|اسرة التحرير|فريق التحرير|فريق العمل|الهيئة التحريرية|للتواصل)/i;
-const CONTACT_HREF = /\/(contact|contact-us|contactus|about|about-us|aboutus|team|our-team|staff|editorial|editorial-team|masthead|who-we-are|newsroom|impressum|redaction|redaccion|redazione|redaktion|chi-siamo|contatti)(\/|\.|$|\?)/i;
+const CONTACT_TEXT = /(our writers|our journalists|authors|writers|columnists|contributors|meet the team|الكتاب|كتاب الموقع|الكتّاب|فريق الموقع|contact|about|our team|team|staff|editorial|masthead|who we are|our people|newsroom|impressum|redaction|rédaction|redacción|redação|redaktion|chi siamo|contatti|من نحن|اتصل بنا|اتصل|هيئة التحرير|أسرة التحرير|اسرة التحرير|فريق التحرير|فريق العمل|الهيئة التحريرية|للتواصل)/i;
+const CONTACT_HREF = /\/(authors|writers|columnists|contributors|journalists|reporters|kuttab|our-people|people|meet-the-team|the-team|staff-directory|contact|contact-us|contactus|about|about-us|aboutus|team|our-team|staff|editorial|editorial-team|masthead|who-we-are|newsroom|impressum|redaction|redaccion|redazione|redaktion|chi-siamo|contatti)(\/|\.|$|\?)/i;
 async function outletMailbox(st, homeHtml, base, host) {
   if (st.mail && st.mail.checked && Date.now() - Date.parse(st.mail.checked) < 30 * 864e5) return st.mail;
   const pages = []; const seenU = new Set();
@@ -515,7 +604,7 @@ async function outletMailbox(st, homeHtml, base, host) {
     if (!sameSite(l.url, host) || seenU.has(l.url)) continue;
     let path = ''; try { path = decodeURIComponent(new URL(l.url).pathname); } catch { continue; }
     if (CONTACT_HREF.test(path) || (l.text.length < 40 && CONTACT_TEXT.test(l.text))) { seenU.add(l.url); pages.push(l.url); }
-    if (pages.length >= 4) break;
+    if (pages.length >= 6) break;
   }
   let found = emailsWithContext(homeHtml || '');
   for (const u of pages) { if (!(await allowed(u))) continue; const r = await politeFetch(u); if (r.ok) found = found.concat(emailsWithContext(r.body)); }
@@ -543,6 +632,26 @@ async function enrichAuthor(j) {
   if (socials.length) j.x = '@' + socials[0].handle;
   const li = (r.body.match(/href\s*=\s*["'](https?:\/\/(?:[a-z]{2,3}\.)?linkedin\.com\/in\/([A-Za-z0-9_-]{3,100}))["'\/?]/i) || []);
   if (li[1] && (latin.some(t => li[2].toLowerCase().includes(t.slice(0, 4))) || localScore(j.name, li[2].replace(/-/g, '.') + '@x') >= 2)) j.linkedin = li[1];
+  const nameish = h => latin.some(t => h.toLowerCase().includes(t.slice(0, 4))) || localScore(j.name, h.replace(/[-_]/g, '.') + '@x') >= 1;
+  if (!j.facebook) { const fb = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:[a-z]+\.)?facebook\.com\/(?!sharer|share|dialog|plugins|tr\b)([A-Za-z0-9.\-]{3,80}))["'\/?]/gi)].find(m => nameish(m[2])); if (fb) j.facebook = fb[1]; }
+  if (!j.instagram) { const ig = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9_.]{3,40}))["'\/?]/gi)].find(m => nameish(m[2])); if (ig) j.instagram = ig[1]; }
+  // a work phone printed as a tel: link on their own author page
+  if (!j.phone) { const tels = [...new Set([...r.body.matchAll(/href\s*=\s*["']tel:([+0-9 ()\-]{7,22})["']/gi)].map(m => m[1].trim()))]; if (tels.length === 1) j.phone = tels[0]; }
+  // their own website, when the author page links to one, and an address published there
+  if (!j.website) {
+    const site = [...r.body.matchAll(/<a\b[^>]*href\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]{0,120}?)<\/a>/gi)]
+      .map(m => ({ u: m[1], t: stripTags(m[2]) }))
+      .find(x => !sameSite(x.u, j.host) && !/(x|twitter|linkedin|facebook|instagram|youtube|tiktok|threads|whatsapp|telegram|google|apple|wikipedia|bit\.ly)\./i.test(x.u) && (/website|my site|portfolio|blog|موقعي|الموقع الشخصي/i.test(x.t) || nameish(hostOf(x.u).split('.')[0])));
+    if (site) j.website = site.u;
+  }
+  if (j.website && !j.email && (await allowed(j.website))) {
+    for (const u of [j.website, new URL('/contact', j.website).href]) {
+      if (!(await allowed(u))) continue;
+      const w = await politeFetch(u); if (!w.ok) continue;
+      const e = pickEmail(j.name, emailsWithContext(w.body), true);
+      if (e && localScore(j.name, e) >= 1) { setEmail(j, e, 'personal website'); break; }
+    }
+  }
 }
 
 /* ---------------- state ---------------- */
@@ -564,10 +673,11 @@ function record(name, outlet, art, opts = {}) {
   if (j.seen.includes(ah)) return j;
   j.seen.push(ah); if (j.seen.length > 150) j.seen = j.seen.slice(-150);
   j.total++; if (art.health) j.health++;
+  j.topics = j.topics || {}; for (const t of art.topics || []) j.topics[t] = (j.topics[t] || 0) + 1;
   const d = art.date && !isNaN(Date.parse(art.date)) ? new Date(art.date).toISOString() : new Date().toISOString();
   if (!j.firstSeen || d < j.firstSeen) j.firstSeen = d;
   if (!j.lastSeen || d > j.lastSeen) j.lastSeen = d;
-  if (art.health || opts.entity) {
+  if ((art.topics && art.topics.length) || opts.entity) {
     j.samples.unshift({ title: (art.title || '').slice(0, 200), url: art.url, date: d });
     j.samples = j.samples.sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 5);
   }
@@ -599,14 +709,20 @@ async function crawlOutlet(site) {
     if (home.ok) {
       const base = home.url || site.website;
       const secs = findHealthSections(home.body, base, host);
-      log.sections = secs;
-      for (const s of secs) {
+      const spo = findSections(home.body, base, host, SPORTS_NAV, SPORTS_PATH, 1);
+      const biz = findSections(home.body, base, host, BIZ_NAV, BIZ_PATH, 1);
+      log.sections = [...secs, ...spo, ...biz];
+      for (const [list, kind] of [[secs, 'health'], [spo, 'sports'], [biz, 'biz']]) for (const s of list) {
         if (!(await allowed(s))) continue;
         const r = await politeFetch(s); if (!r.ok) continue;
-        for (const l of linksIn(r.body, r.url || s)) if (looksLikeArticle(l.url, host)) cands.push({ url: l.url, title: l.text, health: true, via: 'section' });
+        for (const l of linksIn(r.body, r.url || s)) {
+          if (!looksLikeArticle(l.url, host)) continue;
+          if (kind === 'biz' && !investText(l.text)) continue;          // from business pages keep only pharma-manufacturing investment stories
+          cands.push({ url: l.url, title: l.text, health: true, via: kind === 'health' ? 'section' : kind });
+        }
       }
       // homepage headlines that are clearly health
-      for (const l of linksIn(home.body, base)) if (looksLikeArticle(l.url, host) && l.text.length > 20 && isHealthText(l.text)) cands.push({ url: l.url, title: l.text, health: true, via: 'home' });
+      for (const l of linksIn(home.body, base)) if (looksLikeArticle(l.url, host) && l.text.length > 20 && anyTopicText(l.text)) cands.push({ url: l.url, title: l.text, health: true, via: 'home' });
     } else log.status = 'homepage ' + (home.status || home.error || 'failed');
     cands.push(...await sitemapHealth(new URL(site.website).origin, host, rb.sitemaps));
     cands.push(...await feedHealth(feedsForHost(host), host, outlet));
@@ -616,24 +732,33 @@ async function crawlOutlet(site) {
     log.candidates = uniq.length;
     if (!home.ok && !uniq.length) return log;
     const people = new Set();
-    for (const c of uniq.slice(0, PER_OUTLET_ARTICLES)) {
+    const pre = c => (c.via === 'sports' || isSports(c.title || '')) ? 'sports' : (c.via === 'biz' || investText(c.title || '')) ? 'invest' : 'health';
+    const quota = { health: 16, invest: 6, sports: 8 }; const take = [];
+    for (const c of uniq) { const k = pre(c); if (quota[k] > 0) { quota[k]--; take.push(c); } }
+    for (const c of take) {
       if (outOfTime()) break;
       st.seen.push(c.key);
-      let art = { url: c.url, title: c.title, date: c.date || '', health: c.health, authors: c.feedAuthors || [], authorUrl: '' };
+      let art = { url: c.url, title: c.title, date: c.date || '', health: c.health, authors: c.feedAuthors || [], authorUrl: '', social: c.feedEmail ? { email: c.feedEmail } : null };
       if (await allowed(c.url)) {
         const r = await politeFetch(c.url);
         if (r.ok) {
           log.read++;
           const x = extractArticle(r.body, r.url || c.url, outlet);
           art = { ...art, url: r.url || c.url, title: x.title || art.title, date: x.date || art.date, authors: x.authors.length ? x.authors : art.authors, authorUrl: x.authorUrl,
-            health: healthOf(x.title || art.title, x.section, r.url || c.url, c.via), emails: x.emails };
+            topics: topicsOf(x.title || art.title, x.section, r.url || c.url, c.via), emails: x.emails, social: Object.assign({}, art.social || {}, x.social || {}) };
         }
       }
-      if (art.health === true && c.via !== 'fetched') art.health = art.health && healthOf(art.title, '', art.url, c.via);
+      if (!art.topics) art.topics = topicsOf(art.title, '', art.url, c.via);
+      art.health = art.topics.some(t => t !== 'sports');
       if (!art.authors.length) continue;
       log.withAuthor++;
       const keys = art.authors.map(a => { const j = record(a, outlet, art, { authorUrl: art.authors.length === 1 ? art.authorUrl : '' }); people.add(j.id);
         if (art.emails && art.emails.length && !j.email) setEmail(j, pickEmail(a, art.emails, false), 'article byline');
+        if (art.authors.length === 1 && art.social) {
+          const so = art.social;
+          if (so.email && !j.email && localScore(a, so.email) >= 1) setEmail(j, so.email, 'article data');
+          for (const k of ['x', 'linkedin', 'facebook', 'instagram', 'website']) if (so[k] && !j[k]) j[k] = so[k];
+        }
         return jKey(a, host); });
       indexTitle(art.title, keys);
     }
@@ -691,7 +816,8 @@ async function ownCoverage() {
     if (!r.ok) continue;
     const x = extractArticle(r.body, r.url || target, outlet);
     if (!x.authors.length) continue;
-    const art = { url: r.url || target, title: x.title || m.title, date: x.date || m.publishedAt, health: isHealthText([x.title, x.section, x.keywords, m.title].join(' ')) };
+    const tp = topicsOf(x.title || m.title, x.section, r.url || target);
+    const art = { url: r.url || target, title: x.title || m.title, date: x.date || m.publishedAt, topics: tp, health: tp.some(t => t !== 'sports') };
     x.authors.forEach(a => record(a, outlet, art, { authorUrl: x.authors.length === 1 ? x.authorUrl : '', entity: m.entity || CFG.topic }));
     MA.map[m.id] = x.authors; matched++;
   }
@@ -735,6 +861,7 @@ function sanitizeState() {
     const ok = cleanNames(j.name, { name: j.outlet, host: j.host });
     if (!ok.length) { delete state.journalists[k]; names++; continue; }
     if (ok[0] !== j.name) { j.name = ok[0]; names++; }
+    if (!j.topics) { j.topics = {}; for (const sm of j.samples || []) for (const t of topicsOf(sm.title, '', sm.url)) j.topics[t] = (j.topics[t] || 0) + 1; if (!Object.keys(j.topics).length && j.health) j.topics.health = j.health; }
     if (j.newsroom && !NEWSROOM_PREF.includes(local(j.newsroom).replace(/\d+$/, ''))) j.newsroom = '';
     if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
   }
@@ -767,9 +894,28 @@ async function run() {
   const inScope = j => { const cs = COUNTRY ? COUNTRY.split(',').map(x => x.trim().toLowerCase()) : null; const rs = REGION ? REGION.split(',').map(x => x.trim().toLowerCase()) : null;
     return cs ? cs.includes((j.country || '').toLowerCase()) : (rs && !WORLD) ? rs.includes(regionOf(j.country).toLowerCase()) : true; };
   const toEnrich = Object.values(state.journalists)
-    .filter(j => j.authorUrl && (j.health >= 1 || Object.keys(j.covers || {}).length) && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
-    .filter(inScope).sort((a, b) => b.health - a.health).slice(0, ENRICH_ONLY ? 1000 : 300);
-  console.log(`Checking ${toEnrich.length} author pages for published contact details.`);
+    .filter(j => j.authorUrl && (j.health >= 1 || Object.values(j.topics || {}).some(v => v > 0) || Object.keys(j.covers || {}).length) && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
+    .filter(inScope).sort((a, b) => b.health - a.health).slice(0, ENRICH_ONLY ? 1500 : 500);
+  // outlets whose author pages follow /author/<name-slug>: try that address for journalists without one, keep it only if the page shows their name
+  const slugOf = n => n.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const patterns = {};
+  for (const j of Object.values(state.journalists)) {
+    if (!j.authorUrl || !/^[a-z .'-]+$/i.test(j.name)) continue;
+    try { const u = new URL(j.authorUrl); const sl = slugOf(j.name); if (sl.length > 4 && u.pathname.replace(/\/$/, '').endsWith('/' + sl)) patterns[j.host] = u.origin + u.pathname.replace(/\/$/, '').slice(0, -sl.length) + '{slug}' + (u.pathname.endsWith('/') ? '/' : ''); } catch {}
+  }
+  const guessable = Object.values(state.journalists).filter(j => !j.authorUrl && !j.authorGuessTried && patterns[j.host] && /^[a-z .'-]+$/i.test(j.name) && inScope(j)).slice(0, 150);
+  await pool(guessable, PARALLEL, async j => {
+    if (outOfTime()) return 1; j.authorGuessTried = 1;
+    const u = patterns[j.host].replace('{slug}', slugOf(j.name));
+    if (!(await allowed(u))) return 1;
+    const r = await withTimeout(politeFetch(u), 30000, { ok: false });
+    if (r.ok && norm(stripTags(r.body)).includes(norm(j.name))) { j.authorUrl = r.url || u; j.authorPageChecked = ''; }
+    return 1;
+  });
+  const toEnrich2 = Object.values(state.journalists)
+    .filter(j => j.authorUrl && !j.authorPageChecked && !toEnrich.includes(j) && inScope(j)).slice(0, 200);
+  toEnrich.push(...toEnrich2);
+  console.log(`Author pages: ${guessable.length} looked up from the outlet's address pattern; checking ${toEnrich.length} for published contact details.`);
   await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await withTimeout(enrichAuthor(j), 60000, null); return 1; });
 
   const own = await withTimeout(ownCoverage(), 6 * 60000, { fetched: 0, matched: 0 });
@@ -777,13 +923,15 @@ async function run() {
   // write outputs
   const js = Object.values(state.journalists);
   for (const j of js) { if (!j.newsroom) { const o = state.outlets[j.host]; if (o && o.mail && o.mail.newsroom) j.newsroom = o.mail.newsroom; } }
-  const pub = js.filter(j => j.health >= 1 || Object.keys(j.covers).length).map(j => ({
+  const pub = js.filter(j => Object.values(j.topics || {}).some(v => v > 0) || j.health >= 1 || Object.keys(j.covers).length).map(j => ({
     id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: canonCountry(j.country), region: regionOf(j.country),
     health: j.health, total: j.total, firstSeen: j.firstSeen, lastSeen: j.lastSeen,
     authorUrl: j.authorUrl, email: j.email || '', emailSource: j.email ? (j.emailSource || 'author page') : '', newsroom: j.newsroom || '',
     x: j.x || '', linkedin: j.linkedin || '',
+    topics: Object.fromEntries(TOPIC_KEYS.filter(k => (j.topics || {})[k] > 0).map(k => [k, j.topics[k]])),
+    phone: j.phone || '', website: j.website || '', facebook: j.facebook || '', instagram: j.instagram || '',
     covers: j.covers, samples: (j.samples || []).slice(0, 3)
-  })).sort((a, b) => b.health - a.health || (b.lastSeen || '').localeCompare(a.lastSeen || ''));
+  })).sort((a, b) => (b.health + (b.topics.sports || 0)) - (a.health + (a.topics.sports || 0)) || (b.lastSeen || '').localeCompare(a.lastSeen || ''));
   const outletsAll = Object.values(state.outlets);
   const stats = {
     outletsKnown: SITES.length, outletsCrawled: outletsAll.length,
