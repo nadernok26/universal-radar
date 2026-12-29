@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T07:48:22.275Z",
-  "total": 1058,
+  "updatedAt": "2026-12-29T08:47:39.609Z",
+  "total": 1064,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -5190,6 +5190,24 @@
         "R&D & clinical",
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_cGhhcmNvOiByZXN1bHRzLCBmaXh0dXJlcyBhbmQgc3Rh",
+      "title": "Pharco: results, fixtures and stats",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hNGZFZzJQN05UdHY1Z2hkMllRclk2TjhMTE5hb2FCdDc2X21fWGhWS2xrRGlmVllqZEVsNlJyX2dCUHE5V21MMFBxb0dqZGhFLWc",
+      "source": "懂球帝",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-10-14T05:21:48.000Z",
+      "summary": "Pharco: results, fixtures and stats  懂球帝",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-29T08:47:38.247Z"
     },
     {
       "id": "m_2YbZgtin2KjZhyDYp9mE2KrZhdix2YnYtiDYp9mE2KjY",
@@ -13889,6 +13907,25 @@
       "themes": []
     },
     {
+      "id": "m_2K/Zg9iq2YjYsSDYsdmJ2KfYtiDYp9ix2YXYp9mG2YnZ",
+      "title": "دكتور رياض أرمانيوس: إنتاج \"الأنسولين البشري\" يأتي على رأس أولويات إيفا فارما",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUmZkYlE5UlVPV0dXd3dlTmpLalFJbjJmdW12MWp4NmpnVTVKNGVkR2xQc1JUQnpmZ1l6ZkhVWTJpaGRQQ0lQeEpGODNVNEJpWWVIWFZuYWF0bVhRUi05cFdnZ2Q1R1JCVXFnMHBidnNzRDFsSkxLMWpxWjRxa1lwaGlPRzEySk96RkhPTlVJdnVFcTJOU2ZjX05CUk12NW4zWXo4ZzE5S1dNR2dNNlhUM0ZEVm1kUzFvZnlQRnZKV3JFSXpTTDJ1UnpzUEp1OWN3c3MxdHdvZm81WVBpb0xjbUpZc1NDZlA2VjRUcjZnUzk3TWZCelBRLWhpS0dnbEIwamdfSWJMOGpKelk0amk0WWZyZFhaTVRkU2hPZ29saFJvRjVEMnhqZkhEaXMycVZrbWJnMHY4cF84WlR6V1g3VGNjMA",
+      "source": "Dawaa News MENA",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2024-09-22T07:00:00.000Z",
+      "summary": "دكتور رياض أرمانيوس: إنتاج \"الأنسولين البشري\" يأتي على رأس أولويات إيفا فارما  Dawaa News MENA",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-29T08:46:34.801Z"
+    },
+    {
       "id": "m_2KrZhtmB2YnYsNinINmE2KrZiNis2YnZh9in2Kog2KfZ",
       "title": "تنفيذًا لتوجيهات الرئيس السيسي .. مصر تسقط أطنانًا من المساعدات جوًا على قطاع غزة",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3178997c0b4ca3a72410b6af47392a&url=https%3A%2F%2Fwww.sis.gov.eg%2FStory%2F280209%2F%25D8%25B1%25D8%25A6%25D9%258A%25D8%25B3-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B2%25D8%25B1%25D8%25A7%25D8%25A1-%25D9%258A%25D8%25AA%25D9%2581%25D9%2582%25D8%25AF-%25D9%2585%25D8%25AC%25D9%2585%25D8%25B9-%25D9%2585%25D8%25B5%25D8%25A7%25D9%2586%25D8%25B9-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25A5%25D9%258A%25D9%2581%25D8%25A7-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D9%2584%25D9%2584%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D8%25A7%25D8%25AA-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9%3Flang%3Dar&c=6369928000277555920&mkt=en-us",
@@ -17783,6 +17820,63 @@
       "themes": []
     },
     {
+      "id": "m_Z292ZXJubWVudCB0byBpbXBvcnQgNC41IGxha2ggdmlh",
+      "title": "Government to import 4.5 lakh vials of antiviral drug Remdesivir",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVklscmN1dzUyVVBNMktyUVFvM0dxWGlzUW9VNXRWdHcxVV9JOThfbHZybTBzUnZod2Y3ZjNVcktVQmIwUEMxZy1XbFdpZ2lqcWN0NGoyVktORURfVS1aSTdUSlE5bndzREswN3NaN04xNTYxWVpLeHNnZ3RITXhRX1BPYzZ4UEw4MUlsRVJFSFcza1ZJbHVLS1N4cV96MU5rZlRhWTYybkNuOXljNGFySjRTT1ZxTGgxTUlTWXVTSXh5Vkl2SzA0QTIxb9IB0AFBVV95cUxNNjF5SlhSbHowMGNhVkR6RHdlRVo3MXhrSjdFOUh5S1NFcG9WaUY5RF9iTXd6VFJ2OVRpR3o3OWhiVGlIVU04WS05RlNQdFVYOUprc1Vmd0w1UHVtZzdrcFJHVzFBT09iXzVQTmc1NFpxR0FpcGZGcVdYd0k2YkI2OWRlUVh4UWtuNGcxUzlTLUhYZ2JHNW1oYk5sRzR5cWY3S1k3WDhNNDYxRzlRejJQcDJwOGYyb3VuMkEzb2Vka2puQmRyZjB1dGI4N3NZNlI0",
+      "source": "ET HealthWorld",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-01T07:00:00.000Z",
+      "summary": "Government to import 4.5 lakh vials of antiviral drug Remdesivir  ET HealthWorld",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T08:47:37.676Z"
+    },
+    {
+      "id": "m_aW5kaWEncyBjb3ZpZC0xOSBodW1hbiBjcmlzaXMgc3Bp",
+      "title": "India's Covid-19 human crisis spirals with record new cases",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV09yYVl2TzBVUi1zejh3amNlSkNNbjh4cGhSckNkU2VpREpqUkdPOG95Nmg0SXhpaHlsQnEzNHdJWkZhSG1yb2xVY0xnY3BMSUF5R2NUUmJPeFgwd3dUb3pFWnp1OUF1S1FfT2hRbGx6clFmNkd4RE01ME9ZRDBOWEdRdjVtZzBRSHQ1Z0V5R2hZS2gxbExCR0dBRV9tVlhETDRmZ0U1bDF5VHBSZ082OGlDaFBscUx0ZVhybnFXWkRIUWPSAcgBQVVfeXFMUENvcktMSWZsREw0MGcxaWR5bVExVU04LVFwU1gzYXQxdTlQb1hmWXhfOEVRbDlFZ1lqQ3dNeXU5MnQzWHM5SVVvX09UYjd0TGZpbWRLOW14MlZvR3hBWWxJT0doMEVtRGFWWktocmk2NFk3d0IzWnpPeTN1WWV2bWpwQ3RodEZnWW0tTng4THg5NE5hbkJwZVd1QkRHR2syY2lfaVJxdDBMcjNlTFBqd0txTnNiZlQ2WlhUMVFQR3dCSlNEVnNIelA",
+      "source": "ET HealthWorld",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-01T07:00:00.000Z",
+      "summary": "India's Covid-19 human crisis spirals with record new cases  ET HealthWorld",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T08:47:37.676Z"
+    },
+    {
+      "id": "m_aW5kaWEgdG8gaW1wb3J0IDQsNTAsMDAwIHZpYWxzIG9m",
+      "title": "India To Import 4,50,000 Vials Of Anti-Viral Drug Remdesivir: Centre Amid Shortage",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHIzZHlUN2s5eTZPN0ZvUWg2TGtUVUFydHNmeFZYNEFsVTJ6MlRZbmtaaHRwTndYTVJ0aGVtTnFtUXNjQ1paem5LTDVtZzhWSGlJell2cG04OWdXLWNqc29mMGVuM0JTaW1aZnBuWUZoaXdwOW9PUjRyUzRyWTFxTkxEX01sMVlMVU5qWFN3VTBFSmRvOVRDdlBrc3pUa0hIX3d1eEUyVWlUMXYx",
+      "source": "NDTV",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-04-30T07:00:00.000Z",
+      "summary": "India To Import 4,50,000 Vials Of Anti-Viral Drug Remdesivir: Centre Amid Shortage  NDTV",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Pricing & access",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T08:47:37.675Z"
+    },
+    {
       "id": "m_c3BpbWFjbyBpbmtzIGZpbmFsIGFncmVlbWVudCB3aXRo",
       "title": "SPIMACO inks final agreement with Swiss pharma firm to locally manufacture immunosuppressive drug",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yNVE5LUp5aUh1djVZbXVlbGZlOVRZWTUtbC1kSXFUSVlKcWZNNWtpT2hvWVlqam5aSWQwS1JLeFc2ejNvZi1OUi1yUXJDRTJBcC01MUJQcl9pTmZmRkZLbHMwN0UtdEVlWXc",
@@ -19491,6 +19585,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXYtNin2YfYr9mHIOKAjtiq2YnZgdinINmB2Ykg2YjY",
+      "title": "مشاهدة ‎تيفا في ورطة",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KZnNLbmd1N0FVYmJmX1ZZMF9YcWRRQ3A0N283bGRicTcxcXdUZkJsQnpoeVpPMmphd2hPQ2NUUkRHcHd5X08wNDVEcUpuczB2RlRZ",
+      "source": "Netflix",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2018-12-03T01:02:41.000Z",
+      "summary": "مشاهدة ‎تيفا في ورطة  Netflix",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-29T08:47:37.942Z"
     },
     {
       "id": "m_YXN0cmF6ZW5lY2EsIHNwaW1hY28gaW5pdGlhdGUgbG9j",
