@@ -1321,7 +1321,9 @@ $('aiFind').addEventListener('click',async()=>{
     await new Promise(res=>setTimeout(res,3000));
     const {d,n}=await syncAIJournalists();
     const last=d&&d.runs&&d.runs[0];
-    if(last&&last.status==='error'){ st.textContent='Search error: '+(last.error||'unknown')+'.'; return; }
+    if(last&&last.status==='error'){ st.textContent=/quota|billing/i.test(last.error||'')
+      ? 'Web search is not switched on for your Gemini key yet. Google only allows search on paid-tier keys: turn on billing for the key\u2019s project in Google AI Studio (5,000 searches a month are free there), then try again.'
+      : 'Search error: '+(last.error||'unknown')+'.'; return; }
     st.textContent='✓ Added '+n+' new journalist'+(n===1?'':'s')+' for '+place+(last?(' — '+last.suggested+' suggested, '+last.verified+' verified, '+(last.suggested-last.verified)+' dropped because they couldn’t be verified.'):'.');
     if(n&&country){ $('cCountry').value=country; renderContacts(); }
   }catch(e){ st.textContent='Search request failed: '+e.message; }

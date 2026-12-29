@@ -10,7 +10,7 @@ import fs from 'node:fs';
 const OUT = 'data/journalists.json';
 const CFG = readJSON('config.json', {});
 const KEY = process.env.AI_API_KEY || '';
-const MODELS = [...new Set([process.env.AI_MODEL, CFG.aiModel, 'gemini-flash-latest', 'gemini-2.5-flash', 'gemini-flash-lite-latest', 'gemini-2.5-flash-lite'].filter(Boolean))];
+const MODELS = [...new Set([process.env.AI_MODEL, CFG.aiModel, 'gemini-flash-latest', 'gemini-flash-lite-latest'].filter(Boolean))];
 const REGION = (process.env.JR_REGION || '').trim();
 const COUNTRY = (process.env.JR_COUNTRY || '').trim();
 const WANT = Math.max(1, Math.min(40, parseInt(process.env.JR_COUNT || '15', 10) || 15));
