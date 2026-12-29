@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T22:27:53.453Z",
-  "total": 1107,
+  "updatedAt": "2026-12-29T23:01:52.515Z",
+  "total": 1108,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -17937,6 +17937,27 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_Itin2YTYr9mI2KfYptmJ2YciINin2YTYs9i52YjYr9mJ",
+      "title": "\"الدوائية\" السعودية توقّع اتفاقية مع شركة سويسرية لتصنيع حقن \"فيرنجكت\"",
+      "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPOVh2MFpuY29XQW1PT0w0NG1UeGV5M19uYjQ3N0t6TzY1MEkycWppTFJ0Z0NKRDZLcEJtakFnMmdlRDlGbWZhU2w1Vm1jTnFKdGE1LTN4TUpSbGl6SFBDckpiTWJCZEJ1c0ttYWxiTDhWMmkwaUpCUXdaOVZ6R0dKQjhQQTl3YjhiSTlrdC02NHh2bF9fZDZ4d2R2U1hPTlU4M25WSm9YaWVhVFFLa1Y3Vno2VTRLUnNpeXhIaXFiVjZWcUpvV0RBWUpEZndXQndkUHlFaExQa2haRXZwb1NUMEp0Yy1BWW1WaGRFU010d0lmU0Jha1lQZE1aMlFQMkhtN09EZlVxc05vanNUZEJscFV0dVNTSkJYUmd5bFVhaEI5ai1Nb19UTEpwU2huejNzV3FnME9JeGQ4SmNfRGtab0hyRVZpRUlHR2d5ZUp6eF90VGt4TWtkTVRQYUU5RXRlNHQ3aFhubVgtZEkwUTJDaVlqNDhWR1F5cURvSzAwZU5fOGRfei15ZUMySFEtdnc4NzE4Qm5BVFZfTDRYd2V5bmhRNU1FM2ZfeW5yUnI1WEh5ZldpX2JkbE4wZW9sVFd1M25sMUczYjNhYl9uZG9HUXI0QUlYdGR2cndLZUZObXJGWldnSC1IZVBWM1k5Q2ZFeFluSDlqRlJZZHFobVp2MGlPWUo1UlZEaG5iUFpENllBYnpDc1NKUFUxeGE2MnlTbGNscWJYNDNxczQ",
+      "source": "الشرق بلومبرغ",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2022-01-16T08:00:00.000Z",
+      "summary": "\"الدوائية\" السعودية توقّع اتفاقية مع شركة سويسرية لتصنيع حقن \"فيرنجكت\"  الشرق بلومبرغ",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2026-12-29T23:01:51.259Z"
     },
     {
       "id": "m_2KfYr9in2YbZhyDYtNix2YPZhyDYp9iv2YjZidmHINin",
