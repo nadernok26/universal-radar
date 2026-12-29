@@ -1470,8 +1470,18 @@ function renderJStatus(){
   else { const cs=sc.kind==='world'?[...new Set(Object.values(JIDX.regions||{}).flat())]:((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; let rc=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; rc+=b.reachable||0; cr+=b.crawled||0; kn+=b.known||0; });
     if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
     t=rc.toLocaleString()+' reachable of '+jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a personal email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
-  $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
+  const f=jFilterNote(); const shown=(jSrc!=='mine'&&f&&typeof JSHOWN==='number')?JSHOWN.toLocaleString()+' shown below ('+f+') · all of '+sc.label+': ':'';
+  $('jStatus').textContent=shown+t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
   $('jScan').textContent='🔄 Scan '+sc.label+' now';
+}
+let JSHOWN=null;
+function jFilterNote(){
+  const tp=$('jTopic').value, em=$('jHasEmail').value, q=($('jQ').value||'').trim(), f=[];
+  if(tp) f.push('topic: '+(TOPICS[tp]||tp));
+  if(em==='direct') f.push('personal contact only'); else if(em==='email') f.push('personal email only'); else if(em==='all') f.push('including no contact');
+  if($('jCovers').checked) f.push('covers your brand / competitors');
+  if(q) f.push('search: “'+q+'”');
+  return f.join(', ');
 }
 function agoIso(iso){ if(!iso) return 'never'; const h=(Date.now()-Date.parse(iso))/36e5; return h<1?'under an hour ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'; }
 function renderJList(){
@@ -1479,6 +1489,7 @@ function renderJList(){
   const rows=mine?mineRows():dbRows();
   $('jListTitle').textContent=mine?'My contacts':'Journalists';
   $('jCount').textContent=rows.length.toLocaleString()+' '+(mine?'saved':'found');
+  if(!mine){ JSHOWN=rows.length; renderJStatus(); }
   if(!rows.length){ $('jList').replaceChildren(el('div',{class:'empty'},mine?'No saved journalists in this scope yet. Add them from “All journalists”, import a CSV, or click + Add.':'No journalists match. Try “1 or more” health articles, untick the filters, or scan this scope now.')); $('jMore').replaceChildren(); if(!jSel) renderJProfile(); return; }
   if(!jSel||!rows.some(r=>r.id===jSel)) jSel=rows[0].id;
   const items=rows.slice(0,jShown).map(r=>{
