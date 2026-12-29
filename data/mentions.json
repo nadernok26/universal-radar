@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T15:40:58.597Z",
-  "total": 1087,
+  "updatedAt": "2026-12-29T16:41:46.646Z",
+  "total": 1089,
   "items": [
     {
       "id": "m_2YXYrNmE2LMg2YTYp9mB2YnZidmG2Kcg2YnYr9i52YUg",
@@ -4041,6 +4041,24 @@
       "themes": []
     },
     {
+      "id": "m_Z2lsZWFkIGV4cGFuZHMgYWNjZXNzIHRvIGludmVzdGln",
+      "title": "Gilead expands access to investigational obeldesivir for Ebola Bundibugyo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSW11ck8yOF90YVlmNG9RTGhRdWJBUFRBeDFLWGpxUkNSRGpzSHlodGFuZDlUblJ0TzhYd0RkZW52SHFiYlVzSjBHMDNjN2xtTmFWTHVoUWF2ZmhheUxDTUNwaE1ja0h5NkJYaWR2OWJRLUQtOEp2WEtiOUFvODJONFpYS2w0MG54TE5QRjltcTd1VVRVd1JJ",
+      "source": "Drug Store News",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "summary": "Gilead expands access to investigational obeldesivir for Ebola Bundibugyo  Drug Store News",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T16:40:58.931Z"
+    },
+    {
       "id": "m_dGV2YSBzZXR0bGVzIHVzIHN0YXRlcycgZHJ1ZyBwcmlj",
       "title": "Teva settles US states' drug price-fixing case",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb41c2491a816181e62f35b6ef&url=https%3A%2F%2Ffinance.yahoo.com%2Fhealthcare%2Farticles%2Fteva-settles-us-states-drug-163205089.html&c=4988047608799661307&mkt=en-us",
@@ -6166,7 +6184,7 @@
     {
       "id": "m_c2F1ZGkgcGhhcm1hY2V1dGljYWwgaW5kdXN0cmllcyBh",
       "title": "Saudi Pharmaceutical Industries approves listing Al Qassim Medical shares on Nomu",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5WUjFNZnd4SDdld0FDZkd2MVQweEFSYTA4bV9aQWE1SWsxa2JhdE42VFIxX1ZwZkxHMU4wYlRDdw",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33e2cafb3549a3b4fe198375e75706&url=https%3A%2F%2Fwww.argaam.com%2Fen%2Ftadawul%2Ftadawul%2Fspimaco&c=8365084346045185101&mkt=en-us",
       "source": "jawlah.co",
       "author": "",
       "entity": "Spimaco",
@@ -17153,6 +17171,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YfZhCDYqti52LHYtiDYp9mE2KfZh9mE2Ykg2YTZhNi4",
+      "title": "هل تعرض الأهلي للظلم التحكيمي أمام فاركو؟",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33e2c9d62845a7992733e87099c012&url=https%3A%2F%2Fwww.goal.com%2Far%2F%25D8%25A3%25D8%25AE%25D8%25A8%25D8%25A7%25D8%25B1%2F%25D9%2587%25D9%2584-%25D8%25AA%25D8%25B9%25D8%25B1%25D8%25B6-%25D8%25A7%25D9%2584%25D8%25A7%25D9%2594%25D9%2587%25D9%2584%25D9%258A-%25D9%2584%25D9%2584%25D8%25B8%25D9%2584%25D9%2585-%25D8%25A7%25D9%2584%25D8%25AA%25D8%25AD%25D9%2583%25D9%258A%25D9%2585%25D9%258A-%25D8%25A7%25D9%2594%25D9%2585%25D8%25A7%25D9%2585-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588%2Fbltd960eb21c79492e8&c=11405561454926776760&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2022-08-03T14:30:00.000Z",
+      "summary": "انتهت مباراة الأهلي وفاركو بالجولة 28 ضمن منافسات الدوري المصري الممتاز، بالتعادل السلبي دون أهداف، وسط جدل تحكيمي كبير. الأهلي رفع رصيده ...",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T16:41:46.013Z"
     },
     {
       "id": "m_2YXZgtiq2YQg2KfZhNi52KfZhNmF2Ycg2KfZhNmF2LXY",
