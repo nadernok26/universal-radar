@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T04:42:15.959Z",
-  "total": 1049,
+  "updatedAt": "2026-12-29T06:19:04.671Z",
+  "total": 1052,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -1087,6 +1087,26 @@
       "themes": [
         "R&D & clinical"
       ]
+    },
+    {
+      "id": "m_2KfZhNiv2LnZhSDZiNin2YTZhdmC2KfZiNmF2Ycg2YTY",
+      "title": "الدعم والمقاومة لسهم العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM1I4R0xhbHRudnpPQnpzSThCUnl0ZFhlbGdPQXYtV0Vta1dmRHNhZHZUSjROSlI5dWN2bWNtSXVPN1huRXBHbjh5UTdzWUgtTnZwcEdmUkZKOEptbzU2UktsODB3NXhFZlpQTU9oZ1NuX2hveVJ3",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "summary": "الدعم والمقاومة لسهم العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر  مباشر",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-29T06:19:02.932Z"
     },
     {
       "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2LHZgdi5INit2LXY",
@@ -4138,6 +4158,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXYqNin2LHYp9mHINin2YTZhti12LEg2LbYryDZgdin",
+      "title": "مباراة النصر ضد فاركو : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOX2NCYnJ1TE9tXzY3aDJLMmljTXgxT2t1NFozMUZnMVNEYlZqNDdIWklWeUFCSmk2S2hoWlY4WVdhUjZTVVE4aFg1eDA1VDAyelVDN3RpTGJkWTRxQWJvenJzWkRVUUp1M2NuMWh5bVh1RlhhcDg2YVFkRlpjWkd2cEIyUWUxSUtsd0plT2d6cXVIOUpKUGFIV3plZFVtX18wWUxvYTN2Y3hzM0NhYjM0WWdBdTZJLUF1OTJuUFBaYmxsV1Q2cmJLYTNUcEFLcWdRczJBT1lYandhaWRKMTJIdnN4TVNCLXZmYXJXVl9vSHZuQ25vQ09mMmpQZXZPVkxJYmNGVW9ZLXBlUDEwNWFzbQ",
+      "source": "winwin.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "summary": "مباراة النصر ضد فاركو : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin  winwin.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T06:19:03.103Z"
     },
     {
       "id": "m_2LXYp9iv2LHYp9iqINix2KfZhdmJ2K/YpyDYqtmG2YXZ",
@@ -18306,6 +18344,28 @@
       "themes": [
         "R&D & clinical"
       ]
+    },
+    {
+      "id": "m_c3BpbWFjbyBsaWtlbHkgdG8gbWFpbnRhaW4gcHJvZml0",
+      "title": "SPIMACO likely to maintain profitability, improves production efficiency, says CEO",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90UkpvVl9xeGtwbmM4eTN0aDA0SmZ5ZzQxSG1wMzM3RkJmT0pWUTdabnI4cFJnTUhZMm05c05nZGItQmRyaW54SEdyWnFrazRvTGlTNzEtaDFOMHJxVzZqWWEzNkNyV0l5UEE",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2020-08-16T07:00:00.000Z",
+      "summary": "SPIMACO likely to maintain profitability, improves production efficiency, says CEO  Argaam",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people",
+        "Financial",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T06:19:02.905Z"
     },
     {
       "id": "m_c2F1ZGkgbGFuZCBib3JkZXJzIHJlb3BlbiBhcyByZXN0",
