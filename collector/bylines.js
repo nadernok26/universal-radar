@@ -1,0 +1,553 @@
+// Universal Radar — Byline harvester (no AI).
+// Builds a database of real health / medical / pharma journalists by reading the author
+// metadata that news sites publish on their own article pages.
+//
+//   For each outlet in data/sites.json (1,800 outlets, 100+ countries):
+//     1. respect robots.txt
+//     2. find recent health articles: the site's health section(s), its news sitemap, its RSS feeds
+//     3. open each article and read the author from its structured data (JSON-LD, meta tags, rel=author)
+//     4. drop agencies, desks, staff and outlet names; keep real people
+//     5. count health articles per journalist, keep sample articles as proof
+//     6. emails / social handles ONLY when printed on the journalist's own author page on that outlet
+//   Plus (own coverage): reads the author of your brand & competitor mentions where the article
+//   address is known (Bing links) or the headline matches an article the harvester has read.
+//
+// Inputs (env): BY_REGION, BY_COUNTRY, BY_MAX_OUTLETS, BY_BUDGET_MIN
+// Outputs: data/journalist-db.json (dashboard), data/mention-authors.json (dashboard), data/bylines-state.json (crawler)
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import Parser from 'rss-parser';
+
+const SITES = readJSON('data/sites.json', []);
+const FEEDS = readJSON('data/feeds.json', { feeds: [] }).feeds || [];
+const CFG = readJSON('config.json', {});
+const MENTIONS = readJSON('data/mentions.json', { items: [] });
+const DB_FILE = 'data/journalist-db.json', MA_FILE = 'data/mention-authors.json', ST_FILE = 'data/bylines-state.json';
+
+const REGION = (process.env.BY_REGION || '').trim();
+const COUNTRY = (process.env.BY_COUNTRY || '').trim();
+const TARGETED = !!(REGION || COUNTRY);
+const MAX_OUTLETS = parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 60 : 100);
+const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
+const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
+const T0 = Date.now();
+const outOfTime = () => Date.now() - T0 > BUDGET_MS;
+
+function readJSON(p, d) { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return d; } }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const h8 = s => crypto.createHash('sha1').update(String(s)).digest('hex').slice(0, 10);
+
+/* ---------------- text helpers ---------------- */
+function norm(s) {
+  return String(s || '').toLowerCase()
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+    .replace(/[إأآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+}
+function decodeEntities(s) {
+  return String(s || '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+}
+const stripTags = s => decodeEntities(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\d?\./, '').toLowerCase(); } catch { return ''; } }
+function absUrl(href, base) { try { const u = new URL(decodeEntities(href), base); u.hash = ''; return u.href; } catch { return ''; } }
+function sameSite(u, host) { const h = hostOf(u); return h === host || h.endsWith('.' + host) || host.endsWith('.' + h); }
+
+/* ---------------- health lexicon ---------------- */
+const HEALTH_LATIN = /\b(health|healthcare|medical|medicine|medicines|hospitals?|pharma|pharmaceuticals?|drugs?|drugmakers?|vaccines?|vaccination|diseases?|cancer|diabetes|doctors?|patients?|clinics?|clinical|wellness|virus|viral|outbreak|epidemic|pandemic|surgery|surgeons?|therapy|treatments?|biotech|nutrition|mental health|obesity|cardiac|heart disease|stroke|alzheimer|dementia|hiv|aids|malaria|tuberculosis|antibiotics?|fda|ema|who|nhs|insulin|oncology|pediatric|paediatric|nursing|nurses|sante|santé|medicale?|médicale?|médecins?|hôpital|hopital|médicaments?|medicaments?|vaccins?|maladies?|pharmaceutique|salud|saude|saúde|médicos?|medicos?|hospitales?|medicamentos?|vacunas?|enfermedad|gesundheit|medizin|krankenhaus|arzneimittel|impfung|salute|medicina|farmaci|ospedale)\b/i;
+const HEALTH_AR = ['صحه', 'الصحه', 'صحي', 'طبي', 'الطب ', 'اطباء', 'طبيب', 'مستشفي', 'مستشفيات', 'دواء', 'الدواء', 'ادويه', 'الادويه', 'لقاح', 'مرض', 'امراض', 'سرطان', 'السكري', 'علاج', 'مريض', 'مرضي', 'صيدل', 'فيروس', 'جراحه', 'الرعايه الصحيه', 'التامين الصحي', 'وباء'];
+const HEALTH_OTHER = ['健康', '医疗', '医院', '药品', '医药', '疫苗', '疾病', '癌症', 'स्वास्थ्य', 'दवा', 'अस्पताल', 'चिकित्सा', 'बीमारी', 'वैक्सीन'];
+function isHealthText(t) {
+  if (!t) return false;
+  if (HEALTH_LATIN.test(t)) return true;
+  const n = ' ' + norm(t) + ' ';
+  return HEALTH_AR.some(w => n.includes(w)) || HEALTH_OTHER.some(w => t.includes(w));
+}
+const HEALTH_PATH = /(^|[\/_.-])(health|healthcare|sante|salud|saude|gesundheit|salute|medical|medicine|wellness|pharma|sehha|seha|sahha|tibb|health-news|health-and-wellness|lifestyle\/health)([\/_.-]|$)/i;
+const HEALTH_NAV = ['health', 'الصحه', 'صحه', 'صحتك', 'صحه وطب', 'طب وصحه', 'صحه وجمال', 'الصحه والجمال', 'health wellness', 'health and wellness', 'medicine', 'wellness', 'sante', 'salud', 'saude', 'gesundheit', 'salute', 'healthcare', 'pharma', '健康', 'स्वास्थ्य'];
+
+/* ---------------- polite fetching ---------------- */
+const hostQueue = new Map();
+async function politeFetch(url, { accept = 'text/html,application/xhtml+xml', max = 3_000_000, redirect = 'follow' } = {}) {
+  const host = hostOf(url);
+  const prev = hostQueue.get(host) || Promise.resolve();
+  let release; const mine = new Promise(r => (release = r));
+  hostQueue.set(host, prev.then(() => mine));
+  await prev;
+  const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 15000);
+  try {
+    const r = await fetch(url, { redirect, signal: ac.signal, headers: { 'User-Agent': UA, 'Accept': accept, 'Accept-Language': 'en,ar;q=0.9,fr;q=0.7,*;q=0.5' } });
+    if (redirect === 'manual') return { ok: false, status: r.status, location: r.headers.get('location') || '' };
+    if (!r.ok) return { ok: false, status: r.status, url: r.url };
+    const ct = r.headers.get('content-type') || '';
+    if (!/html|xml|rss|atom|text\/plain/i.test(ct)) return { ok: false, status: 415, url: r.url };
+    const reader = r.body.getReader(); const chunks = []; let size = 0;
+    while (true) { const { done, value } = await reader.read(); if (done) break; size += value.length; chunks.push(value); if (size > max) { try { await reader.cancel(); } catch {} break; } }
+    return { ok: true, status: r.status, url: r.url, body: Buffer.concat(chunks).toString('utf8') };
+  } catch (e) { return { ok: false, status: 0, error: e.name }; }
+  finally { clearTimeout(t); setTimeout(release, HOST_GAP_MS); }
+}
+
+/* ---------------- robots.txt ---------------- */
+const robotsCache = new Map();
+async function robotsFor(origin) {
+  if (robotsCache.has(origin)) return robotsCache.get(origin);
+  const res = { rules: [], sitemaps: [] };
+  const r = await politeFetch(origin + '/robots.txt', { accept: 'text/plain,*/*', max: 500_000 });
+  if (r.ok) {
+    let applies = false, inGroupHeader = false;
+    for (const raw of r.body.split(/\r?\n/)) {
+      const line = raw.replace(/#.*/, '').trim(); if (!line) continue;
+      const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/); if (!m) continue;
+      const k = m[1].toLowerCase(), v = m[2].trim();
+      if (k === 'sitemap') { res.sitemaps.push(v); continue; }
+      if (k === 'user-agent') { if (!inGroupHeader) applies = false; inGroupHeader = true; if (v === '*') applies = true; continue; }
+      inGroupHeader = false;
+      if (applies && (k === 'disallow' || k === 'allow') && v) {
+        const rx = new RegExp('^' + v.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\\$$/, '$'));
+        res.rules.push({ allow: k === 'allow', len: v.length, rx });
+      }
+    }
+  }
+  robotsCache.set(origin, res);
+  return res;
+}
+async function allowed(url) {
+  let u; try { u = new URL(url); } catch { return false; }
+  const rb = await robotsFor(u.origin);
+  const path = u.pathname + u.search;
+  let best = null;
+  for (const r of rb.rules) if (r.rx.test(path) && (!best || r.len > best.len || (r.len === best.len && r.allow))) best = r;
+  return !best || best.allow;
+}
+
+/* ---------------- author extraction ---------------- */
+const AGENCIES = ['reuters', 'afp', 'ap', 'associated press', 'bloomberg', 'xinhua', 'pti', 'ians', 'ani', 'tnn', 'uni', 'wam', 'spa', 'kuna', 'qna', 'bna', 'ona', 'mena', 'petra', 'sana', 'aps', 'efe', 'dpa', 'ansa', 'anadolu', 'aa', 'apa', 'bernama', 'kyodo', 'yonhap', 'cna', 'ips', 'irna', 'reuters health', 'healthday', 'medpage', 'pa media', 'press association', 'rtt news', 'business wire', 'pr newswire', 'globe newswire', 'zawya', 'ا ش ا', 'وكاله', 'وكالات', 'رويترز', 'فرانس برس', 'ا ف ب', 'د ب ا', 'شينخوا', 'الاناضول', 'واس', 'وام', 'كونا', 'قنا', 'بنا'];
+const JUNK_WORDS = /\b(staff|team|desk|editors?|editorial|admin|administrator|newsroom|bureau|services?|agency|agencies|online|digital|web|webdesk|correspondents?|reporters?|contributors?|guest|sponsored|partner|content|studio|brand|marketing|press release|media|news|newsdesk|report|writer|anonymous|unknown|author|edited|compiled|updated|published|copyright|photo|photos|video|wire|feeds?|rss|syndicat\w*|tribune|times|daily|gazette|post|journal|magazine|herald|express|network|channel|tv|radio|online|portal|group|limited|ltd|inc|corp|foundation|ministry|government)\b/i;
+const JUNK_AR = ['محرر', 'المحرر', 'التحرير', 'فريق', 'قسم', 'اخبار', 'الاخبار', 'بوابه', 'موقع', 'مصادر', 'خاص', 'متابعات', 'اداره', 'الاداره', 'وكاله', 'وكالات', 'صحيفه', 'جريده', 'مجله', 'قناه', 'شبكه', 'مكتب', 'مراسل', 'مراسلنا', 'مندوب', 'وحده', 'ديسك', 'اونلاين', 'الكتروني', 'رسمي', 'بيان', 'الوزاره', 'وزاره', 'هيئه', 'مستشفي'];
+const PREFIX = /^(by|written by|reported by|story by|words by|text by|par|por|von|di|door|av|af|بقلم|كتب|كتبت|كتب ـ|كتبت ـ|اعداد|إعداد|تقرير|حوار|متابعة|ترجمة|تحرير|مراسل|from|with)\s*[:\-–—]?\s*/i;
+function titleCase(s) { return s.replace(/\S+/g, w => w[0].toUpperCase() + w.slice(1).toLowerCase()); }
+
+const HONORIFIC = /^(dr|dr\.|prof|prof\.|professor|mr|mr\.|mrs|mrs\.|ms|ms\.|eng|eng\.|الدكتور|الدكتوره|دكتور|دكتوره|د\.|د|ا\.د|أ\.د|المهندس|م\.)\s+/i;
+function cleanNames(raw, outlet) {
+  const out = [];
+  if (/https?:\/\/|www\./i.test(String(raw || ''))) return out;
+  const variants = [outlet.name, ...(outlet.aliases || [])].map(norm).filter(Boolean);
+  const pieces = String(raw || '').split(/\s*(?:,|،|;|\||\/|&|\+|\band\b|\bet\b|\by\b|\bund\b| و |\s-\s|\s–\s|\s—\s|\n)\s*/i);
+  const outletN = norm(outlet.name || ''), hostLabel = (outlet.host || '').split('.')[0];
+  for (let p of pieces) {
+    p = decodeEntities(p).replace(PREFIX, '').replace(PREFIX, '').replace(/^[\s:\-–—.]+|[\s:\-–—.]+$/g, '').replace(/\s+/g, ' ').trim();
+    p = p.replace(HONORIFIC, '').replace(HONORIFIC, '').trim();
+    if (!p || /https?:|www\.|@|\d|[<>{}=_#]|[A-Za-z]\.[A-Za-z]{2,}/.test(p)) continue;
+    const isCJK = /^[\u4e00-\u9fff]{2,4}$/.test(p.replace(/\s/g, ''));
+    if ((!isCJK && p.length < 4) || p.length > 42) continue;
+    const n = norm(p); if (!n) continue;
+    const toks = n.split(' ');
+    if (variants.some(v => v.length > 2 && (n === v || n.includes(v) || v.includes(n)))) continue;
+    if (!isCJK && (toks.length < 2 || toks.length > 5)) continue;
+    if (AGENCIES.includes(n) || toks.some(t => AGENCIES.includes(t) && t.length >= 3 && toks.length <= 2)) continue;
+    if (JUNK_WORDS.test(p) || JUNK_AR.some(w => (' ' + n + ' ').includes(' ' + w + ' '))) continue;
+    if (outletN && (n === outletN || n.includes(outletN) || outletN.includes(n))) continue;
+    if (hostLabel && hostLabel.length > 3 && n.replace(/\s/g, '').includes(hostLabel)) continue;
+    if (toks.every(t => t.length <= 1)) continue;
+    if (/^[A-Z\s.'-]+$/.test(p) && /[A-Z]{3}/.test(p)) p = titleCase(p);
+    if (/^[a-z\s.'-]+$/.test(p)) p = titleCase(p);
+    if (!out.some(x => norm(x) === n)) out.push(p);
+  }
+  return out.slice(0, 4);
+}
+
+function* walk(o) {
+  if (!o || typeof o !== 'object') return;
+  if (Array.isArray(o)) { for (const x of o) yield* walk(x); return; }
+  yield o;
+  for (const k of ['@graph', 'mainEntity', 'mainEntityOfPage', 'itemListElement']) if (o[k]) yield* walk(o[k]);
+}
+const ARTICLE_TYPES = /^(newsarticle|article|reportagenewsarticle|analysisnewsarticle|opinionnewsarticle|backgroundnewsarticle|blogposting|scholarlyarticle|medicalscholarlyarticle|liveblogposting|webpage)$/i;
+
+function extractArticle(html, url, outlet) {
+  const res = { title: '', date: '', section: '', keywords: '', authors: [], authorUrl: '', isArticle: false };
+  const metas = {};
+  for (const m of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const tag = m[0];
+    const key = (tag.match(/\b(?:name|property|itemprop)\s*=\s*["']([^"']+)["']/i) || [])[1];
+    const val = (tag.match(/\bcontent\s*=\s*["']([^"']*)["']/i) || [])[1];
+    if (key && val != null) { const k = key.toLowerCase(); (metas[k] = metas[k] || []).push(decodeEntities(val).trim()); }
+  }
+  // the outlet's own names (any script) so they are never mistaken for a person
+  const aliases = new Set(outlet.aliases || []);
+  for (const k of ['og:site_name', 'application-name', 'apple-mobile-web-app-title', 'twitter:site', 'publisher']) for (const v of metas[k] || []) if (v && !/^https?:/.test(v)) aliases.add(v.replace(/^@/, ''));
+  const tt = stripTags((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+  const tparts = tt.split(/\s[|\-–—]\s/); if (tparts.length > 1) aliases.add(tparts[tparts.length - 1]);
+  const ldPublishers = [];
+  const O2 = { ...outlet, aliases: [...aliases] };
+  const authorCands = []; let authorUrl = '';
+  const good = () => authorCands.flatMap(a => cleanNames(a, { ...O2, aliases: [...O2.aliases, ...ldPublishers] })).length > 0;
+  // 1) JSON-LD
+  for (const m of html.matchAll(/<script[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+    let data; try { data = JSON.parse(m[1].replace(/[\u0000-\u001f]+/g, ' ')); } catch { continue; }
+    for (const node of walk(data)) {
+      const types = [].concat(node['@type'] || []).map(String);
+      if (types.some(t => /^(website|organization|newsmediaorganization)$/i.test(t)) && node.name) ldPublishers.push(String(node.name));
+      if (node.publisher && node.publisher.name) ldPublishers.push(String(node.publisher.name));
+      if (!types.some(t => ARTICLE_TYPES.test(t))) continue;
+      if (types.some(t => /article|posting/i.test(t))) res.isArticle = true;
+      res.title = res.title || stripTags(node.headline || node.name || '');
+      res.date = res.date || node.datePublished || node.dateCreated || '';
+      res.section = res.section || [].concat(node.articleSection || []).join(', ');
+      res.keywords = res.keywords || [].concat(node.keywords || []).join(', ');
+      for (const a of [].concat(node.author || [], node.creator || [])) {
+        if (!a) continue;
+        if (typeof a === 'string') authorCands.push(a);
+        else if (typeof a === 'object' && !/organization/i.test([].concat(a['@type'] || []).join(','))) {
+          if (a.name) authorCands.push(String(a.name));
+          const au = a.url || a['@id'] || (Array.isArray(a.sameAs) ? '' : '');
+          if (!authorUrl && typeof au === 'string' && /^https?:/.test(au) && sameSite(au, outlet.host)) authorUrl = au;
+        }
+      }
+    }
+  }
+  // 2) meta tags
+  if (!good()) {
+    for (const k of ['author', 'article:author', 'dc.creator', 'dcterms.creator', 'parsely-author', 'sailthru.author', 'byl', 'cxenseparse:author', 'article:author_name', 'og:article:author']) {
+      for (const v of metas[k] || []) {
+        if (/^https?:/.test(v)) { if (!authorUrl && sameSite(v, outlet.host)) authorUrl = v; continue; }
+        authorCands.push(v);
+      }
+    }
+  }
+  // 3) rel=author / itemprop=author
+  if (!good()) {
+    for (const m of html.matchAll(/<a\b[^>]*\brel\s*=\s*["'][^"']*\bauthor\b[^"']*["'][^>]*>([\s\S]{1,200}?)<\/a>/gi)) {
+      authorCands.push(stripTags(m[1]));
+      const href = (m[0].match(/href\s*=\s*["']([^"']+)["']/i) || [])[1];
+      if (href && !authorUrl) { const a = absUrl(href, url); if (sameSite(a, outlet.host)) authorUrl = a; }
+    }
+    for (const m of html.matchAll(/itemprop\s*=\s*["']author["'][\s\S]{0,400}?itemprop\s*=\s*["']name["'][^>]*?(?:content\s*=\s*["']([^"']+)["'][^>]*>|>([^<]{2,80})<)/gi)) authorCands.push(m[1] || m[2] || '');
+  }
+  // 4) visible byline classes (last resort)
+  if (!good()) {
+    for (const m of html.matchAll(/<(?:span|div|p|a|address)\b[^>]*class\s*=\s*["'][^"']*\b(?:byline__name|author-name|author__name|authorName|article-author|writer-name|byline-name|c-byline__author|story-byline|news-author)\b[^"']*["'][^>]*>([\s\S]{1,240}?)<\/(?:span|div|p|a|address)>/gi)) authorCands.push(stripTags(m[1]));
+  }
+  // author page link from visible markup if still unknown
+  if (!authorUrl) {
+    const m = html.match(/<a\b[^>]*href\s*=\s*["']([^"']*\/(?:author|authors|writer|writers|journalist|journalists|profile|columnist|kuttab|katib|reporter)s?\/[^"'?#]+)["']/i);
+    if (m) { const a = absUrl(m[1], url); if (sameSite(a, outlet.host)) authorUrl = a; }
+  }
+  res.title = res.title || (metas['og:title'] || [])[0] || stripTags((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+  res.date = res.date || (metas['article:published_time'] || metas['og:published_time'] || metas['publishdate'] || metas['pubdate'] || [])[0] || '';
+  res.section = res.section || (metas['article:section'] || [])[0] || '';
+  res.keywords = res.keywords || [...(metas['news_keywords'] || []), ...(metas['keywords'] || []), ...(metas['article:tag'] || [])].join(', ');
+  if (!res.isArticle && ((metas['og:type'] || [])[0] || '').toLowerCase() === 'article') res.isArticle = true;
+  const O3 = { ...O2, aliases: [...O2.aliases, ...ldPublishers] };
+  res.authors = [...new Set(authorCands.flatMap(a => cleanNames(a, O3)))].slice(0, 4);
+  res.siteAliases = O3.aliases;
+  res.authorUrl = authorUrl;
+  return res;
+}
+
+/* ---------------- candidate discovery ---------------- */
+const NOT_ARTICLE = /\/(tag|tags|topic|topics|category|categories|section|sections|author|authors|writer|writers|page|search|video|videos|gallery|galleries|photo|photos|live|login|register|subscribe|subscription|about|contact|privacy|terms|newsletter|podcast|podcasts|events?|jobs|careers|advertise|rss|feed|amp\/?$)(\/|$)|\.(jpe?g|png|gif|webp|svg|pdf|mp4|mp3|zip|xml|css|js)(\?|$)|^mailto:|^javascript:|#/i;
+function looksLikeArticle(u, host) {
+  if (!sameSite(u, host)) return false;
+  let p; try { p = decodeURIComponent(new URL(u).pathname); } catch { return false; }
+  if (p.length < 12 || NOT_ARTICLE.test(p)) return false;
+  const segs = p.split('/').filter(Boolean); if (!segs.length) return false;
+  const last = segs[segs.length - 1];
+  return /\d{4,}/.test(p) || (last.match(/-/g) || []).length >= 3 || last.length >= 40 || /\.html?$/.test(last) && last.length > 15;
+}
+function linksIn(html, base) {
+  const out = [];
+  for (const m of html.matchAll(/<a\b[^>]*href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]{0,300}?)<\/a>/gi)) out.push({ url: absUrl(m[1], base), text: stripTags(m[2]) });
+  return out.filter(l => l.url);
+}
+function findHealthSections(html, base, host) {
+  const scored = [];
+  for (const l of linksIn(html, base)) {
+    if (!sameSite(l.url, host)) continue;
+    let path = ''; try { path = decodeURIComponent(new URL(l.url).pathname); } catch { continue; }
+    if (path.split('/').filter(Boolean).length > 3) continue;
+    const t = norm(l.text);
+    let s = 0;
+    if (HEALTH_NAV.includes(t)) s += 3; else if (t && t.split(' ').length <= 4 && isHealthText(l.text)) s += 1;
+    if (HEALTH_PATH.test(path) || HEALTH_PATH.test(path.toLowerCase())) s += 2;
+    if (s) scored.push({ url: l.url, s });
+  }
+  const seen = new Set();
+  return scored.sort((a, b) => b.s - a.s).filter(x => !seen.has(x.url) && seen.add(x.url)).slice(0, 2).map(x => x.url);
+}
+async function sitemapHealth(origin, host, sitemaps) {
+  const out = [];
+  let list = sitemaps.filter(s => /news/i.test(s)).slice(0, 2);
+  if (!list.length) list = sitemaps.slice(0, 1);
+  for (let sm of list) {
+    if (!(await allowed(sm))) continue;
+    let r = await politeFetch(sm, { accept: 'application/xml,text/xml,*/*', max: 2_500_000 });
+    if (!r.ok) continue;
+    if (/<sitemapindex/i.test(r.body)) {
+      const kids = [...r.body.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map(m => decodeEntities(m[1]));
+      const newsKids = kids.filter(k => /news/i.test(k));
+      const pick = newsKids.length ? newsKids.slice(0, 1) : [...new Set([kids[0], kids[kids.length - 1]].filter(Boolean))];
+      let body = '';
+      for (const k of pick) { if (!(await allowed(k))) continue; const rr = await politeFetch(k, { accept: 'application/xml,text/xml,*/*', max: 2_500_000 }); if (rr.ok) body += rr.body; }
+      if (!body) continue;
+      r = { ok: true, body };
+    }
+    for (const m of r.body.matchAll(/<url>([\s\S]*?)<\/url>/gi)) {
+      const loc = decodeEntities((m[1].match(/<loc>\s*([^<\s]+)\s*<\/loc>/i) || [])[1] || '');
+      if (!loc || !sameSite(loc, host)) continue;
+      const title = stripTags((m[1].match(/<news:title>([\s\S]*?)<\/news:title>/i) || [])[1] || '').replace(/^<!\[CDATA\[|\]\]>$/g, '');
+      const kw = stripTags((m[1].match(/<news:keywords>([\s\S]*?)<\/news:keywords>/i) || [])[1] || '');
+      let path = ''; try { path = decodeURIComponent(new URL(loc).pathname); } catch {}
+      if (isHealthText(title + ' ' + kw) || HEALTH_PATH.test(path)) out.push({ url: loc, title, health: true, via: 'sitemap' });
+      if (out.length >= 40) break;
+    }
+    if (out.length) break;
+  }
+  return out;
+}
+const rss = new Parser({ timeout: 15000, headers: { 'User-Agent': UA }, customFields: { item: [['dc:creator', 'dcCreator']] } });
+async function feedHealth(feedUrls, host, outlet) {
+  const out = [];
+  for (const f of feedUrls.slice(0, 3)) {
+    if (!(await allowed(f))) continue;
+    const r = await politeFetch(f, { accept: 'application/rss+xml,application/xml,text/xml,*/*', max: 2_000_000 });
+    if (!r.ok) continue;
+    let feed; try { feed = await rss.parseString(r.body); } catch { continue; }
+    const feedIsHealth = isHealthText(f) || HEALTH_PATH.test(f) || isHealthText(feed.title || '');
+    for (const it of feed.items || []) {
+      const link = it.link || ''; if (!link || !sameSite(link, host)) continue;
+      const text = [it.title, (it.categories || []).join(' '), it.contentSnippet ? it.contentSnippet.slice(0, 200) : ''].join(' ');
+      if (!(feedIsHealth || isHealthText(text))) continue;
+      out.push({ url: link, title: stripTags(it.title || ''), date: it.isoDate || it.pubDate || '', health: true, via: 'rss', feedAuthors: cleanNames(it.dcCreator || it.creator || it.author || '', outlet) });
+    }
+  }
+  return out;
+}
+
+/* ---------------- author page enrichment ---------------- */
+const GENERIC_MAIL = /^(info|news|newsroom|editor|editors|editorial|contact|hello|support|press|admin|webmaster|ads|advert|advertising|marketing|sales|letters|feedback|desk|noreply|no-reply|subscriptions?|tips|office|media|pr)@/i;
+async function enrichAuthor(j) {
+  if (!j.authorUrl || !(await allowed(j.authorUrl))) return;
+  const r = await politeFetch(j.authorUrl);
+  j.authorPageChecked = new Date().toISOString();
+  if (!r.ok) return;
+  const text = norm(stripTags(r.body));
+  const toks = norm(j.name).split(' ').filter(t => t.length > 1);
+  if (!(toks.length && toks.every(t => text.includes(t)))) return;   // page must actually be theirs
+  const latin = norm(j.name).split(' ').filter(t => /^[a-z]{3,}$/.test(t));
+  const mails = [...new Set((r.body.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || []).map(x => x.toLowerCase()))]
+    .filter(m => !GENERIC_MAIL.test(m) && !/\.(png|jpe?g|gif|webp|svg)$/.test(m) && !/example\.|sentry|wixpress|@2x/.test(m));
+  const mine = mails.filter(m => latin.some(t => m.split('@')[0].includes(t)));
+  if (mine.length === 1) j.email = mine[0];
+  const socials = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{2,15}))["'\/?]/gi)]
+    .map(m => ({ url: m[1], handle: m[2] })).filter(s => latin.some(t => s.handle.toLowerCase().includes(t.slice(0, 4))));
+  if (socials.length) j.x = '@' + socials[0].handle;
+  const li = (r.body.match(/href\s*=\s*["'](https?:\/\/(?:[a-z]{2,3}\.)?linkedin\.com\/in\/([A-Za-z0-9_-]{3,100}))["'\/?]/i) || []);
+  if (li[1] && latin.some(t => li[2].toLowerCase().includes(t.slice(0, 4)))) j.linkedin = li[1];
+}
+
+/* ---------------- state ---------------- */
+const state = readJSON(ST_FILE, { outlets: {}, journalists: {}, titleIndex: {}, titleOrder: [], mentionDone: {} });
+const MA = readJSON(MA_FILE, { updatedAt: null, map: {} });
+const jKey = (name, host) => norm(name) + '|' + host;
+
+function record(name, outlet, art, opts = {}) {
+  const k = jKey(name, outlet.host);
+  const j = state.journalists[k] || (state.journalists[k] = {
+    id: 'j_' + h8(k), name, outlet: outlet.name, host: outlet.host, country: outlet.country, region: outlet.region,
+    authorUrl: '', email: '', x: '', linkedin: '', health: 0, total: 0, firstSeen: '', lastSeen: '', samples: [], seen: [], covers: {}
+  });
+  const ah = h8(art.url);
+  if (opts.authorUrl && !j.authorUrl) j.authorUrl = opts.authorUrl;
+  if (opts.entity) j.covers[opts.entity] = (j.covers[opts.entity] || 0) + (j.seen.includes(ah) ? 0 : 1);
+  if (j.seen.includes(ah)) return j;
+  j.seen.push(ah); if (j.seen.length > 150) j.seen = j.seen.slice(-150);
+  j.total++; if (art.health) j.health++;
+  const d = art.date && !isNaN(Date.parse(art.date)) ? new Date(art.date).toISOString() : new Date().toISOString();
+  if (!j.firstSeen || d < j.firstSeen) j.firstSeen = d;
+  if (!j.lastSeen || d > j.lastSeen) j.lastSeen = d;
+  if (art.health || opts.entity) {
+    j.samples.unshift({ title: (art.title || '').slice(0, 200), url: art.url, date: d });
+    j.samples = j.samples.sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 5);
+  }
+  return j;
+}
+function indexTitle(title, keys) {
+  const t = norm(title); if (t.length < 25) return;
+  const hk = h8(t);
+  if (!state.titleIndex[hk]) { state.titleOrder.push(hk); }
+  state.titleIndex[hk] = keys;
+  if (state.titleOrder.length > 40000) { for (const old of state.titleOrder.splice(0, state.titleOrder.length - 40000)) delete state.titleIndex[old]; }
+}
+
+/* ---------------- per-outlet crawl ---------------- */
+function feedsForHost(host) {
+  const urls = [...FEEDS.map(f => f.url), ...((CFG.customFeeds || []).map(f => f.url))].filter(u => sameSite(u, host));
+  return [...new Set(urls)];
+}
+async function crawlOutlet(site) {
+  const host = hostOf(site.website); if (!host) return null;
+  const outlet = { name: site.name, host, country: site.country, region: site.region };
+  const st = state.outlets[host] || (state.outlets[host] = { name: site.name, country: site.country, region: site.region, seen: [], crawls: 0 });
+  const log = { host, status: 'ok', sections: [], candidates: 0, read: 0, withAuthor: 0, people: 0 };
+  try {
+    const rb = await robotsFor(new URL(site.website).origin);
+    if (!(await allowed(site.website))) { log.status = 'blocked by robots.txt'; return log; }
+    const home = await politeFetch(site.website);
+    let cands = [];
+    if (home.ok) {
+      const base = home.url || site.website;
+      const secs = findHealthSections(home.body, base, host);
+      log.sections = secs;
+      for (const s of secs) {
+        if (!(await allowed(s))) continue;
+        const r = await politeFetch(s); if (!r.ok) continue;
+        for (const l of linksIn(r.body, r.url || s)) if (looksLikeArticle(l.url, host)) cands.push({ url: l.url, title: l.text, health: true, via: 'section' });
+      }
+      // homepage headlines that are clearly health
+      for (const l of linksIn(home.body, base)) if (looksLikeArticle(l.url, host) && l.text.length > 20 && isHealthText(l.text)) cands.push({ url: l.url, title: l.text, health: true, via: 'home' });
+    } else log.status = 'homepage ' + (home.status || home.error || 'failed');
+    cands.push(...await sitemapHealth(new URL(site.website).origin, host, rb.sitemaps));
+    cands.push(...await feedHealth(feedsForHost(host), host, outlet));
+    // dedupe, skip already-read, newest-ish first
+    const seen = new Set(st.seen); const uniq = []; const u2 = new Set();
+    for (const c of cands) { const k = h8(c.url.replace(/[?#].*$/, '')); if (u2.has(k) || seen.has(k)) continue; u2.add(k); uniq.push({ ...c, key: k }); }
+    log.candidates = uniq.length;
+    if (!home.ok && !uniq.length) return log;
+    const people = new Set();
+    for (const c of uniq.slice(0, PER_OUTLET_ARTICLES)) {
+      if (outOfTime()) break;
+      st.seen.push(c.key);
+      let art = { url: c.url, title: c.title, date: c.date || '', health: c.health, authors: c.feedAuthors || [], authorUrl: '' };
+      if (await allowed(c.url)) {
+        const r = await politeFetch(c.url);
+        if (r.ok) {
+          log.read++;
+          const x = extractArticle(r.body, r.url || c.url, outlet);
+          art = { ...art, url: r.url || c.url, title: x.title || art.title, date: x.date || art.date, authors: x.authors.length ? x.authors : art.authors, authorUrl: x.authorUrl,
+            health: c.health || isHealthText([x.title, x.section, x.keywords].join(' ')) };
+        }
+      }
+      if (!art.authors.length) continue;
+      log.withAuthor++;
+      const keys = art.authors.map(a => { const j = record(a, outlet, art, { authorUrl: art.authors.length === 1 ? art.authorUrl : '' }); people.add(j.id); return jKey(a, host); });
+      indexTitle(art.title, keys);
+    }
+    if (st.seen.length > 600) st.seen = st.seen.slice(-600);
+    log.people = people.size;
+  } catch (e) { log.status = 'error ' + (e.message || e).toString().slice(0, 80); }
+  finally {
+    st.lastCrawled = new Date().toISOString(); st.crawls++; st.status = log.status; st.sections = log.sections;
+    st.lastRead = log.read; st.lastWithAuthor = log.withAuthor;
+  }
+  return log;
+}
+
+/* ---------------- own coverage (option 2) ---------------- */
+function bingTarget(link) {
+  try { const u = new URL(link); if (!/bing\.com$/.test(u.hostname)) return ''; const t = u.searchParams.get('url'); return t && /^https?:/.test(t) ? t : ''; } catch { return ''; }
+}
+function siteForHost(host) { return SITES.find(s => hostOf(s.website) === host); }
+async function ownCoverage() {
+  const items = (MENTIONS.items || []).slice().sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''));
+  let fetched = 0, matched = 0;
+  for (const m of items) {
+    if (MA.map[m.id] || state.mentionDone[m.id]) continue;
+    // a) headline match against articles the harvester has read
+    const t = norm(String(m.title || '').replace(/\s[-–|]\s[^-–|]{2,60}$/, ''));
+    const hk = t.length >= 25 ? h8(t) : '';
+    if (hk && state.titleIndex[hk]) {
+      const names = state.titleIndex[hk].map(k => state.journalists[k]).filter(Boolean);
+      if (names.length) {
+        MA.map[m.id] = names.map(j => j.name); matched++;
+        names.forEach(j => { if (m.entity) { j.covers[m.entity] = (j.covers[m.entity] || 0) + 1; } });
+        continue;
+      }
+    }
+    // b) Bing links carry the real article address
+    const target = bingTarget(m.link);
+    if (!target || fetched >= MENTION_FETCHES || outOfTime()) continue;
+    state.mentionDone[m.id] = 1;
+    if (!(await allowed(target))) continue;
+    const host = hostOf(target);
+    const site = siteForHost(host);
+    const outlet = { name: site?.name || m.source || host, host, country: site?.country || '', region: site?.region || '' };
+    const r = await politeFetch(target); fetched++;
+    if (!r.ok) continue;
+    const x = extractArticle(r.body, r.url || target, outlet);
+    if (!x.authors.length) continue;
+    const art = { url: r.url || target, title: x.title || m.title, date: x.date || m.publishedAt, health: isHealthText([x.title, x.section, x.keywords, m.title].join(' ')) };
+    x.authors.forEach(a => record(a, outlet, art, { authorUrl: x.authors.length === 1 ? x.authorUrl : '', entity: m.entity || CFG.topic }));
+    MA.map[m.id] = x.authors; matched++;
+  }
+  const keepIds = new Set((MENTIONS.items || []).map(i => i.id));
+  for (const id of Object.keys(state.mentionDone)) if (!keepIds.has(id)) delete state.mentionDone[id];
+  for (const id of Object.keys(MA.map)) if (!keepIds.has(id)) delete MA.map[id];
+  return { fetched, matched };
+}
+
+/* ---------------- run ---------------- */
+async function pool(list, n, fn) {
+  const out = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < list.length && !outOfTime()) { const k = i++; out[k] = await fn(list[k]); } }));
+  return out.filter(Boolean);
+}
+async function run() {
+  let sites = SITES.filter(s => s.website && /^https?:/.test(s.website));
+  if (COUNTRY) sites = sites.filter(s => (s.country || '').toLowerCase() === COUNTRY.toLowerCase());
+  else if (REGION) sites = sites.filter(s => (s.region || '').toLowerCase() === REGION.toLowerCase());
+  const seenHosts = new Set();
+  sites = sites.filter(s => { const h = hostOf(s.website); if (!h || seenHosts.has(h)) return false; seenHosts.add(h); return true; });
+  sites.sort((a, b) => ((state.outlets[hostOf(a.website)] || {}).lastCrawled || '').localeCompare((state.outlets[hostOf(b.website)] || {}).lastCrawled || ''));
+  const batch = sites.slice(0, MAX_OUTLETS);
+  console.log(`Byline harvest: ${batch.length} of ${sites.length} outlets${COUNTRY ? ' in ' + COUNTRY : REGION ? ' in ' + REGION : ''}.`);
+
+  const logs = await pool(batch, PARALLEL, async s => {
+    const l = await crawlOutlet(s);
+    if (l) console.log(`  ${l.host}: ${l.status}; sections ${l.sections.length}; candidates ${l.candidates}; read ${l.read}; with author ${l.withAuthor}; people ${l.people}`);
+    return l;
+  });
+
+  // author pages: contact details only from the journalist's own page on that outlet
+  const toEnrich = Object.values(state.journalists)
+    .filter(j => j.authorUrl && j.health >= 1 && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
+    .filter(j => !COUNTRY || j.country === COUNTRY).slice(0, 80);
+  await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await enrichAuthor(j); return 1; });
+
+  const own = await ownCoverage();
+
+  // write outputs
+  const js = Object.values(state.journalists);
+  const pub = js.filter(j => j.health >= 1 || Object.keys(j.covers).length).map(j => ({
+    id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: j.country, region: j.region,
+    health: j.health, total: j.total, firstSeen: j.firstSeen, lastSeen: j.lastSeen,
+    authorUrl: j.authorUrl, email: j.email || '', x: j.x || '', linkedin: j.linkedin || '',
+    covers: j.covers, samples: j.samples
+  })).sort((a, b) => b.health - a.health || (b.lastSeen || '').localeCompare(a.lastSeen || ''));
+  const outletsAll = Object.values(state.outlets);
+  const stats = {
+    outletsKnown: SITES.length, outletsCrawled: outletsAll.length,
+    outletsWithAuthors: outletsAll.filter(o => o.lastWithAuthor > 0).length,
+    journalists: pub.length, withEmail: pub.filter(j => j.email).length,
+    lastRun: { at: new Date().toISOString(), region: REGION, country: COUNTRY, outlets: logs.length,
+      read: logs.reduce((s, l) => s + l.read, 0), withAuthor: logs.reduce((s, l) => s + l.withAuthor, 0),
+      blocked: logs.filter(l => /blocked|homepage/.test(l.status)).length, ownFetched: own.fetched, ownMatched: own.matched }
+  };
+  const byCountry = {};
+  for (const o of outletsAll) { const c = o.country || '—'; const b = byCountry[c] || (byCountry[c] = { crawled: 0, lastCrawled: '' }); b.crawled++; if ((o.lastCrawled || '') > b.lastCrawled) b.lastCrawled = o.lastCrawled; }
+  const regions = {};
+  for (const s of SITES) { const r = s.region || 'Other'; (regions[r] = regions[r] || new Set()).add(s.country); }
+  fs.writeFileSync(DB_FILE, JSON.stringify({ updatedAt: stats.lastRun.at, stats, byCountry, regions: Object.fromEntries(Object.entries(regions).map(([k, v]) => [k, [...v].sort()])), journalists: pub }));
+  MA.updatedAt = stats.lastRun.at;
+  fs.writeFileSync(MA_FILE, JSON.stringify(MA));
+  fs.writeFileSync(ST_FILE, JSON.stringify(state));
+  console.log(`Done in ${Math.round((Date.now() - T0) / 1000)}s: outlets ${logs.length}, articles read ${stats.lastRun.read}, with author ${stats.lastRun.withAuthor}; database ${pub.length} journalists (${stats.withEmail} with published email); own coverage: ${own.fetched} fetched, ${own.matched} attributed.`);
+}
+
+run().catch(e => { console.error(e); process.exit(1); });

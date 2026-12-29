@@ -1,0 +1,56 @@
+name: Journalist database (bylines)
+
+on:
+  schedule:
+    # every 6 hours: works through all outlets in rotation, oldest-scanned first
+    - cron: '37 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      region:
+        description: 'Region to scan now (optional)'
+        required: false
+        default: ''
+      country:
+        description: 'Country to scan now (optional; overrides region)'
+        required: false
+        default: ''
+      max_outlets:
+        description: 'Max outlets this run'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bylines
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Read bylines and update the journalist database
+        run: node collector/bylines.js
+        env:
+          BY_REGION: ${{ inputs.region }}
+          BY_COUNTRY: ${{ inputs.country }}
+          BY_MAX_OUTLETS: ${{ inputs.max_outlets }}
+      - name: Commit database
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/journalist-db.json data/mention-authors.json data/bylines-state.json
+          if git diff --staged --quiet; then
+            echo "No change."
+          else
+            git commit -m "Journalist database: ${{ inputs.country || inputs.region || 'scheduled' }} ($(date -u +%FT%TZ))"
+            for i in 1 2 3 4; do git pull --rebase -q origin main && git push && break; sleep 7; done
+          fi
