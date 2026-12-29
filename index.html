@@ -1388,7 +1388,7 @@ function fillScope(){
   const n=v=>v?(' ('+v.toLocaleString()+')'):'';
   // counts match the list's default view: journalists you can actually reach
   const reach=c=>{ const b=BC[c]||{}; return b.reachable!=null?b.reachable:(b.journalists||0); };
-  const total=Object.keys(BC).reduce((a,c)=>a+reach(c),0);
+  const total=[...new Set(Object.values(R).flat())].reduce((a,c)=>a+reach(c),0);
   const opts=[el('option',{value:'world'},'🌍 All countries'+n(total))];
   for(const [r,cs] of Object.entries(R)){
     const rt=cs.reduce((a,c)=>a+reach(c),0);
@@ -1414,7 +1414,7 @@ function renderJStatus(){
   const sc=scopeParse(), st=(JIDX&&JIDX.stats)||{}, BC=(JIDX&&JIDX.byCountry)||{};
   let t='';
   if(sc.kind==='country'){ const b=BC[sc.country]; t=b?((b.reachable||0)+' reachable of '+(b.journalists||0)+' journalists · '+(b.withEmail||0)+' with a personal email · '+b.crawled+(b.known?' of '+b.known:'')+' outlets read'+(b.refused?' ('+b.refused+' refuse automated reading)':'')+', last '+agoIso(b.lastCrawled)):(sc.country+' has not been scanned yet — click “Scan '+sc.country+' now”.'); }
-  else { const cs=sc.kind==='world'?Object.keys(BC):((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; let rc=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; rc+=b.reachable||0; cr+=b.crawled||0; kn+=b.known||0; });
+  else { const cs=sc.kind==='world'?[...new Set(Object.values(JIDX.regions||{}).flat())]:((JIDX.regions||{})[sc.region]||[]); let jn=0,we=0,cr=0,kn=0; let rc=0; cs.forEach(c=>{ const b=BC[c]||{}; jn+=b.journalists||0; we+=b.withEmail||0; rc+=b.reachable||0; cr+=b.crawled||0; kn+=b.known||0; });
     if(sc.kind==='world'&&st.outletsKnown) kn=st.outletsKnown;
     t=rc.toLocaleString()+' reachable of '+jn.toLocaleString()+' journalists · '+we.toLocaleString()+' with a personal email · '+cr.toLocaleString()+' of '+kn.toLocaleString()+' outlets read'+(sc.kind==='world'&&st.outletsDiscovered?' · '+st.outletsDiscovered.toLocaleString()+' outlets found in Google News health coverage':''); }
   $('jStatus').textContent=t+(JIDX&&JIDX.updatedAt?' · database updated '+agoIso(JIDX.updatedAt):'');
