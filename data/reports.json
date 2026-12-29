@@ -1,6 +1,211 @@
 {
-  "updatedAt": "2026-12-29T09:35:21.156Z",
+  "updatedAt": "2026-12-29T12:35:22.067Z",
   "reports": [
+    {
+      "id": "r_1798547722067",
+      "createdAt": "2026-12-29T12:35:22.067Z",
+      "fromISO": "2026-12-29T09:35:21.156Z",
+      "toISO": "2026-12-29T12:35:22.067Z",
+      "topic": "EVA Pharma",
+      "total": 11,
+      "summary": "11 new mentions of EVA Pharma were collected across 10 outlets. Coverage was led by Argaam (2), TNT Sports (1), أمد للإعلام (1). By entity — Spimaco: 5, Pharco: 4, EVA Pharma: 1, Teva: 1. 4 competitor moves detected.",
+      "ai": null,
+      "aiError": "HTTP 503 — [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"",
+      "aiModel": null,
+      "byOutlet": [
+        [
+          "Argaam",
+          2
+        ],
+        [
+          "TNT Sports",
+          1
+        ],
+        [
+          "أمد للإعلام",
+          1
+        ],
+        [
+          "Transfermarkt",
+          1
+        ],
+        [
+          "Zawya",
+          1
+        ],
+        [
+          "Chemical Industry Digest",
+          1
+        ],
+        [
+          "المصري اليوم",
+          1
+        ],
+        [
+          "Punch Newspapers",
+          1
+        ],
+        [
+          "الجامعة الوطنية للتعليم - FNE",
+          1
+        ],
+        [
+          "مباشر",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Spimaco",
+          5
+        ],
+        [
+          "Pharco",
+          4
+        ],
+        [
+          "EVA Pharma",
+          1
+        ],
+        [
+          "Teva",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Spimaco",
+          "title": "سبيماكو للأدوية السعودية تعتزم طرح شركتها \"القصيم للخدمات الطبية\" في نمو",
+          "link": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPX2JLejNPSmRHYUNURWtQU1NGZWdISVRZcWloanFQQm51UWh5UFowMkV5akFjd3ZldHo1aTZGUVBOT2taODIyV1h6ZUhBSkdXVWJTdWFCSlZSdW8xZDZ3dEQ3YmFVTEVMRXhEYVpxSWJaRGV1dDhtUi1OM01JeVZ4dGdmNXpjX0NrQjRTRnJIS3hZUWdkcUZNaUY2czdYMnhoMWx1Z2w5TzE3eGp1aEZ5cTh3X05SVGRXTUJEZkMycExnTEV6anBDSUlOeWp2aWlTUEoxZ0FKRTJOUldtaFhCRU1ySHFYejRJcW5QdXl6RHVpZjlmMkdodlVkS2RUNUR4ZEJUNFg1RTkyUTR0WE4wY2tITlRERFJ5Vm9SQVJUMkVMQk44SEIzU3lXZWVxbWJMNmJlOTRyR3NaMmdfMnFxckE5WURJb1QySG9relNLb1pHV1FLU2xFZW44U2FhX1ZoLWV5RkpINzU3ZEJCOHRtMmt6bTNxeFpFQ1duejBFWWdxZTd5TS1LU3FMU3d3NllkTUlMbkpZSGI5bjhmUkJNMC11b2oyRkJkRWZ0STBhQVJhcHZXYkNUM0VSdTJUNGctOGZOVUpmQ0lyM29IOXY4T29rekdQd2NoaS1XT1U2OEV4ZDJtVGdJODFQM3V0N19JU1NLbkxZMjNyYTNBazc3ZDhyZHhCc2FhVHhndmdXY09pY0U1MjZTa2lqeDdPVjAyZjE5Um5STzc5aEtSV1BBbVFILVRfR0FVRTBZalBSNUVRdmwxeFB0eGU5YlU0cXJvdkxFc2N6eC00SEFfU2Jyal9KU3A2bzB6TjdXRFF4Nmc0QXZPVG1sSDFOdlRETEQ0aWcwaTRyYkNKX0E3VzlfaDYxb2dMTy1nTldpdWRIMFRaZGRtMUJBWg",
+          "source": "Zawya",
+          "publishedAt": "2026-09-20T07:00:00.000Z",
+          "themes": [
+            "Product & launches"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "Shilpa Biologicals and SPIMACO Collaborate on PD-1 Biosimilar for MENA Market",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1d0UzU3S0U4VDdqdzM3bjljRzA1SnNqdmtzX050Q1Z4NWhTOHJKeFhNcFltRWxtNi04X0lkZDI2ZTdCUl80WDZfNnRtMVBqemlxWUcwOTh5REZMRmV4eU1jNnB5NHFGbkhUMGx1cy1neTZGUXdOYmhKQ0lYSk1hN3dGVTlMRVN6UkRvZGVIZFFBV2dycG5ydDlOQXV0WEI3eWRkX0VB",
+          "source": "Chemical Industry Digest",
+          "publishedAt": "2026-09-16T07:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO signs agreement with CanSinoBIO to supply vaccines",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4dnhnX0Q0akxDNlZLdmsxQVd3Q2w3OFltcHZwdWZyajF2dUVJSlRQLUxOT1Rid3BCRGxfMEk0VlpXOFc4QVdCWjVGMDlaNzBQQUpXV3hsUjBQZFIxd0NYR2ZfTjVRX1hZZWc",
+          "source": "Argaam",
+          "publishedAt": "2025-03-26T07:00:00.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO signs term sheet to supply HPV vaccines",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zbzhFV2Rtc3FuMFh5V0Q5VWZKNkxGZmtlWlFueUdqbVVXN2xmcmF0a0dudVFLVW4xT3p0eHhtQnB0aDBaaEZkMDcwM0ljT0llS3NNWnJ6Q1g1WHZzRWhzTEo0SlJWWTI3dVE",
+          "source": "Argaam",
+          "publishedAt": "2024-01-23T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Pharco FC - El Gouna FC Line-up: ORA League Football",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU210NVVVUnEzLXE5bElZa2NHUUtFT1dISXBxbk1NTktXSXVqN0lYeEpoNzlSc0FHVWdBSzc2Y2ZDVVdnMm9pQWdWTlppTnJuYVN1eHlxRHlYQ1l0d1dPcUxTc1FHazB6ckZINkQzVDN6LTM3Y1VRMUgxbXgzbFVDbU1KcjN6WExrMF9XRW1mTFA5SThqSXlnU21HWTlWb2IwNElYOWxSREc4N0FIbEp3cWxFaw",
+          "source": "TNT Sports",
+          "author": "",
+          "publishedAt": "2026-12-29T01:35:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "خطوة نحو اللقب.. الزمالك يهزم فاركو بهدف في الدوري.. فيديو",
+          "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxQNHFvSEhhdE1LWlBRMXlBbmRvUERyS2xhc1NYeTVJMHZMQlJaTDJWaTZ5SVBjSnhzYkp1NHdmRFczTWVMZWt5LU9kVmlxUWZGc3hRaDlKMnVPNEpfeGt3ZWpsMHhZdFJwaWM0VTY2OUxzNEttZDMxSE1KaElIZS16eUJyVmF1c1d0WTZGZjEzTXlHQmxvZ2tQZzFOaXgyWW1ucmp4ZzFvNHhnRlZJX1M1Q2RvQWJCNkhpWGVwSzRBRU8tMjVVSktYYUdtY0VjX0FfSF9EVVdyeHNrTUNaZ1FOMVJDUk5TR2R4a1AtMnNPT0R4cVFISzZBeGlLQzdEMEE3U3BGalZKMDR1NUVyNkxQd1ppRUNaRENsVHZOWUp3dm5hRkhINlA3SGE5V2FHOXRwUXd0MzR3d01lcEg0dEVyZkJBd2l5M1dudmp0VzFtdk5GZVVkUDZhdVpuSklpcWFwazRjT3N5S2lsWGI0U0tKTExILWN5b09TNDFtQkdoVFRXRmx5OU4zdXU5ZUl4Q2UyRm8tLTBGWUtlVXg4TWlVcHZXQzdwaDBWbXl5d0VPam4",
+          "source": "أمد للإعلام",
+          "author": "",
+          "publishedAt": "2026-12-28T20:12:23.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Cristo",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMERnSW1WNk9qY0x2ZEw4dGwzakJVVnM3RmZPWVEtLURFMUJBdjZPRkFKcGZBVE5ZaWx5RjZJZE1sQy1JWEZVbUw5eG80Z0VMdHFoRW95eEt6dU9BLUhsX2x6YTlEREJQWlk2M1BBZDloUU85bHdLVmduWUVnTUJOLVF2QTc",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-09-30T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "سبيماكو للأدوية السعودية تعتزم طرح شركتها \"القصيم للخدمات الطبية\" في نمو",
+          "link": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxPX2JLejNPSmRHYUNURWtQU1NGZWdISVRZcWloanFQQm51UWh5UFowMkV5akFjd3ZldHo1aTZGUVBOT2taODIyV1h6ZUhBSkdXVWJTdWFCSlZSdW8xZDZ3dEQ3YmFVTEVMRXhEYVpxSWJaRGV1dDhtUi1OM01JeVZ4dGdmNXpjX0NrQjRTRnJIS3hZUWdkcUZNaUY2czdYMnhoMWx1Z2w5TzE3eGp1aEZ5cTh3X05SVGRXTUJEZkMycExnTEV6anBDSUlOeWp2aWlTUEoxZ0FKRTJOUldtaFhCRU1ySHFYejRJcW5QdXl6RHVpZjlmMkdodlVkS2RUNUR4ZEJUNFg1RTkyUTR0WE4wY2tITlRERFJ5Vm9SQVJUMkVMQk44SEIzU3lXZWVxbWJMNmJlOTRyR3NaMmdfMnFxckE5WURJb1QySG9relNLb1pHV1FLU2xFZW44U2FhX1ZoLWV5RkpINzU3ZEJCOHRtMmt6bTNxeFpFQ1duejBFWWdxZTd5TS1LU3FMU3d3NllkTUlMbkpZSGI5bjhmUkJNMC11b2oyRkJkRWZ0STBhQVJhcHZXYkNUM0VSdTJUNGctOGZOVUpmQ0lyM29IOXY4T29rekdQd2NoaS1XT1U2OEV4ZDJtVGdJODFQM3V0N19JU1NLbkxZMjNyYTNBazc3ZDhyZHhCc2FhVHhndmdXY09pY0U1MjZTa2lqeDdPVjAyZjE5Um5STzc5aEtSV1BBbVFILVRfR0FVRTBZalBSNUVRdmwxeFB0eGU5YlU0cXJvdkxFc2N6eC00SEFfU2Jyal9KU3A2bzB6TjdXRFF4Nmc0QXZPVG1sSDFOdlRETEQ0aWcwaTRyYkNKX0E3VzlfaDYxb2dMTy1nTldpdWRIMFRaZGRtMUJBWg",
+          "source": "Zawya",
+          "author": "",
+          "publishedAt": "2026-09-20T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Shilpa Biologicals and SPIMACO Collaborate on PD-1 Biosimilar for MENA Market",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1d0UzU3S0U4VDdqdzM3bjljRzA1SnNqdmtzX050Q1Z4NWhTOHJKeFhNcFltRWxtNi04X0lkZDI2ZTdCUl80WDZfNnRtMVBqemlxWUcwOTh5REZMRmV4eU1jNnB5NHFGbkhUMGx1cy1neTZGUXdOYmhKQ0lYSk1hN3dGVTlMRVN6UkRvZGVIZFFBV2dycG5ydDlOQXV0WEI3eWRkX0VB",
+          "source": "Chemical Industry Digest",
+          "author": "",
+          "publishedAt": "2026-09-16T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "بث مباشر الآن.. مباراة الأهلي ضد فاركو في الدوري المصري الممتاز (الاستوديو التحليلي)",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JcUFMTlZnT1dDdjEzRDhqcm5tUEpNUVRuTmUyWkgtdk91Y1ljMVZob0U0bm91cm1VclJpZE9mQWZPYkRkTEtiUG96dTQtZEJNQnE2NU42STI1UTN2NEg0",
+          "source": "المصري اليوم",
+          "author": "",
+          "publishedAt": "2025-05-28T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO signs agreement with CanSinoBIO to supply vaccines",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4dnhnX0Q0akxDNlZLdmsxQVd3Q2w3OFltcHZwdWZyajF2dUVJSlRQLUxOT1Rid3BCRGxfMEk0VlpXOFc4QVdCWjVGMDlaNzBQQUpXV3hsUjBQZFIxd0NYR2ZfTjVRX1hZZWc",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2025-03-26T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Firm unveils medications for diabetes",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Qkw1aGllX0V6dzZ6anR0UzRZbkpjSVNmbVp5OHFKb2l3N1YwcFZKUVdDQm1WbEJpRXdEQUdUeENfSGNXN19JOFlpYTczdlREU1dlaXpWX19zTUthWFBnZGViRHZPT1RISmc",
+          "source": "Punch Newspapers",
+          "author": "",
+          "publishedAt": "2024-11-22T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "SPIMACO signs term sheet to supply HPV vaccines",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zbzhFV2Rtc3FuMFh5V0Q5VWZKNkxGZmtlWlFueUdqbVVXN2xmcmF0a0dudVFLVW4xT3p0eHhtQnB0aDBaaEZkMDcwM0ljT0llS3NNWnJ6Q1g1WHZzRWhzTEo0SlJWWTI3dVE",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2024-01-23T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "الرباط: الجبهة المغربية لدعم فلسطين وضد التطبيع تراسل وزير الصحة ومديرية الأدوية والصيدلة لطرد شركة تيفا الصهيونية من سوق الأدوية المغربي - الجامعة الوطنية للتعليم",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vTy1UMExVZXJueXFrV3p1clRTWU9nelp4WWR5VkVLeTlFS01SQmR1OFJLYU40OC1oQXcxVHhtWXYwQ0RCbU5yRQ",
+          "source": "الجامعة الوطنية للتعليم - FNE",
+          "author": "",
+          "publishedAt": "2023-03-11T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "إعلان إلحاقي من الشركة السعودية للصناعات الدوائية والمستلزمات الطبية بخصوص تدشين مصنع شركة \"سبيماكو الدوائية\" لتصنيع أدوية الأمراض السرطانية والأدوية عالية السمية بقيمة 272 مليون ريال.",
+          "link": "https://news.google.com/rss/articles/CBMi2gpBVV95cUxOTWp1cWlnelg2QVIxX3c4amJxejBvNFdPLUsyLXZiTmFLMU9aWG1kYndScnU2bkgxRTFVa0F4MEVhNmQ1eHBIUXFmZ0xvRjZ4U0RaRE5Ld0pmdjc2aHB1ZkJOUDZreWtGcEh4ZnY0MFMzYjd1clpHTzZLRTg2cWxyTUU4MFRaVVdSZ055WXNZU3IweXBsVWVyMTRMbFROZXUtak1GWEdsVTBNVllpRDF3b1o2SUF5V0VkYnhtUjlvc1JKYTFFQjNWRDBUT182YUVnNXpDMXRiclFVOEFNLXdNLVdzLWZ2bWE1MzEwb3hQMW5sNktKZnEzdE1VRF85cE1ubDJERDdEWEdqMFZHU0w0dW91Mll5ZjNWUDlSLXVBRVdXQlNEQ0pGMEdWTUQ0NnVEWXhNR2x4eFc5R2E2ZDVuZENaMzJGU0dqRXVVYUEwU0RGRFBodFczYjhrbno5NUR2Ym54WDZYTkFVa0NYUTFRUUVyS0xUek1NUVFkX0d6bk9CbVJ3d2N5UUdka0J1N1VxdnR1T0ZKd3lsczAzQVp5Z2pRWXVlQ09TQW5wQU9LSEt5dnZZN0ZqN0g0U2tBeFgyVlYyeVlCaWM3SHZEMG5RaHRxa1F6bjF0STlKUl9hcDczel9hUVQtUy1sMXRnbW5Fb19NcDdsT1JCMGZDWnk0alpMMnZzazZWLTJlWVlTVWhFWVVDSmM2VVQzeGZrbnNhdnhmTS0yNmFmQy10RGl6MWxQem4xcEo2V3pWVWZMVkE2dnpnQXNURVV4dFJRX1hpWDk0ZzN2R1VYUFNPaDhFcC1HODI5YXFvN3B5Y2JHVXdmR2ZmeThab1hadlBWZDFlVGEza2o5N016RE56a0JFblJVenFHWjl6eVJHYkIxUVFkOUFZTlhnUU5XRWxPR21vdHUwR2RLOUoyYmN5SE11aHdDRG52SGlhR2VDcW9zS0owM0t5Uzljcjd3bndkWmZuV0VUWXpqR1pXb2JJVV9WUTNEYlgteU1QVnJkelBfX0N3TWRLMFkzNlotNm81Z0FmLU01ZEpEYlpRTjdVa3pqVENnYlhBbktxMTNaRnlqb284cGdBV2w4a0gzVWJDOGtUd3hiVXhSVkRsQkZfNy13TEpWc3c1bVY2UmFiU09qLTZaYWNjVDhJS2Rra0ZISVU2SmtDX3k3X3JWSGVLOGxNMEZUTDdYUUM1SEUyUEJYcVFBMlpaay1PaGs3c0k5ZF9mV0VSdEtOSHRtbFZZYmtham1RV3NYWVF3Z2xibTM3SmhYR254WE9WSlpFYnE2ZjhyMGpBY1lYNGZCWm5leURGcXlyTlZhT1RZYUhQb1R5M2NuMnFhS2dFVXJTZk1qMC1SV2Z2LWtBd08xY2o0OUxWMkFKUmR4Tk1JWVY5RXJMUXk5VFpnd2R3cHJYS3Q2Ulh1bHIwQndsTHdBYlBMbmZvbXVtUFFsemY5eng2c1ptQXVMbWtrc0hGMGFNZEU3NG8tSVFaRHhzUURoVXB4c1RzV3dMVl9RRFZuUXdkSEMycVllN1daR0M4eXFNc295QkNTTkh6QTRKM2RPMWNHWWFYN29CczBCU3FoajJkanNUeFVucHpOd1ltN1FYMk1ZaU03RWF0Y2RmTFRIMzBtRUNKc05CaGE1amZSb3RtdTJiN3JySGVfd2o3NHRCbGxSeWRwQm0xTlNNWEJwMDlFNkU5ODY2SVJMbUJHVDRidWQ1bk5sM3dmbGpKZnRVS0xhdWFrMDRzVGU0UmhVTWJKRjRZc0lUdS00UDRIcUJ0M1REUl9NU3l1U1YyR1RWdVdUb1JOVzBIZmN6T2M2Zw",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2022-11-17T08:00:00.000Z",
+          "entity": "Spimaco"
+        }
+      ]
+    },
     {
       "id": "r_1798536921156",
       "createdAt": "2026-12-29T09:35:21.156Z",
