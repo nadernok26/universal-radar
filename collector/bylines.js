@@ -27,7 +27,7 @@ const DB_FILE = 'data/journalist-db.json', MA_FILE = 'data/mention-authors.json'
 const REGION = (process.env.BY_REGION || '').trim();
 const COUNTRY = (process.env.BY_COUNTRY || '').trim();
 const TARGETED = !!(REGION || COUNTRY);
-const MAX_OUTLETS = parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 60 : 100);
+const MAX_OUTLETS = parseInt(process.env.BY_MAX_OUTLETS || '', 10) || (TARGETED ? 320 : 100);
 const BUDGET_MS = (parseFloat(process.env.BY_BUDGET_MIN || '') || 28) * 60000;
 const PARALLEL = 8, PER_OUTLET_ARTICLES = 18, HOST_GAP_MS = 700, MENTION_FETCHES = 60;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36';
