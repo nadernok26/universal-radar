@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T06:19:04.671Z",
-  "total": 1052,
+  "updatedAt": "2026-12-29T07:48:22.275Z",
+  "total": 1058,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -6555,6 +6555,28 @@
       ]
     },
     {
+      "id": "m_2LTYsdin2YPZhyDYqNmJ2YYgItmB2YnYstmJ2KrYpyIg",
+      "title": "شراكة بين \"فيزيتا\" و\"إيفا فارما\" لتسهيل الوصول إلى الرعاية والعلاج لمرضى السمنة والسكري",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNTllHUjNhWnoxWVBaZkVQVHdGYXk0ZHRzVExNOXRRdEdZS2JXVzdHanpDdEY2bkJoTUdySmhuSHVWZjNMWEd2NDYteEVJdGtDd1hQc0NCdk43bFdfSEMtZGEwa0dVaDBSWmlVVklDcGd1em1EUFNyZnpaM1BPU3lRd0tvWTBZbUZqTjN0NUZQdFFpRnBZLUw1NXhBcUl5SjZxZGlEVUZzcU5LQmhLNmVOQ0NXNzhtQUlQcjZFMEJLVzVCMTVKY3NNOE5zTG5lYWVuUWM5NjN1YVlfMnFaVld2V3BoR1J0YjFRSEtzYnNYVGo1Qm9sR09xd2FObzh4b01tRFYtUGVpS09KT3YxRG1pWWVBdTIyM3lkWTg5UjVLSFFhOGRrRXMySG51d3BvU2JqWVpKQ0JRTUVzVFpHWkE",
+      "source": "جريدة المال",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-09-13T07:00:00.000Z",
+      "summary": "شراكة بين \"فيزيتا\" و\"إيفا فارما\" لتسهيل الوصول إلى الرعاية والعلاج لمرضى السمنة والسكري  جريدة المال",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "CSR & community",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-29T07:47:24.361Z"
+    },
+    {
       "id": "m_2LPYqNmJ2YXYp9mD2Ygg2KrYtdi52K8gMy40JSDYqNi5",
       "title": "سبيماكو تصعد 3.4% بعد اكتمال تخارج «أكديما» والسهم يجذب تداولات بـ424 مليون ريال",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFdNdzZwelVKZkc2Y3pjRENlRkMtU2EzQXRYb1dkVVJ5bkNZOXYxU2NCbW5sdXJ2LVFmUU55QWt1TmU5MG55enozRXpBVGg2N2s2ZWJNV3YyYmlkMVlaRzZpdkJlTDl0QkU4TnlDRHBnS1ppa3U1cFpxVTM4U3o3WWF3",
@@ -9000,6 +9022,24 @@
         "Rameda"
       ],
       "collectedAt": "2026-12-28T20:46:34.974Z"
+    },
+    {
+      "id": "m_2LnYttmE2KfYqtmDINmF2KrZgtmI2YnYtCDZgtmE2KjZ",
+      "title": "عضلاتك متقويش قلبك \" مدخلش حكاية واطلع خسران \" النسخة الأصلية - احمد كوكي - تيفا - جديد وحصري",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lQ3FMelN5ZWFDT2kwamVsZEFSRTdKZzNmN3Y4by03aDl2SHFjZUFtSDhPUldDT1p2ZTZ1cGRvdk4wNEtWOE9SbFFuRGNrUnBsa2phQjlFRHR1MzBV",
+      "source": "YouTube",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-06-09T07:00:00.000Z",
+      "summary": "عضلاتك متقويش قلبك \" مدخلش حكاية واطلع خسران \" النسخة الأصلية - احمد كوكي - تيفا - جديد وحصري  YouTube",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-29T07:48:19.074Z"
     },
     {
       "id": "m_2KrZiNi32YnZhiDYtdmG2KfYudmHINin2YTYr9mI2KfY",
@@ -12936,6 +12976,26 @@
       ]
     },
     {
+      "id": "m_c3BpbWFjbyBjZW8gYWdyZWVzIHRvIHJldGFpbiBwb3N0",
+      "title": "SPIMACO CEO agrees to retain post for 6 additional months",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrMXVmZ0ttNGZpR1ZuLVhFczJtdmtDRmswdGNwa1RjNEd0WnVpdmYxenljTzB5OFYtUGptNllNME9uYjhEdG5iSmFfYXRqclhZQVYyV2VsQzBPd3FlcHhvQkI4WHozdTRTN0E",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-02-12T08:00:00.000Z",
+      "summary": "SPIMACO CEO agrees to retain post for 6 additional months  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T07:48:19.579Z"
+    },
+    {
       "id": "m_2KjYudivINin2YTYt9ix2K8g2YHZiSDZhdio2KfYsdin",
       "title": "بعد الطرد في مباراة فاركو ضد الزمالك.. موقف محمود جهاد من المشاركة في القمة",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xTl9FV2h4VjBqX3ZwX3h3ZXdfVEtHc01hY0pGUEtFSzg2X2FjS08xRzJ4dGhVN3hoV2I2RHlsOXAwQV9oYjFNSlBrOTRiaVdnd3h2SXp6Qnd3dHZaTmNn",
@@ -15783,6 +15843,24 @@
       ]
     },
     {
+      "id": "m_cGhhcmNvIGZjIC0gZnV0dXJlIGZjLCAwOS8wNS8yMDIy",
+      "title": "Pharco FC - Future FC, 09/05/2022 - Egyptian Premier League - Match sheet",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS091MnVnRi1pM3l6Z1B1cmpydHdyMk1fVVl3RHZTRU1yY0FtcmUyNXkteEhZNzdfWG9LbER4bWFadlNMMXJwODdWNmNuMFVQOFpPLUNhdHZqZXVrNDZKNFpYMW9RQW5RT2thYXItSGs2Y21OOVYzLXJOWlQxalVONVV5bjV5Rml0MzA3ajFzRkFNMXJzNFFidEpSWGJhX2hCZWVROXJraFk0WWJfMHNudWlPal94Z19sS0JDajNqUHQ3bHRnWklN",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2023-08-21T16:19:01.000Z",
+      "summary": "Pharco FC - Future FC, 09/05/2022 - Egyptian Premier League - Match sheet  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-29T07:48:19.315Z"
+    },
+    {
       "id": "m_dGV2YSwgZ2xlbm1hcmsgZmluZWQgJDI1NSBtaWxsaW9u",
       "title": "Teva, Glenmark fined $255 million by DOJ to resolve price fixing charges",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aeb41c2491a816181e62f35b6ef&url=https%3A%2F%2Fwww.cnbc.com%2F2023%2F08%2F21%2Fteva-glenmark-enter-deferred-prosecution-deal-with-doj-over-price-fixing.html&c=12150069351327388870&mkt=en-us",
@@ -16524,6 +16602,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_c3BpbWFjbyBzaWducyBzYXIgMTM1IG1sbiBjb250cmFj",
+      "title": "SPIMACO signs SAR 135 mln contract for license, supply, co-marketing of 2 products",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsc0JXQWJyWUpwUUFqU015ZVEta3RBQ0xhQ1NfaWJjWnJtcjdia20tbEdTSVowTHlVa1RHenpWTmVxQjRXYzA3aXlVYUd0UUpSOTJrbjdFaE80dzAxNk5tWGZKY055aUV4VEE",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2022-09-20T07:00:00.000Z",
+      "summary": "SPIMACO signs SAR 135 mln contract for license, supply, co-marketing of 2 products  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T07:48:19.577Z"
     },
     {
       "id": "m_Z2VubmVjcyB0byBpbnZlc3QgJDE1MG0gaW4gYnVpbGRp",
@@ -19569,6 +19665,24 @@
       "themes": [
         "Pricing & access"
       ]
+    },
+    {
+      "id": "m_c3BpbWFjbyBleWVzIDEwJSBtYXJrZXQgc2hhcmUgaW4g",
+      "title": "SPIMACO eyes 10% market share in 2 years",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UR2NjOUNBaDJRTTl3NS1KX1gtTnhCREEwV19jT3hIdEFpZnM4NTh6Zm9faFhQU19PQkEzeHZrOVlWQ280ZlZvVDNEYXlFODFxaHN5OHhZNmJoRnZFVkota3FsbjJ2VWh2",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2018-03-12T07:00:00.000Z",
+      "summary": "SPIMACO eyes 10% market share in 2 years  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T07:48:19.582Z"
     },
     {
       "id": "m_c2F1ZGktc3BpbWFjbyBhbmQgYXN0cmF6ZW5lY2Egc2ln",
