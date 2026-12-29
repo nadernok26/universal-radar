@@ -1306,7 +1306,7 @@ function renderFinder(){
   const total=(JDB.journalists||[]).length;
   $('fdMeta').textContent=total+' journalists · '+(st.outletsCrawled||0)+' of '+(st.outletsKnown||0)+' outlets read · no AI';
   $('fdStatus').textContent = rows.length+' journalist'+(rows.length===1?'':'s')+' in '+place+
-    (ctry ? (bc ? ' · '+bc.crawled+' outlets read here, last '+ago(bc.lastCrawled) : ' · not scanned yet — click “Scan this country now”') : '')+
+    (ctry ? (bc ? ' · '+bc.crawled+(bc.known?' of '+bc.known:'')+' outlets checked'+(bc.refused?' ('+bc.refused+' refuse automated reading)':'')+', last '+ago(bc.lastCrawled) : ' · not scanned yet — click “Scan this country now”') : '')+
     (JDB.updatedAt?' · database updated '+ago(JDB.updatedAt):'');
   $('fdScan').textContent=ctry?'🔄 Scan '+ctry+' now':(reg?'🔄 Scan '+reg+' now':'🔄 Scan now');
   if(!rows.length){ box.replaceChildren(el('div',{class:'empty'}, total?'No journalists match these filters yet. Try “1 or more” health articles, another country, or scan this country now.':'The journalist database is being built — the first results appear after the next scan.')); updateSelBtn(); return; }

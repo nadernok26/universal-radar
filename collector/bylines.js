@@ -610,7 +610,12 @@ async function run() {
       blocked: logs.filter(l => /blocked|homepage/.test(l.status)).length, ownFetched: own.fetched, ownMatched: own.matched }
   };
   const byCountry = {};
-  for (const o of outletsAll) { const c = o.country || '—'; const b = byCountry[c] || (byCountry[c] = { crawled: 0, lastCrawled: '' }); b.crawled++; if ((o.lastCrawled || '') > b.lastCrawled) b.lastCrawled = o.lastCrawled; }
+  const known = {}; for (const s of SITES) { const c = s.country || '—'; known[c] = (known[c] || 0) + 1; }
+  for (const o of outletsAll) {
+    const c = o.country || '—'; const b = byCountry[c] || (byCountry[c] = { known: known[c] || 0, crawled: 0, refused: 0, withAuthors: 0, lastCrawled: '' });
+    b.crawled++; if (/^(homepage (401|403|429|503)|blocked)/.test(o.status || '') && !o.lastRead) b.refused++; if (o.lastWithAuthor > 0) b.withAuthors++;
+    if ((o.lastCrawled || '') > b.lastCrawled) b.lastCrawled = o.lastCrawled;
+  }
   const regions = {};
   for (const s of SITES) { const r = s.region || 'Other'; (regions[r] = regions[r] || new Set()).add(s.country); }
   fs.writeFileSync(DB_FILE, JSON.stringify({ updatedAt: stats.lastRun.at, stats, byCountry, regions: Object.fromEntries(Object.entries(regions).map(([k, v]) => [k, [...v].sort()])), journalists: pub }));
