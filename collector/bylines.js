@@ -17,7 +17,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import Parser from 'rss-parser';
-import { regionOf, canonCountry, REGIONS } from './geo.js';
+import { regionOf, canonCountry, REGIONS, normPhone } from './geo.js';
 
 const SITES = (() => {
   // original outlet list + outlets discovered in Google News health coverage worldwide; regions from real geography
@@ -626,14 +626,15 @@ async function outletMailbox(st, homeHtml, base, host) {
   if (!phones.length) phones = phonesIn((homeHtml || '').slice(-60000));   // site footer
   const merged = new Map(); for (const f of found) merged.set(f.email, (merged.get(f.email) || '') + ' ' + f.ctx);
   const list = [...merged].map(([email, ctx]) => ({ email, ctx: ctx.slice(0, 2500) }));
-  st.mail = { v: 2, checked: new Date().toISOString(), pages: pages.length, newsroom: newsroomOf(list, host), phone: phones[0] || '', people: list.filter(f => !isGeneric(f.email)).slice(0, 120) };
+  const okPhones = phones.map(p => normPhone(p, canonCountry(st.country))).filter(Boolean);
+  st.mail = { v: 2, checked: new Date().toISOString(), pages: pages.length, newsroom: newsroomOf(list, host), phone: okPhones[0] || '', people: list.filter(f => !isGeneric(f.email)).slice(0, 120) };
   return st.mail;
 }
 function applyMailbox(host, mb) {
   for (const j of Object.values(state.journalists)) {
     if (j.host !== host) continue;
     if (mb.newsroom) j.newsroom = mb.newsroom;
-    if (mb.phone) j.outletPhone = mb.phone;
+    if (mb.phone) { const ph = normPhone(mb.phone, canonCountry(j.country)); if (ph) j.outletPhone = ph; }
     if (!j.email && mb.people.length) setEmail(j, pickEmail(j.name, mb.people, false), 'outlet staff page');
   }
 }
@@ -660,7 +661,11 @@ async function enrichAuthor(j) {
   if (!j.facebook) { const fb = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:[a-z]+\.)?facebook\.com\/(?!sharer|share|dialog|plugins|tr\b)([A-Za-z0-9.\-]{3,80}))["'\/?]/gi)].find(m => nameish(m[2])); if (fb) j.facebook = fb[1]; }
   if (!j.instagram) { const ig = [...r.body.matchAll(/href\s*=\s*["'](https?:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9_.]{3,40}))["'\/?]/gi)].find(m => nameish(m[2])); if (ig) j.instagram = ig[1]; }
   // a work phone printed as a tel: link on their own author page
-  if (!j.phone) { const tels = [...new Set([...r.body.matchAll(/href\s*=\s*["']tel:([+0-9 ()\-]{7,22})["']/gi)].map(m => m[1].trim()))]; if (tels.length === 1) j.phone = tels[0]; }
+  if (!j.phone) {
+    const body = r.body.replace(/<footer[\s\S]*?<\/footer>/gi, ' ');
+    const tels = [...new Set([...body.matchAll(/href\s*=\s*["']tel:([+0-9 ()\-]{7,22})["']/gi)].filter(m => ctxHasName(j.name, norm(stripTags(body.slice(Math.max(0, m.index - 600), m.index + 300))))).map(m => normPhone(m[1], canonCountry(j.country))).filter(Boolean))];
+    if (tels.length === 1) j.phone = tels[0];
+  }
   // their own website, when the author page links to one, and an address published there
   if (!j.website) {
     const site = [...r.body.matchAll(/<a\b[^>]*href\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]{0,120}?)<\/a>/gi)]
@@ -887,6 +892,11 @@ function sanitizeState() {
     if (j.email && localScore(j.name, j.email) < 1) { j.email = ''; j.emailSource = ''; mails++; }
   }
   state.topicsV = 2;
+  for (const j of Object.values(state.journalists)) {
+    if (j.phone) j.phone = normPhone(j.phone, canonCountry(j.country));
+    if (j.outletPhone) j.outletPhone = normPhone(j.outletPhone, canonCountry(j.country));
+  }
+  for (const o of Object.values(state.outlets)) if (o.mail && o.mail.phone) o.mail.phone = normPhone(o.mail.phone, canonCountry(o.country));
   for (const o of Object.values(state.outlets)) if (o.mail && o.mail.newsroom && !NEWSROOM_PREF.includes(local(o.mail.newsroom).replace(/\d+$/, ''))) { o.mail.newsroom = ''; o.mail.checked = ''; }
   for (const [id, list] of Object.entries(MA.map)) MA.map[id] = (list || []).filter(n => cleanNames(n, { name: '', host: '' }).length);
   if (names || mails) console.log(`Clean-up: tidied or removed ${names} names, cleared ${mails} emails that do not carry the person's name.`);
@@ -961,7 +971,12 @@ async function run() {
 
   // write outputs
   const js = Object.values(state.journalists);
-  for (const j of js) { const o = state.outlets[j.host]; if (o && o.mail) { if (!j.newsroom && o.mail.newsroom) j.newsroom = o.mail.newsroom; if (!j.outletPhone && o.mail.phone) j.outletPhone = o.mail.phone; } }
+  for (const j of js) { const o = state.outlets[j.host]; if (o && o.mail) { if (!j.newsroom && o.mail.newsroom) j.newsroom = o.mail.newsroom; if (!j.outletPhone && o.mail.phone) j.outletPhone = normPhone(o.mail.phone, canonCountry(j.country)); } }
+  const phoneUse = {}; for (const j of js) if (j.phone) { const k = j.host + '|' + j.phone.replace(/\D/g, ''); phoneUse[k] = (phoneUse[k] || 0) + 1; }
+  for (const j of js) {
+    if (j.phone) { const k = j.host + '|' + j.phone.replace(/\D/g, ''); if (phoneUse[k] > 1 || (j.outletPhone && j.outletPhone.replace(/\D/g, '') === j.phone.replace(/\D/g, ''))) { if (!j.outletPhone) j.outletPhone = normPhone(j.phone, canonCountry(j.country)); j.phone = ''; } }
+    if (j.outletPhone && !normPhone(j.outletPhone, canonCountry(j.country))) j.outletPhone = '';
+  }
   const pub = js.filter(j => Object.values(j.topics || {}).some(v => v > 0) || j.health >= 1 || Object.keys(j.covers).length).map(j => ({
     id: j.id, name: j.name, outlet: j.outlet, host: j.host, country: canonCountry(j.country), region: regionOf(j.country),
     health: j.health, total: j.total, firstSeen: j.firstSeen, lastSeen: j.lastSeen,

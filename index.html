@@ -1386,10 +1386,13 @@ async function loadScopeData(fresh){
 function fillScope(){
   const sel=$('jScope'); const cur=sel.value; const R=(JIDX&&JIDX.regions)||{}; const BC=(JIDX&&JIDX.byCountry)||{}; const SH=(JIDX&&JIDX.shards)||{};
   const n=v=>v?(' ('+v.toLocaleString()+')'):'';
-  const total=Object.values(SH).reduce((s,x)=>s+(x.journalists||0),0)||((JIDX&&JIDX.journalists)||[]).length;
+  // counts match the list's default view: journalists you can actually reach
+  const reach=c=>{ const b=BC[c]||{}; return b.reachable!=null?b.reachable:(b.journalists||0); };
+  const total=Object.keys(BC).reduce((a,c)=>a+reach(c),0);
   const opts=[el('option',{value:'world'},'🌍 All countries'+n(total))];
   for(const [r,cs] of Object.entries(R)){
-    opts.push(el('optgroup',{label:r},el('option',{value:'r:'+r},'All of '+r+n((SH[r]||{}).journalists)),...cs.map(c=>el('option',{value:'c:'+c},c+n((BC[c]||{}).journalists)))));
+    const rt=cs.reduce((a,c)=>a+reach(c),0);
+    opts.push(el('optgroup',{label:r},el('option',{value:'r:'+r},'All of '+r+n(rt)),...cs.map(c=>el('option',{value:'c:'+c},c+n(reach(c))))));
   }
   sel.replaceChildren(...opts);
   sel.value=[...sel.options].some(o=>o.value===cur)?cur:([...sel.options].some(o=>o.value==='c:Egypt')?'c:Egypt':'world');
