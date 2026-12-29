@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T16:41:46.646Z",
-  "total": 1089,
+  "updatedAt": "2026-12-29T17:38:17.268Z",
+  "total": 1095,
   "items": [
+    {
+      "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
+      "title": "مباراة فاركو ضد لا فيينا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQN01WSWhJMnNvV1B3TXM2MUt6M1VKdndWbEFMRldYYmNVYzZBek9RNUFvQXlLLS1iQkFhdm96REpYdVZkbG5NalJIQWYwU3Z4aDRZRktQRkRVSHBZbEsyUXQ2c0J1VkVyNUpVaGpzZEtzUEpJMU43M0lYMFA3Mk5UZ0l3ZHpEZE1pVlVfdzFkNmJMSVJHVHJDeEl3SmVtRVFsS3JDc09DVk1ubExLaDNiRjQySVpKTENrRXhJaWtsMUU4ZmpkdHhXVGNtdjhmUUJ1RURrQThOVEY1U2J6QTRQZERRNVJwU2dkNVdYWm4tdHhBVnVuYnd5R21vN0RaYktmT1ZVMk03UnpEaGlQMWZXQldEdUxpcGt1VTRpMlllbmo3Zw",
+      "source": "winwin.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-29T15:13:40.000Z",
+      "summary": "مباراة فاركو ضد لا فيينا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin  winwin.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T17:38:17.018Z"
+    },
     {
       "id": "m_2YXYrNmE2LMg2YTYp9mB2YnZidmG2Kcg2YnYr9i52YUg",
       "title": "مجلس لافيينا يدعم اللاعبين قبل مواجهة فاركو",
@@ -463,6 +481,24 @@
       "themes": [
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_cGhhcmNvIHZzIG5hdGlvbmFsIGJhbmsgb2YgZWd5cHQ6",
+      "title": "Pharco vs National Bank of Egypt: match statistics and data",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdjJkN0pmYjVTcWttNWZrRjFNWm16ZGozdTRsNkVOREo3elJiQUd3aHpnYUV4UHFDbUlTNmt3UWpRQ3NGQ1Z1QUlraGtiWXVwYlZWeUxwNnhQb0djR28yYkREYVhBb0RiUW5LVFZybkgzb0R3Tm5CMkhNSFF4ZDB3LXIyVDFQZw",
+      "source": "BetMines",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "summary": "Pharco vs National Bank of Egypt: match statistics and data  BetMines",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-29T17:38:16.657Z"
     },
     {
       "id": "m_2YXYs9in2YfZhdmI2YYg2LHYptmJ2LPZidmI2YYg2YjY",
@@ -1199,6 +1235,26 @@
       "collectedAt": "2026-12-29T12:45:29.191Z"
     },
     {
+      "id": "m_2KfZhNmF2KTYtNix2KfYqiDYp9mE2YXYp9mE2YnZhyDY",
+      "title": "المؤشرات المالية العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53U0t3aWNUZWNrSHExM1R5OWQ4bzFRcTdZdXEzam4zZ3NvUFNzZ182WFdNMWxSUzlVSnR5TDMzRk9HVGpNLXFMM2ljanJZUlpmVmhHSy1YM1plcWJFTU4zREtrbFhzTGs",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "summary": "المؤشرات المالية العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر  مباشر",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-29T17:38:16.871Z"
+    },
+    {
       "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2LHZgdi5INit2LXY",
       "title": "\"الدوائية\" ترفع حصتها في شركة عناية إلى 63 % بعد إتمام صفقة استحواذ إضافية",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aec51fa495cab78a397aa501bcc&url=https%3A%2F%2Fwww.mubasher.info%2Fnews%2F21594791%2F%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25A7%25D8%25A6%25D9%258A%25D8%25A9-%25D8%25AA%25D8%25B1%25D9%2581%25D8%25B9-%25D8%25AD%25D8%25B5%25D8%25AA%25D9%2587%25D8%25A7-%25D9%2581%25D9%258A-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25B9%25D9%2586%25D8%25A7%25D9%258A%25D8%25A9-%25D8%25A5%25D9%2584%25D9%2589-63-%25D8%25A8%25D8%25B9%25D8%25AF-%25D8%25A5%25D8%25AA%25D9%2585%25D8%25A7%25D9%2585-%25D8%25B5%25D9%2581%25D9%2582%25D8%25A9-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AD%25D9%2588%25D8%25A7%25D8%25B0-%25D8%25A5%25D8%25B6%25D8%25A7%25D9%2581%25D9%258A%25D8%25A9&c=15168244014770107422&mkt=en-us",
@@ -1583,7 +1639,7 @@
     {
       "id": "m_2KfZgdin2YTZiNmGINmB2KfYsdmF2Kcg2KfZhNiz2LnZ",
       "title": "أفالون فارما السعودية وجينفاكس إيجيبت تتعاونان لاستكشاف تصنيع اللقاحات",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMRC10R3hodk1OZmZUZGoyZThQS3FKYmt1Q3BKUS1wejhVRVBUUFZmck1RYWxZZDFwQXNuRk9HQXduVEJYTTg4eVdFVlk5UzNiZWJBVA",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00854dd410995646a423b6d7df5&url=https%3A%2F%2Fwww.msn.com%2Far-sa%2Fmoney%2Fnews%2F%25D8%25A3%25D9%2581%25D8%25A7%25D9%2584%25D9%2588%25D9%2586-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2585%25D8%25A7-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AA%25D9%2588%25D9%2582%25D8%25B9-%25D9%2585%25D8%25B0%25D9%2583%25D8%25B1%25D8%25A9-%25D8%25AA%25D9%2581%25D8%25A7%25D9%2587%25D9%2585-%25D9%2585%25D8%25B9-%25D8%25AC%25D9%258A%25D9%2586%25D9%2581%25D8%25A7%25D9%2583%25D8%25B3-%25D8%25A5%25D9%258A%25D8%25AC%25D9%258A%25D8%25A8%25D8%25AA-%25D9%2584%25D8%25A7%25D8%25B3%25D8%25AA%25D9%2583%25D8%25B4%25D8%25A7%25D9%2581-%25D9%2581%25D8%25B1%25D8%25B5-%25D8%25AA%25D9%2588%25D8%25B1%25D9%258A%25D8%25AF-%25D8%25A7%25D9%2584%25D9%2584%25D9%2582%25D8%25A7%25D8%25AD%25D8%25A7%25D8%25AA-%25D9%2588%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25AA%25D8%25B5%25D9%2586%25D9%258A%25D8%25B9%25D9%2587%25D8%25A7%2Far-AA2kbgwj&c=8679970471307812750&mkt=en-us",
       "source": "المنتصف نت",
       "author": "",
       "entity": "Gennvax",
@@ -1702,6 +1758,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_bWlkZGxlIGVhc3QgcGhhcm1hY2V1dGljYWwgaW5kdXN0",
+      "title": "Middle East Pharmaceutical Industries Co. Announces Signing of A Memorandum of Understanding with Gennvax Egypt on Exploring and Evaluating Cooperation",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00814124aff93df9008cb267b7f&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fmiddle-east-pharmaceutical-industries-co-announces-signing-of-a-memorandum-of-understanding-with-ge-ce7959d8da81fe23&c=5686900833794501899&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-22T20:00:00.000Z",
+      "summary": "Introduction: Middle East Pharmaceutical Industries Co. (Avalon Pharma) announceD the signing of a Memorandum of Understanding (MoU) with GennVax Egypt to explore and evaluate potential collaboration ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "gennvax"
+      ],
+      "collectedAt": "2026-12-29T17:38:16.788Z"
     },
     {
       "id": "m_2LPZh9mFIGNpYiDZidix2KrZgdi5IDEuMiUuLiDYp9iz",
@@ -11276,6 +11352,27 @@
       "themes": []
     },
     {
+      "id": "m_2KfYsdio2KfYrSDigJzYsdin2YXZidiv2KfigJ0g2KrZ",
+      "title": "أرباح “راميدا” تنمو 15% خلال أول 9 أشهر",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00826af493d91c6b7583f70ec07&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25A3%25D8%25B1%25D8%25A8%25D8%25A7%25D8%25AD-%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25AA%25D9%2586%25D9%2585%25D9%2588-15-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25A3%25D9%2588%25D9%2584-9-%25D8%25A3%25D8%25B4%25D9%2587%25D8%25B1%2Far-AA1QdFE7&c=7672177901847272798&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2025-11-11T03:02:00.000Z",
+      "summary": "ارتفعت صافي أرباح شركة العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية -راميدا بنحو 15.1% خلال التسعة أشهر الأولى من 2025 لتسجل نحو 281 ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Financial"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-29T17:38:16.457Z"
+    },
+    {
       "id": "m_2LPYqNmJ2YXYp9mD2Ygg2YXYtdixINiq2LnZidivINiq",
       "title": "سبيماكو مصر تُعيد تشغيل مصنعها في مصر بعد عامين من التوقف: توسع استراتيجي واستثمارات تتجاوز 300 مليون جنيه",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2dRWGdhUWlzZ0Y4ZnctWk9xeUVnRk1YNUYtU0djblZYRFByZDZYNEFSRXpFWWlnaThpaHhOMzJveXpNVDhyVDA0OV9TRlp5YndEblI4Q3NXMTJkVDRXTUs3WVZtSm9EdTZCQlpoaVdCeUpDS0tyUWk0UXFlUkJGZWtCcw",
@@ -12961,7 +13058,7 @@
     {
       "id": "m_2LPYqNmJ2YXYp9mD2Ygg2KfZhNiv2YjYp9im2YnZhyDZ",
       "title": "سبيماكو الدوائية لـ أرقام: 12.1% حصتنا السوقية ونتوقع استمرار الأداء التشغيلي الإيجابي",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQb3FjZTRqMWRkaXZIMGEtdzl6U3NvQ0lKRHZhZ1ZXTDFCajA3aTU2UEhoVXZxd3pxRVBFQnE1MlZRQWQzTmZTakd1ZUlrN18zUVdWYkV4eWxnRGttTDFtY2cyemJGSmJZS2c",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33f00886ee40adae93a5f3115f7c33&url=https%3A%2F%2Fwww.argaam.com%2Far%2Farticle%2Farticledetail%2Fid%2F1814229&c=11951230573517005609&mkt=en-us",
       "source": "Argaam",
       "author": "",
       "entity": "Spimaco",
@@ -13519,6 +13616,24 @@
       "themes": [
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_2KfZhNin2YfZhNmJINio2YXZhiDYrdi22LEgI9mB2Ylf",
+      "title": "الأهلي بمن حضر #في_السوكة مع نورهان طمان",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNcEZRTGRZUnRQUEgxNkUyUmkxWjJSVGpTcGs0eF8zY2dZdWUzLUl4U1R2SkV6UWQwaFNmN2RmWjFvUGdqZWo3R2kzbGRYTkZjUlFDajdkS2FZWnN6bzlYTl9qaHVPVDVfWVpwMGdoajVuV0FIRjM0MkwyY09UcXlwdWZqc19Lbm5VZ2MzY2thd2NSaEp4RmZNS2Y3Xy11WVlsNFo2dFVTNFd1cVNMZHBYWnhtR3pBT1NPSDZRY3M1dFdaVURCWGR4MU9yXzZRbXRFUV81T1BvNUxfd3JKZUI4NVNjdUlCVVlfVloxU1RQRFNjajNRdi1md0F0MXhFLUdFNGJ3aXVhblA1bzNIYUVpN29yN3VoSlRIN3lvQW9sUEFaS2k0X1ZvX3o5OUhEdFZRdW9MUHV4cHRkZjFqRmxNNDJiTHRPTnlDYjRyd21lSEpudDFmWkdkNDl0RUlINzA5emtj0gHeAkFVX3lxTE1hS3lvXzU0cU1zNGFtVGVJVlhNVTVSeFdpUGY5bVh6b1B6V2g5WER2U2hNY0hoSEF4bHAtWlJWaksxNEE2ZURPVVk1YjZUeTFIZWZQSlpIR3ZxV0VJVHd5djRSZUZidjF6ZFVnYW9iVkRqRjZrR1RLZEUxdzdobmcwbXd2dy0ySDdYTmlxeWxpUVpyelljZ2M5MmcwbTEwdVVZUGladS1hMkh3SDlvOC13R3hXWnh5NS1mQzhrcVNLZGNfOXhWVjVkSy15QnE5S3I2VXk5MU1JdVdLeGQyRkgtUHprZ2lLS2piMmNOOGhsd2lWajlIdkhoZ2tsZFpFTGNOTlJQVWVPV2dUTEVJYTU1Zk5lOWRPQUVOZlBBcmxXRWxsZU9WQXdKaFprc09ub0J2OW1uNHBKOUVDTl9ScXlhc1JGSDQ4b09OcWZmVW5HRU93YmpyZ3BacFdqbzdR",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2025-01-23T08:00:00.000Z",
+      "summary": "الأهلي بمن حضر #في_السوكة مع نورهان طمان  اليوم السابع",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-29T17:38:16.703Z"
     },
     {
       "id": "m_2KfZhNin2YfZhNmJINi22K8g2YHYp9ix2YPZiCAxLTEg",
