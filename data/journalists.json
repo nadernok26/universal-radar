@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-29T09:27:54.289Z",
+ "updatedAt": "2026-12-29T09:29:55.649Z",
  "items": [],
  "runs": [
+  {
+   "at": "2026-12-29T09:29:55.649Z",
+   "region": "Middle East & North Africa",
+   "country": "Egypt",
+   "beat": "health, medicine, healthcare and the pharmaceutical industry",
+   "wanted": 15,
+   "suggested": 0,
+   "verified": 0,
+   "added": 0,
+   "dropped": [],
+   "status": "error",
+   "error": "Gemini HTTP 404: {\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest"
+  },
   {
    "at": "2026-12-29T09:27:54.289Z",
    "region": "Middle East & North Africa",
