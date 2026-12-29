@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-28T23:08:29.330Z",
-  "total": 1041,
+  "updatedAt": "2026-12-29T00:03:38.157Z",
+  "total": 1044,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -3386,6 +3386,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_dGV2YSB0byBwcmVzZW50IGF0IHRoZSA5dGggYW5udWFs",
+      "title": "Teva to Present at the 9th Annual Evercore Healthcare Conference, the Piper Sandler 38th Annual Healthcare Conference and Citi’s 2026 Global Healthcare Conference",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f8d991de490c9f1c58bd0171518d&url=https%3A%2F%2Fwww.theglobeandmail.com%2Finvesting%2Fmarkets%2Fstocks%2FTEVA%2Fpressreleases%2F8943161%2Fteva-to-present-at-the-9th-annual-evercore-healthcare-conference-the-piper-sandler-38th-annual-healthcare-conference-and-citis-2026-global-healthcare-conference%2F&c=1846334412019452892&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-30T05:30:00.000Z",
+      "summary": "To access a live webcast of the presentation, visit Teva’s Investor Relations website at https://ir.tevapharm.com/Events-and-Presentations. An archived version of ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-29T00:03:37.209Z"
     },
     {
       "id": "m_2KfZhNi62YXYsdin2YjZiSDZidio2K3YqyDZhdi5INi0",
@@ -8775,6 +8793,24 @@
       ]
     },
     {
+      "id": "m_2YXYtdmJ2LEg2LTZg9mI2Ykg2YHYp9ix2YPZiCDYttiv",
+      "title": "مصير شكوى فاركو ضد الزمالك بسبب صفقتي شريف وناصر",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOTXhqb3FlX1hVWThsQjNYLVA4MnBiSmF5eHluckdOWkdCZ3pIeU9UX0hVX0VVMkNucHRURlVtQWJnXzFWbnBpY3o4WWNEZnVubVRyU2Q2YzlWcWhRdDR0TlFKMFdhekVSMUVhWEp1azFKd3c4LUpBWVNGQmFKREpGVktKNEJQaUplRU54N0txRzdrM1FqUi1wUVZUa055QXJQV21tMjNnLVhPYXFocHdBTUVRa3ZoYU5vVmk3WFlYQzZLeHNTWm16Y01aY0dtZEFFdU0yRy1DbFNidTlUMkQwVmxlN0dKOTFaaXdHQjI3YXVzN1RTMkxnOGVvNTBlZlF4RFBoMTR2WlZQeXBfNmJoN2Q1VTR1aHU1RGE1NUlCTnJRbjluSXpFUzJtWVBhQ3RQOW5yZTNKUWFRMEpPQ0pXLUlIb2tQTEp5NkJZN2g4UUJOUndNWHJqQXFKVEJSLU16WEozZzhoLWVjdlJRdlFPTlBjWFlhR1o4TjhqQ0Z1V0drc0tKS2JnRFdPZ3VVaHN5ZVl0OG9RRTJTb2M2eU9OeVNVdjh4b09Pa0lIVUJ5STdjcU1vdHhyTmlVZWZ0Rlk",
+      "source": "winwin",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-06-11T07:00:00.000Z",
+      "summary": "مصير شكوى فاركو ضد الزمالك بسبب صفقتي شريف وناصر  winwin",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-29T00:03:37.931Z"
+    },
+    {
       "id": "m_bHZwIHBoYXJtYSBjb250aW51ZXMgYWNjdW11bGF0aW9u",
       "title": "LVP Pharma continues accumulation spree with EGP 847 mn Rameda share purchase",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWRyTHpyOVVjM2dTWE1mZmU3WlpZQVA0V3piRE9YOWxWSml6T1p0OFMzWW9IeTJOSmc1cVhTNkhoSXpiWGRoelV2R1hJbTdmYmhmZzdxMjdCb2FoWEJaMjV2XzVublliVklmT3FtUjFLUU1EVjRnMXBjVkpPd0dXdnowa0ZEMVA5amZMc1pjYld6UTNiaDhFc3pmd3g0emRCTVUyUWtFV29uMDRYNlJINUNZOXJLYzJlcjV2WA",
@@ -9297,6 +9333,28 @@
       "reach": 4,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXYr9io2YjZhNmJINmF2YYg2YXYtdmG2Lkg4oCc2KfZ",
+      "title": "مدبولي من مصنع “إيفا فارما”: حريصون على توفير التيسيرات والحوافز لمشروعات الدواء",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxObUg0TXRTd3QwajVORlpSa3c0U0VhN2oyb1c0cnNubVhUUHk5cWYzcWtSOEo4aXBveWNGQkV5c2dBWEV4b2h5Z0w3Q2ZJQi0yc2kzdm43Mlh4NFBpLV9WNUR6LXg4ZWNaV2hWeFhYMGJYaF9jbzY4Nm02WXVGR2lRcDR6cnp2UXRZRlN4aE5mM0JBWTI1M2F1ODJjYi1BQ1V4WkxUdjFFcTFuZWNUdDlHVzRLZDVDbVd2RjhYVzd2dWxtamZIWXVYY1RTdF9uQklJWndxUWZZRUtZVHE3NVZlUVgzb2hFUUhuak13NVN4NktHaDJESWo5UHVDQUxPTjdXZlZUeUkxM3ZiMk1FdXpIa1I3b3p0eUstdkNGQkRYeEdoX3dzLUlKZl9mUV9TSVg4YVY4M29IWF9iWkY0LUVyckN0NGQ1ZHZGX1JoSEw0al80VS1tZ0E",
+      "source": "جريدة المال",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2026-05-23T07:00:00.000Z",
+      "summary": "مدبولي من مصنع “إيفا فارما”: حريصون على توفير التيسيرات والحوافز لمشروعات الدواء  جريدة المال",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "اىفا فارما",
+        "اىفا فارما"
+      ],
+      "collectedAt": "2026-12-29T00:02:33.878Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpzog2KrZiNiz2LnYp9iq",
