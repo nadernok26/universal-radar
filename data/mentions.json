@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T00:03:38.157Z",
-  "total": 1044,
+  "updatedAt": "2026-12-29T02:31:12.974Z",
+  "total": 1047,
   "items": [
     {
       "id": "m_ZGlkIGRlbm9zdW1hYiBiaW9zaW1pbGFyIGxhdW5jaGVz",
@@ -1322,6 +1322,27 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KrYrdin2YTZgSDYs9i52YjYr9mJINmF2LXYsdmJINin",
+      "title": "تحالف سعودي مصري استراتيجي: أفالون فارما وجينفاكس إيجيبت توقّعان مذكرة تفاهم استراتيجية لتوطين تكنولوجيا اللقاحات وتعزيز الأمن الصحي والدوائي العربي",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DRTdjbUJKSUlKTGtEbjdmdk43V1Z0QmQtMGd4NEJ0TnVLUkp2c2FOcHE1aGxZOFQwOGNEOEZOTmpUZ0ViWlE",
+      "source": "العالم اليوم",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-23T11:16:51.000Z",
+      "summary": "تحالف سعودي مصري استراتيجي: أفالون فارما وجينفاكس إيجيبت توقّعان مذكرة تفاهم استراتيجية لتوطين تكنولوجيا اللقاحات وتعزيز الأمن الصحي والدوائي العربي  العالم اليوم",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "جىنفاكس"
+      ],
+      "collectedAt": "2026-12-29T02:31:12.443Z"
     },
     {
       "id": "m_wqvYp9mB2KfZhNmI2YYg2YHYp9ix2YXYp8K7INin2YTY",
@@ -17397,6 +17418,24 @@
       ]
     },
     {
+      "id": "m_2LTYsdmD2Ycg2YXYtdix2YnZhyDYqtiz2KfYudivINin",
+      "title": "شركة مصرية تساعد الهند في مجابهة كورونا",
+      "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYktKcGJtU1hDVy1HWkt5bGVvWVIyTnRnampKYTFQd2NJQ0lqRE1iOXY3QWJPSUlWNmI5QUxqZnlMSDFWVURHU1p4MHI5Z0RIeDc0enBrZWdrU0VvLUd3LVZDSDdFSnFaYklQTGpDbmttOS1wbWtMX05LdHhaY1U0VnZlZHpMWHRQeDBIeXlCMzZOcV85YWRZVFJYN2UyMEVwU2tKaktsd3JJZUExWWZBV1BTVnRPc1ZYc2IzemNDNXQ4cUxvMlR4cGVOdElDM1ZZWi1IRVdBNEtJdXZmeHdDQjhhM3U2T0Zna2tEb0RPdVlCV1o0cGExV3JKaE9KVTc5d3pGSjY0bGg3N2JldVVNc1pTYjJ1amJXM3NnZjlkb3ZWa2l4VU53cUhJVkxrSkxIbzU4VG15N1FOdUY0RjhMR2ZZcG4tNm5JeUhFdmFlVjA2Z2o0dS03SkdvSU5yMGtIRFlQRFJWSDNGenh5S0JMcHJKZnRTZzRfRjRxTG1iZVZ6MFdOajZheXVhQmd6QjRxSjVRRzB3SkVELXEzazR6RmVDeDZwT0dfMEc3Xzd4Zw",
+      "source": "الصباح نيوز",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-06-02T07:00:00.000Z",
+      "summary": "شركة مصرية تساعد الهند في مجابهة كورونا  الصباح نيوز",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-29T02:29:26.474Z"
+    },
+    {
       "id": "m_ZWd5cHQgY29tcGxldGVzIHByZS1jbGluaWNhbCB0cmlh",
       "title": "Egypt completes pre-clinical trials of 3 COVID-19 vaccines; results 'very promising': Minister",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JZEVpM0dCb2R6UjByc3k5WTRzRElFRjlTLWdrb2Foc3czbC1EdzNtYXFrQ3U0TnVocEl6R3B3UGw1ZFJySk05NHB4YVR3QThWMm5kQm1nR1ZERFVEaERZSU5tM056YWFOSl9JdjY0dDJxU3Jr",
@@ -19394,6 +19433,26 @@
         "spimaco"
       ],
       "collectedAt": "2026-12-28T23:08:27.950Z"
+    },
+    {
+      "id": "m_c3BpbWFjbyBhcHByb3ZlcyBjYXBpdGFsIGhpa2UgZm9y",
+      "title": "SPIMACO approves capital hike for subsidiary",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1X2ZDcWtKVlFzdnZHbktDYUd6SDVzS1FkaWQ5VWhvVm81QTZyTjdadE5kWWlHcVkyV09QNXR1Vm9TTXdKUXIzWHBqYnFyM0NMR0R3MXRJcXVDSkFFeWNTYW1VckZNUk9j",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2018-03-22T07:00:00.000Z",
+      "summary": "SPIMACO approves capital hike for subsidiary  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-29T02:31:12.749Z"
     },
     {
       "id": "m_YXJlIHBoYXJjbyBzYeKAmXMgKGVicjpwaGFyKSBpbnRl",
