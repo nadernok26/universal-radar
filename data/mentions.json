@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T10:44:02.133Z",
-  "total": 1074,
+  "updatedAt": "2026-12-29T11:40:39.504Z",
+  "total": 1075,
   "items": [
     {
       "id": "m_cGhhcmNvIGZjIC0gZWwgZ291bmEgZmMgbGluZS11cDog",
@@ -5713,6 +5713,24 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-28T20:38:25.842Z"
+    },
+    {
+      "id": "m_Y3Jpc3Rv",
+      "title": "Cristo",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMERnSW1WNk9qY0x2ZEw4dGwzakJVVnM3RmZPWVEtLURFMUJBdjZPRkFKcGZBVE5ZaWx5RjZJZE1sQy1JWEZVbUw5eG80Z0VMdHFoRW95eEt6dU9BLUhsX2x6YTlEREJQWlk2M1BBZDloUU85bHdLVmduWUVnTUJOLVF2QTc",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "summary": "Cristo  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-29T11:40:38.933Z"
     },
     {
       "id": "m_5bq35rOw55Sf54mp5LiO5Z+D5Y+KZ2VubnZheOWFrOWP",
