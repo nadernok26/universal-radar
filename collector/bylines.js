@@ -36,6 +36,19 @@ const outOfTime = () => Date.now() - T0 > BUDGET_MS;
 
 function readJSON(p, d) { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return d; } }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// never let a single slow site stall the run
+function withTimeout(promise, ms, fallback) {
+  let t; return Promise.race([Promise.resolve(promise).catch(() => fallback), new Promise(r => { t = setTimeout(() => r(fallback), ms); })]).finally(() => clearTimeout(t));
+}
+// feed/XML values can be objects ({_: 'text', $: {...}}) — always turn them into plain text safely
+function toStr(x) {
+  if (x == null) return '';
+  if (typeof x === 'string') return x;
+  if (typeof x === 'number') return String(x);
+  if (Array.isArray(x)) return x.map(toStr).filter(Boolean).join(', ');
+  if (typeof x === 'object') return toStr(x._ ?? x['@value'] ?? x['#text'] ?? x.name ?? x.term ?? '');
+  return '';
+}
 const h8 = s => crypto.createHash('sha1').update(String(s)).digest('hex').slice(0, 10);
 
 /* ---------------- text helpers ---------------- */
@@ -95,6 +108,10 @@ async function politeFetch(url, { accept = 'text/html,application/xhtml+xml', ma
   let release; const mine = new Promise(r => (release = r));
   hostQueue.set(host, prev.then(() => mine));
   await prev;
+  let released = false; const done = () => { if (!released) { released = true; setTimeout(release, HOST_GAP_MS); } };
+  return withTimeout(politeFetchInner(url, { accept, max, redirect }, done), 25000, { ok: false, status: 0, error: 'timeout' }).finally(done);
+}
+async function politeFetchInner(url, { accept, max, redirect }, done) {
   const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 15000);
   try {
     const r = await fetch(url, { redirect, signal: ac.signal, headers: { 'User-Agent': UA, 'Accept': accept, 'Accept-Language': 'en,ar;q=0.9,fr;q=0.7,*;q=0.5' } });
@@ -106,7 +123,7 @@ async function politeFetch(url, { accept = 'text/html,application/xhtml+xml', ma
     while (true) { const { done, value } = await reader.read(); if (done) break; size += value.length; chunks.push(value); if (size > max) { try { await reader.cancel(); } catch {} break; } }
     return { ok: true, status: r.status, url: r.url, body: Buffer.concat(chunks).toString('utf8') };
   } catch (e) { return { ok: false, status: 0, error: e.name }; }
-  finally { clearTimeout(t); setTimeout(release, HOST_GAP_MS); }
+  finally { clearTimeout(t); try { ac.abort(); } catch {} done(); }
 }
 
 /* ---------------- robots.txt ---------------- */
@@ -226,15 +243,15 @@ function extractArticle(html, url, outlet) {
       if (node.publisher && node.publisher.name) ldPublishers.push(String(node.publisher.name));
       if (!types.some(t => ARTICLE_TYPES.test(t))) continue;
       if (types.some(t => /article|posting/i.test(t))) res.isArticle = true;
-      res.title = res.title || stripTags(node.headline || node.name || '');
-      res.date = res.date || node.datePublished || node.dateCreated || '';
-      res.section = res.section || [].concat(node.articleSection || []).join(', ');
-      res.keywords = res.keywords || [].concat(node.keywords || []).join(', ');
+      res.title = res.title || stripTags(toStr(node.headline || node.name));
+      res.date = res.date || toStr(node.datePublished || node.dateCreated);
+      res.section = res.section || toStr([].concat(node.articleSection || []));
+      res.keywords = res.keywords || toStr([].concat(node.keywords || []));
       for (const a of [].concat(node.author || [], node.creator || [])) {
         if (!a) continue;
         if (typeof a === 'string') authorCands.push(a);
         else if (typeof a === 'object' && !/organization/i.test([].concat(a['@type'] || []).join(','))) {
-          if (a.name) authorCands.push(String(a.name));
+          if (a.name) authorCands.push(toStr(a.name));
           const au = a.url || a['@id'] || (Array.isArray(a.sameAs) ? '' : '');
           if (!authorUrl && typeof au === 'string' && /^https?:/.test(au) && sameSite(au, outlet.host)) authorUrl = au;
         }
@@ -361,13 +378,14 @@ async function feedHealth(feedUrls, host, outlet) {
     if (!(await allowed(f))) continue;
     const r = await politeFetch(f, { accept: 'application/rss+xml,application/xml,text/xml,*/*', max: 2_000_000 });
     if (!r.ok) continue;
-    let feed; try { feed = await rss.parseString(r.body); } catch { continue; }
-    const feedIsHealth = isHealthText(f) || HEALTH_PATH.test(f) || isHealthText(feed.title || '');
+    const feed = await withTimeout(rss.parseString(r.body), 20000, null); if (!feed) continue;
+    const feedIsHealth = isHealthText(f) || HEALTH_PATH.test(f) || isHealthText(toStr(feed.title));
     for (const it of feed.items || []) {
-      const link = it.link || ''; if (!link || !sameSite(link, host)) continue;
-      const text = [it.title, (it.categories || []).join(' '), it.contentSnippet ? it.contentSnippet.slice(0, 200) : ''].join(' ');
+      const link = toStr(it.link); if (!link || !sameSite(link, host)) continue;
+      const title = stripTags(toStr(it.title));
+      const text = [title, toStr(it.categories), toStr(it.contentSnippet).slice(0, 200)].join(' ');
       if (!(feedIsHealth || isHealthText(text))) continue;
-      out.push({ url: link, title: stripTags(it.title || ''), date: it.isoDate || it.pubDate || '', health: true, via: 'rss', feedAuthors: cleanNames(it.dcCreator || it.creator || it.author || '', outlet) });
+      out.push({ url: link, title, date: toStr(it.isoDate || it.pubDate), health: true, via: 'rss', feedAuthors: cleanNames(toStr(it.dcCreator || it.creator || it.author), outlet) });
     }
   }
   return out;
@@ -579,7 +597,9 @@ async function run() {
   console.log(`Byline harvest: ${batch.length} of ${sites.length} outlets${COUNTRY ? ' in ' + COUNTRY : REGION ? ' in ' + REGION : ''}.`);
 
   const logs = await pool(batch, PARALLEL, async s => {
-    const l = await crawlOutlet(s);
+    const host = hostOf(s.website);
+    const l = await withTimeout(crawlOutlet(s), 4 * 60000, { host, status: 'timed out', sections: [], candidates: 0, read: 0, withAuthor: 0, people: 0 });
+    if (l && l.status === 'timed out' && state.outlets[host]) { state.outlets[host].status = 'timed out'; state.outlets[host].lastCrawled = new Date().toISOString(); }
     if (l) console.log(`  ${l.host}: ${l.status}; sections ${l.sections.length}; candidates ${l.candidates}; read ${l.read}; with author ${l.withAuthor}; people ${l.people}`);
     return l;
   });
@@ -588,9 +608,9 @@ async function run() {
   const toEnrich = Object.values(state.journalists)
     .filter(j => j.authorUrl && j.health >= 1 && (!j.authorPageChecked || Date.now() - Date.parse(j.authorPageChecked) > 30 * 864e5))
     .filter(j => !COUNTRY || j.country === COUNTRY).slice(0, 80);
-  await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await enrichAuthor(j); return 1; });
+  await pool(toEnrich, PARALLEL, async j => { if (!outOfTime()) await withTimeout(enrichAuthor(j), 60000, null); return 1; });
 
-  const own = await ownCoverage();
+  const own = await withTimeout(ownCoverage(), 6 * 60000, { fetched: 0, matched: 0 });
 
   // write outputs
   const js = Object.values(state.journalists);
