@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T04:48:15.889Z",
-  "total": 1123,
+  "updatedAt": "2026-12-30T05:46:04.660Z",
+  "total": 1125,
   "items": [
     {
       "id": "m_2YXZiNi52K8g2YjYqtmB2KfYtdmJ2YQg2YXYqNin2LHY",
@@ -8325,6 +8325,24 @@
       ]
     },
     {
+      "id": "m_dGV2YeKAmXMgaW5ub3ZhdGlvbiBlbmdpbmUgb2Zmc2V0",
+      "title": "Teva’s innovation engine offsets generics slump, leaving one analyst ‘shocked’ by Ajovy’s surge",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1YwejdzVWpMTF8zWEl4Yk4zcEdPaDltOUxxS0FlR0V5eXFfcUtnVmI3MXpBU0hma0s0M1JLZWN6Z1E5aVZLa1EzcGU1Sms3OHVXdTUxTllHdlEzQVhEWFB5MjRQMG56b3d6cGwtZVF1dExlZW1VQ2h2LU5RWENhTDNubVJ0SGpqYkdEeWJFUmtoWG9CVjkwelhKZTdPUmNybVJtVU8xZ2toNW45Z3NsMFkyQmpQcGdfTWhoa0VVVHZnQQ",
+      "source": "Fierce Pharma",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "summary": "Teva’s innovation engine offsets generics slump, leaving one analyst ‘shocked’ by Ajovy’s surge  Fierce Pharma",
+      "sentiment": "positive",
+      "reach": 3,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-30T05:46:03.316Z"
+    },
+    {
       "id": "m_Z292ZXJubWVudCBzZXQgdG8gZmluYWxpemUgaXRzIHBv",
       "title": "Government set to finalize its post-IMF economic program before the end of September",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTV4RkhTSm9HYnlTalFLcXB0NFRUbXNqaFpMMUo0dEdJR3NuakJLZTNXNTJsbXdxankyRnE3ajhOdmRJYlQ1VUZZekM1cThVR2lHVkxHT3lReFhGem92ck0tM1ZaOVdyWjkxNE9xZlhuZlB3Zi12NE1nSmkyRGw3ZThUbWo2YS05MnhGUkpqUWJvdDVaWktyR1pEd0F4OXBkeFpqdEtlak9uTmJTUkJuMUxFRlI4X19GMnZia0E3cmNVUkNjbkE",
@@ -13604,6 +13622,25 @@
       "themes": [
         "Exports & expansion"
       ]
+    },
+    {
+      "id": "m_5Z+D5Y+KZXZhIHBoYXJtYeWFrOWPuOWFqOeQg+S+m+W6",
+      "title": "埃及EVA Pharma公司全球供应链总监Dr.Michael一行来天方药业拜访洽谈-天方药业有限公司_制剂产品_原料药",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5reXNBQ3o3enFHS3F4SjF6Nl9XalVEeHVSQXhicldKWHQ4b09sYlpLQW4yYnN6NUdzTHFMOVg4blg2WU1sLXJLVHVlUXRSNl9uMFFJWQ",
+      "source": "金股讯",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-04-09T07:00:00.000Z",
+      "summary": "埃及EVA Pharma公司全球供应链总监Dr.Michael一行来天方药业拜访洽谈-天方药业有限公司_制剂产品_原料药  金股讯",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-30T05:44:52.839Z"
     },
     {
       "id": "m_c3BpbWFjbyBhcHBvaW50cyBraGFsaWQgYWwtZ3dhaXog",
