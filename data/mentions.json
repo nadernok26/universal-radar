@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-29T23:01:52.515Z",
-  "total": 1108,
+  "updatedAt": "2026-12-30T00:00:26.090Z",
+  "total": 1109,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -2273,6 +2273,24 @@
       "reach": 3,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KfYrtixINit2YIg2YTZhdi02KrYsdmJINiz2YfZhSDY",
+      "title": "أخر حق لمشتري سهم راميدا في التوزيع المجاني",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KY3B5V3BHYnJYaFhSOFJHT0poT2JJNXQySzItUlVrdGVKYzZjNnZlQ092ZUR3TEhxRHZUd0ZQNHJXLUVDSW5qWFc0TXZpY3dNVFE",
+      "source": "آراب فاينانس",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-17T21:11:04.000Z",
+      "summary": "أخر حق لمشتري سهم راميدا في التوزيع المجاني  آراب فاينانس",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-30T00:00:25.525Z"
     },
     {
       "id": "m_YmlvY29kZXggYWNxdWlyZXMgc3Bhc2ZvbsKuLCB2b2dh",
