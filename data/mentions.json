@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T06:52:37.160Z",
-  "total": 1127,
+  "updatedAt": "2026-12-30T07:59:25.174Z",
+  "total": 1129,
   "items": [
     {
       "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
@@ -3236,6 +3236,30 @@
       ]
     },
     {
+      "id": "m_ZmRhIGFwcHJvdmFscyBmb3IgdGV2YeKAmXMgYmlvc2lt",
+      "title": "FDA approvals for Teva’s biosimilars to Simponi and Eylea",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHMxQkhIUFpKX3UtMXIwZURoZFFYdVVwOHFuRDBwMFRSaWhHd05FY3hFNzVlSnYtZ3A1TE5CWEMwVnFTb1JXdzFVLTFOa1lSeUIteTQ1TlRjOVBsT196SmlOSE5seklZcFdZTEVrR0x2NTdOU001UG1zQjJMUnltX1JhazY3eDVGUmgwU1pKaW5VcTB4UUE5RlFkampPckNhX0RBbGVxbmk",
+      "source": "The Pharma Letter",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "summary": "FDA approvals for Teva’s biosimilars to Simponi and Eylea  The Pharma Letter",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [
+        "Regulatory"
+      ],
+      "themes": [
+        "Product & launches",
+        "R&D & clinical",
+        "Regulatory & quality"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-30T07:59:24.235Z"
+    },
+    {
       "id": "m_2KfYs9mH2YUg2KfZhNin2K/ZiNmJ2Ycg2KfZhNmF2LXY",
       "title": "أسهم الأدوية المصرية: راميدا وإيبيكو تتصدران أسبوع 3 ديسمبر",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0lLQ0Q4bU56d3FDTHc0TFNLMExiWF9MVDlQRGJMdVFyeDlRLWRlbUVnQWRYSk5xSmt0WDFNcF83Z1FwaU5zUDExWmZSbExlWmJwaDRRTmUwVHhHcERxY1JSZ0o3dlo5aFRFa3JfZzdRZ2dSVTFKaFNOMjNFUVMya0duZlpONFN5X0Mw",
@@ -5014,6 +5038,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LHYp9mF2Ykg2LXYqNix2Yk6INmF2K/YsdioINmB2KfY",
+      "title": "رامي صبري: مدرب فاركو السابق رحل لأنه اعتدى على لاعب بالضرب",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yOTBJVjE5T1RPY2VKall4aDZQVnpGUDNpSW9OWERCc19HSzl2d01iS2RzTzFLUllNQ25vdksyTkhhM09xZHpucWdTNUFSMkFo0gHkA0FVX3lxTE45TkFQbENzMll6bkNDaFZNQkJtbUhkR1lBMGNmdmFsM1N1MGVsQjVCa21QZjY4c1p3aU9fUlV6OXhGLWxRZUkwSGthdUw5Z0xZSUZDYzQ1UVM5VVphWjYxMm9FRWRnaW9tYXhWeEFYbkk0dWRaTFplWlVnWXlMM0NDdS1rVHRYd1JHakFWMjJrSmhNMFJLWHl5ZmY2eUdoTVNnVFpNNV9ZOXFLekliMzVGNEE1c1hwNGFGUEN6WEN3YzN3b1Nlck00aFdzOEZkT29wVUJSVk4xSEJhWkhmQkRsV3pDZGN3T3ZBZ1ZlQ29NRjhsQ1djS2VnYmdDZWZ0bHhETGpRdURCRWtVejI3LV9GcDJlLVNMZ0JXQUQyMDg1ZDhkSElKOGJadklHcDlSWWIxSjVVbVZRcjJsSFI4NHAwRGpJc0ExckotOGZJX2s3Z0JmSVBNZVRmNWxMcGVJQ2V0aDRnMnZleHRBaG1ENk5kaTA1NkNuV3B0QW5lMkxHSFRibzYycnR4VnNXbGhKWVFObzJQS2RqUlp5ZE9FV1FJa2JraU85UWp0NHZrMEFreDJFSHBRV0w3OFA5M1NOQVVMZUNoSEdZeHU4bUdsT2o4SGEtcHBuemtidXhtbGtuMTdDSm4",
+      "source": "FilGoal",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-10-31T07:00:00.000Z",
+      "summary": "رامي صبري: مدرب فاركو السابق رحل لأنه اعتدى على لاعب بالضرب  FilGoal",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T07:59:24.485Z"
     },
     {
       "id": "m_dGV2YSBzdG9jayBoYXMgbW9yZSB0aGFuIGRvdWJsZWQg",
