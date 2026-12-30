@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T16:39:30.549Z",
-  "total": 1150,
+  "updatedAt": "2026-12-30T17:36:29.453Z",
+  "total": 1154,
   "items": [
+    {
+      "id": "m_bWVyY2ssIGxpbGx5LCB0ZXZhIGFuZCB1bml0ZWQgdGhl",
+      "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2p3VEkyVkVYaHE2RlpMRkxLd3F1X0VYWlN0dWVUN3JVSnZZMTBwbllrdXNWbzdkSTZ3LW5kelRCclFsVEJqOE9VV3VwZkdlZ2hqSUdVcnlSay1lZWtLdV8zU3dYX1k0d1UyUS1pYTdyRU1hWDJ2eEJMTDZyWHR4SFVzVU1ERVBobDNXWnNvT3Bvd3JPMWNMSkh1Q0RCQ0V4eFVrYkluOThUU2g3Um9KVWV5cE9WYXZnc0ZtekpZNHFNUXZrOGFFZUVaaE5yZXFlb2VSTnktWWJEdDQ0NDFPYw",
+      "source": "Proactive financial news",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-30T17:10:00.000Z",
+      "summary": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027  Proactive financial news",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-30T17:36:27.903Z"
+    },
     {
       "id": "m_2KfZhNin2LPZhdin2LnZidmE2Ykg2YnYs9mC2Lcg2KjY",
       "title": "الإسماعيلي يسقط بخسارة ثقيلة ومسار يتمسك بالصدارة بفوز ثمين على الحدود",
@@ -131,6 +149,24 @@
         "تىفا"
       ],
       "collectedAt": "2026-12-30T06:52:36.627Z"
+    },
+    {
+      "id": "m_2YLZhdmHINmG2KfYsdmJ2Ycg2KjZidmGINmF2LPYp9ix",
+      "title": "قمة نارية بين مسار وحرس الحدود في الجولة الـ19 لدورى المحترفين",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxbWZNcmt6dF8zejVNRG1VMmNsSzBmSXZINkxIQWhkUWtKSGp1Nko5em9BYk1BRTJaM2g4cXdpYjkzX0x2dGdKV19MWFZqNEU1REMxMVdFUVdJT0RENDhCb3h30gGsA0FVX3lxTE9BMUVjY1lQa1VnX1NoUnd3dHduV212OEF5Ny1adnYxTmVyQ1d5LUtFX2ZFMmRaS2VaOGd1VXBZMUtRYVMwVllhLUF6NUtkZGRMSUx3WXFjRnZSVmxIN2pSRW5ScjNnVE1nQ1NUbmtDXy1pWHU4cUdmM1ZQVG5fNnBrOUcyQzZhaEJ0UGZWdTc2RmJTR0doaVN6dklxaEhhSFlGaXFid2VTcDBVdEVGTWlkWDlGTFhBeTlHOHJIUDNNVWNQTXUwMTV4SFhicEF2ZzRfaU1sRjJDOTN3ekprRWplZU5vQVA0b0RCeXcyOU9POGZFTnpoUFh5eFJNeXdoUWxKRXFjdHpNTUxHZjZFdHFqLUhBTHJSeHVhN2E0eHpRRjhXWmdQNmRGcDB0dXNUclNHYjRSRUw1VlQ5ekxSVEVqcF9LY1Jpa3BRVEZkOUt5T2lma3V0M19nUEpiYU5hM3pPYVpMUDR1aWw1S1d6ZGtxNFk4b0EtU1g2ajJXblJCWDUtSnpxcDBOOVdlWDU5Y21tTXVxTVMyRVlsb3pVQWl0X1FtNXhEMldVaVA5",
+      "source": "اليوم السابع",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T01:45:00.000Z",
+      "summary": "قمة نارية بين مسار وحرس الحدود في الجولة الـ19 لدورى المحترفين  اليوم السابع",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-30T17:36:28.246Z"
     },
     {
       "id": "m_2YXZiNi52K8g2YjYqtmB2KfYtdmJ2YQg2YXYqNin2LHY",
@@ -3892,6 +3928,28 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_dGV2YSBuZWFyLXRlcm0gYnVsbCBhbmQgYmVhciBjYXNl",
+      "title": "Teva near-term bull and bear case",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35411b64494a35b097faf7ed7afae8&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fteva-near-term-bull-bear-150649262.html&c=2496272151580285992&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-30T07:06:00.000Z",
+      "summary": "Teva Pharma Industries Ltd ADR (TEVA) has a balanced near-term setup. At $40.42, as of Nov 30, 2026 at 9:32 AM EST, momentum remains strong, but earnings expectations have cooled.",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [
+        "Regulatory"
+      ],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-30T17:36:27.651Z"
     },
     {
       "id": "m_dGV2YSB0byBwcmVzZW50IGF0IHRoZSA5dGggYW5udWFs",
@@ -21533,6 +21591,27 @@
         "teva"
       ],
       "collectedAt": "2026-12-29T18:41:14.527Z"
+    },
+    {
+      "id": "m_dGhlIG1lZGljaW5lcyBwYXRlbnQgcG9vbCBhbmQgcGhh",
+      "title": "The Medicines Patent Pool and Pharco Pharmaceuticals Sign Licence for Promising Hepatitis C Drug Candidate Ravidasvir",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35411b3b9f45d1a8a85c022e2a5c1a&url=https%3A%2F%2Finfojustice.org%2Farchives%2F38018&c=2150780174804556822&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2017-04-22T17:00:00.000Z",
+      "summary": "[Medicines Patent Pool Press Release, Link] Amsterdam, Netherlands, 21 April 2017 —The Medicines Patent Pool (MPP) announced a new licence and technology transfer agreement with Egyptian company ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals",
+        "Patents & IP"
+      ],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T17:36:27.647Z"
     },
     {
       "id": "m_cGhhcmNvIGFuZCBtZWRpY2luZXMgY2hhcml0eSByZWFj",
