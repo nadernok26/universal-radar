@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T20:36:10.332Z",
-  "total": 1164,
+  "updatedAt": "2026-12-30T21:32:03.039Z",
+  "total": 1165,
   "items": [
     {
       "id": "m_bWVyY2ssIGxpbGx5LCB0ZXZhIGFuZCB1bml0ZWQgdGhl",
@@ -16913,6 +16913,26 @@
       "themes": [
         "Financial"
       ]
+    },
+    {
+      "id": "m_c3BpbWFjbyBtdWxscyA2OCUgZXF1aXR5IGFjcXVpc2l0",
+      "title": "SPIMACO mulls 68% equity acquisition in Swiss Osmopharm, to exit SPIMACO Misr",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3578524f3b41f19d533174a481c241&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fcapital-markets%2Fspimaco-mulls-68-equity-acquisition-in-swiss-osmopharm-to-exit-spimaco-misr-1468677&c=3198167115764905063&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2023-12-06T23:52:00.000Z",
+      "summary": "Riyadh – Saudi Pharmaceutical Industries and Medical Appliances Corporation (SPIMACO) signed sale and purchase agreements (SPAs) to acquire a 68% stake in Swiss-based Osmopharm and exit its 76.40% ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-30T21:32:02.823Z"
     },
     {
       "id": "m_KCjYsdin2YXZidiv2KcpKSDYqti32YTZgiDZhdmG2KrY",
