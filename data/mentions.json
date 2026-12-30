@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T12:41:54.521Z",
-  "total": 1139,
+  "updatedAt": "2026-12-30T13:51:50.765Z",
+  "total": 1141,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIHByb3h5LCBmcmkgOCBqYW46IGtpY2st",
@@ -8689,6 +8689,24 @@
       "themes": []
     },
     {
+      "id": "m_2KfZhNmG2LXYsSDYp9mE2YLYp9mH2LHZhyDYttivINmB",
+      "title": "النصر القاهرة ضد فاركو النتيجة المباشرة, المواجهات المباشرة والتشكيلات",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOU93a2ZDS3UxWEFNUGgzdEZNT1BsOTZOeXg4eHYxX0lYWkVickg3UVFfME1uNzIzalhKWTRVTjBLTW9SdE9ULXJSd285anFPNjJuY2RNQl9fRk1uclR2SFprTlpHUm9uWWFRMzNpU2liUnpyMmxTT2VXM3NObVpTdWN6UQ",
+      "source": "Sofascore",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-07-23T06:00:58.000Z",
+      "summary": "النصر القاهرة ضد فاركو النتيجة المباشرة, المواجهات المباشرة والتشكيلات  Sofascore",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T13:51:47.378Z"
+    },
+    {
       "id": "m_YWNhZGltYSBzZWxscyAxMCUgb2YgaXRzIHN0YWtlIGlu",
       "title": "Acadima sells 10% of its stake in SPIMACO to investment funds for SAR 326 million",
       "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBzUGVyQ2hCeTJJMFpyd1l6OUMyclpSTnU1eS1vdEtBcEkySUNCQkhxQ1JaOU5mOHNJb2k3TzBIYw",
@@ -12405,6 +12423,28 @@
       "themes": [
         "Exports & expansion"
       ]
+    },
+    {
+      "id": "m_2YbYp9im2Kgg2LHYptmJ2LMg2YXYrNmE2LMg2KfZhNin",
+      "title": "نائب رئيس مجلس الإدارة والعضو المنتدب لشركة سبيماكو الدوائية السعودية أولاً لـ CNBC عربية: وقعنا أكثر من 24 اتفاقية مع شركات عالمية من أجل تصنيع أدويتهم في المملكة",
+      "link": "https://news.google.com/rss/articles/CBMijglBVV95cUxQSkVMekVENnZiNGVOYUxGal9aaGprbUN0Q2J1Mm4xdi05TklXWGlub1ZyRXJXMlJBaVdpeVdIYmMwUkNGTkNBcEVyN19qREFSZHF0N3IzeHlBQm5TS3Vwc2tlalVWX2lybWNyNlM4YnhadjRIcHpyX2dCMTZXRUxxQ0JjYlpKVDBPRTVpMXJiWFlqZ1RlS0YyaW9Ddjd1eldjaWNwNVRrMWNBMWNRRGYtR3EtS0t0a0ZUaXk3cWVCaUZRYkFuSWNYOTQ3MXNwSnpFbUVxSUE2cjhLUlBacV9fTDNub09NRDFOMTdYbHRCUDMyaUlwSDRicTc0MS1TUUprV3d4SjNsMlNpUFNjQWtzMV8yZ2hJbW9CZFJhWnp4X3ZpUUduZ1g4Ql81dUJlRHg5Tk5MS2pYTXZ3cU5xLW5yOWxpdVQtZUFkcS1qQjRCOE1XSERMWjFzNm95VGpDNHFZZXppazJubEdXeW85dzNuYTd0OGdpMGQ4N0VTSlRobmN3Z3FBTjhzdWFaOWFPWTBNb25sVEtFbGJWb0JUWno4WUotQ2owM2FTS3JBQ2N3Rkd2b3BlSU9LWGtsTlkySk1JRmg5WUF3b2FtSUhjVGFodXBSdFhVYlNFSmpwS0dCUVRDUGNDRUZSc0c0Z0ZkWVhDdXFBWm1aRGxWWi1TYmFya1BxMVc5SWlRVFJNaWE5SWY4Mlh5UlppaWhnYlJXSmkxVmRVc2xPeVJVZmsxN2l3bWluVDI5cEc0blV2ekRBUjltbHZMckFJbUJvUDctOV9HbVhWMmVubFJSRjhsTm10NGJweUI5dWV2TEMzZnBrd01jQU1yejd1OHYxY05pQ1l6a0xCcVlsMXQtalY0Z1Z3aFpJeHVaY0NKQmlWZ19SY3ByWUZxWHB0VFhuSHRjY2lTa05ndDh5RDktZEthU0lYQ18yZlBVUzJCMGxoekwzNFNaSHR4U3k5b0FSVUFYc25TcWJ0TTJ5VzVVQ2xmZkt3azljZWJ2dWMzSy0tX3NNQjh4ekN4MG9zRTBRaTJaR2RvY2pDaFhzZ2JpOGpnc2k0Mm9MYmpGX1JGZDdaZTZaSnJLeTd5bUZHVVZKOWF4OVdITFR0R2ZtWGM2eXU3SFVwTXNvVzhSdmdYejFDQXQ0cE42Y0NJYXBZcWwwZG9TRk1sWENCZ0pSbHMwa1Fiank3WUVDcXN3ZXN0U0hyRERpRV9fWl9XTFNaWTBiSlc4UnlBWlJGUFZ1VG95clBPNkFrMm83YjVjVE1TRWZ3eThOc2tLSC1VbmRsN0plRnlNTF8zR2RxZ1hxOHhNN3hWdGIyWGZvLWJhbXpSQlgyVWdkT3hsVDZPc3FCY2stdHlMVHU4YjhzQUt0TFB4UGo1ZmhLZW11VXBQNnk1YnNoMWNYQUdrMXd4S0w1YWJ4Yjk1X003VjlJdEY4bGN2ZUdEZ0Y2MDROVGpBRFZLTnRUb3JsRGxfek9Vek9NakxkTzlQUkJ1NnM2UTF2WHNmUnBJb25qb2FPVXotRUdFclJDRTFEaW5MUTAzVlRiMk1iSFdxUQ",
+      "source": "CNBC عربية",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-09-07T07:00:00.000Z",
+      "summary": "نائب رئيس مجلس الإدارة والعضو المنتدب لشركة سبيماكو الدوائية السعودية أولاً لـ CNBC عربية: وقعنا أكثر من 24 اتفاقية مع شركات عالمية من أجل تصنيع أدويتهم في المملكة  CNBC عربية",
+      "sentiment": "positive",
+      "reach": 4,
+      "risk": [],
+      "themes": [
+        "Leadership & people",
+        "Partnerships & deals",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-30T13:51:47.561Z"
     },
     {
       "id": "m_2LnZhNmJINmH2KfZhdi0INmF2LnYsdi2INmB2KfYsdmF",
