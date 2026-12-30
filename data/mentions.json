@@ -19,13 +19,13 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T17:36:29.453Z",
-  "total": 1154,
+  "updatedAt": "2026-12-30T18:39:49.951Z",
+  "total": 1159,
   "items": [
     {
       "id": "m_bWVyY2ssIGxpbGx5LCB0ZXZhIGFuZCB1bml0ZWQgdGhl",
       "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2p3VEkyVkVYaHE2RlpMRkxLd3F1X0VYWlN0dWVUN3JVSnZZMTBwbllrdXNWbzdkSTZ3LW5kelRCclFsVEJqOE9VV3VwZkdlZ2hqSUdVcnlSay1lZWtLdV8zU3dYX1k0d1UyUS1pYTdyRU1hWDJ2eEJMTDZyWHR4SFVzVU1ERVBobDNXWnNvT3Bvd3JPMWNMSkh1Q0RCQ0V4eFVrYkluOThUU2g3Um9KVWV5cE9WYXZnc0ZtekpZNHFNUXZrOGFFZUVaaE5yZXFlb2VSTnktWWJEdDQ0NDFPYw",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff4df15456db7b0f151fec1f116&url=https%3A%2F%2Ffinance.yahoo.com%2Fhealthcare%2Farticles%2Fmerck-lilly-teva-united-therapeutics-171000886.html&c=2315992523141823502&mkt=en-us",
       "source": "Proactive financial news",
       "author": "",
       "entity": "Teva",
@@ -185,6 +185,24 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-30T02:43:47.363Z"
+    },
+    {
+      "id": "m_bW9oYW1lZCBnYWJlcg==",
+      "title": "Mohamed Gaber",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY1VfbWwzbWtrMnhfd0pOYldoMU9QS21nTFN2VXlYVzZtRWd3YkxwVkd5YU90a2tYemRfZE1XYkZKVEdsYzAtdUc1ZWNoaEZfcDdndE5ZZXBoZGFmdE9mdjk1VmV0dDBBWFd1UTd3UkFPdklNR0lUOUd4Zw",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-29T23:20:56.000Z",
+      "summary": "Mohamed Gaber  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-30T18:39:49.589Z"
     },
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -3111,6 +3129,24 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-29T22:27:52.975Z"
+    },
+    {
+      "id": "m_2KfYrtio2KfYsSB8INiv2YjYsdmJINin2YTZhdit2KrY",
+      "title": "أخبار | دوري المحترفين - تعادل فاركو والمالية.. وفوز حرس الحدود في سباق الصعود",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85R3VOOEhpMng1cjZXd21GNlhxZ2l2RE9yTEtWXzlsSHRJaEF1VUVvSnF1N0RESmtWcTRBaW9VMjFlVWJweXMzSFhLS2YtZm9T",
+      "source": "FilGoal",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "summary": "أخبار | دوري المحترفين - تعادل فاركو والمالية.. وفوز حرس الحدود في سباق الصعود  FilGoal",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T18:39:49.556Z"
     },
     {
       "id": "m_2YjYstmJ2LEg2KfZhNiu2KfYsdis2YnZhyDZidio2K3Y",
@@ -10625,6 +10661,27 @@
       ]
     },
     {
+      "id": "m_cGhhcmNvIHBoYXJtYWNldXRpY2FscyBsYXVuY2hlcyDi",
+      "title": "Pharco Pharmaceuticals launches “Vision for All” initiative",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff47eb9427a8bc9664234352be3&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fpress-release%2Fcompanies-news%2Fpharco-pharmaceuticals-launches-vision-for-all-initiative-345110&c=12923536708333686952&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-05-03T07:01:00.000Z",
+      "summary": "Cairo, Egypt: Pharco Pharmaceuticals launched its \"Vision for All\" initiative to advance ophthalmic healthcare services across Egypt and the region, through the implementation of early detection ...",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Product & launches",
+        "CSR & community"
+      ],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T18:39:49.159Z"
+    },
+    {
       "id": "m_2LPYqNmJ2YXYp9mD2Ygg2KrYrdiq2YHZhCDYqDQwINi5",
       "title": "سبيماكو تحتفل بـ40 عامًا و«فيفادول إكسترا» يعتلي شاشات برج المملكة ضمن حملة تعزز حضور العلامة في السعودية",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzFwYXM1SFJxcmxpdGIyQlUzSnNKTHJVZEU3bk9fWDRkWjdlTGNmSVBRQzY5bWwtZDJJeXhjTnM5bDFOUUdUQVg0NFBKekRFU2k5SXNOcGtrLTY5dnlvYmRWY3lDOXp0dUdCcDAwdER3bFRubUpud3ZyMHo0Tm80dFNGSEZJSHY0OUJJ",
@@ -14962,6 +15019,24 @@
         "سبىماكو"
       ],
       "collectedAt": "2026-12-28T21:13:06.364Z"
+    },
+    {
+      "id": "m_2KrZidmB2Kcg2LLYp9mB2YnYsdmI2YbZiSDZidi02YnY",
+      "title": "تيفا زافيروني يشيد بأداء الشاب هيمانو تيروروتوا",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff47e7042599e034fe911f98421&url=https%3A%2F%2Fwww.fifa.com%2Far%2Ftournaments%2Fmens%2Fbeachsoccerworldcup%2Fseychelles-2025%2Farticles%2Fteva-zaveroni-tahiti-interview-ar&c=4090935794731852129&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2024-11-06T03:00:00.000Z",
+      "summary": "لا يعرف الكثير من الناس أن تيفا زافيروني، مدرب منتخب تاهيتي لكرة القدم الشاطئية، من أصل كورسيكي من جهة والده. ورغم أنه لم يضع قدمه قط في جزيرة ...",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-30T18:39:49.026Z"
     },
     {
       "id": "m_ZGV1eGnDqG1lIGNvbmbDqXJlbmNlIG1vbmRpYWxlIHN1",
@@ -19843,6 +19918,27 @@
         "Legal"
       ],
       "themes": []
+    },
+    {
+      "id": "m_cGhhcmNvIHRvIGxvY2FsaXplIG1hbnVmYWN0dXJlIG9m",
+      "title": "Pharco to localize manufacture of Covid-19 vaccine, export to Africa",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkFxb05yd19udEFYUEdMT3VOMlVoUFdJYXBsaUhUeUVwTkh6dWxEUExVU0pzdjgyajNqUjRoR3JURnp5UndtR01EWFNMenpnSzB6dE5pdG1IS1h2V19GN014VHF0VjBJWHpjZXJXRHFlTk1kaVhJSDVnLWVBY2FQYURWZHNzVGp1NXJQZi01OVRrdllabDdYMlJNcTR5b1dBWlE3S3Fn",
+      "source": "Egypt Today",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2020-11-16T08:00:00.000Z",
+      "summary": "Pharco to localize manufacture of Covid-19 vaccine, export to Africa  Egypt Today",
+      "sentiment": "positive",
+      "reach": 4,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "R&D & clinical"
+      ],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T18:39:49.602Z"
     },
     {
       "id": "m_c3BpbWFjb+KAmXMgbW9yb2NjbyBwbGFudCBhcHByb3Zl",
