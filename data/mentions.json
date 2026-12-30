@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T09:43:36.485Z",
-  "total": 1131,
+  "updatedAt": "2026-12-30T10:40:10.935Z",
+  "total": 1137,
   "items": [
+    {
+      "id": "m_cGhhcmNvIHZzIHByb3h5LCBmcmkgOCBqYW46IGtpY2st",
+      "title": "Pharco vs Proxy, Fri 8 Jan: kick-off time & predictions",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VTFyMXcwSW5tU3R1SnVNLWNwNjlDbEx0bHRobzVkZGViV0lPX2xPQWhjRXBvczVuQUo1dUJPZElEMm5PMVNIWmhNTkxvRjV2",
+      "source": "jadwallive.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T10:10:11.000Z",
+      "summary": "Pharco vs Proxy, Fri 8 Jan: kick-off time & predictions  jadwallive.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T10:40:07.930Z"
+    },
     {
       "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
       "title": "شركة تيفا تشدد العقوبات: توقف إنتاج أدوية السكري، ومميعات الدم، والباراسيتامول",
@@ -6017,6 +6035,27 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LTYsdmD2KrYpyBzYW1zdW5nIGJpb2VwaXMg2Yh0ZXZh",
+      "title": "شركتا Samsung Bioepis وTeva توسّعان شراكتهما الإستراتيجية لتطوير ما يصل إلى ستة بدائل حيوية مرشحة محتملة",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXVWhNOEN2NnRpWm5XRVRuZkdpTTM1RkJnUEtNNDdVNzVlSldmWTZxYzgtenVKd0JfTWx5ZzlTdzRTb2gwdWhnakJTM3VJMTljd1BPRW51Y0hlQ0hxVU1KRkVCeHo3Qzg",
+      "source": "Business Wire",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-10-01T07:00:00.000Z",
+      "summary": "شركتا Samsung Bioepis وTeva توسّعان شراكتهما الإستراتيجية لتطوير ما يصل إلى ستة بدائل حيوية مرشحة محتملة  Business Wire",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "R&D & clinical"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-30T10:40:07.503Z"
     },
     {
       "id": "m_bW9oYW1lZCBleno=",
@@ -14542,6 +14581,26 @@
       "themes": []
     },
     {
+      "id": "m_Z2VubmVjcyBpbnZlc3RzIGluIHRoZSBmdXR1cmU6IGdl",
+      "title": "Gennecs Invests in the Future: GennVax to Enhance Vaccine Availability in Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ZGlLdWJvZnpfck1tQTNrY1MxcFR1RE5ybVoxNVpuNVliZnVpQkl0RzhWN1RySU95bXcteGNta1BFY3kxYThuZzJ6TXduRnVmb1p3",
+      "source": "آراب فاينانس",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2024-11-26T08:00:00.000Z",
+      "summary": "Gennecs Invests in the Future: GennVax to Enhance Vaccine Availability in Egypt  آراب فاينانس",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "gennvax"
+      ],
+      "collectedAt": "2026-12-30T10:40:07.724Z"
+    },
+    {
       "id": "m_ZmlybSB1bnZlaWxzIG1lZGljYXRpb25zIGZvciBkaWFi",
       "title": "Firm unveils medications for diabetes",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2Qkw1aGllX0V6dzZ6anR0UzRZbkpjSVNmbVp5OHFKb2l3N1YwcFZKUVdDQm1WbEJpRXdEQUdUeENfSGNXN19JOFlpYTczdlREU1dlaXpWX19zTUthWFBnZGViRHZPT1RISmc",
@@ -14775,6 +14834,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KfZhdmJ2LHZg9inINiq2LrYsdmFINi02LHZg9mHINin",
+      "title": "أميركا تغرّم شركة أدوية إسرائيلية بنصف مليار دولار بسبب الاحتيال",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPZDgtcHpSZy0zb1h6LVhPQW9sZ1lrV0gwVTNYUXItV2ZvdDFZUE1SbENyZzFDYnJHbTRhcXF2VVdBQ1k2bHY2RmE4Tkd6YUdXWGoya1BISmlzaWVXZ1hRajZvSHJ3azNPUHdNUzNwN0Vla0Y0Y1lFZmgwVFRXYkVzVXpqWWYyNW9vUXdXNF9tZHN1b0JndWx6V1NERkllMU8yVVJWUDQ0WlVFd0djdEFPMzdoWklSY2hEVE1sWjd0akdzeDFYdjhKVHhEaVg4Z3h4RGFFNjV5aktPRmhzUkdNRGxYVlBjdEp5Yk1PSUJGYkxyZy1yVHdHWTgtY2t5NFBQUnc3bVUtSTgydHExR1kyRU5KVVhWakhzOXFZTnFHajBKdGt2NEFJQUdMQXh5UW5Ed0ZnY3BMSldpTnBUSjRURkVEZ1VwQlFabzFBSGp6aUk4TjhGR0RSemROQXFWMm9mSThnTFBrb0lNVWE2Zno4TmNsLU5vWFkzTzlVQkZPaG1RV0EwdHZEMGV2OUQ0NC1PbHhpRmJwTnVheFV0UVI3S0VBNWROTUJNUERXcy1TRXFXTjBVX1B1SzE1VXRYY09PNXRhM0JGeENkZkt4aEltckpialg1UlJtMzFfVGtOTk4tdmxWS2x6NHlGSDFTb3RxMkwwNmt5RWF3eXZhYUt6YTFabThqVE9HRGVJbWd30gGTBEFVX3lxTE4xM0VidmNPaWhsMXB6ZXVfc3JENDY3c3E5bno0ek1HczhNSDRJT3B5M0sxZHRDWEMxdmliRUZBWkRMVld6ZUoxU0ljYm91YnpGUFViLU1ZWE4tbWVRaDFIdUZER3d0NzhPelhZUGxSTEx4Q0ZBb1RBRUItUllvVHUyN0c3YTJpdmVXelBVZ3BlR0Njb0tpSUFfUVliUU9MdERKTVUycXlvSy1xakxuVHdSdjlOakNWODNXY2FrN2VKeDR4X2pEQUIzZDZRLXNxNVFuSkNqMXNDS1I4RXREQWc4TWtPZml6Qkh4SlFCVG9YeFZVeFgxSW55R2t1Tm14a2toMmpxdkVzVUgtWVE3MjVqVkJ6NGVheUZOU1hMZkRzZlQzY05jUzlfRWFGQ1ExTks0TlI2UXN6R1JpZ2puTXFxYjk4TTRubmF2bGpIeFlEYmcxMWdtdV9VUWQ5UVVHczM5Z1FuM0xhZmhoTDVRdG5icVpOSVZ6LWUzeXJtTTFXQ0E3LUtsMkxvaUI1QzE2dEl4enIyVjhMMmpoX0pES0YzZUMzX0hqM21WRnozdkFvdmNOY29XaXV2bWJpb285UEdPYTV0WVZtU3hlTjhBQ0pUM0FmeFNWak51cjlGV0pvTGZ3RFhyUjYwT3J3cUhuXzZ6cFBac05hX1FDLW1TdlIzaUFHVmFSTThiS1Mxc3pjMmFObw",
+      "source": "العربي الجديد",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2024-10-14T07:00:00.000Z",
+      "summary": "أميركا تغرّم شركة أدوية إسرائيلية بنصف مليار دولار بسبب الاحتيال  العربي الجديد",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2026-12-30T10:40:07.487Z"
     },
     {
       "id": "m_ZXZhIHBoYXJtYSwgZ2lsZWFkIHNpZ24gZGVhbCB0byBi",
@@ -16869,6 +16946,24 @@
         "Partnerships & deals",
         "Financial"
       ]
+    },
+    {
+      "id": "m_cGhhcmNvIGZjIC0gbW9kZXJuIGZ1dHVyZSBmYywgMjEv",
+      "title": "Pharco FC - Modern Future FC, 21/09/2023 - Egyptian Premier League - Match sheet",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQanFhWUhXVHduOTJPOFpqaDNSZFZVaVkwQlFBdXphY3hyY0lPOVM4MGZiaS1IVm1GQ3NGaDd6Q29kN3RQQVc2VFIzSjg0WVBfemc1QXhoaW4wVUptOU5nZnhFTU5GUTJ5cTE5UzhWakE5ZG52UzVHNUZGVmZWNjlvVS1HakN4UWtXeXdN",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2023-09-21T07:00:00.000Z",
+      "summary": "Pharco FC - Modern Future FC, 21/09/2023 - Egyptian Premier League - Match sheet  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T10:40:07.952Z"
     },
     {
       "id": "m_cGhhcmNvIGZjIHNpZ24gZm9ybWVyIHBoYXJhb2hzIG1p",
@@ -20075,6 +20170,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KfZhNiz2YTYt9in2YY6INit2YLZgtmG2Kcg2YHZiSDY",
+      "title": "السلطان: حققنا في سبيماكو الدوائية إيرادات قياسية خلال الربع الأول بالرغم من التحديات الحالية",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uRzVCdGwwV2ZOMDRMSHhtV05PTG5pVHFfaFBxcVhDeDZ5SW1sdDY4U1pVNm1PR2N1cmhiQXpqeV9CWEFiUUMyekRCZkw1TUxiM0FKSWpIVW7SAVRBVV95cUxPVVUyU2w1elRXc2tvZHNfR3pMaXMtYW5QcTNTTlMxcFl1RThyTmJjU1lOSl9BaHlhUWZrQUJGRERKdVFjU1hKcDdNbkM5Q1d5anFYaDU",
+      "source": "عكاظ",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2020-06-17T07:00:00.000Z",
+      "summary": "السلطان: حققنا في سبيماكو الدوائية إيرادات قياسية خلال الربع الأول بالرغم من التحديات الحالية  عكاظ",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-30T10:40:08.364Z"
     },
     {
       "id": "m_2KjZidin2YYg2YTYtNix2YPZhyDYt9io2YnZhyDYqti5",
