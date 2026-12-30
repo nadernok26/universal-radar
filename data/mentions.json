@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T00:55:27.811Z",
-  "total": 1110,
+  "updatedAt": "2026-12-30T01:53:56.096Z",
+  "total": 1113,
   "items": [
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
@@ -15111,6 +15111,28 @@
       ]
     },
     {
+      "id": "m_wqvYp9mE2LXYrdmHwrsg2KrYs9it2Kgg2YXYs9iq2K3Y",
+      "title": "«الصحة» تسحب مستحضرات «بروتون» لعلاج حموضة المعدة وارتجاع المريء",
+      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNZHBGaUZWUHdpd1dNd2J3dkwyRlZjbl9UWWNJUWJXa0pJRWFGS2JXVVdTTVdEWUlhMG9UQ0JnOFNfekpOMVRhVHdab3pzendKOEJsOUIyZWhKSm00ck5aRXl5eGdnMEhrandPUUQ3MUl4bzJjZExGVVpWck1ZWTUtY25lb2dnVTlCbUVPbl9BMEV0QVdUX2wzZ3NqTVNraXBwOVZoM2VPQ1pLeVFrY0tPbUItT2dXYVc5NTJ4MjkyTnZ4ZjlkOURZWWpUNERDcDZqeEVNWHNZZXNsY1FsZXNWMWl5SGxyc3JfZ2EyTGtrQWFQV2FxU25Vb3Jta0xkek5KZWdacnRLd2ROM3ZpemIwY05Dd3NFQVlpLTh5OW5oaHZId2pzZEZGVjV0SlpfRG1LdlJqazg1UmZXV3Q0aHN1Mkl6RGp1dnJVSkQzbkVmTTlwYW1KZUdmcVMyRG84WGxpNWFtVktsY01tSlJVc1luNDUydFc1cjhRQnNCWWQ3TW1vTXdOOEVfUU02RzF0b1NpanhVR1FicV9NQXZpOUFoTTlieFluSEp0U0lqVHdQYjVlX0lrVkZaX2FBc0NmTGkzUHF1ZlZqU0JaSmtIZ0p0dkNON0cwU0F3Z0tYeWJjbDJPNVZfS29MandGYW50ZHE0SDdPN0Nn",
+      "source": "جريدة القبس",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2024-07-26T19:35:07.000Z",
+      "summary": "«الصحة» تسحب مستحضرات «بروتون» لعلاج حموضة المعدة وارتجاع المريء  جريدة القبس",
+      "sentiment": "negative",
+      "reach": 2,
+      "risk": [
+        "Recall"
+      ],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2026-12-30T01:53:52.083Z"
+    },
+    {
       "id": "m_2LTYsdmD2Ycg2KfZidmB2Kcg2YHYp9ix2YXYpyDYqtit",
       "title": "شركة إيفا فارما تحقق مبيعات بـ 1.7 مليار جنيه في 5 أشهر.. ومايو الأعلى مبيعا",
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PT3lTdkFjeDNRN2FZcmJPb0pZZTg5YWdDc1ZxQ0pQbGpIcjJfR19TNkFabW9DWHd5dVh2dkVmcmhxY0xrMUE",
@@ -20235,6 +20257,26 @@
       ]
     },
     {
+      "id": "m_2LPYudixINiz2YfZhSDYsdin2YXZidiv2KcgLSDZhdi5",
+      "title": "سعر سهم راميدا - معلومات مباشر",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OcGpzbzNDUnJ5UUs1UkczTnlrN29GRkVJNG8wUmxFUHhYUy1WVDFmQlR6R0kxS2pnMDF4MGJJcTZoQU5jX1h0dUxodVdselptWlZLem5tVHFhY3ZrTUE",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2019-11-27T09:25:39.000Z",
+      "summary": "سعر سهم راميدا - معلومات مباشر  مباشر",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Pricing & access"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-30T01:53:51.988Z"
+    },
+    {
       "id": "m_2KfZhNmG2LjYsSDZgdmJINiq2YbZhdmJ2Ycg2KfZhNiq",
       "title": "النظر في تنمية التجارة والتعاون الاقتصادي بين طاجيكستان ودول آسيا الوسطى والولايات المتحدة فى واشنطن",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OdGs1Z1JTamRXTkh3bVpXalgtZzZoN3YyOWZndXo5NmZWWmxfZjJEaWNDR3VOWllfWlc4Xzc0ZG1lTFZjbWFMYTFBV00",
@@ -21170,6 +21212,28 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_c3BpbWFjbyBiYWNrcyBvZncgb3V0cmVhY2ggcHJvZ3Jh",
+      "title": "SPIMACO backs OFW outreach programs",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34642f790c4915af49adb717fce485&url=https%3A%2F%2Fwww.arabnews.com%2Farchive%2F400390&c=2736371118958592233&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2011-12-07T06:28:00.000Z",
+      "summary": "“We have 300 foreign staff and majority of them are Filipinos, with whom we have had a long association since our manufacturing plant in Qassim was set up in 1988,” said Ahmed Al-Rebdi, vice president ...",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [
+        "Regulatory"
+      ],
+      "themes": [
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-30T01:53:52.097Z"
     },
     {
       "id": "m_2KfZiNix2YjYqNinINiq2YjYp9mB2YIg2LnZhNmJINin",
