@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T02:43:47.397Z",
-  "total": 1118,
+  "updatedAt": "2026-12-30T03:45:48.183Z",
+  "total": 1119,
   "items": [
     {
       "id": "m_2YXZiNi52K8g2YjYqtmB2KfYtdmJ2YQg2YXYqNin2LHY",
@@ -15522,6 +15522,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_YXBleCBwaGFybWEgYWdlbmN5LCBiaGF2bmFnYXI=",
+      "title": "Apex Pharma Agency, Bhavnagar",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347e6ad2274499ba82830e55ff9656&url=https%3A%2F%2Fwww.medindia.net%2Fdirectories%2Fpharmacy%2Fapex-pharma-agency-bhavnagar-gujarat-6541-1.htm&c=7557494076443585718&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Apex Pharma",
+      "publishedAt": "2024-04-22T19:49:00.000Z",
+      "summary": "Discover the address of Apex Pharma Agency in Bhavnagar, Gujarat. Access complete location details, get directions via our interactive map. Medindia's Pharmacy or Chemist Directory provides ...",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "apex pharma"
+      ],
+      "collectedAt": "2026-12-30T03:45:46.753Z"
     },
     {
       "id": "m_Itin2YnZgdinINmB2KfYsdmF2KciINiq2YbYtNimINmF",
