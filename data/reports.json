@@ -1,6 +1,557 @@
 {
-  "updatedAt": "2026-12-29T21:39:18.242Z",
+  "updatedAt": "2026-12-30T18:26:48.214Z",
   "reports": [
+    {
+      "id": "r_1798655208214",
+      "createdAt": "2026-12-30T18:26:48.214Z",
+      "fromISO": "2026-12-29T21:39:18.242Z",
+      "toISO": "2026-12-30T18:26:48.214Z",
+      "topic": "EVA Pharma",
+      "total": 51,
+      "summary": "51 new mentions of EVA Pharma were collected across 35 outlets. Coverage was led by Web (7), اليوم السابع (6), آراب فاينانس (3). By entity — Pharco: 21, Teva: 9, Spimaco: 9, Rameda: 6, EVA Pharma: 4, Gennvax: 1, Apex Pharma: 1. 14 competitor moves detected.",
+      "ai": null,
+      "aiError": "HTTP 503 — [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"",
+      "aiModel": null,
+      "byOutlet": [
+        [
+          "Web",
+          7
+        ],
+        [
+          "اليوم السابع",
+          6
+        ],
+        [
+          "آراب فاينانس",
+          3
+        ],
+        [
+          "365Scores",
+          2
+        ],
+        [
+          "Transfermarkt",
+          2
+        ],
+        [
+          "مباشر",
+          2
+        ],
+        [
+          "Proactive financial news",
+          1
+        ],
+        [
+          "بوابة الشروق",
+          1
+        ],
+        [
+          "المصري اليوم",
+          1
+        ],
+        [
+          "jadwallive.com",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          21
+        ],
+        [
+          "Teva",
+          9
+        ],
+        [
+          "Spimaco",
+          9
+        ],
+        [
+          "Rameda",
+          6
+        ],
+        [
+          "EVA Pharma",
+          4
+        ],
+        [
+          "Gennvax",
+          1
+        ],
+        [
+          "Apex Pharma",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Teva",
+          "title": "شركة تيفا تشدد العقوبات: توقف إنتاج أدوية السكري، ومميعات الدم، والباراسيتامول",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUzM3R2s1LXBYb21ydm5iQXhCQXpVbVp0X1RITVhLVTM5OXNZMGMxblliTUtmNU9QNmZuQmV6YVVrbUJmY1JJcktIUjRWbkRmcDJHWC1kTlN3cS1GYUE",
+          "source": "haipo.co.il",
+          "publishedAt": "2026-12-30T03:35:20.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "FDA approvals for Teva’s biosimilars to Simponi and Eylea",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHMxQkhIUFpKX3UtMXIwZURoZFFYdVVwOHFuRDBwMFRSaWhHd05FY3hFNzVlSnYtZ3A1TE5CWEMwVnFTb1JXdzFVLTFOa1lSeUIteTQ1TlRjOVBsT196SmlOSE5seklZcFdZTEVrR0x2NTdOU001UG1zQjJMUnltX1JhazY3eDVGUmgwU1pKaW5VcTB4UUE5RlFkampPckNhX0RBbGVxbmk",
+          "source": "The Pharma Letter",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "themes": [
+            "Product & launches",
+            "R&D & clinical",
+            "Regulatory & quality"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "Teva near-term bull and bear case",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35411b64494a35b097faf7ed7afae8&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fteva-near-term-bull-bear-150649262.html&c=2496272151580285992&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-11-30T07:06:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "شركتا Samsung Bioepis وTeva توسّعان شراكتهما الإستراتيجية لتطوير ما يصل إلى ستة بدائل حيوية مرشحة محتملة",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXVWhNOEN2NnRpWm5XRVRuZkdpTTM1RkJnUEtNNDdVNzVlSldmWTZxYzgtenVKd0JfTWx5ZzlTdzRTb2gwdWhnakJTM3VJMTljd1BPRW51Y0hlQ0hxVU1KRkVCeHo3Qzg",
+          "source": "Business Wire",
+          "publishedAt": "2026-10-01T07:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "Rameda’s net income up 10% YoY in H1 2026; revenues hit EGP 2.121B",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkFpMXJUa2Q4WkRsMmZsY1VfVC1ONjhHLVRpejh3QUx4ZC12b2dUOE9Ed2xTODJnZks4SXN2UllPd1lhdmN6T0xINFdqXzF4R3h4TWg1VXh6OXhwUHNmOGdNM1pDRm5ZVW82YmhTNS1nWTZvd1ZvSDVvRGtqaUFPVFozMVc",
+          "source": "آراب فاينانس",
+          "publishedAt": "2026-08-16T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "نائب رئيس مجلس الإدارة والعضو المنتدب لشركة سبيماكو الدوائية السعودية أولاً لـ CNBC عربية: وقعنا أكثر من 24 اتفاقية مع شركات عالمية من أجل تصنيع أدويتهم في المملكة",
+          "link": "https://news.google.com/rss/articles/CBMijglBVV95cUxQSkVMekVENnZiNGVOYUxGal9aaGprbUN0Q2J1Mm4xdi05TklXWGlub1ZyRXJXMlJBaVdpeVdIYmMwUkNGTkNBcEVyN19qREFSZHF0N3IzeHlBQm5TS3Vwc2tlalVWX2lybWNyNlM4YnhadjRIcHpyX2dCMTZXRUxxQ0JjYlpKVDBPRTVpMXJiWFlqZ1RlS0YyaW9Ddjd1eldjaWNwNVRrMWNBMWNRRGYtR3EtS0t0a0ZUaXk3cWVCaUZRYkFuSWNYOTQ3MXNwSnpFbUVxSUE2cjhLUlBacV9fTDNub09NRDFOMTdYbHRCUDMyaUlwSDRicTc0MS1TUUprV3d4SjNsMlNpUFNjQWtzMV8yZ2hJbW9CZFJhWnp4X3ZpUUduZ1g4Ql81dUJlRHg5Tk5MS2pYTXZ3cU5xLW5yOWxpdVQtZUFkcS1qQjRCOE1XSERMWjFzNm95VGpDNHFZZXppazJubEdXeW85dzNuYTd0OGdpMGQ4N0VTSlRobmN3Z3FBTjhzdWFaOWFPWTBNb25sVEtFbGJWb0JUWno4WUotQ2owM2FTS3JBQ2N3Rkd2b3BlSU9LWGtsTlkySk1JRmg5WUF3b2FtSUhjVGFodXBSdFhVYlNFSmpwS0dCUVRDUGNDRUZSc0c0Z0ZkWVhDdXFBWm1aRGxWWi1TYmFya1BxMVc5SWlRVFJNaWE5SWY4Mlh5UlppaWhnYlJXSmkxVmRVc2xPeVJVZmsxN2l3bWluVDI5cEc0blV2ekRBUjltbHZMckFJbUJvUDctOV9HbVhWMmVubFJSRjhsTm10NGJweUI5dWV2TEMzZnBrd01jQU1yejd1OHYxY05pQ1l6a0xCcVlsMXQtalY0Z1Z3aFpJeHVaY0NKQmlWZ19SY3ByWUZxWHB0VFhuSHRjY2lTa05ndDh5RDktZEthU0lYQ18yZlBVUzJCMGxoekwzNFNaSHR4U3k5b0FSVUFYc25TcWJ0TTJ5VzVVQ2xmZkt3azljZWJ2dWMzSy0tX3NNQjh4ekN4MG9zRTBRaTJaR2RvY2pDaFhzZ2JpOGpnc2k0Mm9MYmpGX1JGZDdaZTZaSnJLeTd5bUZHVVZKOWF4OVdITFR0R2ZtWGM2eXU3SFVwTXNvVzhSdmdYejFDQXQ0cE42Y0NJYXBZcWwwZG9TRk1sWENCZ0pSbHMwa1Fiank3WUVDcXN3ZXN0U0hyRERpRV9fWl9XTFNaWTBiSlc4UnlBWlJGUFZ1VG95clBPNkFrMm83YjVjVE1TRWZ3eThOc2tLSC1VbmRsN0plRnlNTF8zR2RxZ1hxOHhNN3hWdGIyWGZvLWJhbXpSQlgyVWdkT3hsVDZPc3FCY2stdHlMVHU4YjhzQUt0TFB4UGo1ZmhLZW11VXBQNnk1YnNoMWNYQUdrMXd4S0w1YWJ4Yjk1X003VjlJdEY4bGN2ZUdEZ0Y2MDROVGpBRFZLTnRUb3JsRGxfek9Vek9NakxkTzlQUkJ1NnM2UTF2WHNmUnBJb25qb2FPVXotRUdFclJDRTFEaW5MUTAzVlRiMk1iSFdxUQ",
+          "source": "CNBC عربية",
+          "publishedAt": "2025-09-07T07:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "الأهلي يعود لسكة الانتصارات برباعية رائعة فى شباك فاركو.. الأحمر يحقق انتصاره الرسمى الأول مع ريبيرو.. زيزو يسجل ثنائية ويحصد جائزة رجل المباراة.. أبناء التتش يحتلون وصافة الدورى.. وجراديشار يعود لتسجيل الأهداف",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQdktjN1o4LUhsSl92XzZfUFVjNGEwbjYwMXl5ODN2TlBwaFkwSWNLeUhBbzBYc3I2U3pKR3RwaXpiZkVJQThsbVBEOUYzOE5fbF9WVlk2c0pzUlh3czRlVGhzUzN0MEM3clUtbE44YzBfNXhzOXd0X2FHYlhMb3ZXTW5sT2JSRkE5UlNZVkFDQUpwVGhwTXc0TlFZWW96OWt6dHlmVkU5bnJFd2JPU3BOdHlacGJZQWViel9wa1VyN3hkNmhESG5jSDV1WjZ5QjdIMWtvZkNXdkt6WHlyaWN4aHdiMFVXYmdsSldsZHE2aVFNOE94NWRDMnJSOFhuamFHMS1GTHRHTE9NZVlmSlZtYkxjUXdKM01NVVNRS1k5cmlLb0Y0Y3o2Umtqdm5MLTFJd1lTTUlkem5fRFZtWVRsYTF3dHNUdTV0UTF6Z29lbGJIdWtnZ0dfMHRUVEx1ZXJUSHFPS1ZIX1VfYnR4dE03WG1xRmhiY1FUWkRSUjR3d05ua1R4N19MRU5naGFQVkNCekRQeUVuQWxsVHQ2TG5UUG5HTDNRbkwybGc4V3NodEhHRVlXZFJvSjlOM1JXOGpOblVBNWJLblFXN01zcHM1aGZWMDdjeXZOVnRWYnZlYzlCWW1tLUZORnJIVzNRakI2SG1yMkNzZHd5NjBoUVl1OGpoODRKNHlXdHdkM0dB0gGIBEFVX3lxTFBfZk94clE3TTRmVkVUYXpvaHEtamd4SzlmVmRxQXEwM3FReFM4ZWxpOWxXMXRURThCNmlxTGtQb2RpQTVlbEltMTBCeGd3c1p4X3JfMk83MHlRbXdmVmtBTC1xR1NnWHBTbVA2VDBjRjBENkVCU2IzYThXYkhNazI3TVJKNWlrcW5WX3BZd25ESEppQUpaMFRwWlgzWVNRWUMyUHhjNU1JNzNOY0s0VU1PTW1GYTN5Q0pFRERGcldoeXJZOWd1QmdCLXZtWk51ZEU0N21qQWMwd2ZoNExkaEcxYnktd3VSYTFYaS1XTWpfSFgtbEhsS2lINTltd0k5QVZqUnV0cDhEOVN0eF93b1ZVQ0s5eEplY0ctdmFhbjNJT25hd0RlQlFhbUlXSU1TMUdWRk9FZ0tyTWhKemF0V1RsbFZpYWxFY0tudG82OHp3Y1M4aTFEN05nOGNrQlE2TDc5MklQaVdQSVZjb28xaEoyZUdpNGd3UVRfdXRYYThneWlLZEdmVFNaMjBYSE9oeVFaWmxwVFNDaF82Vmt6TWNPRXBqNExyVkNtRGh4enZoZC1mSURwZjZ4WU1HTElLd1hSbTFWZGNScEJFVm93M3BKRFB3OGYycnRRdDZlSmo4VnRFUm8zQ1pUdjdSX3hHZGNWYW54QzZweXZGMHlNbWM3MERNX0FrQkI",
+          "source": "اليوم السابع",
+          "publishedAt": "2025-08-15T07:00:00.000Z",
+          "themes": [
+            "Regulatory & quality"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "“راميدا”: إضافة لمحفظة أدوية الأمراض المزمنة والانفتاح على السوق بقيمة 1.3 مليار جنيه",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3533bf7bbb4ff1986496b245bf62b8&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25A5%25D8%25B6%25D8%25A7%25D9%2581%25D8%25A9-%25D9%2584%25D9%2585%25D8%25AD%25D9%2581%25D8%25B8%25D8%25A9-%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B2%25D9%2585%25D9%2586%25D8%25A9-%25D9%2588%25D8%25A7%25D9%2584%25D8%25A7%25D9%2586%25D9%2581%25D8%25AA%25D8%25A7%25D8%25AD-%25D8%25B9%25D9%2584%25D9%2589-%25D8%25A7%25D9%2584%25D8%25B3%25D9%2588%25D9%2582-%25D8%25A8%25D9%2582%25D9%258A%25D9%2585%25D8%25A9-13-%25D9%2585%25D9%2584%25D9%258A%25D8%25A7%25D8%25B1-%25D8%25AC%25D9%2586%25D9%258A%25D9%2587%2Far-AA1I8m8I&c=9911642536768933940&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2025-07-07T08:31:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Gennvax",
+          "title": "Gennecs Invests in the Future: GennVax to Enhance Vaccine Availability in Egypt",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ZGlLdWJvZnpfck1tQTNrY1MxcFR1RE5ybVoxNVpuNVliZnVpQkl0RzhWN1RySU95bXcteGNta1BFY3kxYThuZzJ6TXduRnVmb1p3",
+          "source": "آراب فاينانس",
+          "publishedAt": "2024-11-26T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "«الصحة» تسحب مستحضرات «بروتون» لعلاج حموضة المعدة وارتجاع المريء",
+          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNZHBGaUZWUHdpd1dNd2J3dkwyRlZjbl9UWWNJUWJXa0pJRWFGS2JXVVdTTVdEWUlhMG9UQ0JnOFNfekpOMVRhVHdab3pzendKOEJsOUIyZWhKSm00ck5aRXl5eGdnMEhrandPUUQ3MUl4bzJjZExGVVpWck1ZWTUtY25lb2dnVTlCbUVPbl9BMEV0QVdUX2wzZ3NqTVNraXBwOVZoM2VPQ1pLeVFrY0tPbUItT2dXYVc5NTJ4MjkyTnZ4ZjlkOURZWWpUNERDcDZqeEVNWHNZZXNsY1FsZXNWMWl5SGxyc3JfZ2EyTGtrQWFQV2FxU25Vb3Jta0xkek5KZWdacnRLd2ROM3ZpemIwY05Dd3NFQVlpLTh5OW5oaHZId2pzZEZGVjV0SlpfRG1LdlJqazg1UmZXV3Q0aHN1Mkl6RGp1dnJVSkQzbkVmTTlwYW1KZUdmcVMyRG84WGxpNWFtVktsY01tSlJVc1luNDUydFc1cjhRQnNCWWQ3TW1vTXdOOEVfUU02RzF0b1NpanhVR1FicV9NQXZpOUFoTTlieFluSEp0U0lqVHdQYjVlX0lrVkZaX2FBc0NmTGkzUHF1ZlZqU0JaSmtIZ0p0dkNON0cwU0F3Z0tYeWJjbDJPNVZfS29MandGYW50ZHE0SDdPN0Nn",
+          "source": "جريدة القبس",
+          "publishedAt": "2024-07-26T19:35:07.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "\"الدوائية\" السعودية توقّع اتفاقية مع شركة سويسرية لتصنيع حقن \"فيرنجكت\"",
+          "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPOVh2MFpuY29XQW1PT0w0NG1UeGV5M19uYjQ3N0t6TzY1MEkycWppTFJ0Z0NKRDZLcEJtakFnMmdlRDlGbWZhU2w1Vm1jTnFKdGE1LTN4TUpSbGl6SFBDckpiTWJCZEJ1c0ttYWxiTDhWMmkwaUpCUXdaOVZ6R0dKQjhQQTl3YjhiSTlrdC02NHh2bF9fZDZ4d2R2U1hPTlU4M25WSm9YaWVhVFFLa1Y3Vno2VTRLUnNpeXhIaXFiVjZWcUpvV0RBWUpEZndXQndkUHlFaExQa2haRXZwb1NUMEp0Yy1BWW1WaGRFU010d0lmU0Jha1lQZE1aMlFQMkhtN09EZlVxc05vanNUZEJscFV0dVNTSkJYUmd5bFVhaEI5ai1Nb19UTEpwU2huejNzV3FnME9JeGQ4SmNfRGtab0hyRVZpRUlHR2d5ZUp6eF90VGt4TWtkTVRQYUU5RXRlNHQ3aFhubVgtZEkwUTJDaVlqNDhWR1F5cURvSzAwZU5fOGRfei15ZUMySFEtdnc4NzE4Qm5BVFZfTDRYd2V5bmhRNU1FM2ZfeW5yUnI1WEh5ZldpX2JkbE4wZW9sVFd1M25sMUczYjNhYl9uZG9HUXI0QUlYdGR2cndLZUZObXJGWldnSC1IZVBWM1k5Q2ZFeFluSDlqRlJZZHFobVp2MGlPWUo1UlZEaG5iUFpENllBYnpDc1NKUFUxeGE2MnlTbGNscWJYNDNxczQ",
+          "source": "الشرق بلومبرغ",
+          "publishedAt": "2022-01-16T08:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "السلطان: حققنا في سبيماكو الدوائية إيرادات قياسية خلال الربع الأول بالرغم من التحديات الحالية",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uRzVCdGwwV2ZOMDRMSHhtV05PTG5pVHFfaFBxcVhDeDZ5SW1sdDY4U1pVNm1PR2N1cmhiQXpqeV9CWEFiUUMyekRCZkw1TUxiM0FKSWpIVW7SAVRBVV95cUxPVVUyU2w1elRXc2tvZHNfR3pMaXMtYW5QcTNTTlMxcFl1RThyTmJjU1lOSl9BaHlhUWZrQUJGRERKdVFjU1hKcDdNbkM5Q1d5anFYaDU",
+          "source": "عكاظ",
+          "publishedAt": "2020-06-17T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "Rameda targets stock market debut in 4Q 2019",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3533bf1ff94532b634574c0d1f9b9a&url=https%3A%2F%2Fwww.dailynewsegypt.com%2F2019%2F10%2F31%2Frameda-targets-stock-market-debut-in-4q-2019%2F&c=13540170760477163483&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2019-10-30T17:16:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "The Medicines Patent Pool and Pharco Pharmaceuticals Sign Licence for Promising Hepatitis C Drug Candidate Ravidasvir",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35411b3b9f45d1a8a85c022e2a5c1a&url=https%3A%2F%2Finfojustice.org%2Farchives%2F38018&c=2150780174804556822&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2017-04-22T17:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2p3VEkyVkVYaHE2RlpMRkxLd3F1X0VYWlN0dWVUN3JVSnZZMTBwbllrdXNWbzdkSTZ3LW5kelRCclFsVEJqOE9VV3VwZkdlZ2hqSUdVcnlSay1lZWtLdV8zU3dYX1k0d1UyUS1pYTdyRU1hWDJ2eEJMTDZyWHR4SFVzVU1ERVBobDNXWnNvT3Bvd3JPMWNMSkh1Q0RCQ0V4eFVrYkluOThUU2g3Um9KVWV5cE9WYXZnc0ZtekpZNHFNUXZrOGFFZUVaaE5yZXFlb2VSTnktWWJEdDQ0NDFPYw",
+          "source": "Proactive financial news",
+          "author": "",
+          "publishedAt": "2026-12-30T17:10:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "الإسماعيلي يسقط بخسارة ثقيلة ومسار يتمسك بالصدارة بفوز ثمين على الحدود",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0Z1SjdJS2s4R0VjbFVLUWUtZkhpVUUyWWtMMzNNLUdZcTJycFJCSnY3eTlQMlBuc2xEdEpIUmpRTzJiRkZySk1BcDZTUXpBS1JkQUNZNVU4OTVMSm0xRG9VNkpkZFp1MDhkSjV6YU05ODZqOFFyQ2RQZXQ1MDVyemhVM0VFZWVLM01mMnpFOWdrd1JLejA3WXZXTnVYWS1EdkpkSXFXNA",
+          "source": "بوابة الشروق",
+          "author": "",
+          "publishedAt": "2026-12-30T15:21:05.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "مسار يهزم حرس الحدود بهدف ويحتل صدارة المحترفين وفاركو يلاحقه",
+          "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxNY0lVN0Z2YmkyOWYtNjZfN0R5OHJud29nTWJ1TVpKRnA5el9hdWJ3SWl3bmRsXzFsTFcxUGUtOTYxUnp2MzJEd29GSXNtSEZqNjdNcUFmMk5oXy1QV1dxX21GWDZwNi1iT1AwTnQ1MnVPMk9XNFBualN1T0tEdkd4cXFWMU1iNVJxeGRqakwyZUF1aXNHRS1IRWJOcmFjMzBjTm5uOFpDRE9IeTBYZ0Y4dFpWSWFPbTFscjVQbjVxSGY4cmZTSi13TnZ2c0VhU2ZaUVl5WmtLSjBXQTZPSWViSHliQXVadUlQUjU4S3VsckU5Z0tRSDZuQUhhWUNhYTRYV1BRNWJIV3QtblFva0lFMFZXSW1SZXBVby1qcHNsNUcwZTVUWGRfYmk3QUpmRTNWeFpuaXFWS0NKMVZBX3RVZkQ2cmlaNWFucHI4TmowYmt1X0tiQUF3Yks1MExsWkNCb2pzdl9WN04wZU51a29weU1tY2c3RzBINjJFV2Y0RlFnSVVMZnVwT1BYdWVuS3p0YzN5WjBkejZWelBkRGpJeE5saHdlNjRFMGpUS213N1RkUjNYNHQ5b2ZMZXZyV3dRQjhXelBUZG9YLTN5SUtkWFd1ZU84LVV2VFlvVlFjd3QxcktGY0sxNXZxUVVMS3ZFWGNOSkdoYTF2T0NiV0Rrd09kcUh5a1HSAYIEQVVfeXFMT3NuWEw4RmFXZDh6U1h3YVpqaVlFOUllNWsxSlp6NWtxRXFfQ2dob19MY3UxSzFZTXpMRVhHTTR1UTMtUmpTN0dQNTJpWXk4OHQ5TWNCNUYzMEpPakRNazJ4S1lTWnhqYjEwVTRGV0daUlNHbTVJS0lxRldHVUk5RVQzMVpKUkR2bjZfamJBeU5OdWJaa2l1QTBhaGYtbVRhV3FJOGRkaTNpVDdyQmRubnVlUTFRVVBzSXlrR1N1ODkwcGxHc1p1WWhlM3JjREREcUh6R2xHWUhRUjlPcnBXZXBFQ2t6TVYyTkZIVkphaXExVkdWM2N3RVFXQXFFVVE2dXBCWnYyd2lsODRldkFuZkxNbFB0YnRuOUxmZ2xpeHA1NVFVUUxTRWJFQzdNbVphMjdUbnNyQmlQYk52Z2paYkxVWGZwTGZDSmFSbEV0RXpmTzF2M1YwUG1pWmt1UHBOMWoxSzh2bEdKV2ZVVW1nYjEzRUJGdkdZT0dUZXZpUktEQ2phTG10aEd1em1lUTZ1cGtRZElKQXdyUExuOVQ2amF5dDdMb29qZDFOMzhzRzZJemVHZ1VWU2t5c2tSVUJoVnJpZkhjN0o3WUdwTHoxQ1B2cTE2UWx3OVFPWlJLVFhMaHlZR2RaY3VGVVVHZ1UzUVAzbElZeGRRSzdLQUpLUzVDUQ",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-30T15:02:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "5 نجوم.. غيابات بيراميدز في مواجهة البنك الأهلي بكأس مصر",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hQ0ZYTG1aV2NqQjBMcjNhdllYbWNaSG90MndaZ29YMWRsbEJNaHJQSXpWWE82eTBUcHVRdk94SFM0bnZ2YnlPUXVwUXkzdWtzNTRuNzlpckczYS14Skdn",
+          "source": "المصري اليوم",
+          "author": "",
+          "publishedAt": "2026-12-30T14:33:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco vs Proxy, Fri 8 Jan: kick-off time & predictions",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VTFyMXcwSW5tU3R1SnVNLWNwNjlDbEx0bHRobzVkZGViV0lPX2xPQWhjRXBvczVuQUo1dUJPZElEMm5PMVNIWmhNTkxvRjV2",
+          "source": "jadwallive.com",
+          "author": "",
+          "publishedAt": "2026-12-30T10:10:11.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "يحتفل المعجبون بعيد ميلاد تيفا لوكهارت من فاينل فانتسي 7 - X",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41aERrajFQZ181YU0yR29abjBfU1RVQ3I3aWNGeC1mbUNMa3B6bmJWX3QyXzdKQjFkY19acW9ua1cwYUNfRnA1aFUwV1lSN2FSTTc3Tlp5OUxSZnVESVBmMVBRV3R3dUQ2",
+          "source": "X",
+          "author": "",
+          "publishedAt": "2026-12-30T04:15:45.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "شركة تيفا تشدد العقوبات: توقف إنتاج أدوية السكري، ومميعات الدم، والباراسيتامول",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUzM3R2s1LXBYb21ydm5iQXhCQXpVbVp0X1RITVhLVTM5OXNZMGMxblliTUtmNU9QNmZuQmV6YVVrbUJmY1JJcktIUjRWbkRmcDJHWC1kTlN3cS1GYUE",
+          "source": "haipo.co.il",
+          "author": "",
+          "publishedAt": "2026-12-30T03:35:20.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "قمة نارية بين مسار وحرس الحدود في الجولة الـ19 لدورى المحترفين",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxbWZNcmt6dF8zejVNRG1VMmNsSzBmSXZINkxIQWhkUWtKSGp1Nko5em9BYk1BRTJaM2g4cXdpYjkzX0x2dGdKV19MWFZqNEU1REMxMVdFUVdJT0RENDhCb3h30gGsA0FVX3lxTE9BMUVjY1lQa1VnX1NoUnd3dHduV212OEF5Ny1adnYxTmVyQ1d5LUtFX2ZFMmRaS2VaOGd1VXBZMUtRYVMwVllhLUF6NUtkZGRMSUx3WXFjRnZSVmxIN2pSRW5ScjNnVE1nQ1NUbmtDXy1pWHU4cUdmM1ZQVG5fNnBrOUcyQzZhaEJ0UGZWdTc2RmJTR0doaVN6dklxaEhhSFlGaXFid2VTcDBVdEVGTWlkWDlGTFhBeTlHOHJIUDNNVWNQTXUwMTV4SFhicEF2ZzRfaU1sRjJDOTN3ekprRWplZU5vQVA0b0RCeXcyOU9POGZFTnpoUFh5eFJNeXdoUWxKRXFjdHpNTUxHZjZFdHFqLUhBTHJSeHVhN2E0eHpRRjhXWmdQNmRGcDB0dXNUclNHYjRSRUw1VlQ5ekxSVEVqcF9LY1Jpa3BRVEZkOUt5T2lma3V0M19nUEpiYU5hM3pPYVpMUDR1aWw1S1d6ZGtxNFk4b0EtU1g2ajJXblJCWDUtSnpxcDBOOVdlWDU5Y21tTXVxTVMyRVlsb3pVQWl0X1FtNXhEMldVaVA5",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-30T01:45:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "موعد وتفاصيل مباراة فاركو ولا فينا في الدوري المصري القسم الثاني",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HQnFuUFgxS1dBbW5ueWt6U01rdWtZcHQzNEE3dTVWZ1J0cm1CY3JnelpsWnNVcFVleVNlLTdia1BYVkFMdE44UEVoeTNVMndpRGZHZlhIc25Ka0Z3NnJrLVdTWmk",
+          "source": "صدى الأمة",
+          "author": "",
+          "publishedAt": "2026-12-30T01:29:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "وليد التايب يحفز لاعبي لافيينا بمأدبة غداء قبل مواجهة فاركو",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xb2ZPb2gzWUVxUHVZeHZMcDMzbXRqUEtiX1BFTDZIWjBsWnE0X1RWNWIwZ2VBbWk5TmFTbXYtb0x4UW45",
+          "source": "https://www.youlyou.com/",
+          "author": "",
+          "publishedAt": "2026-12-29T15:08:52.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "فاركو يعود أمام السكة الحديد.. والمنصورة يتخطى ميجا في دوري المحترفين",
+          "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPSFRfVTlzVkF5ek1XUFBRN1psOVlrUnZuU0lJSGJybVRsRDlJY1ZVYXlvVGVHRkljbTFMdGJyc283SzBpblhxUjdHVnJsTjl0eElIUVVQRENSTURsNENkemhDVWdGaXctbnBuNVFDRUpZNGNQNmxlbzItRlFwUDJQQ2NSSXJ5U0xFZTdXaDVJOUtVM0taUTZrNVhPYWJtLXUtTV9sSE1ocWZRSWFydGlWTTR5c0l5eUc3emd2WU8wSFliX3h3N3JRSFctTVZCanZ6cDVRUTZqcUFKRWFsYnhxemF4dkFlMkMydHF5TUd1bV9EV1ZPSzdFQ3RsaGQ5VnZLY21JbktPNGwtNlNCOTFITWJSOUFrNFpQRGVDbjJaYzMzcjVhMnpWTXVaTVNUYkgteXpRZ0hFSXZVNkxSU2dmdmN3b2xuc0F2VE5iQi1Vd3JCMUdyN25rVHFoSE92SHgza0IxdmJEcGpoZkhNSXNCY3djV1loOXVLMWNZR2VHb2FUQQ",
+          "source": "الأخبار المسائى",
+          "author": "",
+          "publishedAt": "2026-12-25T18:09:10.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Arab Contractors FC vs Pharco: match statistics and data",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0piTDVjTnBHNGdYUGlsVWFubUhaSVFVc0gycUR2OHkzX0NfbnNzWUxkNkYtdjZjb09RcmhCemdWRFFvRlZteVZYS0tPcElQRE83TFJHNWg0aWloLXdmY1RyVWFMbHY3QWhtdzUyaVJWakU0TXl1al95bFJBM25ZWVBn",
+          "source": "BetMines",
+          "author": "",
+          "publishedAt": "2026-12-22T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "أخر حق لمشتري سهم راميدا في التوزيع المجاني",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KY3B5V3BHYnJYaFhSOFJHT0poT2JJNXQySzItUlVrdGVKYzZjNnZlQ092ZUR3TEhxRHZUd0ZQNHJXLUVDSW5qWFc0TXZpY3dNVFE",
+          "source": "آراب فاينانس",
+          "author": "",
+          "publishedAt": "2026-12-17T21:11:04.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "دوري المحترفين.. حرس الحدود يواصل ملاحقة الصدارة.. وتعثر فاركو ومالية كفر الزيات",
+          "link": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOMTVmbUtaRXVIWW5DWVpQeDFlakhrZUVsMkJIWTlDb0RuOWRXTkVlMkRmVkxMODZaUUhHOFBEc0xYWE9Ebjd3QjZCUHh3d0w1NU5vYWtZbC1oSjhobE51bUdsZUZEeFBlWU1WVEdxUm9tZnFwemdMRVkxRmJTQnhJUVFkQTl0ajlveC1GcnBfUm9fT3NMdTdXQUttZk8zX0ZJQ2oySUhNcjN6bVJDTnhkX252eHFjZnhMdzRvQmV6cTlkb296RGw0TFRvV1BKdzlPMXI4WjNwSXBRTHJpRkxDRWRvWGpFNHFxWVpPRExnYWE5Yk9oUU5CU0RxQzUxMElFU0dacW8tTUJBOVBuMGJYOWFER09YMmd5LVV6TmRxUWg2TGlaRVM4MGtZR1FuS1BzTDExeHRHX1R5N0dlZnRfcDA0MFB0cnF4aDY5cGg1YkJMT2tnUzNZQ1RTb3NjczYzZ2JYRm9ZeXludEVfT2FNTnlDV1d3eWJmYkQ5RlFzWVlRY2tvUzltVWdJWEJ0Tk16dk1ISGgxRXZ5dzBHeEZOMVdsOHNERUR1OXhDYTNVYXdVcFo3cWZHVGtJRlQ1ZnNLdjJCbUIyei14clpxaWNFV2RxdGs3WExOQnNkd1hQZFZsRjk4OXRzSkw5V29OajFyY2FNQUJEbjRuaVkycTZfV1BwUEY0eEd2Tml6LVdFZmRYOXBlTmRBbTgwM0tPU2FtallRekJ3MmJJOU5CTVBXdTQ3bVB6WTg0NWxGZ3pCbWh1RjF6RlVFaFBJdTlGZEstcFdOY2N0cjIxMUY4d0xEZmdjc3I4WmhWUGE1a2U3YU5nMm9JS3BfbDdlNXIyTldLdTB1aXVpcHE2TmY1N3fSAZMFQVVfeXFMTVpSSEpaWnBqRXBYMGRJbGRhalpReUhOb2R6a3FLZWxFMUgyeW9YbWV5aE1rOE5BNjFrcEkxdDB3WW5qWkJ0V2xXc21WRlRWQlMzdnYzV1NIQ1phX0VQWC00OWJNaEpxYk1veGFVemZET0RHQ3c4a01lcFczNDd5Ujk4RGNIZ21ZWExYQjF4WDRfZWdmbUgxRnIxTkVtRUU1alpwUXE4cHVHYjhzaVdYLXpqWndDbThyVUV1Sy0wMlBsZXBsWVBfY2ZWdEoyN2Zsak9TQTM1VkRpYUF6dWtwMnhKQ1d5SGpUQ0dDM1BINVVsUU1KTEE3V25XR1lTSFFFYWtIOGFoM2lpeGk1WjRXUlltc1BNZGNvS1NBeFZzUlh5eU1ZTUo2amtJdFM4a3dNQ1FqeHVxNjFLbmtlck92TkgzRThmSlg3dkNfWTI3WW5WVlpaOEI0WUhjRjRNbzFUVFA1YU9GMWdLQTA2MkF1MzJGNzJnUUZGRTVMbU5zZHdBZjNvNkZlNGJqN1QxZVJKR21YUWhaUnhVV3BnZlZySW9xdE56NTFYdFhFazkydWZWVDJ4WlE4VnRoOXJpVGNZT001MTc1ZzFNcjFkTzB3VXliNXltT01iUVRlWkZsZWRxM1NCUXV3aHQ1V3l1eTd2UGtTYTlMdlBwV1hpdlhDRDZwZF9ZR0tvRkZIVFhlVE5EZHJPRWQ1T0pObk91MmFSN1dNZnNRR1cwZ2NqcEVENk41VmFIS2dxNFQ2Yk4zaDd0TU9WV3Z1QzlFRUYybWlyaWFBcXZ4ZEVRSFlSaDFvZks5NFBHTFJNeGpXTTFleWFJSWlPel9HUmVFNDN2elR6WlhIQkFmbGVkS1BZcUQweThvalE",
+          "source": "يلاكورة",
+          "author": "",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "FDA approvals for Teva’s biosimilars to Simponi and Eylea",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHMxQkhIUFpKX3UtMXIwZURoZFFYdVVwOHFuRDBwMFRSaWhHd05FY3hFNzVlSnYtZ3A1TE5CWEMwVnFTb1JXdzFVLTFOa1lSeUIteTQ1TlRjOVBsT196SmlOSE5seklZcFdZTEVrR0x2NTdOU001UG1zQjJMUnltX1JhazY3eDVGUmgwU1pKaW5VcTB4UUE5RlFkampPckNhX0RBbGVxbmk",
+          "source": "The Pharma Letter",
+          "author": "",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva near-term bull and bear case",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35411b64494a35b097faf7ed7afae8&url=https%3A%2F%2Ffinance.yahoo.com%2Fmarkets%2Fstocks%2Farticles%2Fteva-near-term-bull-bear-150649262.html&c=2496272151580285992&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-11-30T07:06:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Gilead Sciences Aktie: Lizenzabkommen bereiten Obeldesivir-Zugang in 127 Ländern vor",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV1FOcThzSzBvRm8xd1VZeURjMkU2N3h2TTQ3V2xlR0hadHhiMjlnMTcxVHdIMzgtaTV1dE1QTGlucEhZNkZBbDhfNDBreFVsa3pCaExsXzFsOWxyVVh3Zmo0RUl0NGtOZU45MmM1VDBfcHQzUW53RzlPcUhXNDI3ekRRYjB6T2c1OTZoRDFCX2t6cnhPOHd4Y1NneVVTemh1YktINFIyRXFyMkdHcGZtREZUTU8tQQ",
+          "source": "Goldesel.de",
+          "author": "",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "رامي صبري: مدرب فاركو السابق رحل لأنه اعتدى على لاعب بالضرب",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yOTBJVjE5T1RPY2VKall4aDZQVnpGUDNpSW9OWERCc19HSzl2d01iS2RzTzFLUllNQ25vdksyTkhhM09xZHpucWdTNUFSMkFo0gHkA0FVX3lxTE45TkFQbENzMll6bkNDaFZNQkJtbUhkR1lBMGNmdmFsM1N1MGVsQjVCa21QZjY4c1p3aU9fUlV6OXhGLWxRZUkwSGthdUw5Z0xZSUZDYzQ1UVM5VVphWjYxMm9FRWRnaW9tYXhWeEFYbkk0dWRaTFplWlVnWXlMM0NDdS1rVHRYd1JHakFWMjJrSmhNMFJLWHl5ZmY2eUdoTVNnVFpNNV9ZOXFLekliMzVGNEE1c1hwNGFGUEN6WEN3YzN3b1Nlck00aFdzOEZkT29wVUJSVk4xSEJhWkhmQkRsV3pDZGN3T3ZBZ1ZlQ29NRjhsQ1djS2VnYmdDZWZ0bHhETGpRdURCRWtVejI3LV9GcDJlLVNMZ0JXQUQyMDg1ZDhkSElKOGJadklHcDlSWWIxSjVVbVZRcjJsSFI4NHAwRGpJc0ExckotOGZJX2s3Z0JmSVBNZVRmNWxMcGVJQ2V0aDRnMnZleHRBaG1ENk5kaTA1NkNuV3B0QW5lMkxHSFRibzYycnR4VnNXbGhKWVFObzJQS2RqUlp5ZE9FV1FJa2JraU85UWp0NHZrMEFreDJFSHBRV0w3OFA5M1NOQVVMZUNoSEdZeHU4bUdsT2o4SGEtcHBuemtidXhtbGtuMTdDSm4",
+          "source": "FilGoal",
+          "author": "",
+          "publishedAt": "2026-10-31T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "بعد ضغوط مؤيدة لفلسطين.. كلية بريطانية تقطع شراكتها مع \"تيفا\" الإسرائيلية",
+          "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxQTkhrcDlKSEtSZGEyRkhneXZhRVlSbHd0VEtMbDhSaXRlNHYzM2xVbVlhSEktbHNfc3JJMHliZDVManMxV1g4ZWw5eWlIWmxmcmowQUlXY2g2bUIyMHdsb0hnWFhXWmN4UVlxeFRrZURzeTh3c3o5YlZwWVFaVDV3dFp2ODBabFo0QV9JYXRkV2JIRHVucjZ5Vmo4WnpBRzlsR1gybXRMMjFsM1E3VlViRzBXN2NnT1IxZDM4Zm5VOUF3UTd6b3hnWjVWcUJ1dGJiZDZqSXFxMmYwcTdLYmRpTEFCcWc3NXFYbnFQZ3BNSnhfTUxTaHctU0lTcS1CeFZVMi1XQVJfMGs4dV9KSENvZTQtaXVBSWhpZ3M4NXVxVXJYblBfTnY2ZmtwYjN6ZzNXeFBDa09rdEVldzhpS3VhcUNvQ0ZiaHVQX25kZFVaandQSXhqNkVqWUdJVjNieUVPQUcxNFNTVDBOMHRTd0dVb2tXTHo5Y0dRaGQ2T2I2X1V4VEVUUkVUeGZpQXlrUGY2elM0anJsN3FjZjVUbFdUdGJKbm1UOFYwc2l2RktWRzhnREctR3ZadUZNUjVFaE14dkJzd1ROaUo0M3NlVVgyazNTY3h3N25uYWdGSmlGRVRUalI0MFRqZERWN2x1c3ZVOFdtMXN4Sk5GWlo0blpDekpzUTl4bDQzQjJsSXJXV0M",
+          "source": "فلسطين أون لاين",
+          "author": "",
+          "publishedAt": "2026-10-04T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "شركتا Samsung Bioepis وTeva توسّعان شراكتهما الإستراتيجية لتطوير ما يصل إلى ستة بدائل حيوية مرشحة محتملة",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXVWhNOEN2NnRpWm5XRVRuZkdpTTM1RkJnUEtNNDdVNzVlSldmWTZxYzgtenVKd0JfTWx5ZzlTdzRTb2gwdWhnakJTM3VJMTljd1BPRW51Y0hlQ0hxVU1KRkVCeHo3Qzg",
+          "source": "Business Wire",
+          "author": "",
+          "publishedAt": "2026-10-01T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Acdima is selling its 10.49% stake in Spimaco, Egypt’s 3C Coding School targets Saudi",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0pjZnU2blVLYUNmazdRcl9CUmhEMUlTTjlELVhxSjRRN043WGJ1RmxlWHFDNXZJMC1WTEFSRFVOZTdxeHNQSm55eDNvSzFGMFJkTHFsSmFEOENxZ1g0R1RZa2JJUXFQYXQ0M1NxN0RORnJCYUx3SGNVSUtlUTZ2YlRsYlN5bUhwaWlMWFY2N0l5aDdwaUhobG1DYWFxMDZ5RVJOLTFjRFA1aTRnLU1SY001cVROa0V5OVl0UjdPRmg",
+          "source": "EnterpriseAM",
+          "author": "",
+          "publishedAt": "2026-09-06T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Rameda’s net income up 10% YoY in H1 2026; revenues hit EGP 2.121B",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkFpMXJUa2Q4WkRsMmZsY1VfVC1ONjhHLVRpejh3QUx4ZC12b2dUOE9Ed2xTODJnZks4SXN2UllPd1lhdmN6T0xINFdqXzF4R3h4TWg1VXh6OXhwUHNmOGdNM1pDRm5ZVW82YmhTNS1nWTZvd1ZvSDVvRGtqaUFPVFozMVc",
+          "source": "آراب فاينانس",
+          "author": "",
+          "publishedAt": "2026-08-16T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Teva’s innovation engine offsets generics slump, leaving one analyst ‘shocked’ by Ajovy’s surge",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1YwejdzVWpMTF8zWEl4Yk4zcEdPaDltOUxxS0FlR0V5eXFfcUtnVmI3MXpBU0hma0s0M1JLZWN6Z1E5aVZLa1EzcGU1Sms3OHVXdTUxTllHdlEzQVhEWFB5MjRQMG56b3d6cGwtZVF1dExlZW1VQ2h2LU5RWENhTDNubVJ0SGpqYkdEeWJFUmtoWG9CVjkwelhKZTdPUmNybVJtVU8xZ2toNW45Z3NsMFkyQmpQcGdfTWhoa0VVVHZnQQ",
+          "source": "Fierce Pharma",
+          "author": "",
+          "publishedAt": "2026-07-29T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "النصر القاهرة ضد فاركو النتيجة المباشرة, المواجهات المباشرة والتشكيلات",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOU93a2ZDS3UxWEFNUGgzdEZNT1BsOTZOeXg4eHYxX0lYWkVickg3UVFfME1uNzIzalhKWTRVTjBLTW9SdE9ULXJSd285anFPNjJuY2RNQl9fRk1uclR2SFprTlpHUm9uWWFRMzNpU2liUnpyMmxTT2VXM3NObVpTdWN6UQ",
+          "source": "Sofascore",
+          "author": "",
+          "publishedAt": "2026-07-23T06:00:58.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "ميجا سبورت ضد فاركو: نتائج مباشرة، تشكيلات ومواجهات سابقة",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmdFWFdoUDhjRFUxN0Qtc0xtVDROSEF0UzBTOVlISEZfRS1qQThSM3BibnNPdHpja1E3RUdJdnpqOW4xTkxYa0hIMWg1OTczNWUzQ256RzNMUThLRllxdGVMZjdZRU1laDZxS0F2eEFfeVVWa3pVUzMtejEyRGsyc3R2LUtTNVhLZVdFdDB4UjFRN2ZwVkV3ZkJuUG96SndL",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2026-07-16T21:22:06.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "فاركو 2 - 1 ميجا سبورت (١٨‏/٠٩): مجريات المباراة، الإحصائيات، والتشكيلات، والمواجهات ، المباشرة، والقنوات الناقلة.",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmdFWFdoUDhjRFUxN0Qtc0xtVDROSEF0UzBTOVlISEZfRS1qQThSM3BibnNPdHpja1E3RUdJdnpqOW4xTkxYa0hIMWg1OTczNWUzQ256RzNMUThLRllxdGVMZjdZRU1laDZxS0F2eEFfeVVWa3pVUzMtejEyRGsyc3R2LUtTNVhLZVdFdDB4UjFRN2ZwVkV3ZkJuUG96SndL",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2026-07-16T21:22:06.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC - Transfers 26/27",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2FuRkRyVW85NDdmTW1vLWJUejNoZ3RyUEJSb3lZM21YbnQ2dndianluYUxnb1dVX1VXbWJQbXdLM1lIVHlvZmFRVTBNTzBUOFdaSkNFWWlZNkJVWVZYbUFaQkRwOUw0WklTQV83QXgyQmIwX1JTaTdXb01VYll1d3pjSQ",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-01-16T10:27:41.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "أقوى قادة الرعاية الصحية في الشرق الأوسط 2025 المؤسسون والمساهمون",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xOTzhSSjlUZ1VfRmsxR3ZScEF3ejNqaXpyekEtU2swenZqSGJsWUhxelNUdGFiOERNamYtRnJTNjI2VFNaZ083Q19uUFRkNnFxNzh4bTNrbjJScmZRUEFVTXdXQUR6eERGWlBpaXlmV1U1Mm5vZUw5ZkhpeGVMUGxYZmxTZktJaE5nVUpKNDBmTjlvZ1Jz",
+          "source": "Forbes Middle East",
+          "author": "",
+          "publishedAt": "2025-10-24T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "نائب رئيس مجلس الإدارة والعضو المنتدب لشركة سبيماكو الدوائية السعودية أولاً لـ CNBC عربية: وقعنا أكثر من 24 اتفاقية مع شركات عالمية من أجل تصنيع أدويتهم في المملكة",
+          "link": "https://news.google.com/rss/articles/CBMijglBVV95cUxQSkVMekVENnZiNGVOYUxGal9aaGprbUN0Q2J1Mm4xdi05TklXWGlub1ZyRXJXMlJBaVdpeVdIYmMwUkNGTkNBcEVyN19qREFSZHF0N3IzeHlBQm5TS3Vwc2tlalVWX2lybWNyNlM4YnhadjRIcHpyX2dCMTZXRUxxQ0JjYlpKVDBPRTVpMXJiWFlqZ1RlS0YyaW9Ddjd1eldjaWNwNVRrMWNBMWNRRGYtR3EtS0t0a0ZUaXk3cWVCaUZRYkFuSWNYOTQ3MXNwSnpFbUVxSUE2cjhLUlBacV9fTDNub09NRDFOMTdYbHRCUDMyaUlwSDRicTc0MS1TUUprV3d4SjNsMlNpUFNjQWtzMV8yZ2hJbW9CZFJhWnp4X3ZpUUduZ1g4Ql81dUJlRHg5Tk5MS2pYTXZ3cU5xLW5yOWxpdVQtZUFkcS1qQjRCOE1XSERMWjFzNm95VGpDNHFZZXppazJubEdXeW85dzNuYTd0OGdpMGQ4N0VTSlRobmN3Z3FBTjhzdWFaOWFPWTBNb25sVEtFbGJWb0JUWno4WUotQ2owM2FTS3JBQ2N3Rkd2b3BlSU9LWGtsTlkySk1JRmg5WUF3b2FtSUhjVGFodXBSdFhVYlNFSmpwS0dCUVRDUGNDRUZSc0c0Z0ZkWVhDdXFBWm1aRGxWWi1TYmFya1BxMVc5SWlRVFJNaWE5SWY4Mlh5UlppaWhnYlJXSmkxVmRVc2xPeVJVZmsxN2l3bWluVDI5cEc0blV2ekRBUjltbHZMckFJbUJvUDctOV9HbVhWMmVubFJSRjhsTm10NGJweUI5dWV2TEMzZnBrd01jQU1yejd1OHYxY05pQ1l6a0xCcVlsMXQtalY0Z1Z3aFpJeHVaY0NKQmlWZ19SY3ByWUZxWHB0VFhuSHRjY2lTa05ndDh5RDktZEthU0lYQ18yZlBVUzJCMGxoekwzNFNaSHR4U3k5b0FSVUFYc25TcWJ0TTJ5VzVVQ2xmZkt3azljZWJ2dWMzSy0tX3NNQjh4ekN4MG9zRTBRaTJaR2RvY2pDaFhzZ2JpOGpnc2k0Mm9MYmpGX1JGZDdaZTZaSnJLeTd5bUZHVVZKOWF4OVdITFR0R2ZtWGM2eXU3SFVwTXNvVzhSdmdYejFDQXQ0cE42Y0NJYXBZcWwwZG9TRk1sWENCZ0pSbHMwa1Fiank3WUVDcXN3ZXN0U0hyRERpRV9fWl9XTFNaWTBiSlc4UnlBWlJGUFZ1VG95clBPNkFrMm83YjVjVE1TRWZ3eThOc2tLSC1VbmRsN0plRnlNTF8zR2RxZ1hxOHhNN3hWdGIyWGZvLWJhbXpSQlgyVWdkT3hsVDZPc3FCY2stdHlMVHU4YjhzQUt0TFB4UGo1ZmhLZW11VXBQNnk1YnNoMWNYQUdrMXd4S0w1YWJ4Yjk1X003VjlJdEY4bGN2ZUdEZ0Y2MDROVGpBRFZLTnRUb3JsRGxfek9Vek9NakxkTzlQUkJ1NnM2UTF2WHNmUnBJb25qb2FPVXotRUdFclJDRTFEaW5MUTAzVlRiMk1iSFdxUQ",
+          "source": "CNBC عربية",
+          "author": "",
+          "publishedAt": "2025-09-07T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "الأهلي يصعق فاركو برباعية في الدوري ويحقق انتصاره الأول مع ريبيرو.. صور",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQY1Z0V09pc3ZXSy05LWFabnRlNUJMZDdKZ2s5dVNSN3RjQlljUnVOc1NQRGJ2cW9IRmlSdGZJX2FJc1U4TUJ2ZGtJamlHVTVvLWpJbk9NZHVkWTN4N1FBbThZd0d2RE9qWGVpZmg3bTlVY1N2SVQ3QkE3ZEdOYVZYb3ZycExXaUpZZl9vYkZueUxTVUIyY3E0cUdIZ1lmZGY2TVNyWnBsUFFYX196aHNwSGtCUGhWTnFVUVJ3SzlnWVAxWm1iOV9UR3U5alktNHI4T1VvWjJjYlluY1JraFRPRl8yS0JmYm41WEtmMDBObVpnSjdBQUZpUkMzcmJCS08zOVdydDdBaFBSMThpQ1NqRG5LVFhFNmVBWS1TaHR5SUloVTc1eE56M1oxLXNLVEREVlhlRndKSGdvSkIwYnJsUXVUNVJkcGdMdW1KUG9wYWtCc1dvZVBKd2xrRlJrNVpUREJVOGdRWkgxMnpTaTlpTXpmZ0g4RUNuZDVOcnRxYlBZV2FLTGN5UGwxaXI3VFkwVnk1SWZXNWdzSFJMcVdKY0RqV1E1QWxPZ3dMb2dheFdjNmhSMHpsLXdvZEZneVZUU3NvSnlNZmlDa3Z4WmtiTG41eEQtX0NxcG9LQkJBLUgxZ2UtUGEteTBLSDktQdIB6ANBVV95cUxOLXRWdHFQZ1hsT3ZMVWIwdGZRbE5HX2pfeFhyLWVOblFBN3cwNWJWeVR4d0RfczRnMDNDMGVZMkZBaXJGVGZOYlRWZG8tNXR2VEl1bE9YYzlIUFYxeklDNTdHQkxpOHNCUVdCUmxjQnhpTmFxM1hzV3oyQUxoV0JiZTAxSnJQSDNiWlhyOFRsSjZkRDduemh4S19BMU02eGVxNjczN185X3c2QmNOZ3l0bnI2QUZWd2FIRDZ4dkhYVTlQSkdZYmhaV3FUbU5ERS1KbTJ1cllSWGtQOWF3X3ZDQmFtVXkwQmxqTUNjWGtEN0RHb2lTN1pNOHZtQ0puUDJaV0lqYWN1djhEQTRPN3lXUGxtRWo4VkR3OXIxNS0yVEpBMW9DU3pnZWsyS3RVLWJaSTRuQnhSbEUzN0tSVUNXRmUzdGtiYVpQaWFwbExmTlR1R20wZjJCYkE5a1JRRy1oSHNxNUswZkdFZ21aMnBLcVNrX2NTdEZFSU9aNDZ0TTJRb3VYSGJLdV9QTXZCMkpCZXU2UzZENmVlSC1vM0ZhdVhFem1FWGJNX2FpYXMzQ3hWOUM3MHdhN0h5aFFSSXFQckF1c1c2WVNDOVlCOUVXZHpjZUFQS1BxX05FSEJ4ZVVEWnV2YXA1MQ",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-08-15T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "الأهلي يعود لسكة الانتصارات برباعية رائعة فى شباك فاركو.. الأحمر يحقق انتصاره الرسمى الأول مع ريبيرو.. زيزو يسجل ثنائية ويحصد جائزة رجل المباراة.. أبناء التتش يحتلون وصافة الدورى.. وجراديشار يعود لتسجيل الأهداف",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQdktjN1o4LUhsSl92XzZfUFVjNGEwbjYwMXl5ODN2TlBwaFkwSWNLeUhBbzBYc3I2U3pKR3RwaXpiZkVJQThsbVBEOUYzOE5fbF9WVlk2c0pzUlh3czRlVGhzUzN0MEM3clUtbE44YzBfNXhzOXd0X2FHYlhMb3ZXTW5sT2JSRkE5UlNZVkFDQUpwVGhwTXc0TlFZWW96OWt6dHlmVkU5bnJFd2JPU3BOdHlacGJZQWViel9wa1VyN3hkNmhESG5jSDV1WjZ5QjdIMWtvZkNXdkt6WHlyaWN4aHdiMFVXYmdsSldsZHE2aVFNOE94NWRDMnJSOFhuamFHMS1GTHRHTE9NZVlmSlZtYkxjUXdKM01NVVNRS1k5cmlLb0Y0Y3o2Umtqdm5MLTFJd1lTTUlkem5fRFZtWVRsYTF3dHNUdTV0UTF6Z29lbGJIdWtnZ0dfMHRUVEx1ZXJUSHFPS1ZIX1VfYnR4dE03WG1xRmhiY1FUWkRSUjR3d05ua1R4N19MRU5naGFQVkNCekRQeUVuQWxsVHQ2TG5UUG5HTDNRbkwybGc4V3NodEhHRVlXZFJvSjlOM1JXOGpOblVBNWJLblFXN01zcHM1aGZWMDdjeXZOVnRWYnZlYzlCWW1tLUZORnJIVzNRakI2SG1yMkNzZHd5NjBoUVl1OGpoODRKNHlXdHdkM0dB0gGIBEFVX3lxTFBfZk94clE3TTRmVkVUYXpvaHEtamd4SzlmVmRxQXEwM3FReFM4ZWxpOWxXMXRURThCNmlxTGtQb2RpQTVlbEltMTBCeGd3c1p4X3JfMk83MHlRbXdmVmtBTC1xR1NnWHBTbVA2VDBjRjBENkVCU2IzYThXYkhNazI3TVJKNWlrcW5WX3BZd25ESEppQUpaMFRwWlgzWVNRWUMyUHhjNU1JNzNOY0s0VU1PTW1GYTN5Q0pFRERGcldoeXJZOWd1QmdCLXZtWk51ZEU0N21qQWMwd2ZoNExkaEcxYnktd3VSYTFYaS1XTWpfSFgtbEhsS2lINTltd0k5QVZqUnV0cDhEOVN0eF93b1ZVQ0s5eEplY0ctdmFhbjNJT25hd0RlQlFhbUlXSU1TMUdWRk9FZ0tyTWhKemF0V1RsbFZpYWxFY0tudG82OHp3Y1M4aTFEN05nOGNrQlE2TDc5MklQaVdQSVZjb28xaEoyZUdpNGd3UVRfdXRYYThneWlLZEdmVFNaMjBYSE9oeVFaWmxwVFNDaF82Vmt6TWNPRXBqNExyVkNtRGh4enZoZC1mSURwZjZ4WU1HTElLd1hSbTFWZGNScEJFVm93M3BKRFB3OGYycnRRdDZlSmo4VnRFUm8zQ1pUdjdSX3hHZGNWYW54QzZweXZGMHlNbWM3MERNX0FrQkI",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-08-15T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "“راميدا”: إضافة لمحفظة أدوية الأمراض المزمنة والانفتاح على السوق بقيمة 1.3 مليار جنيه",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3533bf7bbb4ff1986496b245bf62b8&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25A5%25D8%25B6%25D8%25A7%25D9%2581%25D8%25A9-%25D9%2584%25D9%2585%25D8%25AD%25D9%2581%25D8%25B8%25D8%25A9-%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B2%25D9%2585%25D9%2586%25D8%25A9-%25D9%2588%25D8%25A7%25D9%2584%25D8%25A7%25D9%2586%25D9%2581%25D8%25AA%25D8%25A7%25D8%25AD-%25D8%25B9%25D9%2584%25D9%2589-%25D8%25A7%25D9%2584%25D8%25B3%25D9%2588%25D9%2582-%25D8%25A8%25D9%2582%25D9%258A%25D9%2585%25D8%25A9-13-%25D9%2585%25D9%2584%25D9%258A%25D8%25A7%25D8%25B1-%25D8%25AC%25D9%2586%25D9%258A%25D9%2587%2Far-AA1I8m8I&c=9911642536768933940&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2025-07-07T08:31:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "博腾生物与EVA制药签署谅解备忘录以扩大中东和非洲地区CAR-T 细胞疗法的可及性",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SM0RUSEF0Z3BCdmlXRUdtQVhKNVVpY1puSzBTRFktcUdSZFV6ME4zZXk2WXA5bHJDTnlkWHVRaDF1Um9RWnRXcHUwYVNpTFB2ZUNQcWMxdw",
+          "source": "美通社",
+          "author": "",
+          "publishedAt": "2025-06-26T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "وسام أبو علي يسجل \"سوبر هاتريك\" للأهلي في شباك فاركو من صناعة معلول",
+          "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQallnQXN5US1SQWdqNWY1UDBDdHlzeUlPVVpOY0U3a3FLWjFkd1E0QW4zSGJEVjEwcnZVLTRYV3JoUHVPN2NGMDd3cjQxcl93X3hSMGpiMHk3blk0NV84MUt0ZU9JVlFhc09GbXpvcmhHRnNjc2JrZGRhMU9TSDN1WnMwX2FpdlUxbTBRaXNUbXVBc2ZaVWxvbGdaM0N0VWZUeVlKT1Bsb1doRWhOSUdkb3A4Z3dReDZXdDVBVXlxTTVfVXk1UkNVQ0x1REpvR1hTdkhQMWtBRG5yZGZmOXZzNnNqamU0ZHNlcmVlTUtCOTRMSjkwUUpaU3ZzQkJvM0hlOHZVVi1CX2ZiREN6WDVTQzdHRHRwODZqRmpaN2wyU1lkSmhNZFZxUktoVTFUeUdiSzZnZk50c21iRFFhSmhtYnZzQUEzQmRzZVY2NGpzbFEteWY3RDNWZlpkek40YlYySFo3YmdoSUZOUXEySHV4M0JoZUJZejE3WDRMXzdNYTVUcFhIUGxvOUVFcmVpVU03OGZiZGdWWWdrdnlpX3ZxMVdjdEZrSko2ZjNTSnZ30gGoA0FVX3lxTE1LR3Y3VXRoVHpKLXNWLXpPai1LeWZiaExHc1cwUnpLLUotNWJsYWM0X19qejVaX2ZpQXg5WGNIOWVIZ3BqYlBhcUJHWVNHSTdTeHlmVWVYUC1HM2ZNS2IzSDFLamNxYjFMN1liODZRODd5dFlkcW15RllrTmNONHRieE1sM3E4aWI1Q3JDOXE4RzhOakloaVhmUHhTb0NSOERrQ0E1Ym9TMEVwNnVKY2ZtU3lGMDdmcllrYWcxMjZ6NmZtUVoyRWNGOWhMSDh0aUJ0cTVsQXFUV2dLTnY4R3VENXRhaDk5US1hc1dyNFBHTmM0RXZoemZ1ZTZWYW13Tzdod3lQX2NpNElDMXhDemxnS1RWNlBoWmVmNHBhNTZTYjA4aDEwaUIyb0prTy1YZDk1enB0a2ktVGIxcFNqV1pHTEg1blJIbE9IM0lQbVdkZncxaXFYcjllZHUwNENqeml3Mzd5ZzFSYjFyZXEzUjgzMmRLaDNxaWVBaDJQcmJhOWREUXBIUFF6RW1ZakNrdXRPZ0UzTEtRSUJFS2J1QjVRNDU3RXc4MTU",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-05-28T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "埃及EVA Pharma公司全球供应链总监Dr.Michael一行来天方药业拜访洽谈-天方药业有限公司_制剂产品_原料药",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5reXNBQ3o3enFHS3F4SjF6Nl9XalVEeHVSQXhicldKWHQ4b09sYlpLQW4yYnN6NUdzTHFMOVg4blg2WU1sLXJLVHVlUXRSNl9uMFFJWQ",
+          "source": "金股讯",
+          "author": "",
+          "publishedAt": "2025-04-09T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "SPIMACO appoints Khalid Al-Gwaiz as Chairman, Ahmed Aljedai as Vice Chairman",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iWGFZaXVJLWdHTVBWcUpBWTJJSXQ1dUlJYWpCVXFmTTZ1bVo4UkNlQ3hUaE55TW1wS1UyaC1rNFFtTGx1VVh5VWlwajZzaW93QXFpandUQy0zNktMd3dZNkdjNTlTVURZbWc",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2025-04-08T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "فاركو يتقدم على الأهلي بلدغة \"المترجي\" في أول 30 دقيقة.. فيديو",
+          "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPS0NUcG81blZiZTJ3ZVdtZ19fV0hycWxVZXhEc0hObUFEbnYtOW4tRy1wdF90UGQxa2gyZHZfMHV4SVktMFZ1QkhvdlNETTJzUjRqMDVaZUpuR1QxeW1CMkRUUGhlTmVJUnM3dDBUYlp1WmFlVGRBQUtxMEJBZ3ZZb1N0ZVRERDYtOWtxcl9YWGxoejdzYW1Cb3d3ZnVLTmdYUkhTY2sxcGhzNmM4QVFQcVFINWJNZWVYazFtMlVpb19ITk5Uc1B1VEVxcUxhYmhrMk5wcUM4blNPZ2dPRDJEVHVMQlVQNzRwWDZ5T25yTkVUSTNhbEptX0trQWVnM3pQZWJhTnJhTnR4UmF5YzctX05oVTh5SnN6bjRnVXluWjlaemx3RldCdmZmWk1UOUFOZHZPcGUxQk5MQVlndHNKUUgzUGE4YzhEc1EteGJhckxyZlI4ZXlnR3BTbjlfVzc4M3dwSkFxMmYyVloxZkNZR1NPaWpPYldsTkE2b0diYWk5NUtXa3ZYQjRzSlREczhzMjJ4eEJUTE9RM0FjSldFOE9QSEVaMGxmVmhENXZ2dWbSAasDQVVfeXFMT1poX0ZiNmJvRGNHZGN2cVh1T1NHOEhGcUt0bWZURDNPSlpoQk8xcGJyYnQ5RmVmWjBtdFFKLWNMeTJHN3NPZnZKcmIyRjVpenBGM2p6YVBkYm1YQUNpSUVvYy0xV1lfT2JZc0NxczhJY0p5WVl6WW5ndTZQLTZHQTFoMkRFRlNrSkdNcERodWhmU05TbUU5VEMwYWZTRlBrWFV3aXBQd3ZyVXByd1Z4Qk54eS0zc3c4bVZtZll3b1ZHcHl2Rlhfck5RSWROWXNfa0NrNXVhVkdpMGs4OTVfamxFcE1MdXdNUFBWVlFaSWdzckUwRzVYZlBKdUI1bFpCSE1SQmZrZE5SVGkwR2sybnVuRGlpbUJmbTlXRjRxcDhOa3ZpR2ItWFlUOTJacnlmaEt4RVB4NDFxRElmRklmR0RyTUg1cW4wM0xPSjZLeERKa3M3Yms1ejVfTUE5ckcyWjRtWTA0RnFrNEdrMTQ5bVNXaU1lX1BUWHVQWHFrUE1LQ1ktODhRZXhXcUprX29tb2FoOUVSak9wNTk2eUlHZVZsSHk5NEJlNXdMdw",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-01-22T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Gennecs Invests in the Future: GennVax to Enhance Vaccine Availability in Egypt",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ZGlLdWJvZnpfck1tQTNrY1MxcFR1RE5ybVoxNVpuNVliZnVpQkl0RzhWN1RySU95bXcteGNta1BFY3kxYThuZzJ6TXduRnVmb1p3",
+          "source": "آراب فاينانس",
+          "author": "",
+          "publishedAt": "2024-11-26T08:00:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "أميركا تغرّم شركة أدوية إسرائيلية بنصف مليار دولار بسبب الاحتيال",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPZDgtcHpSZy0zb1h6LVhPQW9sZ1lrV0gwVTNYUXItV2ZvdDFZUE1SbENyZzFDYnJHbTRhcXF2VVdBQ1k2bHY2RmE4Tkd6YUdXWGoya1BISmlzaWVXZ1hRajZvSHJ3azNPUHdNUzNwN0Vla0Y0Y1lFZmgwVFRXYkVzVXpqWWYyNW9vUXdXNF9tZHN1b0JndWx6V1NERkllMU8yVVJWUDQ0WlVFd0djdEFPMzdoWklSY2hEVE1sWjd0akdzeDFYdjhKVHhEaVg4Z3h4RGFFNjV5aktPRmhzUkdNRGxYVlBjdEp5Yk1PSUJGYkxyZy1yVHdHWTgtY2t5NFBQUnc3bVUtSTgydHExR1kyRU5KVVhWakhzOXFZTnFHajBKdGt2NEFJQUdMQXh5UW5Ed0ZnY3BMSldpTnBUSjRURkVEZ1VwQlFabzFBSGp6aUk4TjhGR0RSemROQXFWMm9mSThnTFBrb0lNVWE2Zno4TmNsLU5vWFkzTzlVQkZPaG1RV0EwdHZEMGV2OUQ0NC1PbHhpRmJwTnVheFV0UVI3S0VBNWROTUJNUERXcy1TRXFXTjBVX1B1SzE1VXRYY09PNXRhM0JGeENkZkt4aEltckpialg1UlJtMzFfVGtOTk4tdmxWS2x6NHlGSDFTb3RxMkwwNmt5RWF3eXZhYUt6YTFabThqVE9HRGVJbWd30gGTBEFVX3lxTE4xM0VidmNPaWhsMXB6ZXVfc3JENDY3c3E5bno0ek1HczhNSDRJT3B5M0sxZHRDWEMxdmliRUZBWkRMVld6ZUoxU0ljYm91YnpGUFViLU1ZWE4tbWVRaDFIdUZER3d0NzhPelhZUGxSTEx4Q0ZBb1RBRUItUllvVHUyN0c3YTJpdmVXelBVZ3BlR0Njb0tpSUFfUVliUU9MdERKTVUycXlvSy1xakxuVHdSdjlOakNWODNXY2FrN2VKeDR4X2pEQUIzZDZRLXNxNVFuSkNqMXNDS1I4RXREQWc4TWtPZml6Qkh4SlFCVG9YeFZVeFgxSW55R2t1Tm14a2toMmpxdkVzVUgtWVE3MjVqVkJ6NGVheUZOU1hMZkRzZlQzY05jUzlfRWFGQ1ExTks0TlI2UXN6R1JpZ2puTXFxYjk4TTRubmF2bGpIeFlEYmcxMWdtdV9VUWQ5UVVHczM5Z1FuM0xhZmhoTDVRdG5icVpOSVZ6LWUzeXJtTTFXQ0E3LUtsMkxvaUI1QzE2dEl4enIyVjhMMmpoX0pES0YzZUMzX0hqM21WRnozdkFvdmNOY29XaXV2bWJpb285UEdPYTV0WVZtU3hlTjhBQ0pUM0FmeFNWak51cjlGV0pvTGZ3RFhyUjYwT3J3cUhuXzZ6cFBac05hX1FDLW1TdlIzaUFHVmFSTThiS1Mxc3pjMmFObw",
+          "source": "العربي الجديد",
+          "author": "",
+          "publishedAt": "2024-10-14T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "«الصحة» تسحب مستحضرات «بروتون» لعلاج حموضة المعدة وارتجاع المريء",
+          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNZHBGaUZWUHdpd1dNd2J3dkwyRlZjbl9UWWNJUWJXa0pJRWFGS2JXVVdTTVdEWUlhMG9UQ0JnOFNfekpOMVRhVHdab3pzendKOEJsOUIyZWhKSm00ck5aRXl5eGdnMEhrandPUUQ3MUl4bzJjZExGVVpWck1ZWTUtY25lb2dnVTlCbUVPbl9BMEV0QVdUX2wzZ3NqTVNraXBwOVZoM2VPQ1pLeVFrY0tPbUItT2dXYVc5NTJ4MjkyTnZ4ZjlkOURZWWpUNERDcDZqeEVNWHNZZXNsY1FsZXNWMWl5SGxyc3JfZ2EyTGtrQWFQV2FxU25Vb3Jta0xkek5KZWdacnRLd2ROM3ZpemIwY05Dd3NFQVlpLTh5OW5oaHZId2pzZEZGVjV0SlpfRG1LdlJqazg1UmZXV3Q0aHN1Mkl6RGp1dnJVSkQzbkVmTTlwYW1KZUdmcVMyRG84WGxpNWFtVktsY01tSlJVc1luNDUydFc1cjhRQnNCWWQ3TW1vTXdOOEVfUU02RzF0b1NpanhVR1FicV9NQXZpOUFoTTlieFluSEp0U0lqVHdQYjVlX0lrVkZaX2FBc0NmTGkzUHF1ZlZqU0JaSmtIZ0p0dkNON0cwU0F3Z0tYeWJjbDJPNVZfS29MandGYW50ZHE0SDdPN0Nn",
+          "source": "جريدة القبس",
+          "author": "",
+          "publishedAt": "2024-07-26T19:35:07.000Z",
+          "entity": "Spimaco"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798580358242",
       "createdAt": "2026-12-29T21:39:18.242Z",
