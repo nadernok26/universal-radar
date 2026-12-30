@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T18:39:49.951Z",
-  "total": 1159,
+  "updatedAt": "2026-12-30T19:44:22.320Z",
+  "total": 1160,
   "items": [
     {
       "id": "m_bWVyY2ssIGxpbGx5LCB0ZXZhIGFuZCB1bml0ZWQgdGhl",
@@ -39,6 +39,24 @@
         "teva"
       ],
       "collectedAt": "2026-12-30T17:36:27.903Z"
+    },
+    {
+      "id": "m_2YbYqtin2KbYrCDYp9mE2KzZiNmE2YcgMTkg2YXZhiDY",
+      "title": "نتائج الجولة 19 من دوري المحترفين.. مسار يحافظ على الصدارة",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmdVVnbzBMUXJ4enVwT2lMRXFyaUZYRHBBMFcxR3hZaHA0aVpfbmFnZEkwQ2hoMHdnVEx2b3kwaW1TZUowRDAzS1RPQ1E",
+      "source": "جريدة النهار المصرية",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T15:33:58.000Z",
+      "summary": "نتائج الجولة 19 من دوري المحترفين.. مسار يحافظ على الصدارة  جريدة النهار المصرية",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-30T19:44:21.987Z"
     },
     {
       "id": "m_2KfZhNin2LPZhdin2LnZidmE2Ykg2YnYs9mC2Lcg2KjY",
