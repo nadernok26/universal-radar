@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T08:51:23.462Z",
-  "total": 1130,
+  "updatedAt": "2026-12-30T09:43:36.485Z",
+  "total": 1131,
   "items": [
     {
       "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
@@ -741,6 +741,24 @@
       "reach": 4,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YHYp9ix2YPZiCDZidi52YjYryDYp9mF2KfZhSDYp9mE",
+      "title": "فاركو يعود أمام السكة الحديد.. والمنصورة يتخطى ميجا في دوري المحترفين",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPSFRfVTlzVkF5ek1XUFBRN1psOVlrUnZuU0lJSGJybVRsRDlJY1ZVYXlvVGVHRkljbTFMdGJyc283SzBpblhxUjdHVnJsTjl0eElIUVVQRENSTURsNENkemhDVWdGaXctbnBuNVFDRUpZNGNQNmxlbzItRlFwUDJQQ2NSSXJ5U0xFZTdXaDVJOUtVM0taUTZrNVhPYWJtLXUtTV9sSE1ocWZRSWFydGlWTTR5c0l5eUc3emd2WU8wSFliX3h3N3JRSFctTVZCanZ6cDVRUTZqcUFKRWFsYnhxemF4dkFlMkMydHF5TUd1bV9EV1ZPSzdFQ3RsaGQ5VnZLY21JbktPNGwtNlNCOTFITWJSOUFrNFpQRGVDbjJaYzMzcjVhMnpWTXVaTVNUYkgteXpRZ0hFSXZVNkxSU2dmdmN3b2xuc0F2VE5iQi1Vd3JCMUdyN25rVHFoSE92SHgza0IxdmJEcGpoZkhNSXNCY3djV1loOXVLMWNZR2VHb2FUQQ",
+      "source": "الأخبار المسائى",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-25T18:09:10.000Z",
+      "summary": "فاركو يعود أمام السكة الحديد.. والمنصورة يتخطى ميجا في دوري المحترفين  الأخبار المسائى",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T09:43:33.570Z"
     },
     {
       "id": "m_2KfZhNi02YjYp9mD2YnYtCDZiNin2YTZhdmG2LXZiNix",
