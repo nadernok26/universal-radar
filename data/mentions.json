@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T07:59:25.174Z",
-  "total": 1129,
+  "updatedAt": "2026-12-30T08:51:23.462Z",
+  "total": 1130,
   "items": [
     {
       "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
@@ -11971,6 +11971,26 @@
         "Product & launches",
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2KfZgtmI2Ykg2YLYp9iv2Ycg2KfZhNix2LnYp9mJ2Ycg",
+      "title": "أقوى قادة الرعاية الصحية في الشرق الأوسط 2025 المؤسسون والمساهمون",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2xOTzhSSjlUZ1VfRmsxR3ZScEF3ejNqaXpyekEtU2swenZqSGJsWUhxelNUdGFiOERNamYtRnJTNjI2VFNaZ083Q19uUFRkNnFxNzh4bTNrbjJScmZRUEFVTXdXQUR6eERGWlBpaXlmV1U1Mm5vZUw5ZkhpeGVMUGxYZmxTZktJaE5nVUpKNDBmTjlvZ1Jz",
+      "source": "Forbes Middle East",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-10-24T07:00:00.000Z",
+      "summary": "أقوى قادة الرعاية الصحية في الشرق الأوسط 2025 المؤسسون والمساهمون  Forbes Middle East",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "CSR & community"
+      ],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-30T08:50:47.260Z"
     },
     {
       "id": "m_2YXYrdmF2K8g2KfZhNi02YnYqNmJINmJ2K3YtdivINis",
