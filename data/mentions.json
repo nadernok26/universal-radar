@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T15:41:12.910Z",
-  "total": 1147,
+  "updatedAt": "2026-12-30T16:39:30.549Z",
+  "total": 1150,
   "items": [
     {
       "id": "m_2KfZhNin2LPZhdin2LnZidmE2Ykg2YnYs9mC2Lcg2KjY",
@@ -93,6 +93,24 @@
         "pharco"
       ],
       "collectedAt": "2026-12-30T10:40:07.930Z"
+    },
+    {
+      "id": "m_2YnYrdiq2YHZhCDYp9mE2YXYudis2KjZiNmGINio2LnZ",
+      "title": "يحتفل المعجبون بعيد ميلاد تيفا لوكهارت من فاينل فانتسي 7 - X",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41aERrajFQZ181YU0yR29abjBfU1RVQ3I3aWNGeC1mbUNMa3B6bmJWX3QyXzdKQjFkY19acW9ua1cwYUNfRnA1aFUwV1lSN2FSTTc3Tlp5OUxSZnVESVBmMVBRV3R3dUQ2",
+      "source": "X",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-30T04:15:45.000Z",
+      "summary": "يحتفل المعجبون بعيد ميلاد تيفا لوكهارت من فاينل فانتسي 7  X",
+      "sentiment": "neutral",
+      "reach": 3,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-30T16:39:28.239Z"
     },
     {
       "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
@@ -13207,6 +13225,26 @@
       ]
     },
     {
+      "id": "m_4oCc2LHYp9mF2YnYr9in4oCdOiDYp9i22KfZgdmHINmE",
+      "title": "“راميدا”: إضافة لمحفظة أدوية الأمراض المزمنة والانفتاح على السوق بقيمة 1.3 مليار جنيه",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3533bf7bbb4ff1986496b245bf62b8&url=https%3A%2F%2Fwww.msn.com%2Far-ae%2Fmoney%2Fnews%2F%25D8%25B1%25D8%25A7%25D9%2585%25D9%258A%25D8%25AF%25D8%25A7-%25D8%25A5%25D8%25B6%25D8%25A7%25D9%2581%25D8%25A9-%25D9%2584%25D9%2585%25D8%25AD%25D9%2581%25D8%25B8%25D8%25A9-%25D8%25A3%25D8%25AF%25D9%2588%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A3%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B2%25D9%2585%25D9%2586%25D8%25A9-%25D9%2588%25D8%25A7%25D9%2584%25D8%25A7%25D9%2586%25D9%2581%25D8%25AA%25D8%25A7%25D8%25AD-%25D8%25B9%25D9%2584%25D9%2589-%25D8%25A7%25D9%2584%25D8%25B3%25D9%2588%25D9%2582-%25D8%25A8%25D9%2582%25D9%258A%25D9%2585%25D8%25A9-13-%25D9%2585%25D9%2584%25D9%258A%25D8%25A7%25D8%25B1-%25D8%25AC%25D9%2586%25D9%258A%25D9%2587%2Far-AA1I8m8I&c=9911642536768933940&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2025-07-07T08:31:00.000Z",
+      "summary": "كشفت شركة العاشر من رمضان للصناعات الدوائية – راميدا – عن استحواذها على مجموعة من المنتجات التي تركز على معالجة الحالات المرضية في الجهاز ...",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-30T16:39:28.159Z"
+    },
+    {
       "id": "m_2KfZhNiq2YLYr9mJ2YUg2K7ZhNin2YQg2KfZidin2YUu",
       "title": "التقديم خلال أيام.. مدرسة إيفا فارما الدولية للتكنولوجيا التطبيقية 2025- 2026 ضمن بدائل الثانوية العامة",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBVWRTMzZXdzZpVk9pU0pvNXVJZUtFcHhjcjY3Q0tLM1M3VnBkTVJkdkVfaTVhNDFFTzZvOEU3b294R19zM1hKTkx6SEFfMmVKSmlqdlE1V0tXYURMYlJz",
@@ -20897,6 +20935,26 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-30T01:53:51.988Z"
+    },
+    {
+      "id": "m_cmFtZWRhIHRhcmdldHMgc3RvY2sgbWFya2V0IGRlYnV0",
+      "title": "Rameda targets stock market debut in 4Q 2019",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3533bf1ff94532b634574c0d1f9b9a&url=https%3A%2F%2Fwww.dailynewsegypt.com%2F2019%2F10%2F31%2Frameda-targets-stock-market-debut-in-4q-2019%2F&c=13540170760477163483&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2019-10-30T17:16:00.000Z",
+      "summary": "Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) intends to proceed with an initial public offering (IPO) and apply for admission of its ordinary shares to listing and ...",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "rameda"
+      ],
+      "collectedAt": "2026-12-30T16:39:28.214Z"
     },
     {
       "id": "m_2KfZhNmG2LjYsSDZgdmJINiq2YbZhdmJ2Ycg2KfZhNiq",
