@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T01:53:56.096Z",
-  "total": 1113,
+  "updatedAt": "2026-12-30T02:43:47.397Z",
+  "total": 1118,
   "items": [
+    {
+      "id": "m_2YXZiNi52K8g2YjYqtmB2KfYtdmJ2YQg2YXYqNin2LHY",
+      "title": "موعد وتفاصيل مباراة فاركو ولا فينا في الدوري المصري القسم الثاني",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HQnFuUFgxS1dBbW5ueWt6U01rdWtZcHQzNEE3dTVWZ1J0cm1CY3JnelpsWnNVcFVleVNlLTdia1BYVkFMdE44UEVoeTNVMndpRGZHZlhIc25Ka0Z3NnJrLVdTWmk",
+      "source": "صدى الأمة",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T01:29:00.000Z",
+      "summary": "موعد وتفاصيل مباراة فاركو ولا فينا في الدوري المصري القسم الثاني  صدى الأمة",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T02:43:47.363Z"
+    },
     {
       "id": "m_2YXYqNin2LHYp9mHINmB2KfYsdmD2Ygg2LbYryDZhNin",
       "title": "مباراة فاركو ضد لا فيينا : اهداف المباراة مع تشكيلة الفريقين والنتائج : مباشر على Winwin",
@@ -39,6 +57,24 @@
         "فاركو"
       ],
       "collectedAt": "2026-12-29T17:38:17.018Z"
+    },
+    {
+      "id": "m_2YjZhNmJ2K8g2KfZhNiq2KfZidioINmJ2K3ZgdiyINmE",
+      "title": "وليد التايب يحفز لاعبي لافيينا بمأدبة غداء قبل مواجهة فاركو",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xb2ZPb2gzWUVxUHVZeHZMcDMzbXRqUEtiX1BFTDZIWjBsWnE0X1RWNWIwZ2VBbWk5TmFTbXYtb0x4UW45",
+      "source": "https://www.youlyou.com/",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-29T15:08:52.000Z",
+      "summary": "وليد التايب يحفز لاعبي لافيينا بمأدبة غداء قبل مواجهة فاركو  https://www.youlyou.com/",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T02:43:47.362Z"
     },
     {
       "id": "m_2YXYrNmE2LMg2YTYp9mB2YnZidmG2Kcg2YnYr9i52YUg",
@@ -7252,6 +7288,24 @@
       "themes": []
     },
     {
+      "id": "m_YWNkaW1hIGlzIHNlbGxpbmcgaXRzIDEwLjQ5JSBzdGFr",
+      "title": "Acdima is selling its 10.49% stake in Spimaco, Egypt’s 3C Coding School targets Saudi",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0pjZnU2blVLYUNmazdRcl9CUmhEMUlTTjlELVhxSjRRN043WGJ1RmxlWHFDNXZJMC1WTEFSRFVOZTdxeHNQSm55eDNvSzFGMFJkTHFsSmFEOENxZ1g0R1RZa2JJUXFQYXQ0M1NxN0RORnJCYUx3SGNVSUtlUTZ2YlRsYlN5bUhwaWlMWFY2N0l5aDdwaUhobG1DYWFxMDZ5RVJOLTFjRFA1aTRnLU1SY001cVROa0V5OVl0UjdPRmg",
+      "source": "EnterpriseAM",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-09-06T07:00:00.000Z",
+      "summary": "Acdima is selling its 10.49% stake in Spimaco, Egypt’s 3C Coding School targets Saudi  EnterpriseAM",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-30T02:43:47.161Z"
+    },
+    {
       "id": "m_2YfZidim2Ycg2KfZhNiv2YjYp9ihINiq2YLYsdixINiz",
       "title": "هيئة الدواء تقرر سحب وتحريز تشغيلات 6 مستحضرات لعدم مطابقتها المواصفات",
       "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxNeVlfYktsZnV1YmRzSGRhT0YtUERWUVBQSHVMY2dVV1NkNk1rckd1WGdhOEdSdF9EQ2VITFdqNjgyMWtDdjB2S0VMMFM2S3NKS2ZKSHpHb2dxUndGXzJLc1ozNjk4QWdDZUhhTmlYaDNmQXp5ZUJKLTBQejR6Z0tIejFkMEpNVXpJa1ZzRDRYVkhUUFVaQlNaeXdBQlprUmkxSzdtaml6d3F0N0NnSE1YMzlqdUljLVBhLU00NUhiNnFrUVNRQUFEVzJ5aHRVa0t5aHI2Z0VHWE1vYVo0SXdQY3gzUm0ySkNiOU9ZVXNmRUdLS3VMRXZUSDZhUVZpZ0NDbmYxMkNDN1NsTlVpcWY1d3gyaVRIMG1vcFRJNk9lQW52Mk8xNHlzZ20yeEJ6R3l4MmJObDBDOWJ3RURaVjZpRVVSRnZENnBQaHRZR3YxME02MWZvS3ZQZ0xkeXpiMXRKU0pWbHRiRncwLXZKbXFkMEt5QTFNc2ZlYXBhQl85aW95TUNhNnJaMm5VWmcxOUNMOUhNV1NFOHF2LVRQbVlNd1RfS3FtZ3hVMUFJbWJmYlF3NUVScXdGTTIxZTJlMDgzb0pmSnkyWThYc2tXM1ZpdzN3bkl5SkVucXJSdERpYzE0S1NEZGdQd0doV3hhZHFxd2IzVGFn0gHwA0FVX3lxTE4yREh2XzlzenB6RXdMcTlsMEVXOWVSYVhiZGthc21Oal9xTmszMndjNm9JWHRlMlNicHdaTTJ3SkdoQmxVa2NuMlVpODMzWlVncGdXUy15bnd4Z003bkNuWUttTFNnaGRUNGE3WjRMajlHdWFtbkhIbDEzUWM5VnNTbHM1OVl0VmQ0T3dELWpLSWtYdmM0UVhDWjBVUTBMbmRUMGZ4YjFWUF9SS29SZ0R0NTNYbHZoM1loTmR4dXF5SFM4bXYwbFQ3N1QwOXBhQjJPTmItSGM2dUMzazd1d1U2SkZubWJja29PR18yenRMZGNKQmJGZXRhMXMtS1YzbkVpQUQ2amwtWDRLTmk3UVlyUW1ZVk5aWUxfMG02TFhsSHRCalk3eDhRT29hU3RGSC0tdF9aZ2tBMW1wdk5UdXpYZExuUTdVZ0FBNU9TbF9BaExDTjNSYmlsRXJhVDhUSEI5bWVvZnNuUnliZ3FJU0tIZG1VVUVOSXdHcTg0OWowS1cycGZRWVEwWnVBNHd4RGNlWTZTNnRxSmNBeHpXbXlxeno2bFlhRE03QXJOY3lJOGJ4cmc3VVZaRzZyZE8yc3RGY3U3cEZQUE11TmJTcnhXUHAzQmVxRm81WkJyUzZzSVJmdU1QanRiUHV4dkJFalE",
@@ -12969,6 +13023,24 @@
       ]
     },
     {
+      "id": "m_5Y2a6IW+55Sf54mp5LiOZXZh5Yi26I2v562+572y6LCF",
+      "title": "博腾生物与EVA制药签署谅解备忘录以扩大中东和非洲地区CAR-T 细胞疗法的可及性",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SM0RUSEF0Z3BCdmlXRUdtQVhKNVVpY1puSzBTRFktcUdSZFV6ME4zZXk2WXA5bHJDTnlkWHVRaDF1Um9RWnRXcHUwYVNpTFB2ZUNQcWMxdw",
+      "source": "美通社",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-06-26T07:00:00.000Z",
+      "summary": "博腾生物与EVA制药签署谅解备忘录以扩大中东和非洲地区CAR-T 细胞疗法的可及性  美通社",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2026-12-30T02:42:44.398Z"
+    },
+    {
       "id": "m_2K8uINi02LHZidmBINin2YTZgdmJ2YQ6INiq2YjZgtmJ",
       "title": "د. شريف الفيل: توقيع عقد تصنيع لقاح PCV 13 Conjugated بين \"ڤاكسيرا\" و\"جينفاكس ايجيبت\"",
       "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQX1ZZV1dyZEhKMmNaUWJ4V3B1QWgyQUtkT0J4b19TTHdVaHNFdWl4QVNSUlVVbmR1dWRJRGd1bW1lU01OZGQtaDhiQmszYmg0bzg0WkgwdnlCdkpfY0lCWDZKbERHVUEzMm10a3ViNUw2bDhLcnk3ZXVqRlNRMVg3VEZBS3VWYlJzSms3VFdlTWM3SDF2Z2liUXlVYk9qejFHZ2JmcW8xaXFOLUNMLUFueUNWVEsxMHFIN1loMU91YWtqTnIzUThMOE1Vay0wTjRFNFpFRC1ZOWxOSFY1WnZjRGNqbkdRN1VzNjJOS1E0SlNCWk55dktGM0ZEN2xOc0F4WVNkVnYxREwwVGFuS1FnM0dndVdFMmcyZ2ZROUJTaXBWZms4NmNpRzhnZldDN253MmNubHVpVmh5RkZHaFQwelZhWHF1bWVIejB6V0tn",
@@ -13476,6 +13548,26 @@
       "themes": [
         "Exports & expansion"
       ]
+    },
+    {
+      "id": "m_c3BpbWFjbyBhcHBvaW50cyBraGFsaWQgYWwtZ3dhaXog",
+      "title": "SPIMACO appoints Khalid Al-Gwaiz as Chairman, Ahmed Aljedai as Vice Chairman",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iWGFZaXVJLWdHTVBWcUpBWTJJSXQ1dUlJYWpCVXFmTTZ1bVo4UkNlQ3hUaE55TW1wS1UyaC1rNFFtTGx1VVh5VWlwajZzaW93QXFpandUQy0zNktMd3dZNkdjNTlTVURZbWc",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-04-08T07:00:00.000Z",
+      "summary": "SPIMACO appoints Khalid Al-Gwaiz as Chairman, Ahmed Aljedai as Vice Chairman  Argaam",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-30T02:43:47.173Z"
     },
     {
       "id": "m_c3BpbWFjbyBzaWducyBhZ3JlZW1lbnQgd2l0aCBjYW5z",
