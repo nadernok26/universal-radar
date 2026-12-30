@@ -19,9 +19,29 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T05:46:04.660Z",
-  "total": 1125,
+  "updatedAt": "2026-12-30T06:52:37.160Z",
+  "total": 1127,
   "items": [
+    {
+      "id": "m_2LTYsdmD2Ycg2KrZidmB2Kcg2KrYtNiv2K8g2KfZhNi5",
+      "title": "شركة تيفا تشدد العقوبات: توقف إنتاج أدوية السكري، ومميعات الدم، والباراسيتامول",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUzM3R2s1LXBYb21ydm5iQXhCQXpVbVp0X1RITVhLVTM5OXNZMGMxblliTUtmNU9QNmZuQmV6YVVrbUJmY1JJcktIUjRWbkRmcDJHWC1kTlN3cS1GYUE",
+      "source": "haipo.co.il",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-30T03:35:20.000Z",
+      "summary": "شركة تيفا تشدد العقوبات: توقف إنتاج أدوية السكري، ومميعات الدم، والباراسيتامول  haipo.co.il",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-30T06:52:36.627Z"
+    },
     {
       "id": "m_2YXZiNi52K8g2YjYqtmB2KfYtdmJ2YQg2YXYqNin2LHY",
       "title": "موعد وتفاصيل مباراة فاركو ولا فينا في الدوري المصري القسم الثاني",
@@ -21377,6 +21397,26 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LPYudixINiz2YfZhSDYp9mE2LTYsdmD2Ycg2KfZhNiz",
+      "title": "سعر سهم الشركة السعودية للصناعات الدوائية والمستلزمات الطبية - معلومات مباشر",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ha3FaV3pMSGxRdFdORmVMUnhLTVdrbE5zZ2xFNW01X01Pd3JIUUE3RzkwU2JDX0d2Ykc0Uk12TUJBdU1EaDBlckdCVjJiZTVJWW94dmpNRzNkWncySGtv",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2015-05-25T20:56:06.000Z",
+      "summary": "سعر سهم الشركة السعودية للصناعات الدوائية والمستلزمات الطبية - معلومات مباشر  مباشر",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Pricing & access"
+      ],
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2026-12-30T06:52:37.051Z"
     },
     {
       "id": "m_2YbYudmJ2YUg2KfZidmI2Kgg2LLYp9iv2YfYjCDYqtmJ",
