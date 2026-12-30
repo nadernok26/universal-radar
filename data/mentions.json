@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T10:40:10.935Z",
-  "total": 1137,
+  "updatedAt": "2026-12-30T11:35:59.947Z",
+  "total": 1139,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIHByb3h5LCBmcmkgOCBqYW46IGtpY2st",
@@ -5918,6 +5918,24 @@
       "themes": []
     },
     {
+      "id": "m_2KjYudivINi22LrZiNi3INmF2KTZidiv2Ycg2YTZgdmE",
+      "title": "بعد ضغوط مؤيدة لفلسطين.. كلية بريطانية تقطع شراكتها مع \"تيفا\" الإسرائيلية",
+      "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxQTkhrcDlKSEtSZGEyRkhneXZhRVlSbHd0VEtMbDhSaXRlNHYzM2xVbVlhSEktbHNfc3JJMHliZDVManMxV1g4ZWw5eWlIWmxmcmowQUlXY2g2bUIyMHdsb0hnWFhXWmN4UVlxeFRrZURzeTh3c3o5YlZwWVFaVDV3dFp2ODBabFo0QV9JYXRkV2JIRHVucjZ5Vmo4WnpBRzlsR1gybXRMMjFsM1E3VlViRzBXN2NnT1IxZDM4Zm5VOUF3UTd6b3hnWjVWcUJ1dGJiZDZqSXFxMmYwcTdLYmRpTEFCcWc3NXFYbnFQZ3BNSnhfTUxTaHctU0lTcS1CeFZVMi1XQVJfMGs4dV9KSENvZTQtaXVBSWhpZ3M4NXVxVXJYblBfTnY2ZmtwYjN6ZzNXeFBDa09rdEVldzhpS3VhcUNvQ0ZiaHVQX25kZFVaandQSXhqNkVqWUdJVjNieUVPQUcxNFNTVDBOMHRTd0dVb2tXTHo5Y0dRaGQ2T2I2X1V4VEVUUkVUeGZpQXlrUGY2elM0anJsN3FjZjVUbFdUdGJKbm1UOFYwc2l2RktWRzhnREctR3ZadUZNUjVFaE14dkJzd1ROaUo0M3NlVVgyazNTY3h3N25uYWdGSmlGRVRUalI0MFRqZERWN2x1c3ZVOFdtMXN4Sk5GWlo0blpDekpzUTl4bDQzQjJsSXJXV0M",
+      "source": "فلسطين أون لاين",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-10-04T07:00:00.000Z",
+      "summary": "بعد ضغوط مؤيدة لفلسطين.. كلية بريطانية تقطع شراكتها مع \"تيفا\" الإسرائيلية  فلسطين أون لاين",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2026-12-30T11:35:58.126Z"
+    },
+    {
       "id": "m_2YfZidim2Ycg2KfZhNiv2YjYp9ihINiq2LbYqNi3INiz",
       "title": "هيئة الدواء تضبط سوق الدواء.. تحريز عبوات مقلدة وسحب 3 تشغيلات غير مطابقة",
       "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPVDFCcHUtVXI5am5UZUJVZmVNV1N2QnY2Ny1LUTRqREhPVld1a2xIM0N0YXR2MXBUaHlUZFBreUJUUGRYMnU4eUY3LTUzM0pRelR5Vjh4b0MwQnU3MDJWOWJ4Z2RGNUF5cUJvT284Z294TnFocl9IRDUwQ2ZVMmdQbWtwS29GMnJ1bkRGUm1kcWhhOVI0aWdtNEFNRGFaYks0WDUzWGhTYU9nX0hYRUN1VE5BbzFKbGNCdnEyVnJCNEQzNC1qYTVPdmVURnk3UktlZWljOWNMLU5jTFZadzZRMXpsSjFYR0xuZTZ1Q1hZb2VnUjZJUlZGeGJVY3VGZC1uTndOaEZFdXp3Q0RRNFphZ0VLTkMyblp0MC0xbksyQmZjaTFuYWFnbGdvUUQ3OHJBOXQtTXBWNDI5Unc4Z3ZHSVYwOHAxbnp5NG44ZVdqYkRESFdzRHc5SmdlMll3UlNGMXFSekgwMlhmLW1BTU1QRlJKczByS0V2M0RqcnhGMjA1SEtRd0hYanNic2dRVmNqZHJRRlFRSVJoUkkzNFJ0SG92NUFOZWRkc2JocW9MWm1vNzJjQ3lR0gGyA0FVX3lxTE8tVVNZLXpxQng0R0xxaWV3VG9ORFA3azNaVVk4T3hwMDdRN3czdVQzMTduc0FJRXlwdnRUVDRvQ0hEX2FzdmtEVDlDNThLZF9oT1VoSDNKU00zQkR5STFPSEhZSEpGZ3VtNUEzU01NQmNCVEJxRU9HZURDTjZ6R0tLOHhyZlBzaFhZTDctQkFnUS1yZGhITndlanNMOE10eXVZQjF3QjZPcGRpcWpsd19odW9RTDgwa0MtVnRQSHp4OWlFUHhLeUF0TUpEZko0OVptamhWR01VdEcwdDR4RzdVbXRSTkwzRlJhVUtyVHdmcDBKaUJVQnVqVXdJS00xcXhIeEFJU2pzZHg4Ry1QWEFWZ0NFcVBkamVBeEtRSmtvbnBGYV9ubk11LTN3N1ZqOTk1ZUQzbVhSR1BnMFl4bzltSzFWTDVNZWQ0N0JsSUFvWVN4ZXZwbEVfNFVORjhjbU5WWk13SkFDRnVOVmJZc3lidDA5MU54U1ZtUlI1ek9sLUpUbExnLU8zVnc4N1NRR2trc05MQXdhVS1OaFA5bU5ibVJjaG5pUU5zdXdEdnRTaE5R",
@@ -8892,6 +8910,24 @@
       "reach": 2,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXZidis2Kcg2LPYqNmI2LHYqiDYttivINmB2KfYsdmD",
+      "title": "ميجا سبورت ضد فاركو: نتائج مباشرة، تشكيلات ومواجهات سابقة",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmdFWFdoUDhjRFUxN0Qtc0xtVDROSEF0UzBTOVlISEZfRS1qQThSM3BibnNPdHpja1E3RUdJdnpqOW4xTkxYa0hIMWg1OTczNWUzQ256RzNMUThLRllxdGVMZjdZRU1laDZxS0F2eEFfeVVWa3pVUzMtejEyRGsyc3R2LUtTNVhLZVdFdDB4UjFRN2ZwVkV3ZkJuUG96SndL",
+      "source": "365Scores",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-07-16T21:22:06.000Z",
+      "summary": "ميجا سبورت ضد فاركو: نتائج مباشرة، تشكيلات ومواجهات سابقة  365Scores",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-30T11:35:58.458Z"
     },
     {
       "id": "m_2LfZhti32Kcg2LbYryDZgdin2LHZg9mIOiDZhtiq2KfY",
