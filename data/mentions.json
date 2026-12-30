@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-30T21:32:03.039Z",
-  "total": 1165,
+  "updatedAt": "2026-12-30T22:32:54.014Z",
+  "total": 1168,
   "items": [
     {
       "id": "m_bWVyY2ssIGxpbGx5LCB0ZXZhIGFuZCB1bml0ZWQgdGhl",
@@ -111,6 +111,24 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-30T15:41:12.333Z"
+    },
+    {
+      "id": "m_cGhhcmNvIGZjIHUyMSAtIHN1c3BlbnNpb25zIGFuZCBp",
+      "title": "Pharco FC U21 - Suspensions and injuries (Detailed view)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDRHSW5IV04yMFVXbkI0dzBTMmQyMlh4OVVmLTA2VVpPYTk0d3d3WFdnbDdCalNFNENsUjNHMW9WeURlOFVrak1ERm9aMHBqbFIzLXNHM2Mxd2RrLW0tanRzOEJsc0xEVU1naGI2RU9kOWZTLThEd3RIQVEyWVA2Ui0wRHNhSVlrMEVVRm1iOA",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T10:13:21.000Z",
+      "summary": "Pharco FC U21 - Suspensions and injuries (Detailed view)  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T22:32:53.624Z"
     },
     {
       "id": "m_cGhhcmNvIHZzIHByb3h5LCBmcmkgOCBqYW46IGtpY2st",
@@ -3883,6 +3901,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_c3BpbWFjbyBxMyAyMDI2OiBrZXkgZHJpdmVycyBiZWhp",
+      "title": "SPIMACO Q3 2026: Key drivers behind biggest quarterly loss in nearly 3 years",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxQ2NQWURLQUZrS1Nwa1g0OUNYdklTOHFvZk01WTFoa3hLUUJGMXNzOGVFZXc4MUlhSVdNZzRJOGFfb0xWNFltcnA2N0pUcklmVlIxWm9fNUpxZ3MtMTIzS3M4MklOdGc2T0E",
+      "source": "Argaam",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "summary": "SPIMACO Q3 2026: Key drivers behind biggest quarterly loss in nearly 3 years  Argaam",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-30T22:32:53.817Z"
     },
     {
       "id": "m_c3BpbWFjbyBwb3N0cyBiaWdnZXN0IHF1YXJ0ZXJseSBs",
@@ -12588,6 +12624,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_YmFsYWRpeWF0IGVsIG1haGFsbGEgLSBwaGFyY28=",
+      "title": "Baladiyat El Mahalla - Pharco",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVRzcFpIUjVmYnhpVzY2cjJRLVlRVnhVNk42TVNXbGQ1T2QyT2VJd2N1SjlDQ3p2cnpYYkVoWVQ0WE51aU81N1BnUlZ4c09Hcm5tYXZmX3dQdFhOcmVqMnVELTlicVdtRjEzSUFIOTFQQ0hKYVczSGNveTFpSklBQUNWNGtvRzROaHIwT3NpUFc0SmFhZVE",
+      "source": "Flashscore.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2025-10-04T01:36:48.000Z",
+      "summary": "Baladiyat El Mahalla - Pharco  Flashscore.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-30T22:32:53.631Z"
     },
     {
       "id": "m_bmlnZXJpYSBkZWFsIHdpdGggY2hpbmEgd2lsbCBlbmFi",
