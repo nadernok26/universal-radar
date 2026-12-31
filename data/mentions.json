@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T05:45:40.125Z",
-  "total": 1184,
+  "updatedAt": "2026-12-31T06:54:26.143Z",
+  "total": 1187,
   "items": [
     {
       "id": "m_2KfZhNiy2YXYp9mE2YMg2YnYutix2K8g2YHZiSDYp9mE",
@@ -2749,6 +2749,24 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXYtNin2YfYr9mHINmF2KjYp9ix2KfZhyDZgdin2LHZ",
+      "title": "مشاهدة مباراة فاركو وطنطا في الدوري المصري القسم الثاني بث مباشر",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35fc20e309450dab7dc0f863f2957e&url=https%3A%2F%2Fwww.sadaelomma.com%2F2026%2F12%2Fblog-post_5215.html&c=8806629389650128597&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-16T19:21:00.000Z",
+      "summary": "يلتقي فريق فاركو نظيره طنطا، اليوم الخميس 17 ديسمبر 2026، ضمن منافسات الجولة السابعة عشرة من بطولة الدوري المصري القسم الثاني «دوري المحترفين»، في مواجهة يسعى خلالها فاركو لمواصلة نتائجه الإيجابية ...",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-31T06:54:24.925Z"
     },
     {
       "id": "m_2YHYp9ix2YPZiCDZidiq2LnYp9iv2YQg2YXYuSDYt9mG",
@@ -20909,6 +20927,26 @@
       ]
     },
     {
+      "id": "m_Itix2KfZhdmJ2K/YpyIg2KfZhNmF2LXYsdmJ2Ycg2KrY",
+      "title": "\"راميدا\" المصرية تبدأ بتصنيع دواء مصري يسيطر على فيروس كورونا في 4 أيام",
+      "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQbUJna2U2MzJ0VXBzQ2tKSnU1LThhYW5LOXFXNXFYRUMySTFaeGliQlR2YjlyUzQ0N0hnOHdhTE4wUkc5YUlQTUVBNTByQkpzaDlxeENRVjJDaDNuX215bXVVR2h3aE9TQVdiZU0tMkRaWVNDRnhvSlRScENfelppeFdzbTVEci14TThJczU5NzRZX09OVWowU3Z4OUYyRGdGcmstd21pbzhsTFozRmM2UXNzVmY1SmtJalpEdHB1T21QWXBYODloQkZra0o1TUt4eUY2Xy1tdTgxYTFGcnlCR3ZfUUtqRGx5WFlKdDluVGV6b04zVXpaeTZhLXU3eHpoYnN2d2tQX0pIUlNybG9QOHdMdzVqdlAxRnc2VlYxYXlpSnI2bDd1REtnczFDc3dTTS1sb1hham4wWGE2c1NxdkN3QXBBMGxFLXR3SVFOWGJBTjg1aFBTaUlGelhPR3JlYUFGdFJoVG1TT3R6UDVUYW9GblBqaE9uUHQ5M096aWhqZDVPZVRFQzRlaEszNloxOWxoTkVvRlJTSGhlY1pIbDQwSm9rVnI4Z2ZsbFdqb1hpcjFxLVoyc2FENHFRbjYxSVg3TnVnaUN3ZFg3aE9lRG5fc3dVZTBVeGpIX002cU5PODBlMnlyMFV3Q2ZIdUFfR0ZoNm1iY2tua3pzRGhkU09RSXpQVEhHZ1pmNndkS2RGRzlGNmN5ejJMcHpKT05NX0ZjVU82bks4Wnc",
+      "source": "مونت كارلو الدولية",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2020-06-23T07:00:00.000Z",
+      "summary": "\"راميدا\" المصرية تبدأ بتصنيع دواء مصري يسيطر على فيروس كورونا في 4 أيام  مونت كارلو الدولية",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-31T06:54:25.080Z"
+    },
+    {
       "id": "m_ZWd5cHQncyByYW1lZGEgYmVnaW5zIG1hbnVmYWN0dXJp",
       "title": "Egypt's Rameda begins manufacturing drug for COVID-19 treatment",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3518dac3514fe7bab68da0a3ed7ab9&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNewsContent%2F1%2F0%2F372748%2FEgypt%2F0%2FEgypts-Rameda-begins-manufacturing-drug-for-COVID-.aspx&c=12797616744312311470&mkt=en-us",
@@ -22120,6 +22158,24 @@
       "themes": [
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2KjYp9mE2YHZidiv2YnZiDog2KjZiNiq2YnZhiDZidi1",
+      "title": "بالفيديو: بوتين يصطاد السمك",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZeGZmeU53aVFVVkJacUJ1a1lMQVMyNlBTZllqRVgwVFI0M3E0aE1LUHR0bEh2NGJnVm0tOFpBLXNZLUk1cXJSbUItVzU5dmpvRWQ40gFYQVVfeXFMTUc2UkZkVTRNMHJVazZfLXlvdGxKS2R5dzhvcmNtcVRLWGZKeGlFOFpBNGJyN0pZa2tKU0tPQk9KemhNVWxUZERNUDZ5eERPSXMwODN5U1VTUw",
+      "source": "BBC",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2017-08-05T07:00:00.000Z",
+      "summary": "بالفيديو: بوتين يصطاد السمك  BBC",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2026-12-31T06:54:24.949Z"
     },
     {
       "id": "m_2LnZhNin2YXYqtinIHVnZyDZiHRldmEg2KrYt9mE2YLY",
