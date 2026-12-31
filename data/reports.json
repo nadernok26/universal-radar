@@ -1,6 +1,258 @@
 {
-  "updatedAt": "2026-12-31T06:42:54.850Z",
+  "updatedAt": "2026-12-31T12:33:09.636Z",
   "reports": [
+    {
+      "id": "r_1798720389636",
+      "createdAt": "2026-12-31T12:33:09.636Z",
+      "fromISO": "2026-12-31T06:42:54.850Z",
+      "toISO": "2026-12-31T12:33:09.636Z",
+      "topic": "EVA Pharma",
+      "total": 12,
+      "summary": "12 new mentions of EVA Pharma were collected across 11 outlets. Coverage was led by Forbes Middle East (2), Technical Review Middle East (1), Football.com (1). By entity — Spimaco: 3, Rameda: 3, Pharco: 2, Teva: 2, Gennvax: 1, EVA Pharma: 1. 5 competitor moves detected.",
+      "ai": {
+        "summary": "Direct media coverage for EVA Pharma is exceptionally thin, accounting for only 1 of the 12 collected mentions. The vast majority of tracked coverage is dominated by competitors such as Spimaco, Rameda, and Teva, alongside significant non-pharma noise like sports scores. The single direct EVA Pharma headline is dated from 2020 regarding COVID-19 drug manufacturing.",
+        "stoodOut": [
+          "Only 1 direct EVA Pharma headline recorded ('Eva Pharma Of Egypt Begins Manufacture Of COVID 19 Drug')",
+          "Competitor moves outpaced direct news, led by Spimaco's biotech localization and Teva acquiring BXCL501 rights",
+          "Regional focus noted with an Egypt-Saudi MoU on vaccine manufacturing",
+          "High level of irrelevant noise captured, including Pharco FC football matches and unrelated BBC news"
+        ],
+        "risks": [
+          "Severe deficit in share of voice, trailing competitors Spimaco (3 mentions) and Rameda (3 mentions)",
+          "Lack of recent direct coverage, with the only brand mention dating back to June 2020",
+          "Competitors actively shaping narratives around innovation, pipeline acquisitions, and biotech"
+        ],
+        "nextSteps": [
+          "Refine media-monitoring filters to exclude sports matches and irrelevant non-industry keywords",
+          "Deploy proactive communications to improve current visibility against active regional peers",
+          "Track developments surrounding the Egypt-Saudi vaccine manufacturing MoU for industry opportunities"
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "Forbes Middle East",
+          2
+        ],
+        [
+          "Technical Review Middle East",
+          1
+        ],
+        [
+          "Football.com",
+          1
+        ],
+        [
+          "مباشر",
+          1
+        ],
+        [
+          "Web",
+          1
+        ],
+        [
+          "Yahoo Finance",
+          1
+        ],
+        [
+          "العربية",
+          1
+        ],
+        [
+          "Trendsnafrica",
+          1
+        ],
+        [
+          "مونت كارلو الدولية",
+          1
+        ],
+        [
+          "البيان",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Spimaco",
+          3
+        ],
+        [
+          "Rameda",
+          3
+        ],
+        [
+          "Pharco",
+          2
+        ],
+        [
+          "Teva",
+          2
+        ],
+        [
+          "Gennvax",
+          1
+        ],
+        [
+          "EVA Pharma",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Gennvax",
+          "title": "Regional vaccine manufacturing gains momentum with Egypt-Saudi MoU",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3645249db24fdaa6066c0bf5737771&url=https%3A%2F%2Ftechnicalreviewmiddleeast.com%2Fmanufacturing%2Fregional-vaccine-manufacturing-gains-momentum-with-egypt-saudi-mou&c=10635420676449549110&mkt=en-us",
+          "source": "Technical Review Middle East",
+          "publishedAt": "2026-12-31T06:22:49.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "إحصائيات تداول العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4enFLRUR5aEhudU5PWDlOcXNaeXk4UHljZmo3LWNTamdBeVpWT0lFZEdJMndtTEdhR2VGX2J0VnBfeDkwTm1zNjl4QlFlSWJzTEhUZFZ1b0FuSHpHcEpOcWFvdm5YMER6Y015a2FzeWxQeEhXelE",
+          "source": "مباشر",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWROc1IzQW45OTdFR3pIZzlDbDNqRmI2RUJEWnZpWXdyMUI4MXVLbU91WlNzblhkRlZVMzNEUHdORmU3aG51eFp3NkI0b0pxRFVqTnBiZzVCcFZzMFZKTElveUcwaHIyV3EtZjZKQV9JTVVudmUyckV1YWRQYXJXbzZtV0FlczlYZFhidThNeGZHZzFkckE2RTdJY0xwRkN0",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-10-27T07:00:00.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "أرباح \"سبيماكو الدوائية\" الفصلية تنخفض 8% إلى 65.1 مليون ريال",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPUWNvTWg4cDFoQnZzUE14ZzhTTHNZUHpuMVYwVTBBTk1vcDhmbHN2TXg5NXhsd3NYMmw3b0ZZXzFWYjJrOVlCQU1LdFdNMWpYNzNZd1NFaVYxSmNnSTBvdzJIUnlibEdqcWo4WG5kcHhCeWdNdUhqamozR0FPblA2QjFKMlZTT0Nvb3ppbF9yZi1NOXVqR1BsazZRb01yRUNUOG9QNXBCdUp0TlpSWXF0NlB3MURBV1NfSWdlWjRHbjQ1T1BsZUJnVzZHZWF3anRmdUttSG1wUUhLSi0zUS1PV1B5c3hzM1Fici1OcXJzT0JWSDcxb1VGczlwODlTT3BUUHU3ZUowNkhnYVh0RS1CbUxHNXpBX2xVNVMzMXhBblZNeHZPR3lQSFJuTnNOWmFiMVI0X2ZnY3ZSczdIY0N2MmNQV1ZkczBrZEdWMmd6V2Y5a3k3a1dlcTYtcDYwR0M3dTZIV0I4bDVtbF9WZGFuNm9OZWJNNmFHandCSU11ZDBPcU5HUldkSVJta0JpWkJJT21WT3ZOcGE4RzFpX0JsNjZBNDZWUWNBaG9lSGNZcEpFZmtZZU9UTDhyS2E5UE1vZU5wZHRnT09Hc2JBS1dQZDNCVUjSAdoDQVVfeXFMTTE5RUtBTXJEVVhzWkNfQ2Vfanc1MVdSdkQ4Rko5Vmt3WmoyQjJJT0trR2YtRFduVUFyR29yYTJGYW5IU2VISkZQVlVVQ3RWQmJXa3lxcUJ5NDJueVhFUGF5Z0xCVzZrMUt1UHVwclpXSG56NDlSUXJwNU16Mk5XVHlKMktub24tOFBadFQzLTY3d1FiV3BYME1vRGFMVlQ3M09CdGd4YjRNVWVqYUtTMWlUWHJKVFktdkdBNWZ4R3prOW00UFZUa1p4UFpKMWdpZENwMFBVMXRQa2ZnNTUtS0JLOXdpLV9nUFdCYVhqUkotbHRJR2ZlNzZNanVGQUgzbVNudzRyN2p4Ym1IVmVCbk40MUhfc0RDSTN4TF9RWGRoZzZvVGRqdFMteGhFUzVIanZxbEEzZjVmWkhleHpEVVlTNnBGVkJGQ2N5OTBadWlDYTZnRGEzNFNmbzlfYUp1N1RDaFFMdkRibktTTDV0WG5Uc0VzS1ZERWl3Z0pMemhmdzVJSkE2QTBIMlBFNlZSckJDNHcwaU10SGFVZ01LVlVfM21QNTlIRGZOcjFwMnYtWENPSmdmLUJWZlROSGNEcUhuYkFYbEZOakFGdVMwUEQ1aFZvZjlUeG1n",
+          "source": "العربية",
+          "publishedAt": "2026-05-03T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO Signs Deal With Germany Biotech Firm CureVac To Receive COVID-19 Vaccine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0hwcDhFSU54Zk1XdVRUai0zNjZpeDBxTHFLQ0pVYnFsUHBFRktiWXkza05sZkJ3SjI5SU5UcHRVdExMYVVSVDA1UW54cFpEQTJNZVFuVW1rYXlLb1Z0bW1HMjZMMFFwZ2ktWHliM1FUT09xOFpjOGVQdW9NYm1heUg5dHptdWlScHJXTHV1VEdCZzhkcmZhU1Z1QUNPYlFoeGdGbDlqc1BxTldBM0NaeDJxVTAyU0hXWjB1anRmXzVyT3I3SEZrdUhWXzdiaWh2",
+          "source": "Forbes Middle East",
+          "publishedAt": "2020-11-29T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "من توطين الدواء إلى توطين الابتكار.. سبيماكو ترسم مسارها نحو التقنية الحيوية",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLU1kYjY5VEVudkxHSkdHTTNNLWoyY0hHRDJ0SXUxUTJvZWxrZFNGcTRyRWdtUklMRm9HTkx1Z0RxbWc0TWRmczdidWlPWUg4U2ZNTXZSOFR6SzdETlhEUnZ5Zmh3eDZqLThfcXE4Z0YxNkdsYnVKVENxb3FSQUV5by1ENjhVbXNjZzNVU1Nfd2RrUmducjJuLVNUMkdCM3hKdEt4SEo4blBqNWtmUVgtZmFB",
+          "source": "Forbes Middle East",
+          "author": "",
+          "publishedAt": "2026-12-31T11:50:18.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Regional vaccine manufacturing gains momentum with Egypt-Saudi MoU",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3645249db24fdaa6066c0bf5737771&url=https%3A%2F%2Ftechnicalreviewmiddleeast.com%2Fmanufacturing%2Fregional-vaccine-manufacturing-gains-momentum-with-egypt-saudi-mou&c=10635420676449549110&mkt=en-us",
+          "source": "Technical Review Middle East",
+          "author": "",
+          "publishedAt": "2026-12-31T06:22:49.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Pharco FC vs AL Ahly SC (Egy) live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ1FpSUE5VzNmM2RDRlp1MjAtZFpmU2FTQmExcTA4bFRCNXVXcDBVMXNzR0NldUZ2MUh4d3BmNnBWWjZrV01NaW92eG1ONERGS1U5N25aTmgzMktROUg2dTZZaGdnN1FSbEdGSjliTHpzb3ZfdmhvaDRSdDAwSmtvalZrLUhWeERWLXc2dXFaMnM0VFU",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-30T15:32:47.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "إحصائيات تداول العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4enFLRUR5aEhudU5PWDlOcXNaeXk4UHljZmo3LWNTamdBeVpWT0lFZEdJMndtTEdhR2VGX2J0VnBfeDkwTm1zNjl4QlFlSWJzTEhUZFZ1b0FuSHpHcEpOcWFvdm5YMER6Y015a2FzeWxQeEhXelE",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2026-12-24T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "مشاهدة مباراة فاركو وطنطا في الدوري المصري القسم الثاني بث مباشر",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35fc20e309450dab7dc0f863f2957e&url=https%3A%2F%2Fwww.sadaelomma.com%2F2026%2F12%2Fblog-post_5215.html&c=8806629389650128597&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-16T19:21:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWROc1IzQW45OTdFR3pIZzlDbDNqRmI2RUJEWnZpWXdyMUI4MXVLbU91WlNzblhkRlZVMzNEUHdORmU3aG51eFp3NkI0b0pxRFVqTnBiZzVCcFZzMFZKTElveUcwaHIyV3EtZjZKQV9JTVVudmUyckV1YWRQYXJXbzZtV0FlczlYZFhidThNeGZHZzFkckE2RTdJY0xwRkN0",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-10-27T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "أرباح \"سبيماكو الدوائية\" الفصلية تنخفض 8% إلى 65.1 مليون ريال",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPUWNvTWg4cDFoQnZzUE14ZzhTTHNZUHpuMVYwVTBBTk1vcDhmbHN2TXg5NXhsd3NYMmw3b0ZZXzFWYjJrOVlCQU1LdFdNMWpYNzNZd1NFaVYxSmNnSTBvdzJIUnlibEdqcWo4WG5kcHhCeWdNdUhqamozR0FPblA2QjFKMlZTT0Nvb3ppbF9yZi1NOXVqR1BsazZRb01yRUNUOG9QNXBCdUp0TlpSWXF0NlB3MURBV1NfSWdlWjRHbjQ1T1BsZUJnVzZHZWF3anRmdUttSG1wUUhLSi0zUS1PV1B5c3hzM1Fici1OcXJzT0JWSDcxb1VGczlwODlTT3BUUHU3ZUowNkhnYVh0RS1CbUxHNXpBX2xVNVMzMXhBblZNeHZPR3lQSFJuTnNOWmFiMVI0X2ZnY3ZSczdIY0N2MmNQV1ZkczBrZEdWMmd6V2Y5a3k3a1dlcTYtcDYwR0M3dTZIV0I4bDVtbF9WZGFuNm9OZWJNNmFHandCSU11ZDBPcU5HUldkSVJta0JpWkJJT21WT3ZOcGE4RzFpX0JsNjZBNDZWUWNBaG9lSGNZcEpFZmtZZU9UTDhyS2E5UE1vZU5wZHRnT09Hc2JBS1dQZDNCVUjSAdoDQVVfeXFMTTE5RUtBTXJEVVhzWkNfQ2Vfanc1MVdSdkQ4Rko5Vmt3WmoyQjJJT0trR2YtRFduVUFyR29yYTJGYW5IU2VISkZQVlVVQ3RWQmJXa3lxcUJ5NDJueVhFUGF5Z0xCVzZrMUt1UHVwclpXSG56NDlSUXJwNU16Mk5XVHlKMktub24tOFBadFQzLTY3d1FiV3BYME1vRGFMVlQ3M09CdGd4YjRNVWVqYUtTMWlUWHJKVFktdkdBNWZ4R3prOW00UFZUa1p4UFpKMWdpZENwMFBVMXRQa2ZnNTUtS0JLOXdpLV9nUFdCYVhqUkotbHRJR2ZlNzZNanVGQUgzbVNudzRyN2p4Ym1IVmVCbk40MUhfc0RDSTN4TF9RWGRoZzZvVGRqdFMteGhFUzVIanZxbEEzZjVmWkhleHpEVVlTNnBGVkJGQ2N5OTBadWlDYTZnRGEzNFNmbzlfYUp1N1RDaFFMdkRibktTTDV0WG5Uc0VzS1ZERWl3Z0pMemhmdzVJSkE2QTBIMlBFNlZSckJDNHcwaU10SGFVZ01LVlVfM21QNTlIRGZOcjFwMnYtWENPSmdmLUJWZlROSGNEcUhuYkFYbEZOakFGdVMwUEQ1aFZvZjlUeG1n",
+          "source": "العربية",
+          "author": "",
+          "publishedAt": "2026-05-03T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "SPIMACO Signs Deal With Germany Biotech Firm CureVac To Receive COVID-19 Vaccine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0hwcDhFSU54Zk1XdVRUai0zNjZpeDBxTHFLQ0pVYnFsUHBFRktiWXkza05sZkJ3SjI5SU5UcHRVdExMYVVSVDA1UW54cFpEQTJNZVFuVW1rYXlLb1Z0bW1HMjZMMFFwZ2ktWHliM1FUT09xOFpjOGVQdW9NYm1heUg5dHptdWlScHJXTHV1VEdCZzhkcmZhU1Z1QUNPYlFoeGdGbDlqc1BxTldBM0NaeDJxVTAyU0hXWjB1anRmXzVyT3I3SEZrdUhWXzdiaWh2",
+          "source": "Forbes Middle East",
+          "author": "",
+          "publishedAt": "2020-11-29T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Eva Pharma Of Egypt Begins Manufacture Of COVID 19 Drug",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGdCems3UXhFelI2YmJHOVhDRmNjNDlVQ3lVbW50ejFvZjR1akF2T0NnWGd0Tk5Ga0Vxa1d2LURtdFZTb0xhNlQwM0ZucllMd3ZWY0Q2TFNxMjExdHd5M05rcHhfY09qd2pBUms5T2Z2eEhka3JNMllEVndHMno5LWN0eHRSZFg1UGfSAZIBQVVfeXFMTmpKOTYxU3JwRjJSMHhrc3NISVQ1cTU3U2wzYm1pS3YzaXN3SmlWMEpDRV9LWlV6TGc4ejB4SVJ2TUxfMVFjY0E3VlZ4SkVkX2tkQjU3TDlvY1FQWDNYM09IRTNQMW5Pa1FOaGF3SmNXUDJ6WW9aSDRaTnNKa2hSSHdNZmtOcHJNdWRRMllYMHNtdVE",
+          "source": "Trendsnafrica",
+          "author": "",
+          "publishedAt": "2020-06-25T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "\"راميدا\" المصرية تبدأ بتصنيع دواء مصري يسيطر على فيروس كورونا في 4 أيام",
+          "link": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQbUJna2U2MzJ0VXBzQ2tKSnU1LThhYW5LOXFXNXFYRUMySTFaeGliQlR2YjlyUzQ0N0hnOHdhTE4wUkc5YUlQTUVBNTByQkpzaDlxeENRVjJDaDNuX215bXVVR2h3aE9TQVdiZU0tMkRaWVNDRnhvSlRScENfelppeFdzbTVEci14TThJczU5NzRZX09OVWowU3Z4OUYyRGdGcmstd21pbzhsTFozRmM2UXNzVmY1SmtJalpEdHB1T21QWXBYODloQkZra0o1TUt4eUY2Xy1tdTgxYTFGcnlCR3ZfUUtqRGx5WFlKdDluVGV6b04zVXpaeTZhLXU3eHpoYnN2d2tQX0pIUlNybG9QOHdMdzVqdlAxRnc2VlYxYXlpSnI2bDd1REtnczFDc3dTTS1sb1hham4wWGE2c1NxdkN3QXBBMGxFLXR3SVFOWGJBTjg1aFBTaUlGelhPR3JlYUFGdFJoVG1TT3R6UDVUYW9GblBqaE9uUHQ5M096aWhqZDVPZVRFQzRlaEszNloxOWxoTkVvRlJTSGhlY1pIbDQwSm9rVnI4Z2ZsbFdqb1hpcjFxLVoyc2FENHFRbjYxSVg3TnVnaUN3ZFg3aE9lRG5fc3dVZTBVeGpIX002cU5PODBlMnlyMFV3Q2ZIdUFfR0ZoNm1iY2tua3pzRGhkU09RSXpQVEhHZ1pmNndkS2RGRzlGNmN5ejJMcHpKT05NX0ZjVU82bks4Wnc",
+          "source": "مونت كارلو الدولية",
+          "author": "",
+          "publishedAt": "2020-06-23T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "بدء تصنيع دواء لعلاج مرضى كورونا في مصر",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zN1MwVXdEMThRR05PV0dlcWk4QmlaR3ZtSGxmZzZJTmo0MDVLSjFNQ1ZlUVRTWUZpZmR6cTVfLTdKRXlqSVNSVFQ5dEVwbm1PTzlRRmRmM2l4OExsd2ZYZ2w0U2NBa2E3SktZ",
+          "source": "البيان",
+          "author": "",
+          "publishedAt": "2020-06-23T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "بالفيديو: بوتين يصطاد السمك",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZeGZmeU53aVFVVkJacUJ1a1lMQVMyNlBTZllqRVgwVFI0M3E0aE1LUHR0bEh2NGJnVm0tOFpBLXNZLUk1cXJSbUItVzU5dmpvRWQ40gFYQVVfeXFMTUc2UkZkVTRNMHJVazZfLXlvdGxKS2R5dzhvcmNtcVRLWGZKeGlFOFpBNGJyN0pZa2tKU0tPQk9KemhNVWxUZERNUDZ5eERPSXMwODN5U1VTUw",
+          "source": "BBC",
+          "author": "",
+          "publishedAt": "2017-08-05T07:00:00.000Z",
+          "entity": "Teva"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798699374850",
       "createdAt": "2026-12-31T06:42:54.850Z",
