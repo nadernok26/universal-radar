@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T04:48:08.281Z",
-  "total": 1180,
+  "updatedAt": "2026-12-31T05:45:40.125Z",
+  "total": 1184,
   "items": [
+    {
+      "id": "m_2KfZhNiy2YXYp9mE2YMg2YnYutix2K8g2YHZiSDYp9mE",
+      "title": "الزمالك يغرد في الصدارة بعد الفوز على فاركو بهدف نظيف",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUGZGZUtaQk1wY3AwZmh3b1FnV0dJRE9TU21MY08tZGxaNV9oWXNlOWViSDVlcEl0MDFkUzB2UnNVVEZXWUF2Q2FiYVRCTFRqeThreVFBN1lZc1MtLVdITkNoaEhvckpXMEI1SDJWdWViRnM3SHhZTEphTTNHQ3luRjQ2S3lwNjRaUUhNbEkyQ0NfMC1GcVg4bWFISUV5eFBOQ3l6WXJYWFVydmd4aUcxWFdhSy01WDVBLVRoUHZPVGQyMkE2algxeEdzRVNaQ1RFcUI0bTR2YmJUZlFrdElMTUg5NXZYM1dyTjZ2Y0RjTnRZcGZsVEdzM1VJTVh5cjBsUDZNSTUtcVdLMkZlcUxiRXBVNTJRVnJtTVdpbHVQYXJHbjhrc0ZZNGtVSGN3dUpMS2dOZW85RmxRREFvNkVxRW5VUE9uLXU3dWtRM0hUbVl2Z3lEOGs1WHVHQkJDZ3p0X04yQkg0aTNxZzk0Y0tHSHZhYmNiR2s0NlBCcUMxaXRwQTBpYS1lRzFmT3ZFQ29zOXdrZU1vX0hac2VNYnZyd0NQNEc3a1RO",
+      "source": "أمد للإعلام",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-31T00:10:25.000Z",
+      "summary": "الزمالك يغرد في الصدارة بعد الفوز على فاركو بهدف نظيف  أمد للإعلام",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2026-12-31T05:45:39.125Z"
+    },
     {
       "id": "m_YWwgbWFzcnkgY2x1YiB2cyBwaGFyY28gZmMgbGl2ZSBz",
       "title": "Al Masry Club vs Pharco FC live score, result & stats",
@@ -9777,6 +9795,28 @@
       "themes": []
     },
     {
+      "id": "m_2K3Ytdix2YkgItiz2KjZidmF2KfZg9mIIiDZhNmE2LnY",
+      "title": "حصري \"سبيماكو\" للعربية: توطين أول علاج جيني لأمراض الدم الوراثية في السعودية خلال عامين",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35ec0278994f1398f37786cb24cacb&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2026%2F06%2F24%2F%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25A7%25D9%2588%25D9%2584-%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC-%25D8%25AC%25D9%258A%25D9%2586%25D9%258A-%25D9%2584%25D8%25A7%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2585-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B1%25D8%25A7%25D8%25AB%25D9%258A%25D8%25A9-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25B9%25D8%25A7%25D9%2585%25D9%258A%25D9%2586&c=13379516089808211493&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-06-24T01:47:00.000Z",
+      "summary": "قال نائب رئيس مجلس الإدارة والعضو المنتدب لدى شركة سبيماكو الدوائية الدكتور أحمد الجديع، إن الاتفاقية التي وقعتها الشركة التابعة \"Spimaco Bio\" مع ...",
+      "sentiment": "positive",
+      "reach": 4,
+      "risk": [],
+      "themes": [
+        "Leadership & people",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "spimaco",
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-31T05:45:39.253Z"
+    },
+    {
       "id": "m_2LPYqNmJ2YXYp9mD2Ygg2YjYrNmJ2YbZidiq2YPYsyDY",
       "title": "سبيماكو وجينيتكس بايو ثيرابيوتكس تعلنان اتفاقية استراتيجية",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aec51fa495cab78a397aa501bcc&url=https%3A%2F%2Fwww.msn.com%2Far-sa%2Fnews%2Fother%2F%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D9%2588%25D8%25AC%25D9%258A%25D9%2586%25D9%258A%25D8%25AA%25D9%2583%25D8%25B3-%25D8%25A8%25D8%25A7%25D9%258A%25D9%2588-%25D8%25AB%25D9%258A%25D8%25B1%25D8%25A7%25D8%25A8%25D9%258A%25D9%2588%25D8%25AA%25D9%2583%25D8%25B3-%25D8%25AA%25D8%25B9%25D9%2584%25D9%2586%25D8%25A7%25D9%2586-%25D8%25A7%25D8%25AA%25D9%2581%25D8%25A7%25D9%2582%25D9%258A%25D8%25A9-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25B1%25D8%25A7%25D8%25AA%25D9%258A%25D8%25AC%25D9%258A%25D8%25A9%2Far-AA26nbYq&c=2011680621203444946&mkt=en-us",
@@ -10634,6 +10674,24 @@
         "Exports & expansion",
         "Leadership & people"
       ]
+    },
+    {
+      "id": "m_2KzYr9mI2YQg2YXYqNin2LHZidin2Kog2KfZhNin2YfZ",
+      "title": "جدول مباريات الأهلي في الدوري المصري 2025-2026 والقنوات الناقلة",
+      "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOY0N0c1pGNFUyRFdxRENEMkZfZDF4aW1fUllzX3JaZTBkU01DRzRGdEZrY2s4dkVmcXJxS05HTDJLVWk4a1VuUmdWRDdfRDB2QkxLZ1hiWXF3bTJJRUhVbms3LUxPeU1xMTVnMWxmdUFXLUxkem45akdJdzAzVzBvWUdhckpGVTBIM2pTWDQ1YmxpZG5HVHo0NUtYZlVJLXhDMkRINTBENlc3X3R5SzBIaVZtcS1paTlvWHVNX0YweWxxRWxzSEdvTERvelFSUFI1d3VvUTdHcGV4eTlkM0pxVU84THBhVnRxMVVaM2hOSGlSVllPLWUyeUZtSm8zUHZlUWlvYWJiRFlqQnhObURXbDk4d1VDRnpOeDNXR3ducGNpMURRNy1tSTAwb1JzUDZLbXhnUVQyNTAxOWJ2U1FLZldnOEFJbm9pMFZxLXJMRzBvd2JXYjdMRS0zZUhLSGMySEpLMVUyU0xfM3RNdU5mMEFVenBqeGlXdk85QmFzOV9GSHRaWGF2czJOUVpZdFdXVHlZS1dxaVRjdHlFVDF5SVFFc1d0TUxxV3dnTmpTVzBQWTNjOUlzZkI4SmFsMWdvSGZYWkp3Vm5rOW5iNkcza0VCNHFGR2ctM0VKVHpOdmZlY3JDazY0UHFWNXdvUkJlXzVfY0dCVHBWczF3TnNyYmMtTGJQQzFRY2VZd3ZKbmFpMHp4dEh0aHpVUU9SNEk",
+      "source": "Goal.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-05-21T07:00:00.000Z",
+      "summary": "جدول مباريات الأهلي في الدوري المصري 2025-2026 والقنوات الناقلة  Goal.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-31T05:45:39.180Z"
     },
     {
       "id": "m_aHVzc2VpbiBob3NueSAtIHBsYXllciBwcm9maWxl",
@@ -14727,6 +14785,28 @@
       "themes": [
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_ZXZhIHBoYXJtYSBpbmtzIHRlY2hub2xvZ3kgdHJhbnNm",
+      "title": "Eva Pharma inks technology transfer agreement to produce mRNA vaccines",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNW91S3JXZExLQ205R0NLUDJmcEtSVHdMVEJKVEZHeEY5U3JlSzlMcUxOalhqM1BSYWpUbHVqUUhHQXVJREVncS00YW1FQlRDNHF6SUkzaVFZb0ZzLUtWaFdadnZ5dUhXcGhJYk5kRFNySGRhaEJDTWlqVW1lNl9ZRUl6cFUtSDRGUnZaN1U4Y1dCUmhaMzdKR0RxVDF4ZWRYRFpoOFMwVEZVSzF6WGU0b2k0bw",
+      "source": "EnterpriseAM",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2025-02-06T08:00:00.000Z",
+      "summary": "Eva Pharma inks technology transfer agreement to produce mRNA vaccines  EnterpriseAM",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "eva pharma",
+        "eva pharma"
+      ],
+      "collectedAt": "2026-12-31T05:44:56.778Z"
     },
     {
       "id": "m_2KfZhNin2YfZhNmJINio2YXZhiDYrdi22LEgI9mB2Ylf",
