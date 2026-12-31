@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T01:52:17.682Z",
-  "total": 1178,
+  "updatedAt": "2026-12-31T02:43:21.818Z",
+  "total": 1179,
   "items": [
     {
       "id": "m_YWwgbWFzcnkgY2x1YiB2cyBwaGFyY28gZmMgbGl2ZSBz",
@@ -8566,6 +8566,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LPZh9mFINin2YTYudin2LTYsSDZhdmGINix2YXYttin",
+      "title": "سهم العاشر من رمضان للصناعات الدوائية – راميدا الأرشيف",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQV1FBd3I2cnpxTnNqQnNmY21aRldmLUNJdTZvXy1abERsZ1RqWnMzYVJGbDNpX2VuNWZLQzU2bHZpWUM5ZVRoNkoyeFpULTctTHBoQkdCc1dxMUpGUklsWVI5V05xNlVXYkRHLU43RFBJME1jOHZNVDNjSUVmMm1sMEpMMkpHMDBuYjliSWRoU0xINk8tbEtGNUFmY2hZRWVwYndLTHktOFMyeTdBTlNGWWl2UzNiQzNobEk1X080SXdmSVV6ekd5Z1RmdlpNdUVLZENHaThmbkViS0pTYXJXbjBzaW1oSE5lLUtlSUM3NTdJYVFkYW81MkU1RHlnT252U05DSUtzZmwyWElYQUNPMkxsZUxmbmdfUTdTcW04Wm1QcWZrRkE3clptaVE2a1hBTkRlQVl3NHhiSm0yZXBnM016WDc1c29LSzNJ",
+      "source": "Pioneers Misr",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-08-09T00:04:01.000Z",
+      "summary": "سهم العاشر من رمضان للصناعات الدوائية – راميدا الأرشيف  Pioneers Misr",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-31T02:43:21.133Z"
     },
     {
       "id": "m_bm9ydGh3ZXN0IGJpb3RoZXJhcGV1dGljcyBhbm5vdW5j",
