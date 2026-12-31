@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T09:14:41.592Z",
-  "total": 1191,
+  "updatedAt": "2026-12-31T10:14:58.652Z",
+  "total": 1193,
   "items": [
     {
       "id": "m_cmVnaW9uYWwgdmFjY2luZSBtYW51ZmFjdHVyaW5nIGdh",
@@ -1658,6 +1658,26 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-29T17:38:16.871Z"
+    },
+    {
+      "id": "m_2KfYrdi12KfYptmJ2KfYqiDYqtiv2KfZiNmEINin2YTY",
+      "title": "إحصائيات تداول العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4enFLRUR5aEhudU5PWDlOcXNaeXk4UHljZmo3LWNTamdBeVpWT0lFZEdJMndtTEdhR2VGX2J0VnBfeDkwTm1zNjl4QlFlSWJzTEhUZFZ1b0FuSHpHcEpOcWFvdm5YMER6Y015a2FzeWxQeEhXelE",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "summary": "إحصائيات تداول العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا) - معلومات مباشر  مباشر",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-31T10:14:56.722Z"
     },
     {
       "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2LHZgdi5INit2LXY",
@@ -21027,6 +21047,26 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-31T06:54:25.080Z"
+    },
+    {
+      "id": "m_2KjYr9ihINiq2LXZhtmJ2Lkg2K/ZiNin2KEg2YTYudmE",
+      "title": "بدء تصنيع دواء لعلاج مرضى كورونا في مصر",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zN1MwVXdEMThRR05PV0dlcWk4QmlaR3ZtSGxmZzZJTmo0MDVLSjFNQ1ZlUVRTWUZpZmR6cTVfLTdKRXlqSVNSVFQ5dEVwbm1PTzlRRmRmM2l4OExsd2ZYZ2w0U2NBa2E3SktZ",
+      "source": "البيان",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2020-06-23T07:00:00.000Z",
+      "summary": "بدء تصنيع دواء لعلاج مرضى كورونا في مصر  البيان",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2026-12-31T10:14:56.742Z"
     },
     {
       "id": "m_ZWd5cHQncyByYW1lZGEgYmVnaW5zIG1hbnVmYWN0dXJp",
