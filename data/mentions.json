@@ -19,9 +19,31 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T08:02:05.416Z",
-  "total": 1190,
+  "updatedAt": "2026-12-31T09:14:41.592Z",
+  "total": 1191,
   "items": [
+    {
+      "id": "m_cmVnaW9uYWwgdmFjY2luZSBtYW51ZmFjdHVyaW5nIGdh",
+      "title": "Regional vaccine manufacturing gains momentum with Egypt-Saudi MoU",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjlBS1dMWHBSQVI4WHZ4T3p1dHhMSTUySFB2Ym9SNTB1YTNUYW5pWUdSWnBZZXZ6RDBuSzdkUlBzZldaZDBUY3A5U2RvVXdvTl9Pa2sxVXRrekxhMWNFSTkxeVA4Ui1YemJzWkJqX2lfTEdxeThSekFiYzIxbUgwWUZKY3otNzZTdzZ6M3pnRzJUa0Y5aVZNa0M1eXNIR01qMU5oTnVxZzVRYXRMcTI5U0hSc0hwMlN6cGc",
+      "source": "Technical Review Middle East",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2026-12-31T06:22:49.000Z",
+      "summary": "Regional vaccine manufacturing gains momentum with Egypt-Saudi MoU  Technical Review Middle East",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Partnerships & deals",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "Gennvax"
+      ],
+      "collectedAt": "2026-12-31T09:14:38.622Z"
+    },
     {
       "id": "m_2KfZhNiy2YXYp9mE2YMg2YnYutix2K8g2YHZiSDYp9mE",
       "title": "الزمالك يغرد في الصدارة بعد الفوز على فاركو بهدف نظيف",
