@@ -1,6 +1,227 @@
 {
-  "updatedAt": "2026-12-31T12:33:09.636Z",
+  "updatedAt": "2026-12-31T18:28:22.574Z",
   "reports": [
+    {
+      "id": "r_1798741702574",
+      "createdAt": "2026-12-31T18:28:22.574Z",
+      "fromISO": "2026-12-31T12:33:09.636Z",
+      "toISO": "2026-12-31T18:28:22.574Z",
+      "topic": "EVA Pharma",
+      "total": 11,
+      "summary": "11 new mentions of EVA Pharma were collected across 11 outlets. Coverage was led by المصري اليوم (1), Football.com (1), MenaFN (1). By entity — Rameda: 4, Pharco: 3, Gennvax: 1, Teva: 1, Global Napi: 1, Spimaco: 1. 3 competitor moves detected.",
+      "ai": {
+        "summary": "Direct coverage of EVA Pharma is exceptionally thin, with none of the 11 captured headlines mentioning the company by name. Instead, coverage is dominated by competitor news (notably Rameda and Gennvax) and unrelated sports reporting tied to Pharco FC. Overall, three competitor moves were detected across regional pharmaceutical peers alongside general market commentary.",
+        "stoodOut": [
+          "Gennvax signed an MoU with Saudi Avalon Pharma to explore localizing vaccine manufacturing.",
+          "Rameda saw strong market activity, including an EGP 144.5 million share transaction, a new acquisition, and Q3 earnings.",
+          "A notable portion of mentions was noise from Egyptian football coverage regarding Pharco FC."
+        ],
+        "risks": [
+          "Competitor strategic expansion through cross-border partnerships, such as Gennvax's alliance with Avalon Pharma.",
+          "Aggressive market maneuvers and valuation gains by peer Rameda via new acquisitions and major equity purchases.",
+          "Complete lack of direct EVA Pharma visibility within the monitored media set."
+        ],
+        "nextSteps": [
+          "Refine media-monitoring keywords and negative filters to eliminate sports coverage related to Pharco FC.",
+          "Track the execution and market impact of Gennvax and Avalon Pharma's vaccine localization agreement.",
+          "Increase proactive press outreach to establish EVA Pharma's brand presence amid high competitor share of voice."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "المصري اليوم",
+          1
+        ],
+        [
+          "Football.com",
+          1
+        ],
+        [
+          "MenaFN",
+          1
+        ],
+        [
+          "Medical Marketing and Media",
+          1
+        ],
+        [
+          "ايكونومي بلس",
+          1
+        ],
+        [
+          "جريدة المال",
+          1
+        ],
+        [
+          "EnterpriseAM",
+          1
+        ],
+        [
+          "جريدة البورصة",
+          1
+        ],
+        [
+          "العربية",
+          1
+        ],
+        [
+          "اليوم السابع",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Rameda",
+          4
+        ],
+        [
+          "Pharco",
+          3
+        ],
+        [
+          "Gennvax",
+          1
+        ],
+        [
+          "Teva",
+          1
+        ],
+        [
+          "Global Napi",
+          1
+        ],
+        [
+          "Spimaco",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Gennvax",
+          "title": "Egypt's Gennvax, Saudi Avalon Pharma Sign Mou To Explore Vaccine Manufacturing Localisation",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemt3d2I2QlVaaHdlODFjNDQ1TTFZRnlHcngyX2pxa0lYZEhyUjllekNTOHpPaE53dDhGdjA0OXB6bjBZbERTSlVidk82bTF4YkJSaXBieHZkal8xVGNWVWNPeURsWVNuYkpsSC1wQ2phRzRyZVhrbTJqVzdEcFdxc2dFeXQyVC1uOHRXa1A3RUZ1Yk9CeTVZVHdNYVBsQy1YS2hiTGFWYUF5RFV2RVREY1FOLXc4OXRTd0xF",
+          "source": "MenaFN",
+          "publishedAt": "2026-12-27T07:06:40.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "Madinet Masr, Rameda report 3Q earnings",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0JlajJnNjMxdjR1dTZTSU53eVRPZHgzRGpwbXBmQVZXWndWQW8wRFhjUnRTV2RPNTR3enBNNWlRZ2hva2RmUWI0YWFxWHNveUVUS1l5Nl9XRDBVZDJabzc3RW9qeGUxdzFFSGhOS0F4UW5HY1ZnVk5FNUtDYjNBOV9Ed2NCZDh5",
+          "source": "EnterpriseAM",
+          "publishedAt": "2025-11-12T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "\"راميدا\".. استحواذ جديد يرفع التقييم",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOGtWWk9QVEI5TUtKdmVReWZGYUFINFNLVWM2UDRTczZzMGtRdHFpLWMwcVdkT0xkQVRmdUttSGUxWXI4SC1memxxLUIwUHhPelNYejJR",
+          "source": "جريدة البورصة",
+          "publishedAt": "2025-07-19T07:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "جدول ترتيب دوري المحترفين.. مسار يتصدر والإسماعيلي يصارع الهبوط",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WcS1obF94dklsQmdCT1NlX0RzUUhscVdUanIyWE9fejZIeHJCQW16X1VoVFVzb1JEQlN1cHdITmFoUzdiX3RmVGpaNjZfdkQ4WUQxcE00VUh0U09lSmpR",
+          "source": "المصري اليوم",
+          "author": "",
+          "publishedAt": "2026-12-31T15:30:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC vs Misr Lel Makasa live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHpXV0kyWGp3UHNFcEpjZWRmWDI2VThjb3k3OGhEeG1rWFVyb1U4bnd1QS1mUl9MZWdBQ2loYlByc1BqdWhaTDNGQVFfVUgtSnozYXlpZUw0aUVSZ29BdzdhNTd0ck04a3ZRUTlMZzFBVmdiQURnQlJ1TzdNWmJnUUNnWTRjcUIyVUNSNFJ4S2g1RTk3SEE",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-31T05:02:45.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Egypt's Gennvax, Saudi Avalon Pharma Sign Mou To Explore Vaccine Manufacturing Localisation",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemt3d2I2QlVaaHdlODFjNDQ1TTFZRnlHcngyX2pxa0lYZEhyUjllekNTOHpPaE53dDhGdjA0OXB6bjBZbERTSlVidk82bTF4YkJSaXBieHZkal8xVGNWVWNPeURsWVNuYkpsSC1wQ2phRzRyZVhrbTJqVzdEcFdxc2dFeXQyVC1uOHRXa1A3RUZ1Yk9CeTVZVHdNYVBsQy1YS2hiTGFWYUF5RFV2RVREY1FOLXc4OXRTd0xF",
+          "source": "MenaFN",
+          "author": "",
+          "publishedAt": "2026-12-27T07:06:40.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "The Escalator: Teva Pharmaceutical, Bristol Myers Squibb, Precision AQ and more",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEYyTVBlcVBscDJZZnZ3aTExdlhyY3U2NWNvY0ZFN0ZFMTJGcFpBcWVJbWhaampxWmRVNXFLZnJEM29KV3BoSVJYZ0F2YmpxZktMc1dZMnQxOVV3em5TM2kxeHdwTHFoVGRkTDNHbXlVY2FkYndZNWROaUZiNmRZLW9tU1BHV3NIYlBCVktDcE8zbEFmYWt4QlJBLWoyZ3otZlgzaHJXakcyUTFLLXc",
+          "source": "Medical Marketing and Media",
+          "author": "",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "بعد ارتفاعة 421%.. محللون يحذرون من انفجار \"فقاعة\" سهم جلاكسو سميثكلاين",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNc3FNVEdHc05NRlQ5TU5KVnVhdHRvUHZFY2JZUVlwSS1HczV0RXVGR2xfNVBKRWhMQmpWSmk1UFFScDFCX1JSRG1RNFdxMlFH",
+          "source": "ايكونومي بلس",
+          "author": "",
+          "publishedAt": "2026-08-08T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "البورصة تعلن صفقة شراء ضخمة على أسهم «راميدا» بقيمة 144.5 مليون جنيه",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQbmY5bWdVOUVVY29rclg1aTZJZ2FSa0puZklqVkdjM0xMSnN1VlZPRzd5UlZMNlhlb18zckVHbktja2dleVV5ZDNNV1VYY19BYVFpOG9sdEtBcTBhNm9oZ015ajBGQ3kzZnljdDNEZWw4azNkN1pwdmxreFhDSXowdmp3YTdaeVg3R3FkTWwwZDFNdkYzU3FrRURRT0xJZEpZWWhQbUsxSndjVzVyeXdGM2pYNVNqR3cxQkV0dUZvUHB4aDYtVUo4Y3dXMFF1UkFjc0VzalBoU2U2NHVmVEF2aHdvVkhoa25JOUN6VlE3U296OGViYWg2MjB2NnJwQVVvSmNpY2xHX3FNdTN3TDFLb1N5cnVua2xsdzdQYVljTHB4X3FNM3p2d0Jpc0llNWJfbGVTeWJ2WDQwaktidGc",
+          "source": "جريدة المال",
+          "author": "",
+          "publishedAt": "2025-12-23T17:25:09.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Madinet Masr, Rameda report 3Q earnings",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0JlajJnNjMxdjR1dTZTSU53eVRPZHgzRGpwbXBmQVZXWndWQW8wRFhjUnRTV2RPNTR3enBNNWlRZ2hva2RmUWI0YWFxWHNveUVUS1l5Nl9XRDBVZDJabzc3RW9qeGUxdzFFSGhOS0F4UW5HY1ZnVk5FNUtDYjNBOV9Ed2NCZDh5",
+          "source": "EnterpriseAM",
+          "author": "",
+          "publishedAt": "2025-11-12T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "\"راميدا\".. استحواذ جديد يرفع التقييم",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOGtWWk9QVEI5TUtKdmVReWZGYUFINFNLVWM2UDRTczZzMGtRdHFpLWMwcVdkT0xkQVRmdUttSGUxWXI4SC1memxxLUIwUHhPelNYejJR",
+          "source": "جريدة البورصة",
+          "author": "",
+          "publishedAt": "2025-07-19T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "أسوأ من الركود.. الملياردير \"راي داليو\" يحذر من أكبر كارثة مالية عالمية",
+          "link": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQLWpvT0REQVkxakZaQjc5TDMybGd6QmJfNEZXVm83U0JkSVZ4Qm5VMGJwajJnOUdIa2NKRS1sdUxyTG5PRUxMVlNBc1BTLXZpNmktd3pjQlloek9WX2FPUEVJLUpXekdoZDlXRjlSZFZDdUlWUTc5dU1sM3RLdkllOVNhN3M1TVAzTVlVckw0VlMwbEJKRk9HWHlSV3JfcUdwTWgza3Ewb2tXZ3VHaTBGeDN5VmRpNnZjSDNIMm5jVlAwOVNKdnBnenBrMXNSWHY3aXZzVWVWbk9kNS1VMi1LMVNsZ1BTSGR5c1BmdzAxTGRwd3pJdTBWVUlKQV9DSzhPV2hDUmt2dG9wUHhxQ3FQUkMtSGd5ZlZKQjJDcE53ZHdSUkh4OWhyQmU5a0tIUkpIVnZkSEdWZTc1OHRTUnhQcUpyb002bHNZbW44R09pdVEwTllDZEdLclVoM2pzS2VzS0Y2Rl9HQ3dtQUc5cXJvdHZnYWtGb0dHUlJaRW9aeE9zUHpvZUdDSkYtZGlCYmVsM1ZjREgyTW9qQ3NTdnRPNmpqRVpVQ3hQdGRWajVhSFUtNGpuNTlXaXFfdmNNVTBybFNDU1ZfWHg5N2hMcDFBZFdtV19zc2xEeGJxWlktanEzaDV6azMtYXNXakZ1R0RxNnVtZU8ycHpWeVJ3LVl0WHJocmV1cjR3WEluZmNsZ0kxOC1WOUU4ZWRBQW5TTV9laEM2VWxNMjZYTGcxcWU4SjV3Q0xvNS03a3fSAb8EQVVfeXFMUHdjUWFHN3FoY2FrNXRUQXhZY1hUVVNROTV0Ni1MZFpaWkpPN1N4OFNyNGUzaGRIOFpoaFA2NUhacE82UmdvRUEwMjJ2ZmhicDZXTGdhZW1YNkZWbVFKd0E3bGZQbjNJbDlqaUUzVGpUV0llTkY0Q2diQzlpUW0tVERlbk1BV2xyUU5aTzRJSFA0MUo1ZHBxNVpQZmp6bHpodE15dzZPa1k1NDNJYXBKOFpJalY1cGtuMzNYUW8taGRJRHBCRzNFaHlvc2Qzb0IzbW9yWTJLMzBwSldjUG9YVEJPZ3ZpenFMbmxLMC03aTZpeHlhUW52MVBvTDVkWU45MVdEMDc5V0dXYzhZNDBLclFpNzFvd3k2UVZjQ3FQVzRQNENULThXZGxLVzFRU3pqSi15ZGxwYmczT0dZSzRlZzFZaGlkNVQ1c2NoQmlqYi01UmhHbFZPd1dpZlp4Tjd2UFlmaDFXREUzX1BTX0lEVGxLMUpzdUJRTThBY2dzZ2RnNjdvQlRMUXpuclBhbGYyeDhBRjFOa0xveE9VTURELTJKcThTT2x3a19fS0FYVTVpMmpUdDdEZ1JFNDh2TnRWSVNkclY1d0lieUNtLUh4RFkzbUxkQ291UmdzTjNrQUxkWERSdFBCSlRGZksybVZvd2ZqdHR3THA1bHhLeTktMHRnRGR2Z2ZWOTc1SHI1dHVZWk9fdzVEaFpfVWo0V1VPbGJZME1nX1hlbEMyQlFod0hiejhlcGxoLUdHMTlDZlE",
+          "source": "العربية",
+          "author": "",
+          "publishedAt": "2025-04-14T07:00:00.000Z",
+          "entity": "Global Napi"
+        },
+        {
+          "title": "أرقام كولر مع الأهلى قبل مواجهة فاركو اليوم.. إنفو جراف",
+          "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxQYnQ3Ml9rb09KNWlTR3E1SzFmenBEN1Znb2FNUDVCd2l0OWJSODl4QkRFMGVsNnpBclFyRDJXdHpueDJoOF84TUdIZDBJeHZoZ2pXdUNBQm9sNnJHRjdRQU5YbXFwd09IUThQVEVVMHh3bW92elRicFR4WEt5LWd3VDUtQXJvak9lY3YwbFpYT0FBXzItOXBFdTlISERjQU1mcVBEOC1qX1FxUlEzT1BTd2dfY0RWalo3SFBxNVpMTGEzRDBXYlRac2JOY3BWQmltMDF5MFl3WmpXZ3V3U0VTamVTSDVYSjdEbDVwNmRuMllBekNSb3ZlMzJTVTVOZ3huMTgxOXozTWRMOWhWNzk1d0hfbk5McURHNjZvaVZLUmpVVmltaE83cHhiMjBETnBYeTgyd2NoOEdMRV9FV1JuY2ZtNk5JMmdyYWdPN0N3SmV4X29SX001VFJwcnVkU3M0NEZIeDBibDc0QkFmTGhTVVpJOWRuZjVRU0lab3FkOVN1TUFqMVd4VnJPTHVqSmU4QzFtZWh5X21ZcXFDc2R5UU9DS0V5N0tEdzZ0NVQyZEJvS2p4dFlrZ0ZDdm9tNzhZcDZtSUlR0gHAA0FVX3lxTE9adGY0dlYtQk1CV3dKeFZXQmdxaE5yaGFCTWIzcGxXV0RtTTktSHdob0tsRmIyOTJZLVBBMEdOc2lhZFpFT3ZuMWpCdGtXTkJzWGtZa05JaFJ5WjFKTmdOMDBKYUpiOVpESmEweU9wTVdTVDNRalFqR0FTZ1Y2ZHQ4NFJvMzZscF9QUWprMTBQemtvMEpvSGNoYVhMR2RNV3hGQ1JZdC1GWVAtTlY4SE1BTXZJUEx6NkN5UzhqdWdVN3ZCbkhYREtibndyc0RvVkhtaWpCUHZjcVJXbkxTTjltdzdUQUhTaFVfQi1iVlgtWDRKdzlCZDVucHZ0blFUSDAyWWpieHpyUnk0ajlMMk4wRUVFMFYydjdpY2NvTzk3MjgxOHVVWG84cnZoQlptM3ZUMXN5UEpSdnRTZjJFdVdoVlcwWnlubEFjX1UxMW5BTGZsOWFmZ19HTTNibFZqZS1jMW9GRzluTU1GYVBCZTZNb2x0Vy1fdi1veV84bG1ZYjRmek50VlRkT1lscEEydFExS3V5ajlSdEU1TFExcktBc0pjRklwTVRMRTdkQUR4VTFwNlpVTWhhcWM5M3hVcVU",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2025-01-22T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO Records Losses of SR52 mln during Q2",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLZlVOOWd0ZDI1Zlk3NzRGSkJwU0JXazJ4NGoxVkFJQ1pzYzFPNXFLSjQ4ZVh3QS0tYmZrNThnRzlIRzJuRUx6OUJPeTdnVmtvNUFUb0FYaFVUUnpFd3pTaGlZYi1mYzdxMEdsekYySUJueVE",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2022-08-21T07:00:00.000Z",
+          "entity": "Spimaco"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798720389636",
       "createdAt": "2026-12-31T12:33:09.636Z",
