@@ -19,9 +19,29 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T23:03:12.318Z",
-  "total": 1214,
+  "updatedAt": "2026-12-31T23:59:17.448Z",
+  "total": 1215,
   "items": [
+    {
+      "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
+      "title": "BofA names Merck, Eli Lilly, Teva and United Th...",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wX1BmcVQzT3N5QkVWdi1JcXlXeUMtMTNURGRIbmVGSGYxLUNjZ2FQM2dScHc0a0hiUzczQk1zcUZucmhpWGlGYkRsQkJ4YVFuTmdfS2hKZ24xMVlNRlNKUmhSTWl1czBheHhkSVB2YVJrdzJzcXBZbTJKTFg",
+      "source": "Pluang",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-31T23:49:45.000Z",
+      "summary": "BofA names Merck, Eli Lilly, Teva and United Th...  Pluang",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-31T23:59:16.760Z"
+    },
     {
       "id": "m_2KzYr9mI2YQg2KrYsdiq2YnYqCDYr9mI2LHZiSDYp9mE",
       "title": "جدول ترتيب دوري المحترفين.. مسار يتصدر والإسماعيلي يصارع الهبوط",
