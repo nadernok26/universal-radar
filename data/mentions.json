@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T12:05:59.545Z",
-  "total": 1196,
+  "updatedAt": "2026-12-31T13:29:47.366Z",
+  "total": 1199,
   "items": [
     {
       "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
@@ -8721,6 +8721,24 @@
       "collectedAt": "2026-12-31T02:43:21.133Z"
     },
     {
+      "id": "m_2KjYudivINin2LHYqtmB2KfYudmHIDQyMSUuLiDZhdit",
+      "title": "بعد ارتفاعة 421%.. محللون يحذرون من انفجار \"فقاعة\" سهم جلاكسو سميثكلاين",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNc3FNVEdHc05NRlQ5TU5KVnVhdHRvUHZFY2JZUVlwSS1HczV0RXVGR2xfNVBKRWhMQmpWSmk1UFFScDFCX1JSRG1RNFdxMlFH",
+      "source": "ايكونومي بلس",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-08-08T07:00:00.000Z",
+      "summary": "بعد ارتفاعة 421%.. محللون يحذرون من انفجار \"فقاعة\" سهم جلاكسو سميثكلاين  ايكونومي بلس",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2026-12-31T13:29:46.803Z"
+    },
+    {
       "id": "m_d2UgcmFuIGEgMTAwLW1pbGVyIGluIHRldmHigJlzIGF2",
       "title": "We ran a 100-miler in Teva’s Aventrail R2T straight out of the box, and here’s how it held up",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGVsSWNScWtQRVI0QnpYM3B2RWQ2S1FOams4NWxRRE4ya1JPa05BZXFwWWhpWWI1QkwydFBYZFFwelQ5VWw3M3gyWjNVQ2g2SUVGaU11M0hKQnlyVm9Ka0hpamY5c3JJdlRvbzFoeC01Qllld2RsOW5fcWl0enEyYTl6VUU4djc5",
@@ -12064,6 +12082,24 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KfZhNio2YjYsdi12Ycg2KrYudmE2YYg2LXZgdmC2Ycg",
+      "title": "البورصة تعلن صفقة شراء ضخمة على أسهم «راميدا» بقيمة 144.5 مليون جنيه",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQbmY5bWdVOUVVY29rclg1aTZJZ2FSa0puZklqVkdjM0xMSnN1VlZPRzd5UlZMNlhlb18zckVHbktja2dleVV5ZDNNV1VYY19BYVFpOG9sdEtBcTBhNm9oZ015ajBGQ3kzZnljdDNEZWw4azNkN1pwdmxreFhDSXowdmp3YTdaeVg3R3FkTWwwZDFNdkYzU3FrRURRT0xJZEpZWWhQbUsxSndjVzVyeXdGM2pYNVNqR3cxQkV0dUZvUHB4aDYtVUo4Y3dXMFF1UkFjc0VzalBoU2U2NHVmVEF2aHdvVkhoa25JOUN6VlE3U296OGViYWg2MjB2NnJwQVVvSmNpY2xHX3FNdTN3TDFLb1N5cnVua2xsdzdQYVljTHB4X3FNM3p2d0Jpc0llNWJfbGVTeWJ2WDQwaktidGc",
+      "source": "جريدة المال",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2025-12-23T17:25:09.000Z",
+      "summary": "البورصة تعلن صفقة شراء ضخمة على أسهم «راميدا» بقيمة 144.5 مليون جنيه  جريدة المال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-31T13:29:46.803Z"
     },
     {
       "id": "m_2KrYudmJ2YnZhiDYp9mE2K/Zg9iq2YjYsSDZhdmH2YbY",
@@ -18784,6 +18820,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_c3BpbWFjbyByZWNvcmRzIGxvc3NlcyBvZiBzcjUyIG1s",
+      "title": "SPIMACO Records Losses of SR52 mln during Q2",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLZlVOOWd0ZDI1Zlk3NzRGSkJwU0JXazJ4NGoxVkFJQ1pzYzFPNXFLSjQ4ZVh3QS0tYmZrNThnRzlIRzJuRUx6OUJPeTdnVmtvNUFUb0FYaFVUUnpFd3pTaGlZYi1mYzdxMEdsekYySUJueVE",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2022-08-21T07:00:00.000Z",
+      "summary": "SPIMACO Records Losses of SR52 mln during Q2  صحيفة مال",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2026-12-31T13:29:47.151Z"
     },
     {
       "id": "m_2YXYqNin2LHYp9mHINin2YTYp9mH2YTZiSDZiNmB2KfY",
