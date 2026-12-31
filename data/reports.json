@@ -1,6 +1,437 @@
 {
-  "updatedAt": "2026-12-30T18:26:48.214Z",
+  "updatedAt": "2026-12-31T06:42:54.850Z",
   "reports": [
+    {
+      "id": "r_1798699374850",
+      "createdAt": "2026-12-31T06:42:54.850Z",
+      "fromISO": "2026-12-30T18:26:48.214Z",
+      "toISO": "2026-12-31T06:42:54.850Z",
+      "topic": "EVA Pharma",
+      "total": 30,
+      "summary": "30 new mentions of EVA Pharma were collected across 18 outlets. Coverage was led by Web (7), Football.com (3), Transfermarkt (3). By entity — Pharco: 16, Teva: 6, Spimaco: 4, Rameda: 3, EVA Pharma: 1. 9 competitor moves detected.",
+      "ai": {
+        "summary": "Direct coverage of EVA Pharma is extremely thin, accounting for just 1 out of 30 total mentions collected across 18 outlets. The sole EVA Pharma mention highlights a technology transfer agreement to manufacture mRNA vaccines. The remaining volume is dominated by competitor news and significant noise, particularly Pharco FC sports coverage.",
+        "stoodOut": [
+          "EVA Pharma inked a technology transfer agreement to produce mRNA vaccines.",
+          "Spimaco announced plans to localize the first gene therapy for hereditary blood diseases in Saudi Arabia within two years.",
+          "Teva launched interchangeable Denosumab biosimilars, PONLIMSI and DEGEVMA.",
+          "Pharco led overall entity mentions (16), though the vast majority stemmed from Pharco FC football coverage."
+        ],
+        "risks": [
+          "Severe deficit in share of voice, with EVA Pharma representing only 1 of 30 mentions against competitors like Pharco (16) and Teva (6).",
+          "High volume of irrelevant noise in media feeds due to Pharco FC sports reports and non-pharma namesakes.",
+          "Active competitor moves in advanced therapeutics, including Spimaco's gene therapy localization and Teva's biosimilar launches."
+        ],
+        "nextSteps": [
+          "Amplify communications around the mRNA vaccine technology transfer agreement to increase EVA Pharma's visibility.",
+          "Refine media-monitoring queries to filter out Pharco FC football matches, player injuries, and unrelated footwear mentions.",
+          "Monitor competitor localization milestones, notably Spimaco's Saudi gene therapy initiative and Ashmore's investment in Pharco."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "Web",
+          7
+        ],
+        [
+          "Football.com",
+          3
+        ],
+        [
+          "Transfermarkt",
+          3
+        ],
+        [
+          "اليوم السابع",
+          2
+        ],
+        [
+          "Argaam",
+          2
+        ],
+        [
+          "أمد للإعلام",
+          1
+        ],
+        [
+          "جريدة النهار المصرية",
+          1
+        ],
+        [
+          "FilGoal",
+          1
+        ],
+        [
+          "Pioneers Misr",
+          1
+        ],
+        [
+          "Believe in the Run",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          16
+        ],
+        [
+          "Teva",
+          6
+        ],
+        [
+          "Spimaco",
+          4
+        ],
+        [
+          "Rameda",
+          3
+        ],
+        [
+          "EVA Pharma",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Teva",
+          "title": "Teva Launches Interchangeable Denosumab Biosimilars PONLIMSI and DEGEVMA",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356b3952af4b8e9aaa9eecc15ceb95&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Fteva-launches-interchangeable-denosumab-9362048%2F&c=2880486375879529685&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "themes": [
+            "Product & launches",
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "TASI sees 15 negotiated deals on SPIMACO worth SAR 351.2M",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLNGdxMnZLaGY5cy1aWi1RX21Cc1NwUU1RYUhGSE9vUFluSDRUX2I1WFFTbHpuNTBQU2dRVHVTNjAtRjg1MjUxT2lkT0FzR1VTakFpeE1JdlJya1dGbVByQ3JpcEZuS3V5OGc",
+          "source": "Argaam",
+          "publishedAt": "2026-09-06T07:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "حصري \"سبيماكو\" للعربية: توطين أول علاج جيني لأمراض الدم الوراثية في السعودية خلال عامين",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35ec0278994f1398f37786cb24cacb&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2026%2F06%2F24%2F%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25A7%25D9%2588%25D9%2584-%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC-%25D8%25AC%25D9%258A%25D9%2586%25D9%258A-%25D9%2584%25D8%25A7%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2585-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B1%25D8%25A7%25D8%25AB%25D9%258A%25D8%25A9-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25B9%25D8%25A7%25D9%2585%25D9%258A%25D9%2586&c=13379516089808211493&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-06-24T01:47:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "Pharco Pharmaceuticals launches “Vision for All” initiative",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff47eb9427a8bc9664234352be3&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fpress-release%2Fcompanies-news%2Fpharco-pharmaceuticals-launches-vision-for-all-initiative-345110&c=12923536708333686952&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-05-03T07:01:00.000Z",
+          "themes": [
+            "Product & launches"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "حصري \"أشمور\" للعربية: أول استثمارات صندوقنا الصناعي عبر الاستحواذ على حصة في \"فاركو\"",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b359393a8e34134bd0246ea59d84d77&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2026%2F02%2F10%2F%25D8%25A7%25D8%25B4%25D9%2585%25D9%2588%25D8%25B1-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AD%25D9%2588%25D8%25A7%25D8%25B0-%25D8%25B9%25D9%2584%25D9%2589-%25D8%25AD%25D8%25B5%25D8%25A9-%25D9%2581%25D9%258A-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2588%25D9%2584-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AB%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AA-%25D8%25B5%25D9%2586%25D8%25AF%25D9%2588%25D9%2582%25D9%2586%25D8%25A7-%25D8%25A7%25D9%2584%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D9%258A&c=17169368877314079541&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2026-02-09T23:56:00.000Z",
+          "themes": [
+            "Partnerships & deals",
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO mulls 68% equity acquisition in Swiss Osmopharm, to exit SPIMACO Misr",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3578524f3b41f19d533174a481c241&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fcapital-markets%2Fspimaco-mulls-68-equity-acquisition-in-swiss-osmopharm-to-exit-spimaco-misr-1468677&c=3198167115764905063&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2023-12-06T23:52:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "Pharco to localize manufacture of Covid-19 vaccine, export to Africa",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkFxb05yd19udEFYUEdMT3VOMlVoUFdJYXBsaUhUeUVwTkh6dWxEUExVU0pzdjgyajNqUjRoR3JURnp5UndtR01EWFNMenpnSzB6dE5pdG1IS1h2V19GN014VHF0VjBJWHpjZXJXRHFlTk1kaVhJSDVnLWVBY2FQYURWZHNzVGp1NXJQZi01OVRrdllabDdYMlJNcTR5b1dBWlE3S3Fn",
+          "source": "Egypt Today",
+          "publishedAt": "2020-11-16T08:00:00.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "رويترز: راميدا للأدوية تطرح 49% من أسهمها فى بورصة مصر",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOaGxLbkZKdG9PNlByN2ROQlIyTmg0cy1ZOFdEYXVxZjZ3U051c3l5a2pXU3lzQmF5VUJKWVRKMXhfUGpEVkxUdWhuR0VxQjdpV09hQ0E5YjFiem9mOW1HRUVRZXRqMjJrS21XYm9vZ0FpOVZXMXIwZnM5NzU4a0hrNXlOc21QVHlvelJWX2VKeVpraHpHajBXN0J0RkU3VVVFVTZuMFg1THNEWWxSTHFQSHBLYV9XMGtSOTJRUWFhZVY3cTlrU3dsZDAxdmRzQ3NEdzJVRGU1YURCTGJzNzJzQUpOOW1ja1ZXYVFrMUxoVjJ0SUo3Y3NyX0N6VjRIXzRlenhuRGJ4M3B6MTVYdFhUSk1Ra3ctNkdyejA5MnFtUWVTaDRwM2NaaHVUQ2VHU2o3NEdUNlB1bG1DNnJsdXliQ2RTck1yX1ZCdlVGRXZNZ3ZVd05URjltV0x3NzhIYlhRWEZfeUZURW5EeVFOTUN6ZkpLSkRmSWlXLXFUM21yak5QakVqQUhWSVk2ZWE0UnZSRFA2NGRTNnRKZEp1RTNaUVg0MlJ5ZTJnZnFMQ2FxaUJTQdIBrANBVV95cUxOcWtfZUhGSzhBWF92cFZkcDZ0Q21nVkR4R1NNQmNXbDZHSmctUmNYWTB0UDNQYi1nZFZhOHNYT0JkQzM5NXBJTTFwaEU5UG5Uc3FiOVNjaWNKQ3czUThjcGdBRElic0Ztb0s0RWp2aVhPUk9CSy1EMnVSMmJRX1NxZUhCSm5uT2l1c1hCbm81cWk5RS03cG9rUVFoOW9sSXAxNkpselllVVdOUGNiSXBWNG8tOVJtYkF1S3daaFBvYkZBaGUxbHFLMlJtLTFvdHlWb3lISDBqbVUzY0YtZjRXdHpvUUFhVGVmY2NBNFRIbDZwRWs4bDEwZVFCTHJjel81LUk4WFV6T0VDaFRtYVVQNkRMUzZZeTdNS2JoaE1UVHN3dW9mNndCYktub2tnbDNHX0hYRklVdkdrVjlIYndjb3FHRlJmWmZLdGxXSGxnbEhvR0hub1R2clpidWlNOUpvZ2oxOWZBOXN4S1JzcTV6YmNKQUtRN2dTRE15R2VnNmUtYXRPX2xCMXNmbnFFWDFZTnRnQlFfbTZicUczTFMwRDExV3hHVGlQejBqcQ",
+          "source": "اليوم السابع",
+          "publishedAt": "2019-11-27T08:00:00.000Z",
+          "themes": [
+            "Product & launches"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "Teva Pharmaceuticals (TEVA) Stock Gets Upgraded at HSBC",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356b3952af4b8e9aaa9eecc15ceb95&url=https%3A%2F%2Fwww.thestreet.com%2Fmarkets%2Fteva-pharmaceuticals-teva-stock-gets-upgraded-at-hsbc-13642923&c=9455405229832967653&mkt=en-us",
+          "source": "Web",
+          "publishedAt": "2016-07-18T10:49:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "الزمالك يغرد في الصدارة بعد الفوز على فاركو بهدف نظيف",
+          "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNUGZGZUtaQk1wY3AwZmh3b1FnV0dJRE9TU21MY08tZGxaNV9oWXNlOWViSDVlcEl0MDFkUzB2UnNVVEZXWUF2Q2FiYVRCTFRqeThreVFBN1lZc1MtLVdITkNoaEhvckpXMEI1SDJWdWViRnM3SHhZTEphTTNHQ3luRjQ2S3lwNjRaUUhNbEkyQ0NfMC1GcVg4bWFISUV5eFBOQ3l6WXJYWFVydmd4aUcxWFdhSy01WDVBLVRoUHZPVGQyMkE2algxeEdzRVNaQ1RFcUI0bTR2YmJUZlFrdElMTUg5NXZYM1dyTjZ2Y0RjTnRZcGZsVEdzM1VJTVh5cjBsUDZNSTUtcVdLMkZlcUxiRXBVNTJRVnJtTVdpbHVQYXJHbjhrc0ZZNGtVSGN3dUpMS2dOZW85RmxRREFvNkVxRW5VUE9uLXU3dWtRM0hUbVl2Z3lEOGs1WHVHQkJDZ3p0X04yQkg0aTNxZzk0Y0tHSHZhYmNiR2s0NlBCcUMxaXRwQTBpYS1lRzFmT3ZFQ29zOXdrZU1vX0hac2VNYnZyd0NQNEc3a1RO",
+          "source": "أمد للإعلام",
+          "author": "",
+          "publishedAt": "2026-12-31T00:10:25.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Al Masry Club vs Pharco FC live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVHVuWTVHb092VU14UVZvZHBBbEdHMDBNUXhaVmRfci1TbGt6bjV2dVNoZTNlVklfNDQ3ZXBXZklneTdxMk9vdlEtVEhXVHJaLVYxdDR1bEl6SHBjbFM5NDIzd1R2ZzRqUUJJOV9Bb0VmOVpRZEJTYkNWd2JpajhFSkJpN2gwdVZvN3l3",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-30T18:42:13.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "نتائج الجولة 19 من دوري المحترفين.. مسار يحافظ على الصدارة",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmdVVnbzBMUXJ4enVwT2lMRXFyaUZYRHBBMFcxR3hZaHA0aVpfbmFnZEkwQ2hoMHdnVEx2b3kwaW1TZUowRDAzS1RPQ1E",
+          "source": "جريدة النهار المصرية",
+          "author": "",
+          "publishedAt": "2026-12-30T15:33:58.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Petrojet FC vs Pharco FC live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONi16aEpHanEtN3Q3TF9Zci0wRUVINjNtUlBLcUNhSFM2TndDOEdINVgwVEhfSmgzM0hZNzlERlJzNnR3QWFVTHB1ZlpEdnh1OTk5R3NCX2h3ZWNmeF9tdmJLVngzdURxZDNNaklzQkJGLVpxUFFoNE5PdkZVczZ3aURET2dtbEJoMi1DcUFEdDl3QQ",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-30T12:33:45.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC U21 - Suspensions and injuries (Detailed view)",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDRHSW5IV04yMFVXbkI0dzBTMmQyMlh4OVVmLTA2VVpPYTk0d3d3WFdnbDdCalNFNENsUjNHMW9WeURlOFVrak1ERm9aMHBqbFIzLXNHM2Mxd2RrLW0tanRzOEJsc0xEVU1naGI2RU9kOWZTLThEd3RIQVEyWVA2Ui0wRHNhSVlrMEVVRm1iOA",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-12-30T10:13:21.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Aliou Ndiay",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLUVBpa3A4azlwVm1nUzhId2c0WVd3bFpxUFo5VFVYajFNUllBSHVpankwZ0dRNDYyeG00ZnV5bjhITHZwZlZuVUZLa05NMVFtcXg2UDd5V1dfQ1dSdWlrZ09PblR1SnI4VHdkTXh2d3J4cG8",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-12-30T04:19:53.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Mohamed Gaber",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY1VfbWwzbWtrMnhfd0pOYldoMU9QS21nTFN2VXlYVzZtRWd3YkxwVkd5YU90a2tYemRfZE1XYkZKVEdsYzAtdUc1ZWNoaEZfcDdndE5ZZXBoZGFmdE9mdjk1VmV0dDBBWFd1UTd3UkFPdklNR0lUOUd4Zw",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-12-29T23:20:56.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Teva Launches Interchangeable Denosumab Biosimilars PONLIMSI and DEGEVMA",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356b3952af4b8e9aaa9eecc15ceb95&url=https%3A%2F%2Fwww.jdsupra.com%2Flegalnews%2Fteva-launches-interchangeable-denosumab-9362048%2F&c=2880486375879529685&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "باع واشترى نفس الكمية.. 5.16 مليون سهم \"رايح جاي\" في المصرية للمنتجعات",
+          "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOOWN2YjV3bDV0bk9STlhyTXRrb2pmdE8zWWN1T1gzdkZzWWdVRzl4QnR5MllSWWRxVWVBNG5NU0N1V2gwOC15Q2VMRldyRzVjajZrOVpwWWZocEZJXzNPRmd3QUk1c0RwLXAtQlpMdDNQeWpGM1BVMmlPT2EtY2tURUFuWTZuYl85N21xOTN2Q3JyeEhILUxBajdycXo3UnJ3MmtUdVk4SjdNdUgtSnNmbG4xV0ZjeERjalFCa05GMDMzSkUzTml5dGJfR3RXS0MzS08wRWVyMXFoSWoxbElsemJINmw5LXU1dnhieVlvUkN2OEpNdFVBYWlFcEdNR3VZOU9FREFTQWhfRGJEczNjTTAxbnFmaUEzM29Zb25nUW1wV0hSYXBLNnJjeDhfdFNJNVFsdEEzWHhOWnk2b1pJVldBd2Y1azVaMk00SVBBLWZiTnM2Ny15WkJLYmJKZEIwbmp5cW9VM3JLSzNJa0ZOaVFRb9IB7gJBVV95cUxOWm5DUU5Nby1IQk45NjVBbEpzbkZCTkQwQkwyZklEOFRvemJqWnRBcUlxNl9WVzB5WUE4X1dWbmdOYURuRWZGeEZGa3JqVTBsZjI4YVpRZnVqV1NtNnRDQUQ1U3VSMmdoT3pLUmppY1MzMmlVOTd5c1ppanU3WTlCelUzQVZyRE5ZbHBBei1PencwVjNqNm1sdmJncjBkX0ctc0tNSkFFZzg5cEdZZk92TnFoVi1UQUl2c2FmTWxRWDdNbGNfR2hJTGo0NTMzN24zZWdMWjdCNU52dnBSNXRLODVrcnZ5bUhJLWNTX2xXSE00MFlZYkZ6TUZnMXNtTlRzN2hjVWNYYXRiX0M4NUlwd1BacEZFV1J2TU1SWDNBVGVZYzFTTmd6ZG43UmxIeVVDeFNDQ1hXVUlFekR3czlZYlNOaHozS1ZzbkgzTUk2WVNPa2FjZFdnUDZYN1RNLU5aal9HdGV5NUlkWXUyS3c",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2026-12-24T08:10:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "أخبار | دوري المحترفين - تعادل فاركو والمالية.. وفوز حرس الحدود في سباق الصعود",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85R3VOOEhpMng1cjZXd21GNlhxZ2l2RE9yTEtWXzlsSHRJaEF1VUVvSnF1N0RESmtWcTRBaW9VMjFlVWJweXMzSFhLS2YtZm9T",
+          "source": "FilGoal",
+          "author": "",
+          "publishedAt": "2026-12-10T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Baladiyyat AL Mehalla vs Pharco FC live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2hhLUFpd2c4SDRWRGl2bzZfNnFRemhWWkNwNWRuazZVeUV6Ni1NZXh1OHYtWTFfcWJJcnVibTJ0X2hyRThKcVBPQmhfeWpQbWl0aHY1TzVBUl9IaDhvdlFxT2ZfVTBZemItRnE0WFJaNFIxVVpJQjdVZWMxeURJUFhtSHlsYWVBUnowa2duZUZ3dGtNdUIyYlB5c2pVaXFGcWc",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-10T02:13:51.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO Q3 2026: Key drivers behind biggest quarterly loss in nearly 3 years",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxQ2NQWURLQUZrS1Nwa1g0OUNYdklTOHFvZk01WTFoa3hLUUJGMXNzOGVFZXc4MUlhSVdNZzRJOGFfb0xWNFltcnA2N0pUcklmVlIxWm9fNUpxZ3MtMTIzS3M4MklOdGc2T0E",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2026-12-03T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "TASI sees 15 negotiated deals on SPIMACO worth SAR 351.2M",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLNGdxMnZLaGY5cy1aWi1RX21Cc1NwUU1RYUhGSE9vUFluSDRUX2I1WFFTbHpuNTBQU2dRVHVTNjAtRjg1MjUxT2lkT0FzR1VTakFpeE1JdlJya1dGbVByQ3JpcEZuS3V5OGc",
+          "source": "Argaam",
+          "author": "",
+          "publishedAt": "2026-09-06T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "سهم العاشر من رمضان للصناعات الدوائية – راميدا الأرشيف",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQV1FBd3I2cnpxTnNqQnNmY21aRldmLUNJdTZvXy1abERsZ1RqWnMzYVJGbDNpX2VuNWZLQzU2bHZpWUM5ZVRoNkoyeFpULTctTHBoQkdCc1dxMUpGUklsWVI5V05xNlVXYkRHLU43RFBJME1jOHZNVDNjSUVmMm1sMEpMMkpHMDBuYjliSWRoU0xINk8tbEtGNUFmY2hZRWVwYndLTHktOFMyeTdBTlNGWWl2UzNiQzNobEk1X080SXdmSVV6ekd5Z1RmdlpNdUVLZENHaThmbkViS0pTYXJXbjBzaW1oSE5lLUtlSUM3NTdJYVFkYW81MkU1RHlnT252U05DSUtzZmwyWElYQUNPMkxsZUxmbmdfUTdTcW04Wm1QcWZrRkE3clptaVE2a1hBTkRlQVl3NHhiSm0yZXBnM016WDc1c29LSzNJ",
+          "source": "Pioneers Misr",
+          "author": "",
+          "publishedAt": "2026-08-09T00:04:01.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "We ran a 100-miler in Teva’s Aventrail R2T straight out of the box, and here’s how it held up",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGVsSWNScWtQRVI0QnpYM3B2RWQ2S1FOams4NWxRRE4ya1JPa05BZXFwWWhpWWI1QkwydFBYZFFwelQ5VWw3M3gyWjNVQ2g2SUVGaU11M0hKQnlyVm9Ka0hpamY5c3JJdlRvbzFoeC01Qllld2RsOW5fcWl0enEyYTl6VUU4djc5",
+          "source": "Believe in the Run",
+          "author": "",
+          "publishedAt": "2026-08-07T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "حصري \"سبيماكو\" للعربية: توطين أول علاج جيني لأمراض الدم الوراثية في السعودية خلال عامين",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35ec0278994f1398f37786cb24cacb&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2026%2F06%2F24%2F%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25AA%25D9%2588%25D8%25B7%25D9%258A%25D9%2586-%25D8%25A7%25D9%2588%25D9%2584-%25D8%25B9%25D9%2584%25D8%25A7%25D8%25AC-%25D8%25AC%25D9%258A%25D9%2586%25D9%258A-%25D9%2584%25D8%25A7%25D9%2585%25D8%25B1%25D8%25A7%25D8%25B6-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2585-%25D8%25A7%25D9%2584%25D9%2588%25D8%25B1%25D8%25A7%25D8%25AB%25D9%258A%25D8%25A9-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25AE%25D9%2584%25D8%25A7%25D9%2584-%25D8%25B9%25D8%25A7%25D9%2585%25D9%258A%25D9%2586&c=13379516089808211493&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-06-24T01:47:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "جدول مباريات الأهلي في الدوري المصري 2025-2026 والقنوات الناقلة",
+          "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOY0N0c1pGNFUyRFdxRENEMkZfZDF4aW1fUllzX3JaZTBkU01DRzRGdEZrY2s4dkVmcXJxS05HTDJLVWk4a1VuUmdWRDdfRDB2QkxLZ1hiWXF3bTJJRUhVbms3LUxPeU1xMTVnMWxmdUFXLUxkem45akdJdzAzVzBvWUdhckpGVTBIM2pTWDQ1YmxpZG5HVHo0NUtYZlVJLXhDMkRINTBENlc3X3R5SzBIaVZtcS1paTlvWHVNX0YweWxxRWxzSEdvTERvelFSUFI1d3VvUTdHcGV4eTlkM0pxVU84THBhVnRxMVVaM2hOSGlSVllPLWUyeUZtSm8zUHZlUWlvYWJiRFlqQnhObURXbDk4d1VDRnpOeDNXR3ducGNpMURRNy1tSTAwb1JzUDZLbXhnUVQyNTAxOWJ2U1FLZldnOEFJbm9pMFZxLXJMRzBvd2JXYjdMRS0zZUhLSGMySEpLMVUyU0xfM3RNdU5mMEFVenBqeGlXdk85QmFzOV9GSHRaWGF2czJOUVpZdFdXVHlZS1dxaVRjdHlFVDF5SVFFc1d0TUxxV3dnTmpTVzBQWTNjOUlzZkI4SmFsMWdvSGZYWkp3Vm5rOW5iNkcza0VCNHFGR2ctM0VKVHpOdmZlY3JDazY0UHFWNXdvUkJlXzVfY0dCVHBWczF3TnNyYmMtTGJQQzFRY2VZd3ZKbmFpMHp4dEh0aHpVUU9SNEk",
+          "source": "Goal.com",
+          "author": "",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco Pharmaceuticals launches “Vision for All” initiative",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff47eb9427a8bc9664234352be3&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fpress-release%2Fcompanies-news%2Fpharco-pharmaceuticals-launches-vision-for-all-initiative-345110&c=12923536708333686952&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-05-03T07:01:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "حصري \"أشمور\" للعربية: أول استثمارات صندوقنا الصناعي عبر الاستحواذ على حصة في \"فاركو\"",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b359393a8e34134bd0246ea59d84d77&url=https%3A%2F%2Fwww.alarabiya.net%2Faswaq%2Fexclusive%2F2026%2F02%2F10%2F%25D8%25A7%25D8%25B4%25D9%2585%25D9%2588%25D8%25B1-%25D9%2584%25D9%2584%25D8%25B9%25D8%25B1%25D8%25A8%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AD%25D9%2588%25D8%25A7%25D8%25B0-%25D8%25B9%25D9%2584%25D9%2589-%25D8%25AD%25D8%25B5%25D8%25A9-%25D9%2581%25D9%258A-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2588%25D9%2584-%25D8%25A7%25D8%25B3%25D8%25AA%25D8%25AB%25D9%2585%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25AA-%25D8%25B5%25D9%2586%25D8%25AF%25D9%2588%25D9%2582%25D9%2586%25D8%25A7-%25D8%25A7%25D9%2584%25D8%25B5%25D9%2586%25D8%25A7%25D8%25B9%25D9%258A&c=17169368877314079541&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-02-09T23:56:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Baladiyat El Mahalla - Pharco",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVRzcFpIUjVmYnhpVzY2cjJRLVlRVnhVNk42TVNXbGQ1T2QyT2VJd2N1SjlDQ3p2cnpYYkVoWVQ0WE51aU81N1BnUlZ4c09Hcm5tYXZmX3dQdFhOcmVqMnVELTlicVdtRjEzSUFIOTFQQ0hKYVczSGNveTFpSklBQUNWNGtvRzROaHIwT3NpUFc0SmFhZVE",
+          "source": "Flashscore.com",
+          "author": "",
+          "publishedAt": "2025-10-04T01:36:48.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "بث مباشر: مباراة الزمالك وفاركو اليوم في الدوري المصري 2025",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0aHVYYU9QbzVQUjMwaFk1SnNNeGg0LXh1cHkzVzVHT1VqRnhobEdaTUxSTUFrRHdxUk91LVRpSVA4NTRQdUNiSV9ZN1RxSkxKNEFIaV9GMGdCNXZJdGZXYVNvNVJiTEZPYXpKZEloc0lGSUNH",
+          "source": "العين الإخبارية",
+          "author": "",
+          "publishedAt": "2025-05-31T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Eva Pharma inks technology transfer agreement to produce mRNA vaccines",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNW91S3JXZExLQ205R0NLUDJmcEtSVHdMVEJKVEZHeEY5U3JlSzlMcUxOalhqM1BSYWpUbHVqUUhHQXVJREVncS00YW1FQlRDNHF6SUkzaVFZb0ZzLUtWaFdadnZ5dUhXcGhJYk5kRFNySGRhaEJDTWlqVW1lNl9ZRUl6cFUtSDRGUnZaN1U4Y1dCUmhaMzdKR0RxVDF4ZWRYRFpoOFMwVEZVSzF6WGU0b2k0bw",
+          "source": "EnterpriseAM",
+          "author": "",
+          "publishedAt": "2025-02-06T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "تيفا زافيروني يشيد بأداء الشاب هيمانو تيروروتوا",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b354ff47e7042599e034fe911f98421&url=https%3A%2F%2Fwww.fifa.com%2Far%2Ftournaments%2Fmens%2Fbeachsoccerworldcup%2Fseychelles-2025%2Farticles%2Fteva-zaveroni-tahiti-interview-ar&c=4090935794731852129&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2024-11-06T03:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "فاركو ضد الإسماعيلي النتيجة المباشرة, المواجهات المباشرة والتشكيلات",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3NWxFY1VIbG1mbk9zemM3NVAwcUkxWDdnckJLekRuTmRweXhqUDNRVjZzVEVFWkRDeGdvSDEwaTRnTWlWdm1KMEJ0N2hIV1hVRmQ0UEtHel80a0xXNG83UE5hOEN6QzlVWWtYMjhpMXl2WFJvVnM1SWJ3",
+          "source": "Sofascore",
+          "author": "",
+          "publishedAt": "2024-07-19T00:45:26.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO mulls 68% equity acquisition in Swiss Osmopharm, to exit SPIMACO Misr",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3578524f3b41f19d533174a481c241&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fcapital-markets%2Fspimaco-mulls-68-equity-acquisition-in-swiss-osmopharm-to-exit-spimaco-misr-1468677&c=3198167115764905063&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2023-12-06T23:52:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Pharco to localize manufacture of Covid-19 vaccine, export to Africa",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkFxb05yd19udEFYUEdMT3VOMlVoUFdJYXBsaUhUeUVwTkh6dWxEUExVU0pzdjgyajNqUjRoR3JURnp5UndtR01EWFNMenpnSzB6dE5pdG1IS1h2V19GN014VHF0VjBJWHpjZXJXRHFlTk1kaVhJSDVnLWVBY2FQYURWZHNzVGp1NXJQZi01OVRrdllabDdYMlJNcTR5b1dBWlE3S3Fn",
+          "source": "Egypt Today",
+          "author": "",
+          "publishedAt": "2020-11-16T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "رويترز: راميدا للأدوية تطرح 49% من أسهمها فى بورصة مصر",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOaGxLbkZKdG9PNlByN2ROQlIyTmg0cy1ZOFdEYXVxZjZ3U051c3l5a2pXU3lzQmF5VUJKWVRKMXhfUGpEVkxUdWhuR0VxQjdpV09hQ0E5YjFiem9mOW1HRUVRZXRqMjJrS21XYm9vZ0FpOVZXMXIwZnM5NzU4a0hrNXlOc21QVHlvelJWX2VKeVpraHpHajBXN0J0RkU3VVVFVTZuMFg1THNEWWxSTHFQSHBLYV9XMGtSOTJRUWFhZVY3cTlrU3dsZDAxdmRzQ3NEdzJVRGU1YURCTGJzNzJzQUpOOW1ja1ZXYVFrMUxoVjJ0SUo3Y3NyX0N6VjRIXzRlenhuRGJ4M3B6MTVYdFhUSk1Ra3ctNkdyejA5MnFtUWVTaDRwM2NaaHVUQ2VHU2o3NEdUNlB1bG1DNnJsdXliQ2RTck1yX1ZCdlVGRXZNZ3ZVd05URjltV0x3NzhIYlhRWEZfeUZURW5EeVFOTUN6ZkpLSkRmSWlXLXFUM21yak5QakVqQUhWSVk2ZWE0UnZSRFA2NGRTNnRKZEp1RTNaUVg0MlJ5ZTJnZnFMQ2FxaUJTQdIBrANBVV95cUxOcWtfZUhGSzhBWF92cFZkcDZ0Q21nVkR4R1NNQmNXbDZHSmctUmNYWTB0UDNQYi1nZFZhOHNYT0JkQzM5NXBJTTFwaEU5UG5Uc3FiOVNjaWNKQ3czUThjcGdBRElic0Ztb0s0RWp2aVhPUk9CSy1EMnVSMmJRX1NxZUhCSm5uT2l1c1hCbm81cWk5RS03cG9rUVFoOW9sSXAxNkpselllVVdOUGNiSXBWNG8tOVJtYkF1S3daaFBvYkZBaGUxbHFLMlJtLTFvdHlWb3lISDBqbVUzY0YtZjRXdHpvUUFhVGVmY2NBNFRIbDZwRWs4bDEwZVFCTHJjel81LUk4WFV6T0VDaFRtYVVQNkRMUzZZeTdNS2JoaE1UVHN3dW9mNndCYktub2tnbDNHX0hYRklVdkdrVjlIYndjb3FHRlJmWmZLdGxXSGxnbEhvR0hub1R2clpidWlNOUpvZ2oxOWZBOXN4S1JzcTV6YmNKQUtRN2dTRE15R2VnNmUtYXRPX2xCMXNmbnFFWDFZTnRnQlFfbTZicUczTFMwRDExV3hHVGlQejBqcQ",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2019-11-27T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "يقلص زمن الرحلة بنحو 80 دقيقة.. نفق أوريكا يعوض تيشكا بكلفة 12 مليارا",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMTlVLXRiMVdpbXdCNDhlMGstR3hSRThGV0ZRNzNoX1kwcXMzOVg2UFMtRFg4NWJnQXk1ZjRCeXhnaHNidjlRVy1qYkJlQi1zbkl5SkpiaUNKVG5MM0Z5eEFvTDJ1MU5Ha3VnR2NCcWhEd29uNGcyODRDS19JWngxQ3Q5OHJQTlN4ZU1DTk0xUVFOVEVPUnZPSm5yam03Z3Q0dWhXcjZXNWE3UnJ1cW05VjgwV1I1YjJGb3U4RnpNZE42dUNiNE8xdm1DSncwUU05empha0F4QTh0akdOUlVpekdBQUxUUGwyZFRkd3JQc3VzalJrQXlwYURROHNFNGR1ZEQweF83QjRBbFRBWkhnLTVKdlFDaGZpM0xOZUE1a2NEdWVNOHZEUzZQZmFQUklBTS1UQ2w0OVM4eUdyYl9SdGhB",
+          "source": "تيل كيل عربي",
+          "author": "",
+          "publishedAt": "2018-06-19T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "TEVA",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b54f35e94fe481c30c5401d12d0f&url=https%3A%2F%2Fseekingalpha.com%2Fsymbol%2FTEVA%2Fdividends%2Fhistory&c=3599003110803684733&mkt=en-us",
+          "source": "Teva Pharmaceutical Industries Limited Dividend History",
+          "author": "",
+          "publishedAt": "2017-12-11T16:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva Pharmaceuticals (TEVA) Stock Gets Upgraded at HSBC",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356b3952af4b8e9aaa9eecc15ceb95&url=https%3A%2F%2Fwww.thestreet.com%2Fmarkets%2Fteva-pharmaceuticals-teva-stock-gets-upgraded-at-hsbc-13642923&c=9455405229832967653&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2016-07-18T10:49:00.000Z",
+          "entity": "Teva"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798655208214",
       "createdAt": "2026-12-30T18:26:48.214Z",
