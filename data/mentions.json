@@ -19,13 +19,31 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T11:12:03.068Z",
-  "total": 1193,
+  "updatedAt": "2026-12-31T12:05:59.545Z",
+  "total": 1196,
   "items": [
+    {
+      "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
+      "title": "من توطين الدواء إلى توطين الابتكار.. سبيماكو ترسم مسارها نحو التقنية الحيوية",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLU1kYjY5VEVudkxHSkdHTTNNLWoyY0hHRDJ0SXUxUTJvZWxrZFNGcTRyRWdtUklMRm9HTkx1Z0RxbWc0TWRmczdidWlPWUg4U2ZNTXZSOFR6SzdETlhEUnZ5Zmh3eDZqLThfcXE4Z0YxNkdsYnVKVENxb3FSQUV5by1ENjhVbXNjZzNVU1Nfd2RrUmducjJuLVNUMkdCM3hKdEt4SEo4blBqNWtmUVgtZmFB",
+      "source": "Forbes Middle East",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-12-31T11:50:18.000Z",
+      "summary": "من توطين الدواء إلى توطين الابتكار.. سبيماكو ترسم مسارها نحو التقنية الحيوية  Forbes Middle East",
+      "sentiment": "positive",
+      "reach": 5,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2026-12-31T12:05:56.465Z"
+    },
     {
       "id": "m_cmVnaW9uYWwgdmFjY2luZSBtYW51ZmFjdHVyaW5nIGdh",
       "title": "Regional vaccine manufacturing gains momentum with Egypt-Saudi MoU",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjlBS1dMWHBSQVI4WHZ4T3p1dHhMSTUySFB2Ym9SNTB1YTNUYW5pWUdSWnBZZXZ6RDBuSzdkUlBzZldaZDBUY3A5U2RvVXdvTl9Pa2sxVXRrekxhMWNFSTkxeVA4Ui1YemJzWkJqX2lfTEdxeThSekFiYzIxbUgwWUZKY3otNzZTdzZ6M3pnRzJUa0Y5aVZNa0M1eXNIR01qMU5oTnVxZzVRYXRMcTI5U0hSc0hwMlN6cGc",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3645249db24fdaa6066c0bf5737771&url=https%3A%2F%2Ftechnicalreviewmiddleeast.com%2Fmanufacturing%2Fregional-vaccine-manufacturing-gains-momentum-with-egypt-saudi-mou&c=10635420676449549110&mkt=en-us",
       "source": "Technical Review Middle East",
       "author": "",
       "entity": "Gennvax",
@@ -115,6 +133,24 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-30T19:44:21.987Z"
+    },
+    {
+      "id": "m_cGhhcmNvIGZjIHZzIGFsIGFobHkgc2MgKGVneSkgbGl2",
+      "title": "Pharco FC vs AL Ahly SC (Egy) live score, result & stats",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ1FpSUE5VzNmM2RDRlp1MjAtZFpmU2FTQmExcTA4bFRCNXVXcDBVMXNzR0NldUZ2MUh4d3BmNnBWWjZrV01NaW92eG1ONERGS1U5N25aTmgzMktROUg2dTZZaGdnN1FSbEdGSjliTHpzb3ZfdmhvaDRSdDAwSmtvalZrLUhWeERWLXc2dXFaMnM0VFU",
+      "source": "Football.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T15:32:47.000Z",
+      "summary": "Pharco FC vs AL Ahly SC (Egy) live score, result & stats  Football.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-31T12:05:56.228Z"
     },
     {
       "id": "m_2KfZhNin2LPZhdin2LnZidmE2Ykg2YnYs9mC2Lcg2KjY",
@@ -5741,6 +5777,27 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_dGV2YSBhY3F1aXJlcyB3b3JsZHdpZGUgcmlnaHRzIHRv",
+      "title": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWROc1IzQW45OTdFR3pIZzlDbDNqRmI2RUJEWnZpWXdyMUI4MXVLbU91WlNzblhkRlZVMzNEUHdORmU3aG51eFp3NkI0b0pxRFVqTnBiZzVCcFZzMFZKTElveUcwaHIyV3EtZjZKQV9JTVVudmUyckV1YWRQYXJXbzZtV0FlczlYZFhidThNeGZHZzFkckE2RTdJY0xwRkN0",
+      "source": "Yahoo Finance",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "summary": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline  Yahoo Finance",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-31T12:05:56.130Z"
     },
     {
       "id": "m_Itix2KfZhdmJ2K/YpyIg2KrZgtix2LEg2KfZhNin2LPY",
