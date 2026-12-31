@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T15:16:06.382Z",
-  "total": 1203,
+  "updatedAt": "2026-12-31T16:15:22.100Z",
+  "total": 1206,
   "items": [
+    {
+      "id": "m_2KzYr9mI2YQg2KrYsdiq2YnYqCDYr9mI2LHZiSDYp9mE",
+      "title": "جدول ترتيب دوري المحترفين.. مسار يتصدر والإسماعيلي يصارع الهبوط",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WcS1obF94dklsQmdCT1NlX0RzUUhscVdUanIyWE9fejZIeHJCQW16X1VoVFVzb1JEQlN1cHdITmFoUzdiX3RmVGpaNjZfdkQ4WUQxcE00VUh0U09lSmpR",
+      "source": "المصري اليوم",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-31T15:30:00.000Z",
+      "summary": "جدول ترتيب دوري المحترفين.. مسار يتصدر والإسماعيلي يصارع الهبوط  المصري اليوم",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2026-12-31T16:15:20.444Z"
+    },
     {
       "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
       "title": "من توطين الدواء إلى توطين الابتكار.. سبيماكو ترسم مسارها نحو التقنية الحيوية",
@@ -771,7 +789,7 @@
     {
       "id": "m_ZWd5cHTigJlzIGdlbm52YXgsIHNhdWRpIGF2YWxvbiBw",
       "title": "Egypt’s GennVax, Saudi Avalon Pharma sign MoU to explore vaccine manufacturing localisation",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHVhVHpqMXNpN3VoRFNjeFg1STd1S1RVRFI4UFgwTzZweEVNWHBqYXNkdU80Q1ZSNzRrZjdrbUFQVWN6c19yNFVjTDNwTk44ZXdqaFd6M1NXTUhlYU1RQlZseXBrYmt1bXdFNzU2Ym9hT3NDcjUyM0JYNzZFeXJCUXYxZVUxZzZDdy1aNzd3MWJjY2sxYlJGc3hKaElDMUl6aFd2cW43WmVEeTduaUZPZU5BVmpvSW8tX0Rna1B4Z3R4OGlOOGxz",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b367f97598c498baf3db7a56957468f&url=https%3A%2F%2Fwww.zawya.com%2Fen%2Fprojects%2Fhealth%2Fegypts-gennvax-saudi-avalon-pharma-sign-mou-to-explore-vaccine-manufacturing-localisation-3298075&c=10904605460350932943&mkt=en-us",
       "source": "Daily News Egypt",
       "author": "",
       "entity": "Gennvax",
@@ -4471,6 +4489,24 @@
       "reach": 4,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_dGhlIGVzY2FsYXRvcjogdGV2YSBwaGFybWFjZXV0aWNh",
+      "title": "The Escalator: Teva Pharmaceutical, Bristol Myers Squibb, Precision AQ and more",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEYyTVBlcVBscDJZZnZ3aTExdlhyY3U2NWNvY0ZFN0ZFMTJGcFpBcWVJbWhaampxWmRVNXFLZnJEM29KV3BoSVJYZ0F2YmpxZktMc1dZMnQxOVV3em5TM2kxeHdwTHFoVGRkTDNHbXlVY2FkYndZNWROaUZiNmRZLW9tU1BHV3NIYlBCVktDcE8zbEFmYWt4QlJBLWoyZ3otZlgzaHJXakcyUTFLLXc",
+      "source": "Medical Marketing and Media",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "summary": "The Escalator: Teva Pharmaceutical, Bristol Myers Squibb, Precision AQ and more  Medical Marketing and Media",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2026-12-31T16:15:20.097Z"
     },
     {
       "id": "m_ItmH2YnYptmHINin2YTYr9mI2KfYoSIg2KfZhNmF2LXY",
@@ -13852,6 +13888,26 @@
         "Pricing & access",
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_Itix2KfZhdmJ2K/YpyIuLiDYp9iz2KrYrdmI2KfYsCDY",
+      "title": "\"راميدا\".. استحواذ جديد يرفع التقييم",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GOGtWWk9QVEI5TUtKdmVReWZGYUFINFNLVWM2UDRTczZzMGtRdHFpLWMwcVdkT0xkQVRmdUttSGUxWXI4SC1memxxLUIwUHhPelNYejJR",
+      "source": "جريدة البورصة",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2025-07-19T07:00:00.000Z",
+      "summary": "\"راميدا\".. استحواذ جديد يرفع التقييم  جريدة البورصة",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2026-12-31T16:15:20.139Z"
     },
     {
       "id": "m_2KfZhNin2YfZhNmJINmJ2LnZhNmGINi12YHZgtmHINmJ",
