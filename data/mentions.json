@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T21:06:08.020Z",
-  "total": 1209,
+  "updatedAt": "2026-12-31T22:03:35.225Z",
+  "total": 1210,
   "items": [
     {
       "id": "m_2KzYr9mI2YQg2KrYsdiq2YnYqCDYr9mI2LHZiSDYp9mE",
@@ -20715,6 +20715,26 @@
         "Legal"
       ],
       "themes": []
+    },
+    {
+      "id": "m_2KfZhNin2KrYrdin2K8g2KfZhNin2YjYsdmI2KjZiSDZ",
+      "title": "الاتحاد الأوروبي يفرض غرامة مالية على شركتي صناعة أدوية إسرائيلية وأمريكية",
+      "link": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPR2dqYm5NbEV1bk03TWNGdzdwSjRpbVVZZGZQSHRtc2hIU285Mzg5S0xndzJRNXBDOXVGdkdPcWxwWGJzLV9JU0FHV1BfUHRJUVF2MnFiYmdrRWhXcUlCV2ZPcDA2a0pnd1pnX05Ebm1WNFpSa3o4TkhHeVVDTlVUSGRiT1o2aS1IWi16dzlSY0EwVjI2N1NXVllCT2VHMk1kVTZzZUE2Zzh1ZE5fWU1xSFFRRVFLX2dmUWJzSXZTUHdtN3hGWFVRNkJyZk43R0hxLVNqakc5MHJlcFFOcWpfVjBCamxpNFMxYkljUDR2TTFpTVZNMHZzV0F5U01vaXpiU0s5NlpZRHQ5N1dpa2tFUW9BS0FldlFYTlhPQzJ2Vm82QldKRTg5bjdXSmJOQzRyQllueHVuUWFRTFVoTURXdGpvczhNNzBaOWxhTFFFc1dhUHNOVzEwVl9RbWxMTVNaUEFzMEhEbGQ3X0VGeWxScjhaTEFPY2YwdnQ1aG15S0t6NndUWElDX1h6Rl9Hakl0aEU0dWFMQnltcnluM2JzRXdfVFdKZ2J5YVN1UHVzVTBjRDVfekIxNzNDbXM4UjNxYmpRRGc5c3E4RWY2eHBFWmVfUUhMeGQ0WWF0T09FbWNkOG94WkdzVXB2ODlicEpkUVBwQldubTN1bjVFX0tyLWhEdUQzOUxnTVpDUnp1LU9kMm5pMlV2YzdvdUxFc3hZclV3Zm9aNWljajdCbi1PM3BOQXpaMzY0TUtuSzJJVzNaUzBKUWJtWnc5T1V2VkJjVkZHMXd3LVY4QWNYTlBnT2RlOU9KazFqaGZ1TTBZbTRTOW9IcVI2SEt5YkFKRXJuMzJ1UElEb2s5MGVoREJLZFFEVmQtUTB5",
+      "source": "alghad.tv",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2020-11-26T08:00:00.000Z",
+      "summary": "الاتحاد الأوروبي يفرض غرامة مالية على شركتي صناعة أدوية إسرائيلية وأمريكية  alghad.tv",
+      "sentiment": "negative",
+      "reach": 5,
+      "risk": [
+        "Legal"
+      ],
+      "themes": [],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2026-12-31T22:03:34.486Z"
     },
     {
       "id": "m_cGhhcmNvIHRvIGxvY2FsaXplIG1hbnVmYWN0dXJlIG9m",
