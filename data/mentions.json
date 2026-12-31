@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T14:25:30.512Z",
-  "total": 1201,
+  "updatedAt": "2026-12-31T15:16:06.382Z",
+  "total": 1203,
   "items": [
     {
       "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
@@ -61,6 +61,24 @@
         "Gennvax"
       ],
       "collectedAt": "2026-12-31T09:14:38.622Z"
+    },
+    {
+      "id": "m_cGhhcmNvIGZjIHZzIG1pc3IgbGVsIG1ha2FzYSBsaXZl",
+      "title": "Pharco FC vs Misr Lel Makasa live score, result & stats",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHpXV0kyWGp3UHNFcEpjZWRmWDI2VThjb3k3OGhEeG1rWFVyb1U4bnd1QS1mUl9MZWdBQ2loYlByc1BqdWhaTDNGQVFfVUgtSnozYXlpZUw0aUVSZ29BdzdhNTd0ck04a3ZRUTlMZzFBVmdiQURnQlJ1TzdNWmJnUUNnWTRjcUIyVUNSNFJ4S2g1RTk3SEE",
+      "source": "Football.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-31T05:02:45.000Z",
+      "summary": "Pharco FC vs Misr Lel Makasa live score, result & stats  Football.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2026-12-31T15:16:05.771Z"
     },
     {
       "id": "m_2KfZhNiy2YXYp9mE2YMg2YnYutix2K8g2YHZiSDYp9mE",
@@ -12483,6 +12501,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_bWFkaW5ldCBtYXNyLCByYW1lZGEgcmVwb3J0IDNxIGVh",
+      "title": "Madinet Masr, Rameda report 3Q earnings",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0JlajJnNjMxdjR1dTZTSU53eVRPZHgzRGpwbXBmQVZXWndWQW8wRFhjUnRTV2RPNTR3enBNNWlRZ2hva2RmUWI0YWFxWHNveUVUS1l5Nl9XRDBVZDJabzc3RW9qeGUxdzFFSGhOS0F4UW5HY1ZnVk5FNUtDYjNBOV9Ed2NCZDh5",
+      "source": "EnterpriseAM",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2025-11-12T08:00:00.000Z",
+      "summary": "Madinet Masr, Rameda report 3Q earnings  EnterpriseAM",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "rameda"
+      ],
+      "collectedAt": "2026-12-31T15:16:05.531Z"
     },
     {
       "id": "m_2KfYsdio2KfYrSDigJzYsdin2YXZidiv2KfigJ0g2KrZ",
