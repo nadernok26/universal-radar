@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T18:43:00.725Z",
-  "total": 1248,
+  "updatedAt": "2027-01-01T19:38:34.650Z",
+  "total": 1249,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -95,6 +95,27 @@
         "سبىماكو"
       ],
       "collectedAt": "2027-01-01T10:17:05.653Z"
+    },
+    {
+      "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2KTYrNmEINin2YTY",
+      "title": "\"الدوائية\" تؤجل الانتهاء من مشروع المصنع الجديد بالمغرب إلى الربع الـ 4 من العام 2018",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMSF9GN05vSU9iSTZfUnVLQVdQQmRsc2lQc3NNWmNRNDFUdThWNkdXc0lXQUNpQUlZczl5Tzlac0tuZm0xMUdKRXMxTDNTMTQ",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2027-01-01T02:10:57.000Z",
+      "summary": "\"الدوائية\" تؤجل الانتهاء من مشروع المصنع الجديد بالمغرب إلى الربع الـ 4 من العام 2018  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2027-01-01T19:38:34.455Z"
     },
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
