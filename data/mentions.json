@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T23:01:29.706Z",
-  "total": 1253,
+  "updatedAt": "2027-01-01T23:59:14.442Z",
+  "total": 1256,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -342,6 +342,24 @@
         "teva"
       ],
       "collectedAt": "2026-12-30T17:36:27.903Z"
+    },
+    {
+      "id": "m_dGV2YSB0cmFpbHBlYWsgcmV2aWV3IHwgdGhpcyBzaG9l",
+      "title": "Teva Trailpeak Review | This Shoe is Just Plain Fun",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnVnVjdENNRlRCNTktSUtvN3BHM3BfY0h2bElROHR6eW9aZ3FkS1JKXzNHU1NESWVrNEFhR1RoVlY0SjdsaHZfeFFQcU9xUEVCNVdCT3lzVGRrMmRscGc",
+      "source": "RunToTheFinish",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-30T16:40:03.000Z",
+      "summary": "Teva Trailpeak Review | This Shoe is Just Plain Fun  RunToTheFinish",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T23:59:13.122Z"
     },
     {
       "id": "m_2YbYqtin2KbYrCDYp9mE2KzZiNmE2YcgMTkg2YXZhiDY",
@@ -3001,6 +3019,24 @@
         "رامىدا"
       ],
       "collectedAt": "2026-12-30T00:00:25.525Z"
+    },
+    {
+      "id": "m_cGhhcmNvIHZzIHRhbnRhIHNjIHN0YXRzLCBsaW5lLXVw",
+      "title": "Pharco vs Tanta SC stats, line-ups and full summary",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JZEZpOG1PaFEyT1c1M19ZdEQ4TEZJUGlPbG14aXZhS0d5bHB1amdHdkYyczhmTU5xZlFHWnc1dXNNcFdDRWF3dk1BQlJVcUdM",
+      "source": "jadwallive.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-17T17:57:42.000Z",
+      "summary": "Pharco vs Tanta SC stats, line-ups and full summary  jadwallive.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T23:59:13.275Z"
     },
     {
       "id": "m_YmlvY29kZXggYWNxdWlyZXMgc3Bhc2ZvbsKuLCB2b2dh",
@@ -8345,6 +8381,24 @@
         "spimaco"
       ],
       "collectedAt": "2026-12-30T20:36:10.040Z"
+    },
+    {
+      "id": "m_dGV2YSAodGV2YSkgYmFja2VkIGEgYmlkIG9mIHVwIHRv",
+      "title": "Teva (TEVA) Backed a Bid of Up to $125M in Cash Plus Assumed Liabilities for BioXcel’s Assets. Is Bankruptcy-Sale Risk Worth the At-Home Opportunity?",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT2RvT25SNlFDeGVrRWNxUldiOGozVEQtMVZuTVRtNzlOcWgxVDBHOFV2SHppYU5ONkxSR05xZ0Nwd0E3NnRBMVJFRVRxdG9MOUlKMFJhY0JIRkZHN2lQTEZmUE9nRnpnRFd0N3VfOGhjWGdQNGlWb1lTcjNvblBQQmIzVExFMVdSdEs1VXFjSQ",
+      "source": "Yahoo Finance",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-09-04T07:00:00.000Z",
+      "summary": "Teva (TEVA) Backed a Bid of Up to $125M in Cash Plus Assumed Liabilities for BioXcel’s Assets. Is Bankruptcy-Sale Risk Worth the At-Home Opportunity?  Yahoo Finance",
+      "sentiment": "negative",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T23:59:13.138Z"
     },
     {
       "id": "m_2YfZidim2Ycg2KfZhNiv2YjYp9ihINiq2YLYsdixINiz",
