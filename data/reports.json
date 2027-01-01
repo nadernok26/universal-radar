@@ -1,6 +1,139 @@
 {
-  "updatedAt": "2027-01-01T12:31:59.831Z",
+  "updatedAt": "2027-01-01T18:22:40.605Z",
   "reports": [
+    {
+      "id": "r_1798827760605",
+      "createdAt": "2027-01-01T18:22:40.605Z",
+      "fromISO": "2027-01-01T12:31:59.831Z",
+      "toISO": "2027-01-01T18:22:40.605Z",
+      "topic": "EVA Pharma",
+      "total": 7,
+      "summary": "7 new mentions of EVA Pharma were collected across 5 outlets. Coverage was led by Football.com (2), مباشر (2), آراب فاينانس (1). By entity — Pharco: 2, Rameda: 2, Teva: 2, Spimaco: 1. 2 competitor moves detected.",
+      "ai": null,
+      "aiError": "HTTP 503 — [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"",
+      "aiModel": null,
+      "byOutlet": [
+        [
+          "Football.com",
+          2
+        ],
+        [
+          "مباشر",
+          2
+        ],
+        [
+          "آراب فاينانس",
+          1
+        ],
+        [
+          "OpenSecrets",
+          1
+        ],
+        [
+          "تيل كيل عربي",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          2
+        ],
+        [
+          "Rameda",
+          2
+        ],
+        [
+          "Teva",
+          2
+        ],
+        [
+          "Spimaco",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Rameda",
+          "title": "راميدا تقرر توزيع أرباح على المساهمين بواقع 10.58 قرش لكل سهم",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yWGdwNVB6NktCT2NTTjVyUXp0eEdfRnFKZUZkSFpPZy1GUUNQVUVtaVBqSk8xQmR0OXJoaU1ZcmtFclJ6Tk9jSm0xRUFIdklpS1hv",
+          "source": "آراب فاينانس",
+          "publishedAt": "2026-12-31T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "إيرادات \"راميدا\" تتجاوز المليار جنيه.. والأرباح تنمو 20% بالربع الأول",
+          "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPcHlkTDBjTlF5Ym5Zd3JPTDhyWmR1OTVwRlBFZ3F3SXktY0dYUFRJN2FocTRGajVoVERxbVFwZ3BKVHd6X3U5LUQySXZ3X3d3dlNzV04yVjZLV1NCM2QyTi1SRlhacFBHbUxoaHFmZElYaWZybmlzbnUyR3RPeFljUmQyVUhRWnJBM3lsOUpORV9FOFd4eUphbkI0akdFeHJUSFRhc2lFWUdBTHRtaHlOR0FnZ01uU3RQUU83MkZCTlA1cUEySVBsaDB1UWM4YjVkYzdTOFZFQU1neFFDSHI4NjNiWTRLNFNxeWZhcl91eEFuUWJsai1JVHNhSjU5MEZnTi05clAtNjlDcUN1SWNmU0xoeGxBMGNnajA3cVp2S3VGQmZiUkF3QXpHZ2JPT2wzRG9qUGJCZU1ueEd5TXhwQzBVR1VrelowRnNsWWplUG1ldy1KcURIcGN0LTMtQWRkbVRQZ2ZjQzdrRWRjQXRBem0wRllQOG56LTk1ekJ4eGo5SjhlYW9xa0hCUllFcE1EU3FHc0l6Q2xnNWY0eWlvZ2RhQkFZNzJYQlowQkc5SEtaSU1OZXBJNjI3ak5RWnNCQncxbU5xU3BDeF82cy1HMzRMRjM3MjJhbkJJWUUzanVHajlGS2pXY0dpT05BaDk0bGxMNWtRWi1lX3N3VHRyOFl3b1gxVHRz",
+          "source": "مباشر",
+          "publishedAt": "2026-05-19T07:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Pharco FC vs Zamalek SC live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa25tSm9XVGVuZXdiem5XdnZTM0RzNG5iVFl6OTFfdUxsMm1rRlpRWlFCOENkbnlMRDRqVzMtYjYzUzdST0ZwQU5lRU1mSm5kREpLX1RfOUlINHNKR0FDUURJU1J0SlE3SVdlNFpaTEVsNnNZSzVKc051MUgyUzBsVThIVzNqeTVoZ253R1Fn",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2027-01-01T09:41:55.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC vs El Dakhleya Sc live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDByTU5YelFQQ0ZzbFppRmo1aDlMR3d6Z0lmMlIzXzZ5Y2lmSWpGVUdJMFQ4UEFUN0xWVms2VHN1cE1oR2Y5ckxsSElnaE1lMlJVd2Fnc2p1XzlOMGg4TVhfd1NMV2UzYWo1U3BCZ0NSS0RlRDFKTUE1cHJsalZMWjZnWTlkNHd5OHNmNmhHWmlHOEYyR3cwZQ",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2027-01-01T09:37:32.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "راميدا تقرر توزيع أرباح على المساهمين بواقع 10.58 قرش لكل سهم",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yWGdwNVB6NktCT2NTTjVyUXp0eEdfRnFKZUZkSFpPZy1GUUNQVUVtaVBqSk8xQmR0OXJoaU1ZcmtFclJ6Tk9jSm0xRUFIdklpS1hv",
+          "source": "آراب فاينانس",
+          "author": "",
+          "publishedAt": "2026-12-31T08:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "Teva Pharmaceutical Industries Lobbyists, 2026",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWNjZGNNQWNhMTZrNzFVS3kxRnlzMUs5VDBwcFVTaVE4a1Z4SnQwRGFsbVl6ay1XZHdPU0pQRHdyaFc4LXZ5a29MUXBXQUxOYlVKNlB3OFlwNnI3eHdRUENDOHNZS0tEeHBCX2prWF9rb2owMVRnMEhYUUlHNmR1NVpYd1RtRUEtUUdDRnV4ZjRDeVd6blVqSkk3RlJiYk9PbWp3LUN6S01TRURZUExB",
+          "source": "OpenSecrets",
+          "author": "",
+          "publishedAt": "2026-12-15T00:51:14.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "إيرادات \"راميدا\" تتجاوز المليار جنيه.. والأرباح تنمو 20% بالربع الأول",
+          "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPcHlkTDBjTlF5Ym5Zd3JPTDhyWmR1OTVwRlBFZ3F3SXktY0dYUFRJN2FocTRGajVoVERxbVFwZ3BKVHd6X3U5LUQySXZ3X3d3dlNzV04yVjZLV1NCM2QyTi1SRlhacFBHbUxoaHFmZElYaWZybmlzbnUyR3RPeFljUmQyVUhRWnJBM3lsOUpORV9FOFd4eUphbkI0akdFeHJUSFRhc2lFWUdBTHRtaHlOR0FnZ01uU3RQUU83MkZCTlA1cUEySVBsaDB1UWM4YjVkYzdTOFZFQU1neFFDSHI4NjNiWTRLNFNxeWZhcl91eEFuUWJsai1JVHNhSjU5MEZnTi05clAtNjlDcUN1SWNmU0xoeGxBMGNnajA3cVp2S3VGQmZiUkF3QXpHZ2JPT2wzRG9qUGJCZU1ueEd5TXhwQzBVR1VrelowRnNsWWplUG1ldy1KcURIcGN0LTMtQWRkbVRQZ2ZjQzdrRWRjQXRBem0wRllQOG56LTk1ekJ4eGo5SjhlYW9xa0hCUllFcE1EU3FHc0l6Q2xnNWY0eWlvZ2RhQkFZNzJYQlowQkc5SEtaSU1OZXBJNjI3ak5RWnNCQncxbU5xU3BDeF82cy1HMzRMRjM3MjJhbkJJWUUzanVHajlGS2pXY0dpT05BaDk0bGxMNWtRWi1lX3N3VHRyOFl3b1gxVHRz",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2026-05-19T07:00:00.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "يدعو مجلس إدارة الشركة السعودية للصناعات الدوائية والمستلزمات الطبية المساهمين إلى حضور اجتماع الجمعية العامة العادية ( الاجتماع الأول ) عن طريق وسائل التقنية الحديثة",
+          "link": "https://news.google.com/rss/articles/CBMi6glBVV95cUxPaXVwMHRmUjhnNVl4QkxuOU1EYzNfU3lXTjlWLXQydktLS19teDZUN2o0bm9ZWVlGZ2RobUxzNXY1VHVyNGlDc21TZWY2ZF84VzU5LTN5QlVhRTRoaVR2RXVJd0Z1YkdYalo2SVlTMFFDYlo3YnBoaGFvYWRja1prdWszdnU3YkEzd053LTJRQXBXMENwTS1GZlc1WWU2VEw3QnpOWEx6b2pRZEwxYm9fS2xkUVdmODdia0xnTmxtZ19va2dUNHR5Q1lDS1pNaEJpSWJJaDhQYkZpQ25IdVp6dXdmVnBxMU0yYUE5MTFaMTBQOVU4TzhuNVQ3ZU1sTllrUmZ4TGdyMHRuV1phbGxiOU00eUR5NFJDZXpQbExBN1Fwc1BlZ3N2aVc1MXZuY0FUNG1LOGNuOTgzOC1SN2ZoT0tJdmlLLU41dkd4X1M2Rmp6Qmk3UTBGUURvZXQzS2phSllnaEJjYVhOOXZoM2lGSmhCc2tjSnFPbDUyaFF5TnVYWndUQUhxUDJtUE54Vy1OOThjQkJLUkg0dldCTm9STmd2VS12M0ttZXdKVjhuLU42TW5vQVJneXhNbUlIQ1EwY195U1JDanZrRjhXM3RwMW84bko4U2p1d0JtOC1lWG5QblE0b3RzMS1nSG9oc2xVdnFGUHVtSW1GbE1aTGx1YTVSS2tJeS1ablhvWWt1dDF3XzVOdUk2ZnE1OHNVMWdYMnRDd0hsbC01X1cxd09mdUo5VHVZZTFZdlYxTUtMSzJyZ28zbFgwbGNNRzUxeTdSQURHNmk0MVVuRE96ODdZcnkxMUkwS2Jia215QUZpdktBdFlWTzFyTlBrd0FXZTN6MG5KMjNWeWNES3VQMVVLZEoxODg1S0Q4eWRuanh6Tk5WRXVIcTV3Qk5tVUVadUF1M2FNRFNtd2dxTjRJS2RqY1BZTlF0T3Y1aG1DUTZLdUJjN3Y2RkZtRGlGTXJEOU5mOTFGck1naUpUT0VVOHFvb0VfakhNWDgydExqYV9XWGd2V0RJM3hZRlBDV3FkWUlfckpURDZ2U05HTHdONWRhbUVKMDVnSkVLUFNYNHVaRFJVM09vNkRzTEx5YTNRdTF0UHFsUmFYZTBTbkpfeXlnQnhxQkwwNWIzRXkyVDdDaXFnMkUwUEdYYjVESWs4MzRwU3c5cGtSY2hvVjduZDNaTlh0QkNxQ2hjb3dyNU5YU0ljVDFiUTlTNkpwbnY4UnlvajItZlIwcG9FUGZtUDZ0RGJEZURPV1hSTEIwTno3MGNMYVdvTlBvTjBzNTNkSjB2ZlhYS0NSTDBfWVRrb1RCMWlSWUFiandyQ3RSbFJUNUNQNnVoRk9wQW1hdkx5Z0dXbEp3bmlvSFV3X2pCY3d0ZVFJTTZOS0xHVGE2R3NRbFEwaGxwUzVrMkFiU2NlX3Yxdm1zd1ZEZ0J4djBzWGlfYnJVZHdoQ3ctZmdmMHlYV0tjTDdUM0ZLUXp0R1NkQXN0dF80OTJ0ZkRLc0RXMENDZjZQOHVweGhmMVhBNXNyWTAxS3FucF8wVEVhcXB5SmFGU0NPejZHOGRzNzBURy1JaTltODMtMEE1U0lHMGhpOERZeHhka3FKY2JaU2JBZ3BqdFRjRXdEdnNWTXJUTTVNRy1fQWt1c2VPeDF0Y0wwNzdydEM3UlRpb3Jn",
+          "source": "مباشر",
+          "author": "",
+          "publishedAt": "2025-06-03T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "مدرجات بنصف جمهور.. قرار المنع يربك أجواء البطولة الوطنية",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMTlVLXRiMVdpbXdCNDhlMGstR3hSRThGV0ZRNzNoX1kwcXMzOVg2UFMtRFg4NWJnQXk1ZjRCeXhnaHNidjlRVy1qYkJlQi1zbkl5SkpiaUNKVG5MM0Z5eEFvTDJ1MU5Ha3VnR2NCcWhEd29uNGcyODRDS19JWngxQ3Q5OHJQTlN4ZU1DTk0xUVFOVEVPUnZPSm5yam03Z3Q0dWhXcjZXNWE3UnJ1cW05VjgwV1I1YjJGb3U4RnpNZE42dUNiNE8xdm1DSncwUU05empha0F4QTh0akdOUlVpekdBQUxUUGwyZFRkd3JQc3VzalJrQXlwYURROHNFNGR1ZEQweF83QjRBbFRBWkhnLTVKdlFDaGZpM0xOZUE1a2NEdWVNOHZEUzZQZmFQUklBTS1UQ2w0OVM4eUdyYl9SdGhB",
+          "source": "تيل كيل عربي",
+          "author": "",
+          "publishedAt": "2018-06-19T07:00:00.000Z",
+          "entity": "Teva"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798806719831",
       "createdAt": "2027-01-01T12:31:59.831Z",
