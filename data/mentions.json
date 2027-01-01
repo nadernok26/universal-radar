@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T22:01:26.223Z",
-  "total": 1251,
+  "updatedAt": "2027-01-01T23:01:29.706Z",
+  "total": 1253,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -12373,6 +12373,24 @@
       "collectedAt": "2026-12-31T23:03:11.038Z"
     },
     {
+      "id": "m_2KjYp9mE2YHZidiv2YnZiDog2K3Ys9mJ2YYg2KfZhNi0",
+      "title": "بالفيديو: حسين الشحات يقود الأهلي لفوز عريض أمام فاركو في كأس عاصمة مصر",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38304812e34a6ab23ab441f2ac57f6&url=https%3A%2F%2Fwww.kooora.com%2F%25D9%2583%25D8%25B1%25D8%25A9-%25D9%2582%25D8%25AF%25D9%2585%2F%25D8%25A7%25D9%2584%25D9%2582%25D9%2588%25D8%25A7%25D8%25A6%25D9%2585%2F%25D8%25A8%25D8%25A7%25D9%2584%25D9%2581%25D9%258A%25D8%25AF%25D9%258A%25D9%2588-%25D8%25AD%25D8%25B3%25D9%258A%25D9%2586-%25D8%25A7%25D9%2584%25D8%25B4%25D8%25AD%25D8%25A7%25D8%25AA-%25D9%258A%25D9%2582%25D9%2588%25D8%25AF-%25D8%25A7%25D9%2584%25D8%25A7%25D9%2594%25D9%2587%25D9%2584%25D9%258A-%25D9%2584%25D9%2581%25D9%2588%25D8%25B2-%25D8%25B9%25D8%25B1%25D9%258A%25D8%25B6-%25D8%25A7%25D9%2594%25D9%2585%25D8%25A7%25D9%2585-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D9%2581%25D9%258A-%25D9%2583%25D8%25A7%25D9%2594%25D8%25B3-%25D8%25B9%25D8%25A7%25D8%25B5%25D9%2585%25D8%25A9-%25D9%2585%25D8%25B5%25D8%25B1%2Fblt8c0313ad17fc7ee7&c=11261054131927498622&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-01-10T07:59:00.000Z",
+      "summary": "حقق الأهلي فوزاً عريضاً على حساب مضيفه فاركو بنتيجة 4-1 مساء اليوم السبت على ملعب \"برج العرب\" بالإسكندرية في الجولة السادسة وقبل الأخيرة للمجموعة الأولى ببطولة كأس عاصمة مصر.",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-01T23:01:28.991Z"
+    },
+    {
       "id": "m_2KfZhNin2YfZhNmJINmJ2YPYqtiz2K0g2YHYp9ix2YPZ",
       "title": "الأهلي يكتسح فاركو برباعية مثيرة في كأس عاصمة مصر.. وهاتريك للشحات",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32832a109d45ccb5431cff8ab1de73&url=https%3A%2F%2Fakhbarelyom.com%2Fnews%2Fnewdetails%2F4755675%2F1%2F%25D8%25A7%25D9%2584%25D8%25A3%25D9%2587%25D9%2584%25D9%258A-%25D9%258A%25D9%2583%25D8%25AA%25D8%25B3%25D8%25AD-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D8%25A8%25D8%25B1%25D8%25A8%25D8%25A7%25D8%25B9%25D9%258A%25D8%25A9-%25D9%2585%25D8%25AB%25D9%258A%25D8%25B1%25D8%25A9-%25D9%2581%25D9%258A-%25D9%2583%25D8%25A3%25D8%25B3-&c=13646163417507563267&mkt=en-us",
@@ -18999,6 +19017,24 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2KrZidmB2Kcg2LrYp9ix2K/ZiSAo2YXYp9ix2YnYqNmI",
+      "title": "تيفا غاردي (ماريبور) - إحصاءات والسيرة الذاتية والأخبار",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wd041b2ZJZS1IRE1wQXN0dXJTWnpEX21hNzVtVTgwQ2lXTHg1SHhiSGlueDVkREJYaXFOZk9EZ2MwdHZqSDZVQXotbDQ4enFmNVBkZmRBQVF6NGdFZ1lFekpqTGxLRFBqSEdVZUhxT3Z5QQ",
+      "source": "365Scores",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2023-05-14T05:11:50.000Z",
+      "summary": "تيفا غاردي (ماريبور) - إحصاءات والسيرة الذاتية والأخبار  365Scores",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2027-01-01T23:01:28.796Z"
     },
     {
       "id": "m_2KfZhNmJ2YjYqtmJ2YjYqNixINmF2LXYt9mB2Ykg2K3Z",
