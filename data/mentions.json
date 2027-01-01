@@ -19,9 +19,29 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T09:18:00.525Z",
-  "total": 1232,
+  "updatedAt": "2027-01-01T10:17:05.811Z",
+  "total": 1236,
   "items": [
+    {
+      "id": "m_2KrYudmJ2YnZhiDYudin2K/ZhCDZg9ix2YnZhSDZhdmF",
+      "title": "تعيين عادل كريم ممثلاً لـ \"أكديما\" في مجلس إدارة \"سبيماكو الدوائية\" بديلاً عن فياض الدندش",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FX3VQRlYwTHpMbmFVNE1oNmV2XzhkUjhBZjZtTnpDRnVkUTlkaU5vdVJMMFRESS0zVXdrdEI4Rko2dGZwemhkMllQOFBHSU0",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2027-01-01T03:05:25.000Z",
+      "summary": "تعيين عادل كريم ممثلاً لـ \"أكديما\" في مجلس إدارة \"سبيماكو الدوائية\" بديلاً عن فياض الدندش  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2027-01-01T10:17:05.653Z"
+    },
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
       "title": "BofA names Merck, Eli Lilly, Teva and United Th...",
@@ -6668,6 +6688,27 @@
       "themes": []
     },
     {
+      "id": "m_2YHYp9ix2YPZiCDZiNio2YfZidmHINiq2YjZgti52KfZ",
+      "title": "فاركو وبهية توقعان مذكرة تفاهم لدعم رعاية مرضى سرطان الثدي في مصر",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY3o4OGN5eUpxbVJBRXBTV2Z3SjhlU1FKblhwVS1TNngzWHAtSTNMcGl2amN0X3N6RjVTWlRKQU96SFJWQTdjS3Fta0dhZ2wzTWJZQVRLSnBqdnltTXRMWG1LUDA5eDB1YmF1SGxjaXhUeDg",
+      "source": "Dawaa News MENA",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-10-03T07:00:00.000Z",
+      "summary": "فاركو وبهية توقعان مذكرة تفاهم لدعم رعاية مرضى سرطان الثدي في مصر  Dawaa News MENA",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "CSR & community",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-01T10:17:05.507Z"
+    },
+    {
       "id": "m_dGV2YSwgc2Ftc3VuZyBiaW9lcGlzIGRlZXBlbiBib25k",
       "title": "Teva, Samsung Bioepis deepen bonds in pact for up to 6 new biosimilars",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVp6Y09jWXdmWlJ2UWpMU0RUR2JKWk5hZ3pnbWJnajZQbDRnWGp3b0h2dnJqS0xQN1JwZ3M1dmJTOUo0QlhkSWNwZmxiakFrNUl6RkVqZHNNLWVkNTF5SDRYLWxaczEycTAyOTlLSGNVX01iMnVhVy1jM0VBdk1KQ2E3eVIzUGdBcmpmR0JxcXJlUktMZFhr",
@@ -8554,6 +8595,24 @@
       "themes": []
     },
     {
+      "id": "m_YXVyaW5pYSBzZXR0bGVzIHdpdGggdGV2YSwgaGVscGlu",
+      "title": "Aurinia settles with Teva, helping stave off potential Lupkynis generic until late 2036",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjgtRTZTdllpa1V2Z0FHeTlPNUVydHNBZTdwT3BrLW4tanlvSFMxeTIyd1p5UFRuUXJQb1Y1c0REbGFLY2FfU3pSeE9ON0VrN2FuZmN0c0JaN3B2NWQzNE53U0h6VUJYdEcybFFrdElWQW1GY3ZZcFdEOTMtNkhQQnJ2QWpfSGtkdlZSTThlTzBSak01S2xtR1Y0THN6Ni1pTnFTUW8tcEZnZlRJZ1E",
+      "source": "Fierce Pharma",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-08-20T07:00:00.000Z",
+      "summary": "Aurinia settles with Teva, helping stave off potential Lupkynis generic until late 2036  Fierce Pharma",
+      "sentiment": "neutral",
+      "reach": 3,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T10:17:05.366Z"
+    },
+    {
       "id": "m_dGV2YSBzY29yZXMgcmFyZSBwYXJ0aWFsIHdpbiBpbiBj",
       "title": "Teva scores rare partial win in CMS price negotiation appeal",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGFTT0RUNXdzcmh5dEhvTjd3MF9USXhYYXl3RjRpblNoUmlJN0hOa0YybklUNHV5bkpzQzlXWFl6VUpJdHVSSWpEMXBqeEJKaFN4Rm9LcWZ2OUg4YjI5eEEtVDAwLVVLN09RYzFzZEdpUDdHZTZlSFFUbjdycEpNbFk0eFpoVzlubVZ2UXg2LTJJQzVseWlGXy1uSzU",
@@ -9005,6 +9064,24 @@
         "Pricing & access",
         "Partnerships & deals"
       ]
+    },
+    {
+      "id": "m_dGV2YSBzZWVrcyB0byBrZWVwIGlzcmFlbCB0aWVzIGZy",
+      "title": "Teva seeks to keep Israel ties from jury, cites Gaza war",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkFTb3RHc3JFSXc2Wk5YZUFYYWtYeUZEMnVJeEVRcUd1cl9JTDgwV3BLSzN3NVN4Q1RXRDJ0VU9QR0FsTk1iVUF1TXZySG95cUs2THdHUXd4TlZuRHdvNGtNWGxoTXlGMXhpYk9QbzhpYW9ZNEhVU2tNRGdSNkdZdzlGUmFCbVcwNUgtOHB2S21mTHk2Q0VJWlNsLTdVSEhYelE",
+      "source": "Reuters",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-08-06T07:00:00.000Z",
+      "summary": "Teva seeks to keep Israel ties from jury, cites Gaza war  Reuters",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T10:17:05.366Z"
     },
     {
       "id": "m_ZWwgc2Vra2EgZWwgaGFkaWQgdnMgcGhhcmNvOiBsaXZl",
