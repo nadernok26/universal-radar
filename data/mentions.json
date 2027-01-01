@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T21:11:01.303Z",
-  "total": 1250,
+  "updatedAt": "2027-01-01T22:01:26.223Z",
+  "total": 1251,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -19890,6 +19890,26 @@
       "reach": 4,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_ZWd5cHQgc3RhcnRzIHRyaWFscyBmb3IgMm5kIGRvbWVz",
+      "title": "Egypt starts trials for 2nd domestic COVID-19 vaccine; plans to produce 1.6 mln doses daily",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOFdQejdreGxTTGRPd043NlNaZFI5QW1fcVBYMHFmd2Vqb1FXeGMyZ3B4WEp6V2M4MFpxTTFWWWdPcDFqS2hLUElqVFRvS3NRb092Y1BqRDJGbXZucVNsaW56Q1pzaW9KaWg1RVhxT3c2QW9u",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2022-03-02T08:00:00.000Z",
+      "summary": "Egypt starts trials for 2nd domestic COVID-19 vaccine; plans to produce 1.6 mln doses daily  Ahram Online",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [],
+      "themes": [
+        "R&D & clinical"
+      ],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2027-01-01T22:00:20.845Z"
     },
     {
       "id": "m_2LnZgtmI2KjZhyDYq9mE2KfYq9mJ2Ycg2KfZhNin2KjY",
