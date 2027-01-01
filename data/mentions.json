@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T17:11:34.110Z",
-  "total": 1243,
+  "updatedAt": "2027-01-01T17:59:54.038Z",
+  "total": 1246,
   "items": [
     {
       "id": "m_cGhhcmNvIGZjIHZzIHphbWFsZWsgc2MgbGl2ZSBzY29y",
@@ -189,6 +189,26 @@
         "سبىماكو"
       ],
       "collectedAt": "2026-12-31T12:05:56.465Z"
+    },
+    {
+      "id": "m_2LHYp9mF2YnYr9inINiq2YLYsdixINiq2YjYstmJ2Lkg",
+      "title": "راميدا تقرر توزيع أرباح على المساهمين بواقع 10.58 قرش لكل سهم",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yWGdwNVB6NktCT2NTTjVyUXp0eEdfRnFKZUZkSFpPZy1GUUNQVUVtaVBqSk8xQmR0OXJoaU1ZcmtFclJ6Tk9jSm0xRUFIdklpS1hv",
+      "source": "آراب فاينانس",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "summary": "راميدا تقرر توزيع أرباح على المساهمين بواقع 10.58 قرش لكل سهم  آراب فاينانس",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2027-01-01T17:59:52.892Z"
     },
     {
       "id": "m_cmVnaW9uYWwgdmFjY2luZSBtYW51ZmFjdHVyaW5nIGdh",
@@ -3352,6 +3372,24 @@
         "Pricing & access",
         "R&D & clinical"
       ]
+    },
+    {
+      "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbCBpbmR1c3RyaWVzIGxv",
+      "title": "Teva Pharmaceutical Industries Lobbyists, 2026",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWNjZGNNQWNhMTZrNzFVS3kxRnlzMUs5VDBwcFVTaVE4a1Z4SnQwRGFsbVl6ay1XZHdPU0pQRHdyaFc4LXZ5a29MUXBXQUxOYlVKNlB3OFlwNnI3eHdRUENDOHNZS0tEeHBCX2prWF9rb2owMVRnMEhYUUlHNmR1NVpYd1RtRUEtUUdDRnV4ZjRDeVd6blVqSkk3RlJiYk9PbWp3LUN6S01TRURZUExB",
+      "source": "OpenSecrets",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-15T00:51:14.000Z",
+      "summary": "Teva Pharmaceutical Industries Lobbyists, 2026  OpenSecrets",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T17:59:52.758Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpyDYqti32YTZgiDCq9mF",
@@ -22903,6 +22941,24 @@
         "Teva"
       ],
       "collectedAt": "2026-12-30T23:28:19.624Z"
+    },
+    {
+      "id": "m_2YXYr9ix2KzYp9iqINio2YbYtdmBINis2YXZh9mI2LEu",
+      "title": "مدرجات بنصف جمهور.. قرار المنع يربك أجواء البطولة الوطنية",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMTlVLXRiMVdpbXdCNDhlMGstR3hSRThGV0ZRNzNoX1kwcXMzOVg2UFMtRFg4NWJnQXk1ZjRCeXhnaHNidjlRVy1qYkJlQi1zbkl5SkpiaUNKVG5MM0Z5eEFvTDJ1MU5Ha3VnR2NCcWhEd29uNGcyODRDS19JWngxQ3Q5OHJQTlN4ZU1DTk0xUVFOVEVPUnZPSm5yam03Z3Q0dWhXcjZXNWE3UnJ1cW05VjgwV1I1YjJGb3U4RnpNZE42dUNiNE8xdm1DSncwUU05empha0F4QTh0akdOUlVpekdBQUxUUGwyZFRkd3JQc3VzalJrQXlwYURROHNFNGR1ZEQweF83QjRBbFRBWkhnLTVKdlFDaGZpM0xOZUE1a2NEdWVNOHZEUzZQZmFQUklBTS1UQ2w0OVM4eUdyYl9SdGhB",
+      "source": "تيل كيل عربي",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2018-06-19T07:00:00.000Z",
+      "summary": "مدرجات بنصف جمهور.. قرار المنع يربك أجواء البطولة الوطنية  تيل كيل عربي",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2027-01-01T17:59:52.607Z"
     },
     {
       "id": "m_2KjYsdin2KHZhyDYp9iu2KrYsdin2Lkg2YXZiNix2YnY",
