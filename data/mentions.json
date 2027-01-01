@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T11:13:26.871Z",
-  "total": 1236,
+  "updatedAt": "2027-01-01T12:05:07.191Z",
+  "total": 1239,
   "items": [
     {
       "id": "m_2KrYudmJ2YnZhiDYudin2K/ZhCDZg9ix2YnZhSDZhdmF",
@@ -117,6 +117,24 @@
         "teva"
       ],
       "collectedAt": "2027-01-01T05:50:49.421Z"
+    },
+    {
+      "id": "m_cGhhcmNvIHZzIHplZCBsaXZlIHNjb3JlLCByZXN1bHQg",
+      "title": "Pharco vs Zed live score, result & stats",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeERTUE1OYm9FaFg1RHI5TUpSSGRVS1hwNlBmUFd4bnNKZHNOVy1Pb3dKcTBHOWpZd3hZWmd3eGZFNUdvNWstQzdwcGFmOUxnT18yZzJMUTBXUXRGOHliNGlzRERxZjg3MmNTT18yR09LSDV3UFdUZEZDVXM4U0N5aXBUQVFfM215UTF3U2tn",
+      "source": "Football.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-31T13:49:32.000Z",
+      "summary": "Pharco vs Zed live score, result & stats  Football.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T12:05:06.625Z"
     },
     {
       "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
@@ -5574,6 +5592,26 @@
       "themes": [
         "R&D & clinical"
       ]
+    },
+    {
+      "id": "m_aG93IGludmVzdG9ycyBhcmUgcmVhY3RpbmcgdG8gdGV2",
+      "title": "How Investors Are Reacting To Teva Pharmaceutical Industries (TEVA) Earnings Beat",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVktyOHVSSVhVNXdVMDFUckhvVVdLYW1vQ3g0N3M4NjV5RHJnWmhrQWxZcmhvSlo2TldKV0NKdU94U1RjTWRaU2M4dGstVklHRnM0Z3lPZzdIS3FkN3NsNGtiUHhuNUFQd054OGNxWVE1NEYtVjJwVE5sOTdnZTRWRWk1S0J0c282Q1Z2N1lhOU5mREd3T1hjSGgxSUctUnBqT25FUENLRDlhWVhJUXEw",
+      "source": "Yahoo Finance",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "summary": "How Investors Are Reacting To Teva Pharmaceutical Industries (TEVA) Earnings Beat  Yahoo Finance",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T12:05:06.564Z"
     },
     {
       "id": "m_2YXZhtmHINin2YTZhNmHINio2LHZg9in2Kog2KrYqtmI",
@@ -11956,6 +11994,26 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_ZWZnIGhlcm1lcyBjb25jbHVkZXMgYWR2aXNvcnkgdG8g",
+      "title": "EFG Hermes concludes advisory to Pharco Pharmaceuticals on Ashmore’s investment in Pharco KSA",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1ZPOElNMWVLVk9uWlc5dHh4SzNpTzh4TVVlTDVqTkoteF9XdUpVeXZwejZKMEtkZS1KeV82R3pua20tS3lNZ095VWU3TGpPLUp1aXozTEc2SjBLY29IUWRJT2NuSUg4aE1BaEpTRm5iZDVZQ3lRMEhZQTJ6UlZMZmttTGNLM0daSmxWeTBkNk4yT29VVDB2U0Q5YjE3dlUwMHBOc0FNMHhLbUtjZlAwRk11QXV6a3M1MzRnc0xNcWRNN2NPRGtVanVn0gHSAUFVX3lxTE5hT2VleFpPUkNPQmQ5c1RFS3c2V1RDQWZfMTJ4X2sxT1ZZYV9YMF9iRnJGVFhXb1JINTJhenI1bE9fUzRuU1J6bnAtbm5fTFFoR3c3Q3RXQTlkdjE5MXBGQkZhTGU1dV93bW53OWRfa2JzM3RCbU9HQTNselVPMGttUEhFbmVFRFFYTDY3X2NqNzNZcnE5SHM2NVBaRkxxVThxSEU3SFZ3UURtblFuTEhtZ2NJOVdQYlRNbjhBZVYxTHZ6ZHUtQ3FLRmlkU19xME1ldw",
+      "source": "Khaleej Times",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-02-09T08:00:00.000Z",
+      "summary": "EFG Hermes concludes advisory to Pharco Pharmaceuticals on Ashmore’s investment in Pharco KSA  Khaleej Times",
+      "sentiment": "positive",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T12:05:06.628Z"
     },
     {
       "id": "m_2KfYstmF2Ycg2KfYtNix2KjZhyDYsdin2YXZidiv2Kcu",
