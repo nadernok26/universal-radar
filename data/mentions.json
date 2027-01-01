@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T20:30:11.256Z",
-  "total": 1249,
+  "updatedAt": "2027-01-01T21:11:01.303Z",
+  "total": 1250,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -1433,7 +1433,7 @@
     {
       "id": "m_2KfZhNmF2YbYtdmI2LHZhyDZidmH2LLZhSDZhdmJ2KzY",
       "title": "المنصورة يهزم ميجا سبورت.. والسكة الحديد يسقط أمام فاركو بـ دوري المحترفين",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbzJOUWthaUFXUGRMN19aU1V1WTBHNGtCZEhkaGVnM0dZYkh1elJPVU5kb0MyTHJHcFRiUmZWaVFNaHdjdjA2NWRYVTNHMUlpRGc1VWlGTVFzLVZIRThR",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b381664ac724bc280c3aa8df222c541&url=https%3A%2F%2Fwww.almasryalyoum.com%2Fnews%2Fdetails%2F4448322&c=7020826221826370334&mkt=en-us",
       "source": "المصري اليوم",
       "author": "",
       "entity": "Pharco",
@@ -1444,7 +1444,7 @@
       ],
       "collectedAt": "2026-12-28T11:41:32.084Z",
       "sentiment": "neutral",
-      "reach": 1,
+      "reach": 4,
       "risk": [],
       "themes": []
     },
@@ -11805,6 +11805,27 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2LXZiNin2LHZidiuINin2YnYsdin2YYg2YHZiSDYp9mG",
+      "title": "صواريخ إيران في انتظار أمر استهداف مصنع \"تيفا\" في الأراضي المحتلة",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5wTGVDVXlvSVdlRDRJYlZLY0duRXZNRDFWV2VuUlNPb2RNdGdDQkdCT25BUmZ6c1hJS3pETjZLOVJtTUnSAZ4EQVVfeXFMT3JsbWRHbVNNRm5oaGJsSU9KcU9BckI4dURTX1E2UE1HTlliVy1XMkdieExjWkFqQWllVWg3aWZTMks3YjFvVGxYRnVaY3M1OXBqN2Z2OHZZdVU3S00yQ05jWmFibE5HSkZGMmlXSnBraWFQcFZJWG5RVk1HSW1NaHB0N1BXR29sbHdxNWdqMVdvemNfQ0JoM0dCZ1lpUmZOLU9KUTNxTjlmeUNDaS12ZU55ZEc3dzBQOVVkNlJFcWJCSnJmWVE2Rjg4UDIwNjZSZllhSWZZUGExS0hNRGZ2b1hLX0dMbnRQLVhNNkNJNERDZnVndGo4dENJdXc4LW1Ib0Vpa1RHSHdKS2ZWTnJxbDhSN1lRdFA3STd6cUcxTFhLX1dzSDhhWEdZam51TE94MFhNUHhiYk5tQkk5Vm1tTW9fRWtYMUZSR3ZTeng1TVBmTldOWGljRnhlbFRpd3lJVmRTRE5HZ3FTOVlFaFA4NGZzWlpKdFFaNVZaYWd0eVgtelFaOG9jSTI3UlRYR0VEUUF6M29FaGJqRk5sYlRVYUt5UlpaNDFOVUhEQXZVN1lWazJmdzhaZHItTXNlTkE5NEhmc0ZrVVAtYVluQ0hiUEo4RWVhQ2diei1vRDlrd2docXBFREo3dFNvSEhXNVp5VFpFRFpzUnQ5Sk9vOFhQRXgwWUdtNnM4UzFTLVhYd1FuWGstdGs4Z2JMc09jY0E",
+      "source": "Tasnim",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-04-01T07:00:00.000Z",
+      "summary": "صواريخ إيران في انتظار أمر استهداف مصنع \"تيفا\" في الأراضي المحتلة  Tasnim",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Exports & expansion",
+        "Supply & manufacturing"
+      ],
+      "matched": [
+        "تىفا"
+      ],
+      "collectedAt": "2027-01-01T21:11:00.672Z"
     },
     {
       "id": "m_cmFtZWRh4oCZcyBjb25zb2xpZGF0ZWQgcHJvZml0cyBk",
