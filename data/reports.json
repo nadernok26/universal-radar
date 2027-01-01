@@ -1,6 +1,241 @@
 {
-  "updatedAt": "2027-01-01T06:45:55.139Z",
+  "updatedAt": "2027-01-01T12:31:59.831Z",
   "reports": [
+    {
+      "id": "r_1798806719831",
+      "createdAt": "2027-01-01T12:31:59.831Z",
+      "fromISO": "2027-01-01T06:45:55.139Z",
+      "toISO": "2027-01-01T12:31:59.831Z",
+      "topic": "EVA Pharma",
+      "total": 13,
+      "summary": "13 new mentions of EVA Pharma were collected across 12 outlets. Coverage was led by Masrawy (2), صحيفة مال (1), Football.com (1). By entity — Pharco: 4, Teva: 4, Spimaco: 2, Global Napi: 2, Rameda: 1. 5 competitor moves detected.",
+      "ai": null,
+      "aiError": "HTTP 503 — [{ \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"",
+      "aiModel": null,
+      "byOutlet": [
+        [
+          "Masrawy",
+          2
+        ],
+        [
+          "صحيفة مال",
+          1
+        ],
+        [
+          "Football.com",
+          1
+        ],
+        [
+          "jadwallive.com",
+          1
+        ],
+        [
+          "Yahoo Finance",
+          1
+        ],
+        [
+          "Dawaa News MENA",
+          1
+        ],
+        [
+          "Fierce Pharma",
+          1
+        ],
+        [
+          "Reuters",
+          1
+        ],
+        [
+          "Khaleej Times",
+          1
+        ],
+        [
+          "الشرق بلومبرغ",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          4
+        ],
+        [
+          "Teva",
+          4
+        ],
+        [
+          "Spimaco",
+          2
+        ],
+        [
+          "Global Napi",
+          2
+        ],
+        [
+          "Rameda",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Teva",
+          "title": "How Investors Are Reacting To Teva Pharmaceutical Industries (TEVA) Earnings Beat",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVktyOHVSSVhVNXdVMDFUckhvVVdLYW1vQ3g0N3M4NjV5RHJnWmhrQWxZcmhvSlo2TldKV0NKdU94U1RjTWRaU2M4dGstVklHRnM0Z3lPZzdIS3FkN3NsNGtiUHhuNUFQd054OGNxWVE1NEYtVjJwVE5sOTdnZTRWRWk1S0J0c282Q1Z2N1lhOU5mREd3T1hjSGgxSUctUnBqT25FUENLRDlhWVhJUXEw",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-11-03T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "فاركو وبهية توقعان مذكرة تفاهم لدعم رعاية مرضى سرطان الثدي في مصر",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY3o4OGN5eUpxbVJBRXBTV2Z3SjhlU1FKblhwVS1TNngzWHAtSTNMcGl2amN0X3N6RjVTWlRKQU96SFJWQTdjS3Fta0dhZ2wzTWJZQVRLSnBqdnltTXRMWG1LUDA5eDB1YmF1SGxjaXhUeDg",
+          "source": "Dawaa News MENA",
+          "publishedAt": "2026-10-03T07:00:00.000Z",
+          "themes": [
+            "Partnerships & deals"
+          ]
+        },
+        {
+          "entity": "Pharco",
+          "title": "EFG Hermes concludes advisory to Pharco Pharmaceuticals on Ashmore’s investment in Pharco KSA",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1ZPOElNMWVLVk9uWlc5dHh4SzNpTzh4TVVlTDVqTkoteF9XdUpVeXZwejZKMEtkZS1KeV82R3pua20tS3lNZ095VWU3TGpPLUp1aXozTEc2SjBLY29IUWRJT2NuSUg4aE1BaEpTRm5iZDVZQ3lRMEhZQTJ6UlZMZmttTGNLM0daSmxWeTBkNk4yT29VVDB2U0Q5YjE3dlUwMHBOc0FNMHhLbUtjZlAwRk11QXV6a3M1MzRnc0xNcWRNN2NPRGtVanVn0gHSAUFVX3lxTE5hT2VleFpPUkNPQmQ5c1RFS3c2V1RDQWZfMTJ4X2sxT1ZZYV9YMF9iRnJGVFhXb1JINTJhenI1bE9fUzRuU1J6bnAtbm5fTFFoR3c3Q3RXQTlkdjE5MXBGQkZhTGU1dV93bW53OWRfa2JzM3RCbU9HQTNselVPMGttUEhFbmVFRFFYTDY3X2NqNzNZcnE5SHM2NVBaRkxxVThxSEU3SFZ3UURtblFuTEhtZ2NJOVdQYlRNbjhBZVYxTHZ6ZHUtQ3FLRmlkU19xME1ldw",
+          "source": "Khaleej Times",
+          "publishedAt": "2026-02-09T08:00:00.000Z",
+          "themes": [
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Rameda",
+          "title": "معلومات وتحديثات العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElVTnRVb1lpemYwQVUtM09PNXZnVVR2N0JoZTlYNEFNTVBKSG5XU0R1QjI4MWhKNVdSWnVWRTE4OTdPaDZzdk5pXy1OemFzOXVPbG14clVTX2c3Mk1McEhTQ2todF83TGNQRGNiUXBWd3p4YzBrTXNBdlc3UnlpMWlLZVhEWUVRbTV1bUZMT2dSRFBRcmhzRms4cFNuYkpqNFlnRWUwMVhwUVFzbUJwNA",
+          "source": "الشرق بلومبرغ",
+          "publishedAt": "2025-01-22T22:06:45.000Z",
+          "themes": [
+            "R&D & clinical"
+          ]
+        },
+        {
+          "entity": "Teva",
+          "title": "البلوجر مريم جودة تغلق صفحتها بعد وفاة زوجها.. أبرز اللقطات في حياة الثنائي",
+          "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOY08tRDNkNVlBZXlnWEZ4VlM0QV9qS0dNc2x1QVp6TU5DRzIxNlAyTVBRZ3VVOVNHNjZ2X1FqN3lnTlVRZGFhekdJbWZjZmdydlVYeHpEN1EtdzRqOUtBOWlURlllSnpPZGdwbzNZRG5ZV3lLcXJBa0plbkljV1N0NDdJYnRSSlROalcyX3RaU1V3c1RKY21wZTZLM295MlFOcVM0YVI1ZDdhN3ZTVFpnZ3liOEZFaE0zTm5LcnVkeXB3d20tY1pYcTZXVThfR0IxMjhlc2VTZTlLTGZrZG0xdlY1ZGFJYV9mSTlxWGt1bXZoem15Q2hodTF2cm00WDlaMEZoV1ZQZWZwVW1JdkFLOWxua2ZMR1V3Ny1BNmZybjEzX3F1M2dlNWxscVhYUlJVbVdyNjVEQk5rTWdNYml6TkhUMDdLSkQxSlRHYldlZktoaV8tOWVlVzB3bmgtTlNQZUZ4NTFVRTF3NExRcXdWczNtT2VVUzNpd2dKNUs3bWRYaDRHQi12X1JkeGRKbVNHN2lFSFVNS0NyM3JIVXhsa2lLeE5SaE96REtubUdBcjd6TlQ2RmhLNURwTWJPbHVWOWoydGdSUmQ0cEFzeTh4MzNrV3BtWGFCbWRTZzJSYWx1UHdKT3NiNXNjSzlFczR2US1hT29takh3dlhYM21lSS1WQ3draGdsclROS1p0QnZyMGNLdE44aTczb3ZPSzJpTllqZ3NTZ2huQU1xbmhUSjdiSzZtODZzUk9IWDd0Wm82Y3VsSzJCVXZINFdSN3BueDBENGdWeXVVQ25yMk92d1RDaW3SAeoEQVVfeXFMT05lRkNMZW9NN1NnWlpNdXBnMmdZb3B5Skl3MWZacFZiTklKSHg4ZzN0Njk4VnVHTXdIbTcySldTWl9YM2tFMGtOQzRWTXBhbW1KcExLT19EQWtJdWN0TFlxRGs0dmY5ZDFGSDQ5UVdpUDNDbllGczFKbE10X1Brem5FRWdJdHlJZ0kxRzdDeHpJUkFPbHRPN3puMlNCRGtucEtLeHZ2ZXlBZjE4VmdSbTJfc2dIWjVxSkQzYmU3TVV3NXo1Y3gzeW5NOVg3Y2NuNjJFZ1RBTE15TGZEY0xXSEZDYzBxQnVuVUxQVC1sQnpjeEZiY3Zud1Bxb3A2ZUNmOTNLOVRtWVQ4TmJSWEo2SElfaFJGbldsRFJibjZqU0dqV08zcUF3UnBweGxKb0FFMHl0NGszWVZCREdpazBYaW9IRkxienBQSXZUNjR0ZDlDelV3cmRlQkF6UWNSN3VJYzVZcmhtOWdqajY5VFRwLXdaWUdPSnRUQXBqOTgtcnYtY3hZVUVMaVV5ZDhLOE5WRXZJelhEQjJqZHFMMlFFQkdFbEdDdDRTVmFkT2ZCdzg3dHpRZWtCeHE5X1N1UkEwUjFsX1ZxZ21tWlJsZHVvc0FzN0NuVG1wTk1XUERIYnhZMXZpVHlCVHl0c3FpQlhfWWNvdHU3ZnMyUXZDWTNDY2o5eWk2WVdfOXExVUZJOGtadUE5SkZFdVhHZDZwYk5iSVdDQnVxVV9YYWcyTmRKaTJxRnZyVm1NRXFFWjBWRkhYaWtNWV9EcVRjbjFfSkNMZ2Z6cGtHRUxiVVRJVU9PcmZBOTlNX0ZwSnVR",
+          "source": "Masrawy",
+          "publishedAt": "2023-01-02T08:00:00.000Z",
+          "themes": [
+            "Regulatory & quality"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "تعيين عادل كريم ممثلاً لـ \"أكديما\" في مجلس إدارة \"سبيماكو الدوائية\" بديلاً عن فياض الدندش",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FX3VQRlYwTHpMbmFVNE1oNmV2XzhkUjhBZjZtTnpDRnVkUTlkaU5vdVJMMFRESS0zVXdrdEI4Rko2dGZwemhkMllQOFBHSU0",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2027-01-01T03:05:25.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Pharco vs Zed live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeERTUE1OYm9FaFg1RHI5TUpSSGRVS1hwNlBmUFd4bnNKZHNOVy1Pb3dKcTBHOWpZd3hZWmd3eGZFNUdvNWstQzdwcGFmOUxnT18yZzJMUTBXUXRGOHliNGlzRERxZjg3MmNTT18yR09LSDV3UFdUZEZDVXM4U0N5aXBUQVFfM215UTF3U2tn",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2026-12-31T13:49:32.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "نتيجة مباراة فاركو وطلائع الجيش: تعادل 1-1 في كأس الرابطة المصرية",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzUjI1M2N0RFpoSE5GRUY4SnRFSDJRNDZOaXl3T0E0LUd5ai1NXzd2cHF5VlZyRzl6aWlGU2hLMFVVWS1tVVFwb3ViUnI",
+          "source": "jadwallive.com",
+          "author": "",
+          "publishedAt": "2026-12-29T11:28:14.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "How Investors Are Reacting To Teva Pharmaceutical Industries (TEVA) Earnings Beat",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVktyOHVSSVhVNXdVMDFUckhvVVdLYW1vQ3g0N3M4NjV5RHJnWmhrQWxZcmhvSlo2TldKV0NKdU94U1RjTWRaU2M4dGstVklHRnM0Z3lPZzdIS3FkN3NsNGtiUHhuNUFQd054OGNxWVE1NEYtVjJwVE5sOTdnZTRWRWk1S0J0c282Q1Z2N1lhOU5mREd3T1hjSGgxSUctUnBqT25FUENLRDlhWVhJUXEw",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-11-03T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "فاركو وبهية توقعان مذكرة تفاهم لدعم رعاية مرضى سرطان الثدي في مصر",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY3o4OGN5eUpxbVJBRXBTV2Z3SjhlU1FKblhwVS1TNngzWHAtSTNMcGl2amN0X3N6RjVTWlRKQU96SFJWQTdjS3Fta0dhZ2wzTWJZQVRLSnBqdnltTXRMWG1LUDA5eDB1YmF1SGxjaXhUeDg",
+          "source": "Dawaa News MENA",
+          "author": "",
+          "publishedAt": "2026-10-03T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Aurinia settles with Teva, helping stave off potential Lupkynis generic until late 2036",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQjgtRTZTdllpa1V2Z0FHeTlPNUVydHNBZTdwT3BrLW4tanlvSFMxeTIyd1p5UFRuUXJQb1Y1c0REbGFLY2FfU3pSeE9ON0VrN2FuZmN0c0JaN3B2NWQzNE53U0h6VUJYdEcybFFrdElWQW1GY3ZZcFdEOTMtNkhQQnJ2QWpfSGtkdlZSTThlTzBSak01S2xtR1Y0THN6Ni1pTnFTUW8tcEZnZlRJZ1E",
+          "source": "Fierce Pharma",
+          "author": "",
+          "publishedAt": "2026-08-20T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Teva seeks to keep Israel ties from jury, cites Gaza war",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRkFTb3RHc3JFSXc2Wk5YZUFYYWtYeUZEMnVJeEVRcUd1cl9JTDgwV3BLSzN3NVN4Q1RXRDJ0VU9QR0FsTk1iVUF1TXZySG95cUs2THdHUXd4TlZuRHdvNGtNWGxoTXlGMXhpYk9QbzhpYW9ZNEhVU2tNRGdSNkdZdzlGUmFCbVcwNUgtOHB2S21mTHk2Q0VJWlNsLTdVSEhYelE",
+          "source": "Reuters",
+          "author": "",
+          "publishedAt": "2026-08-06T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "EFG Hermes concludes advisory to Pharco Pharmaceuticals on Ashmore’s investment in Pharco KSA",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ1ZPOElNMWVLVk9uWlc5dHh4SzNpTzh4TVVlTDVqTkoteF9XdUpVeXZwejZKMEtkZS1KeV82R3pua20tS3lNZ095VWU3TGpPLUp1aXozTEc2SjBLY29IUWRJT2NuSUg4aE1BaEpTRm5iZDVZQ3lRMEhZQTJ6UlZMZmttTGNLM0daSmxWeTBkNk4yT29VVDB2U0Q5YjE3dlUwMHBOc0FNMHhLbUtjZlAwRk11QXV6a3M1MzRnc0xNcWRNN2NPRGtVanVn0gHSAUFVX3lxTE5hT2VleFpPUkNPQmQ5c1RFS3c2V1RDQWZfMTJ4X2sxT1ZZYV9YMF9iRnJGVFhXb1JINTJhenI1bE9fUzRuU1J6bnAtbm5fTFFoR3c3Q3RXQTlkdjE5MXBGQkZhTGU1dV93bW53OWRfa2JzM3RCbU9HQTNselVPMGttUEhFbmVFRFFYTDY3X2NqNzNZcnE5SHM2NVBaRkxxVThxSEU3SFZ3UURtblFuTEhtZ2NJOVdQYlRNbjhBZVYxTHZ6ZHUtQ3FLRmlkU19xME1ldw",
+          "source": "Khaleej Times",
+          "author": "",
+          "publishedAt": "2026-02-09T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "معلومات وتحديثات العاشر من رمضان للصناعات الدوائية والمستحضرات التشخيصية (راميدا)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElVTnRVb1lpemYwQVUtM09PNXZnVVR2N0JoZTlYNEFNTVBKSG5XU0R1QjI4MWhKNVdSWnVWRTE4OTdPaDZzdk5pXy1OemFzOXVPbG14clVTX2c3Mk1McEhTQ2todF83TGNQRGNiUXBWd3p4YzBrTXNBdlc3UnlpMWlLZVhEWUVRbTV1bUZMT2dSRFBRcmhzRms4cFNuYkpqNFlnRWUwMVhwUVFzbUJwNA",
+          "source": "الشرق بلومبرغ",
+          "author": "",
+          "publishedAt": "2025-01-22T22:06:45.000Z",
+          "entity": "Rameda"
+        },
+        {
+          "title": "SPIMACO continues deleveraging with robust financial position: CEO",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375ea0ea3e447281a4e70315b123e1&url=https%3A%2F%2Fwww.argaam.com%2Fen%2Farticle%2Farticledetail%2Fid%2F1718091&c=6228650091836600036&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2024-04-03T23:23:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "البلوجر مريم جودة تغلق صفحتها بعد وفاة زوجها.. أبرز اللقطات في حياة الثنائي",
+          "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOY08tRDNkNVlBZXlnWEZ4VlM0QV9qS0dNc2x1QVp6TU5DRzIxNlAyTVBRZ3VVOVNHNjZ2X1FqN3lnTlVRZGFhekdJbWZjZmdydlVYeHpEN1EtdzRqOUtBOWlURlllSnpPZGdwbzNZRG5ZV3lLcXJBa0plbkljV1N0NDdJYnRSSlROalcyX3RaU1V3c1RKY21wZTZLM295MlFOcVM0YVI1ZDdhN3ZTVFpnZ3liOEZFaE0zTm5LcnVkeXB3d20tY1pYcTZXVThfR0IxMjhlc2VTZTlLTGZrZG0xdlY1ZGFJYV9mSTlxWGt1bXZoem15Q2hodTF2cm00WDlaMEZoV1ZQZWZwVW1JdkFLOWxua2ZMR1V3Ny1BNmZybjEzX3F1M2dlNWxscVhYUlJVbVdyNjVEQk5rTWdNYml6TkhUMDdLSkQxSlRHYldlZktoaV8tOWVlVzB3bmgtTlNQZUZ4NTFVRTF3NExRcXdWczNtT2VVUzNpd2dKNUs3bWRYaDRHQi12X1JkeGRKbVNHN2lFSFVNS0NyM3JIVXhsa2lLeE5SaE96REtubUdBcjd6TlQ2RmhLNURwTWJPbHVWOWoydGdSUmQ0cEFzeTh4MzNrV3BtWGFCbWRTZzJSYWx1UHdKT3NiNXNjSzlFczR2US1hT29takh3dlhYM21lSS1WQ3draGdsclROS1p0QnZyMGNLdE44aTczb3ZPSzJpTllqZ3NTZ2huQU1xbmhUSjdiSzZtODZzUk9IWDd0Wm82Y3VsSzJCVXZINFdSN3BueDBENGdWeXVVQ25yMk92d1RDaW3SAeoEQVVfeXFMT05lRkNMZW9NN1NnWlpNdXBnMmdZb3B5Skl3MWZacFZiTklKSHg4ZzN0Njk4VnVHTXdIbTcySldTWl9YM2tFMGtOQzRWTXBhbW1KcExLT19EQWtJdWN0TFlxRGs0dmY5ZDFGSDQ5UVdpUDNDbllGczFKbE10X1Brem5FRWdJdHlJZ0kxRzdDeHpJUkFPbHRPN3puMlNCRGtucEtLeHZ2ZXlBZjE4VmdSbTJfc2dIWjVxSkQzYmU3TVV3NXo1Y3gzeW5NOVg3Y2NuNjJFZ1RBTE15TGZEY0xXSEZDYzBxQnVuVUxQVC1sQnpjeEZiY3Zud1Bxb3A2ZUNmOTNLOVRtWVQ4TmJSWEo2SElfaFJGbldsRFJibjZqU0dqV08zcUF3UnBweGxKb0FFMHl0NGszWVZCREdpazBYaW9IRkxienBQSXZUNjR0ZDlDelV3cmRlQkF6UWNSN3VJYzVZcmhtOWdqajY5VFRwLXdaWUdPSnRUQXBqOTgtcnYtY3hZVUVMaVV5ZDhLOE5WRXZJelhEQjJqZHFMMlFFQkdFbEdDdDRTVmFkT2ZCdzg3dHpRZWtCeHE5X1N1UkEwUjFsX1ZxZ21tWlJsZHVvc0FzN0NuVG1wTk1XUERIYnhZMXZpVHlCVHl0c3FpQlhfWWNvdHU3ZnMyUXZDWTNDY2o5eWk2WVdfOXExVUZJOGtadUE5SkZFdVhHZDZwYk5iSVdDQnVxVV9YYWcyTmRKaTJxRnZyVm1NRXFFWjBWRkhYaWtNWV9EcVRjbjFfSkNMZ2Z6cGtHRUxiVVRJVU9PcmZBOTlNX0ZwSnVR",
+          "source": "Masrawy",
+          "author": "",
+          "publishedAt": "2023-01-02T08:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "صور.. افتتاح ملتقى التوظيف العاشر بكلية الصيدلة جامعة المنصورة",
+          "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxPM0JSLWptaXR0ZWFWVEptaTFUTTE0azE2MkpGckZXcHlhVVhnczNaYmJLcnhRemRTX3p2Nld5UnJNdTJreEprcWlUSlMzbGItQlBDUGNRMk5jUUkzcWhaS0R1bGRDemJCelI0SVowYmJqYzNxS21RMXBqdlExM3lFZDcwNF9vd2Y2SW5xRGI5YXdaVzBfQ2dtV2ZqSGFJWnkyYVVmdUFnUmtWZ1dIVGRNVzUzNmlQUTFHeW9zNVNuNkEtWkpkSm1vRVEwNTBIRm1DbFBPazgxS3Vha2JITEl4XzBWOGt1MW1OMTBYaXVZSFlLbzBlX3JMSGw1VHBLV1daWENVVHpCandYQjhlNjdYajZtSHZuTHRtY0dIekVzYm9tSXgxWk1TSlZwUUMtRWNjYlhEc1phRDVlNUszdmFzVEYtanhUYklvQ2hfR1djWmVKcFk0NGhNRzVqdlp4YTBHeDhYb1FXQmdvOF9wNUxfR0NfMElJejVsZDdTTzk5bExWcWZqMk1YblFZTTUxblNyMV9yQXRldXNDT1gwNXd1a2IzUm9GSXp6dHBrMWJtQWc5VnhIdHN4bWRZbmdHLXBXSGhPZ1RxUmVmSHJwMWxjZVhUWGxkTmRIa0NKUURQaDZ2T3llTlJDT1V0ck9WVEh2UDZjeU5oemxXZDgtdDdaMGJUSdIB_gNBVV95cUxQa01TVFVTeG8ySVZFYklrWFJ2aDZsOTNBeFhYT1NPdzJTN3gwUTBDZ1JTRDYwOTI5RFlaRThUV3FuYWNVUGZOcGFob2pmNmdBM24zOUN3VUMwRHFERkVRYzFIaU1GVlI5U0Z0NVV4cUEyZndWNjBSYjh1MExNcXJ0Ry00M3dFNmJFRldINW5jS3RlNzN5bUxhNTBsMHFhZi1oRmtMT3hHM0NhRXlwNEZzcE5IckF3QXVGUVc4NlB5X3VpbEM3eUtDZkJHNFA2MHFsUzdOZmVpOWl2T0JmV01MTkNJbmZadThJZ3F5aFdVUTRYVzZYR1BoOUhWNWZpWVlaMEhZMEtRRFRBeDlXbmdtYkdnQTZjc1ZyWTNyODdxZ041cDNPZWxheU5GYTZWdnBmczFadU9SNnI0VDU2V2dlVGg0ZURaWVdvenNIQWpKNndkbWRoQ25Sd3BsTzNOOWpxSm5HUWJ0dUF2eWtBdVdPNm95WlJPaFRFaHhhbFNBdDlNZ0QyZU9TU0dVbmJIbm9QNUlNNFpFR0hwckxzWDIybFFTVGY4VzlycHZSckVQczl2SXRRUUdhTFRrcmx3dnViLTlZeHFEaFFHVXpjLXc0Ny03S1RFRDNTN3JybWdybTk4NUFqM1o3R3F2QjN1eEpWN1ZoaTRWNGV2SWJoRUE",
+          "source": "اليوم السابع",
+          "author": "",
+          "publishedAt": "2020-03-09T07:00:00.000Z",
+          "entity": "Global Napi"
+        },
+        {
+          "title": "وزير التجارة يقرر تشكيل مجلس الأعمال المصري البيلاروسي لمدة 3 سنوات",
+          "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQaHdwTmdjN1AybVpMdFNMaWNnVEh3eXg2Y0ZIYlh1NjNrOWRpNkNYZmh2S2dsM3ZWdC1VNE5XWmVIWUtaNTlHS2JzOERyaVFPUS1TSEFzOUtfTzJKXzdnekN4QWgyNlJ6MGxGc29BTFU5bVJ0cHpoVDFFWmIwR2xpaVY0aFVpTXNRTzJWMHp2R2RycjEtYUVoTFpfSDZ3S0MyTTFVS3BlOFEzbmpESWRfTmdaQWFwUUQ1NTBzd3lRYzRxbHFYM3hNYWhfbVU4dGloZlJPLWlUdDhndTZxVjdTa2NaZkE0UDMzYVctTU95dlVNalVjT2czcGxya3FhRWVaVHBTall6elhwdEhhZklLNjhMWndPQzVLaWdTb29NZjkxRVRoSGFfenNXZWpxeDR5eU5hVG5sTm82LVVjc19hNmVYczIzTnhqSU44U2JvQl9ldFEtbjRXMHdUZ1RwX2dzVVRndmoxSzZnOEN6dy1LblZZNmREMlRiR2laRlpHOXdtMEhfbk9WNC1fYjZ1bHQ2TnQzTENmeGdZOHhOYnZqbzBucFdkNUdrZXZoUzExQTBoOGdTdVlUVHcwZGJ5ejJ3R2tEc0tuVWdhbE9MSWdtMEV0aXE4V0pxTmpHOXBaUnZ5ZV9iQXhLZlk5aWRBWUxzdVIzQUo5QlZLb3JNazdBZlZqa3RxekFZLXptYlBkSGRiTzJLczV6dVJNVHZ3MUp3WUNPamxoaERxVDE2NnBNU2ZxeE5CYnM5NVBEZE45UzNOeDNyTEHSAcsEQVVfeXFMUDhHeS1TaUpXTE8teWVuQkhONlZrRUMwWXlhSWhROFEwbnUtcmF3QWFGYXQxTWVhUUNTR1hoNDRncHppNlJScGhXdWhDaGJUOGJaaThkR1ZwY3g2bThEQXUzSWxXUEFlSnR1d3ZyZXZlZU4zS2FGMmlkQjkzR00wLXB6N2oydkZBUWtmendWWmdNR21lMTVhdnZlWVZaQUFhcFFaWXRIZTU3TXhRSmp5cHE2V0ZWU2lIaDU1dEFkVEpoYURzRFNFbG8zc2NnTHBqUkZUX2U4b0VydmtuX0J3QzBjQUtKQnNVWVdvbFVuSTZ6Um9iZTFfd1pmbWFLSjVLR25kMlc4bmV4VVpJSjd5VEtsUUVpZXZ3NDEtSmg2cFVEbDlWMTA5OXU3Q29oLWhjMkNlNzJubmJrd2xjeWxsOUZHczZ2LWF4c21pbmNnNGRHNFpuM0tZaERXUDU5a09heHYtYW1kWVJmdGwzb0ZCdVd4WHZ6N0ViU2xUUFFJeEJybXptTjhlODFDNUNRNGoyMlVvQUVqcEthZnc1NGRhdXNfV3BFRXNDcVpYVDVrSDBCVm9jdzJYMjdxUHZrUlBJQy0tS05GbC1iNFpwWjlMUE9zb1lRMlZwZ0lhSTRCYU9rOW5aazM5ZlBqcFlUYk4teG9NVDJFU0trOHl0anZTVk04bkxDT29tT3l0YTBkdjViWHZQa200b09hVHl0OG4ydUYtVzhxejB3MDI5Vm9fQXkxdFZGOTJHazNFZTFBaVNhaXdma1RZM0ZGZXc",
+          "source": "Masrawy",
+          "author": "",
+          "publishedAt": "2018-05-11T07:00:00.000Z",
+          "entity": "Global Napi"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798785955139",
       "createdAt": "2027-01-01T06:45:55.139Z",
