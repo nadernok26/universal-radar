@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T04:52:47.666Z",
-  "total": 1225,
+  "updatedAt": "2027-01-01T05:50:49.955Z",
+  "total": 1226,
   "items": [
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
@@ -77,6 +77,26 @@
         "Pharco"
       ],
       "collectedAt": "2026-12-31T16:15:20.444Z"
+    },
+    {
+      "id": "m_dGV2YSBoaXJlcyBmb3JtZXIgYWt6b25vYmVsIGNjbyBs",
+      "title": "Teva Hires Former AkzoNobel CCO Leslie McGibbon As European Brand Lead",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVVJaS1A5c0NXX3hHNHYzZDVZM3VoRkVTS1pXaXJNcGFLUlRjRXFHNVlFREhGR2s2ZlliRmgzMTdpejZMdjlocFhMbk1CcTd5SDVRR1VZd1JRc0FSXzgtYW9xREo4MDRFb2lUXzZpdml3T0xEbG4wOHo2NUFlWGRBMmhQd3B1ZlZIdzhFZ3l3Vzdab2Z3bzB2cU1yQklNNnJaX1NFZnlzMmtWbzJz",
+      "source": "Provoke Media",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2026-12-31T14:44:21.000Z",
+      "summary": "Teva Hires Former AkzoNobel CCO Leslie McGibbon As European Brand Lead  Provoke Media",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Leadership & people"
+      ],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-01T05:50:49.421Z"
     },
     {
       "id": "m_2YXZhiDYqtmI2LfZidmGINin2YTYr9mI2KfYoSDYp9mE",
