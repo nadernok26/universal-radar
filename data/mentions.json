@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2026-12-31T23:59:17.448Z",
-  "total": 1215,
+  "updatedAt": "2027-01-01T00:53:06.490Z",
+  "total": 1218,
   "items": [
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
@@ -15211,6 +15211,26 @@
       "collectedAt": "2026-12-31T05:44:56.778Z"
     },
     {
+      "id": "m_Itio2Ykg2K/ZiSDYp9izIiDYqtiv2LnZiCDYtNix2YPZ",
+      "title": "\"بي دي إس\" تدعو شركة دواء مغربية لإنهاء التعاون مع الشركات الإسرائيلية",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNaGZXYkk1M0VTbmI2TFpxZU1NWjFZOHRYbm1Wb1QyQXNHXzhlS0liU0x3T05rWmVyWWJCYVYxbU9tSGJIbGlydlNDSUlVSjF3d04zVW9mOWxsVEJJcUtCV19OVl9uNHhkMU0tejNDMFdBSUZ0X3phOHoxdEt6RnZJM1RlbVMtdmtwS1YxRkhMeElWS2gzLVFiR055RWhta29memtpbzJqMi1vbzVua2xZQW5TcTB4VXhFVmNaRklVZkhycjJYR3M1WkpaS3UyaUJJa09OZk43VEpreVUyeGxEbGhJaEFLaUY2dXZvMUZERVFqWVhXSHhWdjA4N2NFUHBYeW4xcFR3S1VfOV9QS0Y0Q3lfTDRmd3FvWUQ5cjZWb0pJVXhBT29DQmlHazhXZWZvVVdfeG05NGJzUGVRa2hlaQ",
+      "source": "صوت المغرب",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2025-01-26T08:00:00.000Z",
+      "summary": "\"بي دي إس\" تدعو شركة دواء مغربية لإنهاء التعاون مع الشركات الإسرائيلية  صوت المغرب",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "Teva"
+      ],
+      "collectedAt": "2027-01-01T00:53:05.651Z"
+    },
+    {
       "id": "m_2KfZhNin2YfZhNmJINio2YXZhiDYrdi22LEgI9mB2Ylf",
       "title": "الأهلي بمن حضر #في_السوكة مع نورهان طمان",
       "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNcEZRTGRZUnRQUEgxNkUyUmkxWjJSVGpTcGs0eF8zY2dZdWUzLUl4U1R2SkV6UWQwaFNmN2RmWjFvUGdqZWo3R2kzbGRYTkZjUlFDajdkS2FZWnN6bzlYTl9qaHVPVDVfWVpwMGdoajVuV0FIRjM0MkwyY09UcXlwdWZqc19Lbm5VZ2MzY2thd2NSaEp4RmZNS2Y3Xy11WVlsNFo2dFVTNFd1cVNMZHBYWnhtR3pBT1NPSDZRY3M1dFdaVURCWGR4MU9yXzZRbXRFUV81T1BvNUxfd3JKZUI4NVNjdUlCVVlfVloxU1RQRFNjajNRdi1md0F0MXhFLUdFNGJ3aXVhblA1bzNIYUVpN29yN3VoSlRIN3lvQW9sUEFaS2k0X1ZvX3o5OUhEdFZRdW9MUHV4cHRkZjFqRmxNNDJiTHRPTnlDYjRyd21lSEpudDFmWkdkNDl0RUlINzA5emtj0gHeAkFVX3lxTE1hS3lvXzU0cU1zNGFtVGVJVlhNVTVSeFdpUGY5bVh6b1B6V2g5WER2U2hNY0hoSEF4bHAtWlJWaksxNEE2ZURPVVk1YjZUeTFIZWZQSlpIR3ZxV0VJVHd5djRSZUZidjF6ZFVnYW9iVkRqRjZrR1RLZEUxdzdobmcwbXd2dy0ySDdYTmlxeWxpUVpyelljZ2M5MmcwbTEwdVVZUGladS1hMkh3SDlvOC13R3hXWnh5NS1mQzhrcVNLZGNfOXhWVjVkSy15QnE5S3I2VXk5MU1JdVdLeGQyRkgtUHprZ2lLS2piMmNOOGhsd2lWajlIdkhoZ2tsZFpFTGNOTlJQVWVPV2dUTEVJYTU1Zk5lOWRPQUVOZlBBcmxXRWxsZU9WQXdKaFprc09ub0J2OW1uNHBKOUVDTl9ScXlhc1JGSDQ4b09OcWZmVW5HRU93YmpyZ3BacFdqbzdR",
@@ -16736,6 +16756,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_2YXYqNin2LTYsSDZhdio2KfYsdin2Ycg2KfZhNiy2YXY",
+      "title": "مباشر مباراة الزمالك ضد فاركو في الدوري المصري لحظة بلحظة",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36f8f1ac11414d9047d45556a7d158&url=https%3A%2F%2Fwww.msn.com%2Far-eg%2Fsports%2Fother%2F%25D9%2585%25D8%25A8%25D8%25A7%25D8%25B4%25D8%25B1-%25D9%2585%25D8%25A8%25D8%25A7%25D8%25B1%25D8%25A7%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25B2%25D9%2585%25D8%25A7%25D9%2584%25D9%2583-%25D8%25B6%25D8%25AF-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25B1%25D9%258A-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B5%25D8%25B1%25D9%258A-%25D9%2584%25D8%25AD%25D8%25B8%25D8%25A9-%25D8%25A8%25D9%2584%25D8%25AD%25D8%25B8%25D8%25A9%2Far-BB1plxxz&c=9758597494623865524&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2024-07-03T06:52:00.000Z",
+      "summary": "مباشر الزمالك ضد فاركو.. تترقب جماهير وعشاق الفارس الأبيض مباشر مباراة الزمالك ضد فاركو، والتي ستجمعهما مساء اليوم الأربعاء، وذلك ضمن ...",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-01T00:53:05.571Z"
     },
     {
       "id": "m_YWwgYWhseSBmYyAtIHBoYXJjbyBmYywgMjgvMDYvMjAy",
@@ -20111,6 +20149,24 @@
       "themes": [
         "R&D & clinical"
       ]
+    },
+    {
+      "id": "m_ZmlyZSBhdCBpY3UgaW4gZWd5cHQncyBrYWZyIGFsLXNo",
+      "title": "Fire at ICU in Egypt's Kafr al-Sheikh hospital kills two patients: Official",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQejZhNXN4b3JJdEFzUXkzOWdqcV81ZWNCakczcWxSYmZBT01CZTJ2ZWhXdnhSbnJmMXZIS0dJRWxGT2ljaTFzM3ZIdlpfeEJNajRLbVFHRnF2czN6ZkgyTW9yTkJmenpsMk5JU3Q5c1F1dnUxWjVWcm9SRElFdDJrZFFJLXo4ZkFGQ0oxOVJsT0tscUVybFlmNTRqeTQyMGtodk1fXzduWWlRczhoWFhTQUk5T1h2TGtVVDRRQi1zSnhmdHp1dy1KTmJhWGHSAdIBQVVfeXFMUDJZUlBralhvRlZldXdPSnlROE9oREg0dXNDaGNTdWVGVUY2RWUtbnkzRDY2VUFmM1o0dFM5MUFMUXYtYXlzNkY5UlFwUUxldk44TWk5NzRfLUVoTVJQQ3NFVEgyeGtha00tUW12aXZDSUxIclZGelNkRk1iVzBTT1kyY3ZzV2p0ZTVjSG8yNlhselVNSGZlQVZRaXhxcURiVmJrUHdqV0N3RFZMOUVhNzItVUxJQ1hvRFB2MG40Sndka1RjV0I1LU1aVVNybDhuVDVn",
+      "source": "Al Arabiya English",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2021-05-12T07:00:00.000Z",
+      "summary": "Fire at ICU in Egypt's Kafr al-Sheikh hospital kills two patients: Official  Al Arabiya English",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2027-01-01T00:53:05.263Z"
     },
     {
       "id": "m_2KfZhNmH2YbYryDYqtio2LHZhSDYp9iq2YHYp9mC2Kcg",
