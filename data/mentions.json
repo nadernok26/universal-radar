@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T00:53:06.490Z",
-  "total": 1218,
+  "updatedAt": "2027-01-01T01:58:25.122Z",
+  "total": 1221,
   "items": [
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
@@ -5323,6 +5323,24 @@
       "themes": [
         "Financial"
       ]
+    },
+    {
+      "id": "m_2KfZhNio2YjYsdi12Yc6INiq2YbZgdmJ2LAg2LXZgdmC",
+      "title": "البورصة: تنفيذ صفقات على أسهم 31 شركة بقيمة تتجاوز 2.2 مليار جنيه",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNUk5LMHFDNURWSWZNb2o2VExfR0lKMHRKX3JVNVZUckJQdFZnNkswNkptZHhWZWtiZVlBQ3djdC15b3hmLXdjTXZPV0stcXRSN3gwcThaZk13OHgwcmJJT0xSZGhzUzFiSllpbXdyWkZqYTA5aFNwZ0pWWlRRMmw0OThDUEs1OVdKemJrUk5ra0huUXFWVThjd0w5aDVuYWxPTjdQX0ZmZEFtN2JJdFlOU0FVSl9xSmZ1M0lNd0FsaEdtUW45Z3U0QjNucXNoSUNxNUtkSG93aEdFNzFSOVpFYlFONndBX0Q3MERITGlkbUxySDlBTzZ6eHU0aGpBVG84c1VGcWJ0S2trWlJpMU1OWlZ5dlJaYWtTRFJWeG1neU1jT2hoWXdzaEhKd3BqY2p6eEl0dkpPbHNyUGV5T3I1WWdxRnNKcjZXVWJyOElyaFk",
+      "source": "جريدة حابي",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "summary": "البورصة: تنفيذ صفقات على أسهم 31 شركة بقيمة تتجاوز 2.2 مليار جنيه  جريدة حابي",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Rameda"
+      ],
+      "collectedAt": "2027-01-01T01:58:24.684Z"
     },
     {
       "id": "m_dGV2YSBjZW8gZXhwbGFpbnMgd2h5IGRydWdtYWtlciBp",
@@ -18632,6 +18650,26 @@
       ]
     },
     {
+      "id": "m_2YXYrNmE2LMg2KfYr9in2LHZhyAi2LPYqNmJ2YXYp9mD",
+      "title": "مجلس إدارة \"سبيماكو الدوائية\" يوصي بعدم توزيع أرباح على المساهمين بسبب الخسائر",
+      "link": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPLU03S0Y2MXVSSWpmWXVacnNrN1p0M3JNMWVReTNvbm1nT2dEMFNEWC1ZeDc3NXM4RGJCODF3S1lfaURXWmlCY0tVa2d4TU05VEtWYU1kTnN2SEt5czdTV1VDVkJnek9zQlkxaGxpVm5xY0VtZkdlSWhtcGhQangxUTdDZHhXRnlLWVRka1RvQ2g2VEF5TlBXVVl1aFJGMjdLUVlnWVI2dEJHOWZVWUJ5eHNtTGdDeEwtUjJZQk5mVmd1TmotUE5xRTJseHFGa2dua2VsVUNuaXMwXzk5MzZNVkZuTE9PMTFiOG5va005UTM4UERNWkVtamhJS1F0bElfX3R0SEd1THhCUGN6TjdJVXdaemRUeURNbFZualk1MnVFYlpMYTNpcnRpMWZsRXo1VWNtUHhOV0pLaFhudVNIU0lPdGlIcHA4Ri1Kd18wbkJKUlMzMk8xWWVRUXlUb0x1ZE5oaHVJUGJOcnh0aXNSNGo4SWhHTnpKY3BlSzBnRTV4VDhra0EwTVV6VEx0RHg4SW9aLTFndDhnZ1pmVkpwMXEwYUZXaC1wRThHcVZjQnNFSnRGZVZGSVk3Y3ZaaTJDUWVHU1RvTnpBTmRSRUp4Y08zd3JPN0VNcjRKeDRFSEVadk92dHRYbm5GRzY4WF96SVl2M2g4RUl1OXdpSnlnc19vSFJIS0hOZHVqN1o5RzVobzZzWFpGdU5BY1pXNDl3am1pWGlwbURPWnJIUHN5bVJiSUNsTnlObmg4UGpWekNieG1SYnpwdlNJX3FLd1UtajVUUU5RSkNBckNoR3FtOHIxdW5Kd2FMNW04LW9wOE91QXhTbWdaaElZUGhrUm4yWXJWVlltWlo2eDlpUGVkSTU1TjA",
+      "source": "الاقتصادية",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2023-03-29T07:00:00.000Z",
+      "summary": "مجلس إدارة \"سبيماكو الدوائية\" يوصي بعدم توزيع أرباح على المساهمين بسبب الخسائر  الاقتصادية",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2027-01-01T01:58:25.008Z"
+    },
+    {
       "id": "m_2LTZidix2YnZhiDYrdiz2YYg2K3ZhNmF2Ykg2KfZhNix",
       "title": "شيرين حسن حلمي الرئيس التنفيذي لفاركو للأدوية يتحدث في حوار حصري عن خطط الشركة المصرية لتحسين حياة المرضى",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DMk5EOFZzdGM4VzRISXBxd3k0V2hlM2dSM1JJWTJLSkhWRHB3c1BsRklQd3c1OW42R0k2QW9ScDlnSVA1UzlGWGxyUFJ6YTUtQllDdE5nU2dfbFRfTFA1TEo0UzZNd1hhRDFzRkdkWEVkb2tzNVlnUg",
@@ -21307,6 +21345,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_ZXhwZXJ0aW4gd2FybnQsIG5pY2h0IGF1ZiBkZW4gYmFi",
+      "title": "Expertin warnt, nicht auf den Babyelefanten zu vergessen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRlFKTVdtMS1IUlhJVzU3cVV3LWZtdzZtQmJ0Q21MYV9WVTlIUUhIVUlZdnEtM01CUmh2YW5ZMjRqNmFxRnlUYnZSV2xsdXU1Y3AxZlo2b1lqaDN2SEJOckVGMGxCTTJubzQ2SnpRVDJUU2MtMWF4Q3k1VS1HZmhQbExtbGt4R19EWUxvZkdVU2VrQ0h3WGxVM09mQXJCaTZwSThqZWR3",
+      "source": "Kurier",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-06-29T07:00:00.000Z",
+      "summary": "Expertin warnt, nicht auf den Babyelefanten zu vergessen  Kurier",
+      "sentiment": "neutral",
+      "reach": 5,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2027-01-01T01:57:21.907Z"
     },
     {
       "id": "m_ZXZhIHBoYXJtYSBwcm92aWRlcyBhZGVxdWF0ZSBxdWFu",
