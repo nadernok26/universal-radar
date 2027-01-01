@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T02:48:58.681Z",
-  "total": 1224,
+  "updatedAt": "2027-01-01T03:48:21.259Z",
+  "total": 1225,
   "items": [
     {
       "id": "m_Ym9mYSBuYW1lcyBtZXJjaywgZWxpIGxpbGx5LCB0ZXZh",
@@ -41,6 +41,24 @@
         "teva"
       ],
       "collectedAt": "2026-12-31T23:59:16.760Z"
+    },
+    {
+      "id": "m_2KfYrdi12KfYptmJ2KfYqiDYp9mE2LHZg9mE2KfYqiDY",
+      "title": "إحصائيات الركلات الركنية والبطاقات لفريق فاركو في موسم 2021/22",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTTVwaHg5eTcwQm9XSlNRN3BKelFOZVFZTFZRWkJIWmhZZWpvNnFyenQ2ZzdCbm5JNnk1aHZXUDlmblJBdk9XYWZyQjRrMWtJekFsNTVfTEkyUjhPVlJfb013YVNNZw",
+      "source": "懂球帝",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-31T21:24:54.000Z",
+      "summary": "إحصائيات الركلات الركنية والبطاقات لفريق فاركو في موسم 2021/22  懂球帝",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-01T03:48:19.910Z"
     },
     {
       "id": "m_2KzYr9mI2YQg2KrYsdiq2YnYqCDYr9mI2LHZiSDYp9mE",
