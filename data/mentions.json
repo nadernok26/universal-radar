@@ -19,9 +19,45 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T14:23:04.669Z",
-  "total": 1240,
+  "updatedAt": "2027-01-01T15:17:27.416Z",
+  "total": 1243,
   "items": [
+    {
+      "id": "m_cGhhcmNvIGZjIHZzIHphbWFsZWsgc2MgbGl2ZSBzY29y",
+      "title": "Pharco FC vs Zamalek SC live score, result & stats",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa25tSm9XVGVuZXdiem5XdnZTM0RzNG5iVFl6OTFfdUxsMm1rRlpRWlFCOENkbnlMRDRqVzMtYjYzUzdST0ZwQU5lRU1mSm5kREpLX1RfOUlINHNKR0FDUURJU1J0SlE3SVdlNFpaTEVsNnNZSzVKc051MUgyUzBsVThIVzNqeTVoZ253R1Fn",
+      "source": "Football.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2027-01-01T09:41:55.000Z",
+      "summary": "Pharco FC vs Zamalek SC live score, result & stats  Football.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T15:17:25.846Z"
+    },
+    {
+      "id": "m_cGhhcmNvIGZjIHZzIGVsIGRha2hsZXlhIHNjIGxpdmUg",
+      "title": "Pharco FC vs El Dakhleya Sc live score, result & stats",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeDByTU5YelFQQ0ZzbFppRmo1aDlMR3d6Z0lmMlIzXzZ5Y2lmSWpGVUdJMFQ4UEFUN0xWVms2VHN1cE1oR2Y5ckxsSElnaE1lMlJVd2Fnc2p1XzlOMGg4TVhfd1NMV2UzYWo1U3BCZ0NSS0RlRDFKTUE1cHJsalZMWjZnWTlkNHd5OHNmNmhHWmlHOEYyR3cwZQ",
+      "source": "Football.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2027-01-01T09:37:32.000Z",
+      "summary": "Pharco FC vs El Dakhleya Sc live score, result & stats  Football.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T15:17:25.848Z"
+    },
     {
       "id": "m_2KrYudmJ2YnZhiDYudin2K/ZhCDZg9ix2YnZhSDZhdmF",
       "title": "تعيين عادل كريم ممثلاً لـ \"أكديما\" في مجلس إدارة \"سبيماكو الدوائية\" بديلاً عن فياض الدندش",
@@ -11336,6 +11372,26 @@
         "رامىدا"
       ],
       "collectedAt": "2027-01-01T02:48:58.077Z"
+    },
+    {
+      "id": "m_2KfZidix2KfYr9in2KogItix2KfZhdmJ2K/YpyIg2KrY",
+      "title": "إيرادات \"راميدا\" تتجاوز المليار جنيه.. والأرباح تنمو 20% بالربع الأول",
+      "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxPcHlkTDBjTlF5Ym5Zd3JPTDhyWmR1OTVwRlBFZ3F3SXktY0dYUFRJN2FocTRGajVoVERxbVFwZ3BKVHd6X3U5LUQySXZ3X3d3dlNzV04yVjZLV1NCM2QyTi1SRlhacFBHbUxoaHFmZElYaWZybmlzbnUyR3RPeFljUmQyVUhRWnJBM3lsOUpORV9FOFd4eUphbkI0akdFeHJUSFRhc2lFWUdBTHRtaHlOR0FnZ01uU3RQUU83MkZCTlA1cUEySVBsaDB1UWM4YjVkYzdTOFZFQU1neFFDSHI4NjNiWTRLNFNxeWZhcl91eEFuUWJsai1JVHNhSjU5MEZnTi05clAtNjlDcUN1SWNmU0xoeGxBMGNnajA3cVp2S3VGQmZiUkF3QXpHZ2JPT2wzRG9qUGJCZU1ueEd5TXhwQzBVR1VrelowRnNsWWplUG1ldy1KcURIcGN0LTMtQWRkbVRQZ2ZjQzdrRWRjQXRBem0wRllQOG56LTk1ekJ4eGo5SjhlYW9xa0hCUllFcE1EU3FHc0l6Q2xnNWY0eWlvZ2RhQkFZNzJYQlowQkc5SEtaSU1OZXBJNjI3ak5RWnNCQncxbU5xU3BDeF82cy1HMzRMRjM3MjJhbkJJWUUzanVHajlGS2pXY0dpT05BaDk0bGxMNWtRWi1lX3N3VHRyOFl3b1gxVHRz",
+      "source": "مباشر",
+      "author": "",
+      "entity": "Rameda",
+      "publishedAt": "2026-05-19T07:00:00.000Z",
+      "summary": "إيرادات \"راميدا\" تتجاوز المليار جنيه.. والأرباح تنمو 20% بالربع الأول  مباشر",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "رامىدا"
+      ],
+      "collectedAt": "2027-01-01T15:17:25.693Z"
     },
     {
       "id": "m_cGhhcmNvIGRvdWJsZXMgZG93biBvbiBsb2NhbCBjYXBl",
