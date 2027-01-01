@@ -19,9 +19,27 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-01T17:59:54.038Z",
-  "total": 1246,
+  "updatedAt": "2027-01-01T18:43:00.725Z",
+  "total": 1248,
   "items": [
+    {
+      "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
+      "title": "Pharco vs El Mokawloon: 1-1 draw – Premier League | Jadwal Live",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aUHpvVnEyVHU2ZXV3ZHUyTTlZZkdGV2xCSk9EX1dEalFNWEczUlF1SlVlWFN2TnZjWGRZWUNiTC1TMEwtWVB4WUFXTFAybjF3",
+      "source": "jadwallive.com",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2027-01-01T15:21:26.000Z",
+      "summary": "Pharco vs El Mokawloon: 1-1 draw – Premier League | Jadwal Live  jadwallive.com",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-01T18:43:00.131Z"
+    },
     {
       "id": "m_cGhhcmNvIGZjIHZzIHphbWFsZWsgc2MgbGl2ZSBzY29y",
       "title": "Pharco FC vs Zamalek SC live score, result & stats",
@@ -21503,6 +21521,24 @@
       "reach": 5,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_bm9uLCBjZXMgcHJvZHVpdHMgbmUgc29udCBwYXMgZGVz",
+      "title": "Non, ces produits ne sont pas des vaccins anti-coronavirus interdits de distribution aux Etats-Unis, au Canada et dans l’UE",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDhveVR0Vkw1bDQ4TzNkTEJlV01Mc3dZVDFjZUY0OGR0YVBuVlBNQnhDcG5RSHEzbWpWaEtmRGFaQlFmT0RZMnRsRTF2YzRVSWlUalpDOGRYRjM2T3dJRkZwSVpWU09UYUQ4UmlaTDRVWlZoY1ZSTlA1bGY5dHRkWE1ydXdCYXAySzJQNm14TkJnUjU1YjVwZW92X1BRT204RFh6MnZOZUI5cE9CUzd4QlNzRnN0clRFcjVYbmVHcw",
+      "source": "AFP Factuel",
+      "author": "",
+      "entity": "EVA Pharma",
+      "publishedAt": "2020-09-25T07:00:00.000Z",
+      "summary": "Non, ces produits ne sont pas des vaccins anti-coronavirus interdits de distribution aux Etats-Unis, au Canada et dans l’UE  AFP Factuel",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "EVA Pharma"
+      ],
+      "collectedAt": "2027-01-01T18:41:54.443Z"
     },
     {
       "id": "m_2KfZidmB2Kcg2YHYp9ix2YXYpzog2YjYtdmI2YQg2LnZ",
