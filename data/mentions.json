@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T11:31:08.044Z",
-  "total": 1280,
+  "updatedAt": "2027-01-02T12:02:41.606Z",
+  "total": 1281,
   "items": [
     {
       "id": "m_ZGFpbHkgamlnc2F3OiB3aG8gZGlkIHRldmEgcGljaz8=",
@@ -41,6 +41,24 @@
         "teva"
       ],
       "collectedAt": "2027-01-02T11:00:41.050Z"
+    },
+    {
+      "id": "m_2YbYqtin2KbYrCDZgdin2LHZg9mIINmB2Ykg2YXZiNiz",
+      "title": "نتائج فاركو في موسم 2024/25: جميع المباريات والنتائج",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04RDhvR2pLLVhBdEJfYndYQTlCdEk1alBOOGtfUmdPT2x6QlNIZ1hCWTd2RDhiTS0xUEVJTFdlUzBvYThfMjZfT0FVcnVHaXlHbUpua1VvRVEydkkz",
+      "source": "懂球帝",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2027-01-02T08:33:20.000Z",
+      "summary": "نتائج فاركو في موسم 2024/25: جميع المباريات والنتائج  懂球帝",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-02T12:02:39.830Z"
     },
     {
       "id": "m_cGhhcmNvIGZjIHZzIHRlbGVjb20gZWd5cHQgbGl2ZSBz",
