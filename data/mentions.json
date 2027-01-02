@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T11:00:41.612Z",
-  "total": 1278,
+  "updatedAt": "2027-01-02T11:31:08.044Z",
+  "total": 1280,
   "items": [
     {
       "id": "m_ZGFpbHkgamlnc2F3OiB3aG8gZGlkIHRldmEgcGljaz8=",
@@ -17662,6 +17662,24 @@
       "collectedAt": "2027-01-01T00:53:05.571Z"
     },
     {
+      "id": "m_emFtYWxlayBoZWxkIGJ5IHBoYXJjbyBmYyBpbiBlZ3lw",
+      "title": "Zamalek held by Pharco FC in Egyptian League",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dffabbae4481b8a013a6104ffb9d&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNews%2F526571.aspx&c=10451443550817897003&mkt=en-us",
+      "source": "Web",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2024-07-02T16:59:00.000Z",
+      "summary": "Winger Ahmed 'Zizo' Sayed opened the scoring in the 28th minute, while Pharco FC forward Shoukry Naguib leveled the score 11 minutes later. In their previous encounter two weeks ago, Zamalek managed ...",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "pharco"
+      ],
+      "collectedAt": "2027-01-02T11:31:06.290Z"
+    },
+    {
       "id": "m_YWwgYWhseSBmYyAtIHBoYXJjbyBmYywgMjgvMDYvMjAy",
       "title": "Al Ahly FC - Pharco FC, 28/06/2024 - Egyptian Premier League - Match sheet",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN2R0aEE0SGpDNjZrbTBvRmw0NFBGWHZMQTZldV9hUTZoaXpRTjFZYm9DY2pvYnQwY2Z1eWw2YW52Z0tkaFNYMndCUl9ZWm5OaUt1ZGpTcE9HTFRyMTh5eElmWU1NRklRbTZDdTM4NVdwdjBhanFTa3JPcjlMbVd6RHJCMA",
@@ -23652,6 +23670,24 @@
         "spimaco"
       ],
       "collectedAt": "2026-12-28T23:08:27.950Z"
+    },
+    {
+      "id": "m_2KfYudin2K/ZhyDYqti02YPZidmEINmF2KzZhNizINin",
+      "title": "إعادة تشكيل مجلس الأعمال المصري الروسي برئاسة سحر طلعت مصطفى",
+      "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQM1RLOVlmaldUZnM2LVZJWDBONXE1ZFlPSGd6MzlFVnp4VjBtaUMydUVESXh2SmQ0TFB3MHNwWWpuVmxsVVVnSlhlVmVGNTVWY1VKd3gwX0U2d0ZDM3lkRDJpUm9aeTVMUDktOVpBU1N0dzA5aDh5WmVLanNiQlhOVnVYS1E3Znlnc3E4bE1jMkM3YVNwdHVtZ2FYOW9uTFBaSFRRdzAtWGpRNmptQzBQNHF6cG5WeHh4LWdDb1lkMmNVYzFfMkFuQThJRkZnMjdrRWZwZ25CWmhLdzFmWUtJaUdoNkkwZGhtY0JDTURsaU05Z0JxUEw2YmVsTWRqZ21fZGlnSjk0d0g2MlN1ZmMydTlZVTJfVV83Q0xkbzZ6Q3ZyU210Z3U4Y1ZwSWJyU0Nad18xQ21pYUxpTGJUTXRtaFlhd2R5NzVzVHgydHRUZlRSeFBkTnpoSlBMbmNlRG1oSE8xcHJwdW1iWUpkLU5Yd0JpUEZPQVd0dVNtVjR0a2Q0S0NGNWFSa2c2Ry1RSDZ2S2pVNmVfWUhBNWgzdkQzZV9nVTI1dUZrY2gxMHlwQXE5OEVtNk5zVkdlUkU3cE5jenY2SHo0SXZ2NEJGVnNsSVVFWkt1emw5c1JrNGtjaEVNbW1wNUZkZlpoamdNMHpYUE1TWno0eXMtMVphSFREYXIxckFId3BGTHVPSFVUS0F5ZkhQcFJxX3Rn0gGfBEFVX3lxTE9tZ2NWQVo5T21KTFpmQWRBYk9uQUNUQWZFcGF2SGFrNWhmVzVkWHp4eGx4UFlGZEpGTzNUMS12a2pLWVJBaGdiekthcWpqTml0N1RhRTgtZGVBajlMN3BxX21qaG9yRVBiRjRKbGhJb1Y3ZFBySGhMYi10b09GenRlMnZRQnRxX1U1YTg4VHM3bkQ0NEo0UnRtR1lPSlJuWWdYVEh2b01maE1CLUlkNjR6TC1taWU0Mlc5Z1YybFl5M0I0YWtrMUdRdE1PYWFLSnN0ZFZCcTRuNFVOS1VMUjJxVUJyTkVadUlTQThQM2dLMEZUbURKNUlHdjZBY2lNczJqeWpBMThyc0RnTHBXNndmWG5GWlhuQUZ1a0JqQjY4dEExcDRtSGdmcG40SVBwdVNZWmJhakYtTkkyQk10UkREVWpVMGgzODVQUGdFaXFtcWoxWTBINXY2WXJuWEk3NVVMSTA1Rm1CVW1ld1lxdjlJaWpXNXRBVkExb2JWUC1Oc3pFOHFMU0VrcWFfbktwQzJtaHM0S0ozSm9BYUpJeV9lRXZTellqTVBaMVU0OGxJUnVMMFRYZC11THlDdWhCSnV0T1lZVmM2XzhwVVBaLWJ5RDBJNHZWemZzMHhUTkMwT2MwMEFkeXlNSy1tdG9JNVhZOVB6YWdTMGQxaFl0akJIWHE4cXdKanJUTEJKdm1Oek1jY3dhZG5iQXZvVldkVQ",
+      "source": "Masrawy",
+      "author": "",
+      "entity": "Global Napi",
+      "publishedAt": "2018-04-07T07:00:00.000Z",
+      "summary": "إعادة تشكيل مجلس الأعمال المصري الروسي برئاسة سحر طلعت مصطفى  Masrawy",
+      "sentiment": "neutral",
+      "reach": 4,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Global Napi"
+      ],
+      "collectedAt": "2027-01-02T11:31:06.306Z"
     },
     {
       "id": "m_c3BpbWFjbyBhcHByb3ZlcyBjYXBpdGFsIGhpa2UgZm9y",
