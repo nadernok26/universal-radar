@@ -1,6 +1,278 @@
 {
-  "updatedAt": "2027-01-01T18:22:40.605Z",
+  "updatedAt": "2027-01-02T06:26:10.986Z",
   "reports": [
+    {
+      "id": "r_1798871170986",
+      "createdAt": "2027-01-02T06:26:10.986Z",
+      "fromISO": "2027-01-01T18:22:40.605Z",
+      "toISO": "2027-01-02T06:26:10.986Z",
+      "topic": "EVA Pharma",
+      "total": 19,
+      "summary": "19 new mentions of EVA Pharma were collected across 14 outlets. Coverage was led by صحيفة مال (4), jadwallive.com (2), 365Scores (2). By entity — Pharco: 6, Teva: 5, Spimaco: 5, EVA Pharma: 2, Global Napi: 1. 2 competitor moves detected.",
+      "ai": {
+        "summary": "Media coverage directly naming EVA Pharma is extremely thin, accounting for only two of the 19 tracked mentions. The landscape is dominated by competitor activity from Pharco, Teva, and Spimaco across 14 outlets, with two competitor moves detected. Additionally, a significant portion of the collected feed consists of irrelevant noise, including sports coverage for Pharco and apparel reviews for Teva.",
+        "stoodOut": [
+          "Spimaco signed an MoU with PIF subsidiary Taqnia to invest in biotechnology localization.",
+          "Teva backed a bid of up to $125M in cash plus liabilities for BioXcel's assets.",
+          "Pharco CEO Dr. Sherine Helmy was recognized in Forbes' Middle East Healthcare Leaders ranking.",
+          "High volume of noise captured, such as Pharco football match results and a Teva trail shoe review."
+        ],
+        "risks": [
+          "Extremely low share of voice for EVA Pharma compared to regional competitors like Pharco and Spimaco.",
+          "Competitors are securing high-profile positioning around biotechnology localization and asset acquisition.",
+          "Monitoring data dilution due to sports- and footwear-related keyword overlap."
+        ],
+        "nextSteps": [
+          "Refine search query parameters to filter out Pharco football club and Teva footwear mentions.",
+          "Assess competitive implications of Spimaco's biotechnology localization initiative with PIF's Taqnia.",
+          "Increase proactive brand communication to boost EVA Pharma's presence in regional healthcare news."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "صحيفة مال",
+          4
+        ],
+        [
+          "jadwallive.com",
+          2
+        ],
+        [
+          "365Scores",
+          2
+        ],
+        [
+          "GeneOnline",
+          1
+        ],
+        [
+          "RunToTheFinish",
+          1
+        ],
+        [
+          "footballtransfers.com",
+          1
+        ],
+        [
+          "بوابة التكنولوجيا المالية",
+          1
+        ],
+        [
+          "https://capsulah.com/",
+          1
+        ],
+        [
+          "Yahoo Finance",
+          1
+        ],
+        [
+          "Revelio Labs",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          6
+        ],
+        [
+          "Teva",
+          5
+        ],
+        [
+          "Spimaco",
+          5
+        ],
+        [
+          "EVA Pharma",
+          2
+        ],
+        [
+          "Global Napi",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Spimaco",
+          "title": "\"الدوائية\" توقع مذكرة تفاهم للاستثمار في توطين التقنية الحيوية مع \"تقنية\" التابعة لصندوق الاستثمارات",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5USW9hMWpwZjZSckRKaUhpTzlXcExGMk5hX0V3ZDVKS1Y2S04zakJNU2tXQXlaaUwzMDR6X0EySV9tbF9PRW1zVWY5V2s2NmM",
+          "source": "صحيفة مال",
+          "publishedAt": "2027-01-01T20:54:37.000Z",
+          "themes": [
+            "Partnerships & deals",
+            "Financial"
+          ]
+        },
+        {
+          "entity": "Spimaco",
+          "title": "8 يونيو .. عمومية \"سبيماكو الدوائية\" تناقش توصية مجلس الإدارة بتوزيع 72 مليون أرباحا عن العام 2021",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOekNUbDlnN2lTMDA2TUNMQjg4T3FTVEpucnYybDBaQjZBU0RnUGU3cVhXemVDYlk1cWVIS1BNMlVnWWl4X2w3ckFhdUN5TDdXN1hvZ0lla0U2azlpUDVFMVdJTG9VamtqdVJSUnhoRmdEM1pXeHhqTWw2Nk1Ednc2YW5nQlp2dWtGQkVwQ09wSkQ1QXhrLTVjTjIxbm1IaGw1TTRyZ3BkbHhWcnU2R0hUUkJHNXIzRnV3OTlGNkF6RlFnYy0zSXVod2dNRjRPV28tU0JnbkRJOWMydmNPczZua3RCZGllSmM0d05wS2VLM2FESHYwWndJ",
+          "source": "صحيفة مال",
+          "publishedAt": "2027-01-01T20:03:22.000Z",
+          "themes": [
+            "Financial"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Teva Pharmaceuticals Updates Penicillin V Potassium Product Information as of January 2027",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTZGbDAybmNSVUxOWWJZU1kxdU5IcTMxT1Z3NHUzTi1sUU5Ic2NBNkswSXoyOUI0S3lnSXhBenBqSUF3bDZKUGpaOVRIUHpJMzJKRnJEdVdrSmVlbnI3bmZWem5tam9tT1M4ZnN3Vk54SWlqaGlGeVNlOGpqYTRLQkVQTzFSbnZwSVNFWHBKQ3VMN21ESWxBcmtIWFlDd0NscXM2UHVIZUY3M2gySFJwcGpkek9jbW9tbHc",
+          "source": "GeneOnline",
+          "author": "",
+          "publishedAt": "2027-01-02T02:53:08.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "\"الدوائية\" توقع مذكرة تفاهم للاستثمار في توطين التقنية الحيوية مع \"تقنية\" التابعة لصندوق الاستثمارات",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5USW9hMWpwZjZSckRKaUhpTzlXcExGMk5hX0V3ZDVKS1Y2S04zakJNU2tXQXlaaUwzMDR6X0EySV9tbF9PRW1zVWY5V2s2NmM",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2027-01-01T20:54:37.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "8 يونيو .. عمومية \"سبيماكو الدوائية\" تناقش توصية مجلس الإدارة بتوزيع 72 مليون أرباحا عن العام 2021",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOekNUbDlnN2lTMDA2TUNMQjg4T3FTVEpucnYybDBaQjZBU0RnUGU3cVhXemVDYlk1cWVIS1BNMlVnWWl4X2w3ckFhdUN5TDdXN1hvZ0lla0U2azlpUDVFMVdJTG9VamtqdVJSUnhoRmdEM1pXeHhqTWw2Nk1Ednc2YW5nQlp2dWtGQkVwQ09wSkQ1QXhrLTVjTjIxbm1IaGw1TTRyZ3BkbHhWcnU2R0hUUkJHNXIzRnV3OTlGNkF6RlFnYy0zSXVod2dNRjRPV28tU0JnbkRJOWMydmNPczZua3RCZGllSmM0d05wS2VLM2FESHYwWndJ",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2027-01-01T20:03:22.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Pharco vs El Mokawloon: 1-1 draw – Premier League | Jadwal Live",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aUHpvVnEyVHU2ZXV3ZHUyTTlZZkdGV2xCSk9EX1dEalFNWEczUlF1SlVlWFN2TnZjWGRZWUNiTC1TMEwtWVB4WUFXTFAybjF3",
+          "source": "jadwallive.com",
+          "author": "",
+          "publishedAt": "2027-01-01T15:21:26.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "\"الدوائية\" تؤجل الانتهاء من مشروع المصنع الجديد بالمغرب إلى الربع الـ 4 من العام 2018",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMSF9GN05vSU9iSTZfUnVLQVdQQmRsc2lQc3NNWmNRNDFUdThWNkdXc0lXQUNpQUlZczl5Tzlac0tuZm0xMUdKRXMxTDNTMTQ",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2027-01-01T02:10:57.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Teva Trailpeak Review | This Shoe is Just Plain Fun",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnVnVjdENNRlRCNTktSUtvN3BHM3BfY0h2bElROHR6eW9aZ3FkS1JKXzNHU1NESWVrNEFhR1RoVlY0SjdsaHZfeFFQcU9xUEVCNVdCT3lzVGRrMmRscGc",
+          "source": "RunToTheFinish",
+          "author": "",
+          "publishedAt": "2026-12-30T16:40:03.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Pharco vs Tanta SC stats, line-ups and full summary",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JZEZpOG1PaFEyT1c1M19ZdEQ4TEZJUGlPbG14aXZhS0d5bHB1amdHdkYyczhmTU5xZlFHWnc1dXNNcFdDRWF3dk1BQlJVcUdM",
+          "source": "jadwallive.com",
+          "author": "",
+          "publishedAt": "2026-12-17T17:57:42.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco squad 2026/27: players, contracts and ETV",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jLUlkUDBqem93aEdtc0xfYUluSjlDdERNdmNsQ1RyVG0yS1p4d0J6SndDNktqXzhjRzlrYl93N0F4UkEwTGhIdnNxX1RUOUQ3U2VjdF9hRUllNU5TUDVTazdB",
+          "source": "footballtransfers.com",
+          "author": "",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "د. «شيرين حلمي» الرئيس التنفيذي لـ«فاركو» ضمن تصنيف «فوربس» لأقوى قادة الرعاية الصحية في الشرق الأوسط لعام 2026",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBueHNTcU9DOEVzQ3l0T1VnWGZGcHpsb0U5WEtvUFNfQWtMSkhXNUVIdUJMYjhwb08xNGdsZ2p4dnVQMjRYN2ZsQmxB",
+          "source": "بوابة التكنولوجيا المالية",
+          "author": "",
+          "publishedAt": "2026-09-17T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "السعودية تتجه نحو الريادة في العلاجات الدوائية الجينية بتوطين جديد",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12ZVZzcUZxV0xlMVlEMG5mcFdhczk5VXNkQWppaENfY2QxbmJfc19SZkpELVRnZU5Dd3ZWamZOOFR6YXNT",
+          "source": "https://capsulah.com/",
+          "author": "",
+          "publishedAt": "2026-09-16T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Teva (TEVA) Backed a Bid of Up to $125M in Cash Plus Assumed Liabilities for BioXcel’s Assets. Is Bankruptcy-Sale Risk Worth the At-Home Opportunity?",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT2RvT25SNlFDeGVrRWNxUldiOGozVEQtMVZuTVRtNzlOcWgxVDBHOFV2SHppYU5ONkxSR05xZ0Nwd0E3NnRBMVJFRVRxdG9MOUlKMFJhY0JIRkZHN2lQTEZmUE9nRnpnRFd0N3VfOGhjWGdQNGlWb1lTcjNvblBQQmIzVExFMVdSdEs1VXFjSQ",
+          "source": "Yahoo Finance",
+          "author": "",
+          "publishedAt": "2026-09-04T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "Chinoin Number of Employees 2026 | Employee Count & Headcount Data",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PMHZCbWRWazlONlhhQm9UU2pmaXlNUzBFM2F5eVhZWFQtOXlaeFQ4QWJWdWEtTjNDWkppS0l4dWNEcFpmOGs5N2EtakpsYWdqU3Y3RjZLbDlZcnJpVWhnbDkweThCdw",
+          "source": "Revelio Labs",
+          "author": "",
+          "publishedAt": "2026-07-28T19:00:04.000Z",
+          "entity": "Global Napi"
+        },
+        {
+          "title": "صواريخ إيران في انتظار أمر استهداف مصنع \"تيفا\" في الأراضي المحتلة",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5wTGVDVXlvSVdlRDRJYlZLY0duRXZNRDFWV2VuUlNPb2RNdGdDQkdCT25BUmZ6c1hJS3pETjZLOVJtTUnSAZ4EQVVfeXFMT3JsbWRHbVNNRm5oaGJsSU9KcU9BckI4dURTX1E2UE1HTlliVy1XMkdieExjWkFqQWllVWg3aWZTMks3YjFvVGxYRnVaY3M1OXBqN2Z2OHZZdVU3S00yQ05jWmFibE5HSkZGMmlXSnBraWFQcFZJWG5RVk1HSW1NaHB0N1BXR29sbHdxNWdqMVdvemNfQ0JoM0dCZ1lpUmZOLU9KUTNxTjlmeUNDaS12ZU55ZEc3dzBQOVVkNlJFcWJCSnJmWVE2Rjg4UDIwNjZSZllhSWZZUGExS0hNRGZ2b1hLX0dMbnRQLVhNNkNJNERDZnVndGo4dENJdXc4LW1Ib0Vpa1RHSHdKS2ZWTnJxbDhSN1lRdFA3STd6cUcxTFhLX1dzSDhhWEdZam51TE94MFhNUHhiYk5tQkk5Vm1tTW9fRWtYMUZSR3ZTeng1TVBmTldOWGljRnhlbFRpd3lJVmRTRE5HZ3FTOVlFaFA4NGZzWlpKdFFaNVZaYWd0eVgtelFaOG9jSTI3UlRYR0VEUUF6M29FaGJqRk5sYlRVYUt5UlpaNDFOVUhEQXZVN1lWazJmdzhaZHItTXNlTkE5NEhmc0ZrVVAtYVluQ0hiUEo4RWVhQ2diei1vRDlrd2docXBFREo3dFNvSEhXNVp5VFpFRFpzUnQ5Sk9vOFhQRXgwWUdtNnM4UzFTLVhYd1FuWGstdGs4Z2JMc09jY0E",
+          "source": "Tasnim",
+          "author": "",
+          "publishedAt": "2026-04-01T07:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "بالفيديو: حسين الشحات يقود الأهلي لفوز عريض أمام فاركو في كأس عاصمة مصر",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38304812e34a6ab23ab441f2ac57f6&url=https%3A%2F%2Fwww.kooora.com%2F%25D9%2583%25D8%25B1%25D8%25A9-%25D9%2582%25D8%25AF%25D9%2585%2F%25D8%25A7%25D9%2584%25D9%2582%25D9%2588%25D8%25A7%25D8%25A6%25D9%2585%2F%25D8%25A8%25D8%25A7%25D9%2584%25D9%2581%25D9%258A%25D8%25AF%25D9%258A%25D9%2588-%25D8%25AD%25D8%25B3%25D9%258A%25D9%2586-%25D8%25A7%25D9%2584%25D8%25B4%25D8%25AD%25D8%25A7%25D8%25AA-%25D9%258A%25D9%2582%25D9%2588%25D8%25AF-%25D8%25A7%25D9%2584%25D8%25A7%25D9%2594%25D9%2587%25D9%2584%25D9%258A-%25D9%2584%25D9%2581%25D9%2588%25D8%25B2-%25D8%25B9%25D8%25B1%25D9%258A%25D8%25B6-%25D8%25A7%25D9%2594%25D9%2585%25D8%25A7%25D9%2585-%25D9%2581%25D8%25A7%25D8%25B1%25D9%2583%25D9%2588-%25D9%2581%25D9%258A-%25D9%2583%25D8%25A7%25D9%2594%25D8%25B3-%25D8%25B9%25D8%25A7%25D8%25B5%25D9%2585%25D8%25A9-%25D9%2585%25D8%25B5%25D8%25B1%2Fblt8c0313ad17fc7ee7&c=11261054131927498622&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2026-01-10T07:59:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO ADDWAIEH Assembly Elects Nine BOD Members",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5waWMwNUdfUy16WllGYUVJUTV6S285bFVGVkR0OWlaem9pQWUxYWNDcVdoWTZYb2FjMlotZGtnYi1xeHpBNm9nYmxVMGEtc3ltOFhLVzhtcV9qaUxaY2s1Tlo4U3hBZmpGNkdDVVR3YjRqVGs",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2025-02-27T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "تيفا غاردي (ماريبور) - إحصاءات والسيرة الذاتية والأخبار",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wd041b2ZJZS1IRE1wQXN0dXJTWnpEX21hNzVtVTgwQ2lXTHg1SHhiSGlueDVkREJYaXFOZk9EZ2MwdHZqSDZVQXotbDQ4enFmNVBkZmRBQVF6NGdFZ1lFekpqTGxLRFBqSEdVZUhxT3Z5QQ",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2023-05-14T05:11:50.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "فاركو: مواعيد ونتائج المباريات",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUDcyMDltcjJVWTJCLUJPcVFqcXJCVk9GWlhQMFVtNldjY280Tk52MmkyTk1NRmdwaWRmUWtYU2s5Z2RwdlkxUU5LcXVKekNJTnRTcmhPcGJhQUhRVWplamdLR1R0QQ",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2023-05-03T10:01:37.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Egypt starts trials for 2nd domestic COVID-19 vaccine; plans to produce 1.6 mln doses daily",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hOFdQejdreGxTTGRPd043NlNaZFI5QW1fcVBYMHFmd2Vqb1FXeGMyZ3B4WEp6V2M4MFpxTTFWWWdPcDFqS2hLUElqVFRvS3NRb092Y1BqRDJGbXZucVNsaW56Q1pzaW9KaWg1RVhxT3c2QW9u",
+          "source": "Ahram Online",
+          "author": "",
+          "publishedAt": "2022-03-02T08:00:00.000Z",
+          "entity": "EVA Pharma"
+        },
+        {
+          "title": "Non, ces produits ne sont pas des vaccins anti-coronavirus interdits de distribution aux Etats-Unis, au Canada et dans l’UE",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDhveVR0Vkw1bDQ4TzNkTEJlV01Mc3dZVDFjZUY0OGR0YVBuVlBNQnhDcG5RSHEzbWpWaEtmRGFaQlFmT0RZMnRsRTF2YzRVSWlUalpDOGRYRjM2T3dJRkZwSVpWU09UYUQ4UmlaTDRVWlZoY1ZSTlA1bGY5dHRkWE1ydXdCYXAySzJQNm14TkJnUjU1YjVwZW92X1BRT204RFh6MnZOZUI5cE9CUzd4QlNzRnN0clRFcjVYbmVHcw",
+          "source": "AFP Factuel",
+          "author": "",
+          "publishedAt": "2020-09-25T07:00:00.000Z",
+          "entity": "EVA Pharma"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798827760605",
       "createdAt": "2027-01-01T18:22:40.605Z",
