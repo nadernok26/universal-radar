@@ -1,6 +1,243 @@
 {
-  "updatedAt": "2027-01-02T06:26:10.986Z",
+  "updatedAt": "2027-01-02T12:22:04.167Z",
   "reports": [
+    {
+      "id": "r_1798892524167",
+      "createdAt": "2027-01-02T12:22:04.167Z",
+      "fromISO": "2027-01-02T06:26:10.986Z",
+      "toISO": "2027-01-02T12:22:04.167Z",
+      "topic": "EVA Pharma",
+      "total": 16,
+      "summary": "16 new mentions of EVA Pharma were collected across 13 outlets. Coverage was led by صحيفة مال (3), Football.com (2), Daily Memphian (1). By entity — Pharco: 8, Spimaco: 5, Teva: 1, Gennvax: 1, Global Napi: 1. 1 competitor move detected.",
+      "ai": {
+        "summary": "Coverage consisted of 16 mentions across 13 outlets, but direct news on EVA Pharma is extremely thin. The feed is heavily dominated by competitor activity and sports-related noise concerning Pharco FC (8 mentions) and Spimaco (5 mentions). Key monitored industry updates centered on Spimaco's capital moves and broader Egyptian pharmaceutical developments.",
+        "stoodOut": [
+          "Spimaco's board approved raising the capital of its Moroccan unit to 250 million dirhams.",
+          "Pharco mentions were heavily skewed toward Pharco FC football match reports and league disputes.",
+          "Competitor monitoring tracked Spimaco's GCC vaccine supply deal and ACDIMA's $87M stake divestment in Spimaco."
+        ],
+        "risks": [
+          "Lack of direct media presence or standalone coverage for EVA Pharma in current industry reporting.",
+          "High volume of irrelevant sports noise (Pharco FC) diluting media monitoring efficiency.",
+          "Aggressive regional positioning and capital moves by competitors like Spimaco."
+        ],
+        "nextSteps": [
+          "Refine search query filters to exclude sports outlets and terms related to Pharco FC.",
+          "Monitor competitor actions closely, particularly Spimaco's regional operations in Morocco and the GCC.",
+          "Proactively pitch corporate updates to elevate EVA Pharma's share of voice against competitors."
+        ]
+      },
+      "aiError": null,
+      "aiModel": "gemini-flash-latest",
+      "byOutlet": [
+        [
+          "صحيفة مال",
+          3
+        ],
+        [
+          "Football.com",
+          2
+        ],
+        [
+          "Daily Memphian",
+          1
+        ],
+        [
+          "懂球帝",
+          1
+        ],
+        [
+          "Transfermarkt",
+          1
+        ],
+        [
+          "Zawya",
+          1
+        ],
+        [
+          "365Scores",
+          1
+        ],
+        [
+          "يلاكورة",
+          1
+        ],
+        [
+          "FotMob",
+          1
+        ],
+        [
+          "Ahram Online",
+          1
+        ]
+      ],
+      "byEntity": [
+        [
+          "Pharco",
+          8
+        ],
+        [
+          "Spimaco",
+          5
+        ],
+        [
+          "Teva",
+          1
+        ],
+        [
+          "Gennvax",
+          1
+        ],
+        [
+          "Global Napi",
+          1
+        ]
+      ],
+      "competitorMoves": [
+        {
+          "entity": "Spimaco",
+          "title": "SPIMACO Signs Deal to Supply Flu Vaccines in GCC",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IcUp1RmVMSHMxdmRod0NEWGVHSHVaQm50M1ByZFBycndLamplb1ltQ3VpNkw0QUZyaDNEVkJoWU0yS2xXalZabHk2bXE3VkV2Nzg1dWwyMXNTMzJIbjJKWTBhUXc1azhsY3ZFR1JyZjJ0SWs",
+          "source": "صحيفة مال",
+          "publishedAt": "2025-03-27T07:00:00.000Z",
+          "themes": [
+            "R&D & clinical",
+            "Partnerships & deals"
+          ]
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Daily Jigsaw: Who did Teva pick?",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3RuUklKTmRnTFFUZUdKeFNFc3N0cEVTQjNmeXQyVFM0Z2FaaUxFVlhDSlVyZmJ2OVlQU25EcjVESUxoWWs2aU1JUkZjZzQtS2tRalNzRjE3OW91cUcwMmZNLUw4TzVkV09ZRFJ4V0xMU0RlWGwwVFJsV21uQ1hxZm9zelByb3k5RnlHZw",
+          "source": "Daily Memphian",
+          "author": "",
+          "publishedAt": "2027-01-02T10:00:00.000Z",
+          "entity": "Teva"
+        },
+        {
+          "title": "نتائج فاركو في موسم 2024/25: جميع المباريات والنتائج",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04RDhvR2pLLVhBdEJfYndYQTlCdEk1alBOOGtfUmdPT2x6QlNIZ1hCWTd2RDhiTS0xUEVJTFdlUzBvYThfMjZfT0FVcnVHaXlHbUpua1VvRVEydkkz",
+          "source": "懂球帝",
+          "author": "",
+          "publishedAt": "2027-01-02T08:33:20.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC vs Telecom Egypt live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1FQal9odC1TRFp4YXZCRTJKRE5MRUNWWnB1aDZjT3ZxaXdJMlBGY3RQMFFTa01NVEx3WUppZy0zTTRGUzdCVldBbWxoc3p4bkttT0hCMlpScTJyOXZIcGZLRS1rMGNEaldxOUViTWhveGNaMHZoMVNyb0ZDR3c1eWhucU50dHM4bXAwZg",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2027-01-02T03:41:56.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "مجلس \"سبيماكو\" يوافق على زيادة رأس مال إيفارما المغربية إلى 250مليون درهم",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpLTVIckxwemJkcnVKczdyUnpuMkdndjdPdVZVUWVEVUJFMTliWmxUZ0t1a1o2MHRiUmdmY2xlOG50QXdmaUV2cDhnYXRwUQ",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2027-01-01T20:13:13.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Pharco FC vs Ceramica Cleopatra live score, result & stats",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFA1UDluQkJGNjhnMkpwS0lncVhhMlVhNUtOcmQ1N1dVNFljTHM2SnozYzVKbDVmZkxja0lzV2MxblQ3d3pDeERnYW9pcENPR1o0aGRyanBlMWZoQjQ1U0oxRXN2NFAtbVZLM1U2anV3QVptRFNjcGgybzM2OHcyVjdkSlJQUk9nYnFrTHA1QkdhNE9oWkpwcjlsTmlLUQ",
+          "source": "Football.com",
+          "author": "",
+          "publishedAt": "2027-01-01T15:16:01.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Youssef Abdelhafiz",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qS1NJUlVVYWRIS3ZSbWVvb1pBUWxVUERZRzJlZDB2dWFoTkNvUDQ3YVVTMTREV3F1WXFabUJrYWx3NnBZWTlnZDFRWXozM3ZMc3BEZ25vMFJTeTVzRWlPWURlSFdzZ1JoNkpnV0g3VlUzOVQzeHd6RHdsaw",
+          "source": "Transfermarkt",
+          "author": "",
+          "publishedAt": "2026-12-30T08:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "ACDIMA divests 10% stake in Saudi pharma firm SPIMACO for $87mln",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcm40OXZrbUZKamh5OGhxNngtSlU5Vlh6TGlLZkFrWmdrSDE5NlJVTTZlVTJ3TktRZlNEazFaaXBRSWQ4NkVjYXRqMmYtTmJDZzZlY3AyNlRweTlZMmI4Wm1odVVNMjNQbFUzRlRlRkNDR3M1b2I4OF9iNlNIeXRrU3hLaTJZNlFTMG11NGxQLUdFWjVsVXZDb2ZDTWZ6R05tbUk4LWJpYnRKSGUzSVRmOGJVeF9jQXlsOE5F",
+          "source": "Zawya",
+          "author": "",
+          "publishedAt": "2026-07-21T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Mega Sport VS Pharco: Live Scores, Lineups, H2H & Odds",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNqMTdsRHg1TmxJSnNSeFVaZFJwMlVpZnFkRmZDQTNkSGk1M3J0Q3p5VG1oM203MU5Td2dMeUthNlh1dm5zWXBYYTU4bEppSXA2U3RuRHM0VkxxTm1tbDFvamRNRXg2eWlxU2Rqa0ZlRG5FU0swa0JFRUtYZy1PZnJzOGVEQ2E3b0hZd1hmZmhvTWZUcHVSVnBlZUU",
+          "source": "365Scores",
+          "author": "",
+          "publishedAt": "2026-07-16T13:28:58.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "\"بسبب عمرو ناصر وأحمد شريف\".. تفاصيل أزمة الزمالك وفاركو",
+          "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOM0R4YngtWkh1MUh4eThXcDBCeXl5MkhqVS03VXNoTVJIQXBXM2hUX1dhSUx2dFZ5cTR3dmRDY1dzbkpoUlJUSUk4WlQ5MVR1cEhsNlRrOGgzbWlOQ05lUHdEMGZ3dWlESFlya05CVUxCMFdXb3hXdzhyMHo5T3lxbFJ2NzEyT1lDT2JvSUJVQ1h2eGdlOVZIOXVZRnd0RVpycHR4MElMQ25wc1hfZ1NSa1lIbnJaYWxqcXNIdUJLUmRDb0JWRVk4dUg4N19aZGgweE1ybVA2TW9mY0hqeGU4eEdNTDdybTRWSjBHTnBKanBIdGRTVVdfVUE3dVhLRFgzM2Z4enNEZW96M2JyUnlzSkdwVngwWUJwSnJPbUZUQnZ5MFkzT0lFbkdhc29EYy1zRk9RbFZhYVFQUkVQQjQtVzdhVUd2ZGgzbmZRRFIxVXNCd1U4VkkxdnktcnBMNk5sTzdBcXB3bGxtdTdUdHMxdk9ncjAzYmVVWEJvdndQRDl0TWczMVZ3VHpzU0hPS2RoU2pyVVRVcEFHWTMyMzdpbTZNY1pPQjdzc2pVRHM1aEpZYlI5MWd1NTBXeERIb1I2N1FxWUhfejdsRU1xMDBwUTRLNDYzSEN20gHeA0FVX3lxTFBHTkJIaE1GX3d3UGh2amdHOVQxLVE0aVVHOWgwNHgyOElFRUJyYU1iWlRLUlRRb3Y5VnNWMzBENTFFbW8wemh1OEpqLW1QTmlxUXpnREpwd2E5ZjAtZnFCemN4WUVKcWV6a1NsUWEtT2tMWGZuTElKU3hKSFFwSXV0akZNV3VKY2pHTE1aQmltYndOb0dvR2U1bjM0VF9WRGVQNWpTT1FwMVdFbS1pdkJvcFJYOU1MWU91dUViYTQzanFGZmRseVU0SUhWX1Q0ZWpYYnFnaEJ5V0tQYjJWeUFHcVF2VW5hbndwMUhpSmdpVkNPSUVmUDRjbDJBc3NsRlI3elpRLVRkZFhJTUtQd2dhel9pNld2bGZEMXJBYUdUbmliVE5XclFJUGtpNFZRT0hUazNSZVJ1TkFBUDVFMlNuRloySVdXcTVRczQ4Rm9vZ2hHd2dBVnhJdjUyOW5nRk53aWxzX0YtbEl3djRRR2I0Y3A3RUczS2ZkX25HX2Y5ZGtXR1hCSEJZUnp0M0xXX2l3cVlQUmN4dE96WUs2OXNWSXNZRjFrZE9TbGtuZEcwdFNidDVpU0VqR2sydWlsX2tVZW5jRkExMXlyQjhWeFJuVnVCTjVtV19zdlo5Ync",
+          "source": "يلاكورة",
+          "author": "",
+          "publishedAt": "2026-06-11T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "Pharco FC vs Al Mokawloon Al Arab - live score, predicted lineups and H2H stats",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kRG0yRThHUXRiSkd2T2pFSm1FZGRwRkdCaWt3MDljSGVrY1F0eHBZMko2TEozSV9UQ1EzbWdkWVBmOG9RX25iTzhoTEE1Z0hmNXRPZk5vb19Kb1VYOTVPVHFVYVQ3a1pMQ2oyOXdfaTk5UUVMTHl4NjZvRl9odw",
+          "source": "FotMob",
+          "author": "",
+          "publishedAt": "2026-05-04T07:00:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO Signs Deal to Supply Flu Vaccines in GCC",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IcUp1RmVMSHMxdmRod0NEWGVHSHVaQm50M1ByZFBycndLamplb1ltQ3VpNkw0QUZyaDNEVkJoWU0yS2xXalZabHk2bXE3VkV2Nzg1dWwyMXNTMzJIbjJKWTBhUXc1azhsY3ZFR1JyZjJ0SWs",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2025-03-27T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Egypt to establish pharmaceutical industry zone in Suez Canal Economic Zone",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a1BDUEFGc0huWXRlNWJlenFIWnJGaHl6dVRHZWRiWmpDY3dJUTFBZ0UxYWp1UUhwMFRCdWxXR1Q2RTFxeEFLQ2xGbWdkX0FGNXdzZkp3b2MzVUROTjc0QURFeFNtZDhJWk5zVGQxakVBX0t1",
+          "source": "Ahram Online",
+          "author": "",
+          "publishedAt": "2024-11-06T08:00:00.000Z",
+          "entity": "Gennvax"
+        },
+        {
+          "title": "Zamalek held by Pharco FC in Egyptian League",
+          "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dffabbae4481b8a013a6104ffb9d&url=https%3A%2F%2Fenglish.ahram.org.eg%2FNews%2F526571.aspx&c=10451443550817897003&mkt=en-us",
+          "source": "Web",
+          "author": "",
+          "publishedAt": "2024-07-02T16:59:00.000Z",
+          "entity": "Pharco"
+        },
+        {
+          "title": "SPIMACO ADDWAIEH agrees to authorize BOD to distribute interim dividend for 2023",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hQkxQYzUzRXZXYjlBOWJKU2VHVEx0T0ZjWG96QnNaUmpCakE3STFYZEhYdWpvQlRjbURoRmtoUFF4azl2QWZCcmtqWWpxNGozcjZkOFlmVnlzeHZwUTBmQVdMSjIwOUhiRkRzX1lDVXFNRGM",
+          "source": "صحيفة مال",
+          "author": "",
+          "publishedAt": "2023-06-22T07:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "Qassim Governor Inaugurates SR272 Million Pharmaceutical Factory",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CM0tMR3ZyQmc4YUVKalpHRm4ycm5hS2syYjc3cmt1NVJSV3l2aDNUTzJjcUxYcTdidWkxMXpqMlFUUFBqMlE",
+          "source": "وكالة الأنباء السعودية",
+          "author": "",
+          "publishedAt": "2022-11-17T08:00:00.000Z",
+          "entity": "Spimaco"
+        },
+        {
+          "title": "إعادة تشكيل مجلس الأعمال المصري الروسي برئاسة سحر طلعت مصطفى",
+          "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQM1RLOVlmaldUZnM2LVZJWDBONXE1ZFlPSGd6MzlFVnp4VjBtaUMydUVESXh2SmQ0TFB3MHNwWWpuVmxsVVVnSlhlVmVGNTVWY1VKd3gwX0U2d0ZDM3lkRDJpUm9aeTVMUDktOVpBU1N0dzA5aDh5WmVLanNiQlhOVnVYS1E3Znlnc3E4bE1jMkM3YVNwdHVtZ2FYOW9uTFBaSFRRdzAtWGpRNmptQzBQNHF6cG5WeHh4LWdDb1lkMmNVYzFfMkFuQThJRkZnMjdrRWZwZ25CWmhLdzFmWUtJaUdoNkkwZGhtY0JDTURsaU05Z0JxUEw2YmVsTWRqZ21fZGlnSjk0d0g2MlN1ZmMydTlZVTJfVV83Q0xkbzZ6Q3ZyU210Z3U4Y1ZwSWJyU0Nad18xQ21pYUxpTGJUTXRtaFlhd2R5NzVzVHgydHRUZlRSeFBkTnpoSlBMbmNlRG1oSE8xcHJwdW1iWUpkLU5Yd0JpUEZPQVd0dVNtVjR0a2Q0S0NGNWFSa2c2Ry1RSDZ2S2pVNmVfWUhBNWgzdkQzZV9nVTI1dUZrY2gxMHlwQXE5OEVtNk5zVkdlUkU3cE5jenY2SHo0SXZ2NEJGVnNsSVVFWkt1emw5c1JrNGtjaEVNbW1wNUZkZlpoamdNMHpYUE1TWno0eXMtMVphSFREYXIxckFId3BGTHVPSFVUS0F5ZkhQcFJxX3Rn0gGfBEFVX3lxTE9tZ2NWQVo5T21KTFpmQWRBYk9uQUNUQWZFcGF2SGFrNWhmVzVkWHp4eGx4UFlGZEpGTzNUMS12a2pLWVJBaGdiekthcWpqTml0N1RhRTgtZGVBajlMN3BxX21qaG9yRVBiRjRKbGhJb1Y3ZFBySGhMYi10b09GenRlMnZRQnRxX1U1YTg4VHM3bkQ0NEo0UnRtR1lPSlJuWWdYVEh2b01maE1CLUlkNjR6TC1taWU0Mlc5Z1YybFl5M0I0YWtrMUdRdE1PYWFLSnN0ZFZCcTRuNFVOS1VMUjJxVUJyTkVadUlTQThQM2dLMEZUbURKNUlHdjZBY2lNczJqeWpBMThyc0RnTHBXNndmWG5GWlhuQUZ1a0JqQjY4dEExcDRtSGdmcG40SVBwdVNZWmJhakYtTkkyQk10UkREVWpVMGgzODVQUGdFaXFtcWoxWTBINXY2WXJuWEk3NVVMSTA1Rm1CVW1ld1lxdjlJaWpXNXRBVkExb2JWUC1Oc3pFOHFMU0VrcWFfbktwQzJtaHM0S0ozSm9BYUpJeV9lRXZTellqTVBaMVU0OGxJUnVMMFRYZC11THlDdWhCSnV0T1lZVmM2XzhwVVBaLWJ5RDBJNHZWemZzMHhUTkMwT2MwMEFkeXlNSy1tdG9JNVhZOVB6YWdTMGQxaFl0akJIWHE4cXdKanJUTEJKdm1Oek1jY3dhZG5iQXZvVldkVQ",
+          "source": "Masrawy",
+          "author": "",
+          "publishedAt": "2018-04-07T07:00:00.000Z",
+          "entity": "Global Napi"
+        }
+      ],
+      "requests": []
+    },
     {
       "id": "r_1798871170986",
       "createdAt": "2027-01-02T06:26:10.986Z",
