@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T08:36:48.297Z",
-  "total": 1272,
+  "updatedAt": "2027-01-02T09:29:58.547Z",
+  "total": 1273,
   "items": [
     {
       "id": "m_cGhhcmNvIGZjIHZzIHRlbGVjb20gZWd5cHQgbGl2ZSBz",
@@ -19178,6 +19178,24 @@
       "reach": 1,
       "risk": [],
       "themes": []
+    },
+    {
+      "id": "m_c3BpbWFjbyBhZGR3YWllaCBhZ3JlZXMgdG8gYXV0aG9y",
+      "title": "SPIMACO ADDWAIEH agrees to authorize BOD to distribute interim dividend for 2023",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hQkxQYzUzRXZXYjlBOWJKU2VHVEx0T0ZjWG96QnNaUmpCakE3STFYZEhYdWpvQlRjbURoRmtoUFF4azl2QWZCcmtqWWpxNGozcjZkOFlmVnlzeHZwUTBmQVdMSjIwOUhiRkRzX1lDVXFNRGM",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2023-06-22T07:00:00.000Z",
+      "summary": "SPIMACO ADDWAIEH agrees to authorize BOD to distribute interim dividend for 2023  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2027-01-02T09:29:58.177Z"
     },
     {
       "id": "m_ZWxpIGxpbGx5IGFuZCBjb21wYW554oCZcyBwdXNoIHRv",
