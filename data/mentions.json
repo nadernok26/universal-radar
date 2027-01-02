@@ -19,9 +19,68 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T02:39:38.007Z",
-  "total": 1261,
+  "updatedAt": "2027-01-02T03:39:45.282Z",
+  "total": 1265,
   "items": [
+    {
+      "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbHMgdXBkYXRlcyBwZW5p",
+      "title": "Teva Pharmaceuticals Updates Penicillin V Potassium Product Information as of January 2027",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTZGbDAybmNSVUxOWWJZU1kxdU5IcTMxT1Z3NHUzTi1sUU5Ic2NBNkswSXoyOUI0S3lnSXhBenBqSUF3bDZKUGpaOVRIUHpJMzJKRnJEdVdrSmVlbnI3bmZWem5tam9tT1M4ZnN3Vk54SWlqaGlGeVNlOGpqYTRLQkVQTzFSbnZwSVNFWHBKQ3VMN21ESWxBcmtIWFlDd0NscXM2UHVIZUY3M2gySFJwcGpkek9jbW9tbHc",
+      "source": "GeneOnline",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2027-01-02T02:53:08.000Z",
+      "summary": "Teva Pharmaceuticals Updates Penicillin V Potassium Product Information as of January 2027  GeneOnline",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-02T03:39:44.817Z"
+    },
+    {
+      "id": "m_Itin2YTYr9mI2KfYptmJ2YciINiq2YjZgti5INmF2LDZ",
+      "title": "\"الدوائية\" توقع مذكرة تفاهم للاستثمار في توطين التقنية الحيوية مع \"تقنية\" التابعة لصندوق الاستثمارات",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5USW9hMWpwZjZSckRKaUhpTzlXcExGMk5hX0V3ZDVKS1Y2S04zakJNU2tXQXlaaUwzMDR6X0EySV9tbF9PRW1zVWY5V2s2NmM",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2027-01-01T20:54:37.000Z",
+      "summary": "\"الدوائية\" توقع مذكرة تفاهم للاستثمار في توطين التقنية الحيوية مع \"تقنية\" التابعة لصندوق الاستثمارات  صحيفة مال",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Partnerships & deals",
+        "Financial"
+      ],
+      "matched": [
+        "Spimaco"
+      ],
+      "collectedAt": "2027-01-02T03:39:45.215Z"
+    },
+    {
+      "id": "m_OCDZidmI2YbZidmIIC4uINi52YXZiNmF2YnZhyAi2LPY",
+      "title": "8 يونيو .. عمومية \"سبيماكو الدوائية\" تناقش توصية مجلس الإدارة بتوزيع 72 مليون أرباحا عن العام 2021",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOekNUbDlnN2lTMDA2TUNMQjg4T3FTVEpucnYybDBaQjZBU0RnUGU3cVhXemVDYlk1cWVIS1BNMlVnWWl4X2w3ckFhdUN5TDdXN1hvZ0lla0U2azlpUDVFMVdJTG9VamtqdVJSUnhoRmdEM1pXeHhqTWw2Nk1Ednc2YW5nQlp2dWtGQkVwQ09wSkQ1QXhrLTVjTjIxbm1IaGw1TTRyZ3BkbHhWcnU2R0hUUkJHNXIzRnV3OTlGNkF6RlFnYy0zSXVod2dNRjRPV28tU0JnbkRJOWMydmNPczZua3RCZGllSmM0d05wS2VLM2FESHYwWndJ",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2027-01-01T20:03:22.000Z",
+      "summary": "8 يونيو .. عمومية \"سبيماكو الدوائية\" تناقش توصية مجلس الإدارة بتوزيع 72 مليون أرباحا عن العام 2021  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "Financial"
+      ],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2027-01-02T03:39:45.210Z"
+    },
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
       "title": "Pharco vs El Mokawloon: 1-1 draw – Premier League | Jadwal Live",
@@ -9583,6 +9642,24 @@
         "teva"
       ],
       "collectedAt": "2026-12-30T05:46:03.316Z"
+    },
+    {
+      "id": "m_Y2hpbm9pbiBudW1iZXIgb2YgZW1wbG95ZWVzIDIwMjYg",
+      "title": "Chinoin Number of Employees 2026 | Employee Count & Headcount Data",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PMHZCbWRWazlONlhhQm9UU2pmaXlNUzBFM2F5eVhZWFQtOXlaeFQ4QWJWdWEtTjNDWkppS0l4dWNEcFpmOGs5N2EtakpsYWdqU3Y3RjZLbDlZcnJpVWhnbDkweThCdw",
+      "source": "Revelio Labs",
+      "author": "",
+      "entity": "Global Napi",
+      "publishedAt": "2026-07-28T19:00:04.000Z",
+      "summary": "Chinoin Number of Employees 2026 | Employee Count & Headcount Data  Revelio Labs",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Global Napi"
+      ],
+      "collectedAt": "2027-01-02T03:39:44.731Z"
     },
     {
       "id": "m_Z292ZXJubWVudCBzZXQgdG8gZmluYWxpemUgaXRzIHBv",
