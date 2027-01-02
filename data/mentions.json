@@ -19,9 +19,29 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T10:08:41.086Z",
-  "total": 1274,
+  "updatedAt": "2027-01-02T11:00:41.612Z",
+  "total": 1278,
   "items": [
+    {
+      "id": "m_ZGFpbHkgamlnc2F3OiB3aG8gZGlkIHRldmEgcGljaz8=",
+      "title": "Daily Jigsaw: Who did Teva pick?",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3RuUklKTmRnTFFUZUdKeFNFc3N0cEVTQjNmeXQyVFM0Z2FaaUxFVlhDSlVyZmJ2OVlQU25EcjVESUxoWWs2aU1JUkZjZzQtS2tRalNzRjE3OW91cUcwMmZNLUw4TzVkV09ZRFJ4V0xMU0RlWGwwVFJsV21uQ1hxZm9zelByb3k5RnlHZw",
+      "source": "Daily Memphian",
+      "author": "",
+      "entity": "Teva",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "summary": "Daily Jigsaw: Who did Teva pick?  Daily Memphian",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [
+        "Regulatory"
+      ],
+      "themes": [],
+      "matched": [
+        "teva"
+      ],
+      "collectedAt": "2027-01-02T11:00:41.050Z"
+    },
     {
       "id": "m_cGhhcmNvIGZjIHZzIHRlbGVjb20gZWd5cHQgbGl2ZSBz",
       "title": "Pharco FC vs Telecom Egypt live score, result & stats",
@@ -617,6 +637,24 @@
         "pharco"
       ],
       "collectedAt": "2026-12-30T10:40:07.930Z"
+    },
+    {
+      "id": "m_eW91c3NlZiBhYmRlbGhhZml6",
+      "title": "Youssef Abdelhafiz",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qS1NJUlVVYWRIS3ZSbWVvb1pBUWxVUERZRzJlZDB2dWFoTkNvUDQ3YVVTMTREV3F1WXFabUJrYWx3NnBZWTlnZDFRWXozM3ZMc3BEZ25vMFJTeTVzRWlPWURlSFdzZ1JoNkpnV0g3VlUzOVQzeHd6RHdsaw",
+      "source": "Transfermarkt",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "summary": "Youssef Abdelhafiz  Transfermarkt",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Pharco"
+      ],
+      "collectedAt": "2027-01-02T11:00:41.255Z"
     },
     {
       "id": "m_YWxpb3UgbmRpYXk=",
@@ -10022,6 +10060,24 @@
       ]
     },
     {
+      "id": "m_YWNkaW1hIGRpdmVzdHMgMTAlIHN0YWtlIGluIHNhdWRp",
+      "title": "ACDIMA divests 10% stake in Saudi pharma firm SPIMACO for $87mln",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcm40OXZrbUZKamh5OGhxNngtSlU5Vlh6TGlLZkFrWmdrSDE5NlJVTTZlVTJ3TktRZlNEazFaaXBRSWQ4NkVjYXRqMmYtTmJDZzZlY3AyNlRweTlZMmI4Wm1odVVNMjNQbFUzRlRlRkNDR3M1b2I4OF9iNlNIeXRrU3hLaTJZNlFTMG11NGxQLUdFWjVsVXZDb2ZDTWZ6R05tbUk4LWJpYnRKSGUzSVRmOGJVeF9jQXlsOE5F",
+      "source": "Zawya",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
+      "summary": "ACDIMA divests 10% stake in Saudi pharma firm SPIMACO for $87mln  Zawya",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2027-01-02T11:00:41.356Z"
+    },
+    {
       "id": "m_2KfZhNin2YbYqtin2Kwg2KfZhNit2LHYqNmJINi22K8g",
       "title": "الانتاج الحربي ضد فاركو: نتائج مباشرة، تشكيلات ومواجهات سابقة",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDFUOExXNWFBbC1pYW1EbnVMckprMzFoSFllUVZvSFRCMHVRRW05aHJGeWJRcmVPcnR3SnVVdUFUSTNFZ1Z2a2RpLVpoaGlncXJIZFdmeG13S0luU00yUVlEQTBOaV9mS1g5UUs4MkhwQ2tDeEJVWlRPcUxsYkJ4dVVLRERfZ3otRVpZRTRpMlRfQkRrZHY1TThGeC0tai12b2NOaXJpdmc",
@@ -15611,6 +15667,27 @@
         "spimaco"
       ],
       "collectedAt": "2026-12-30T02:43:47.173Z"
+    },
+    {
+      "id": "m_c3BpbWFjbyBzaWducyBkZWFsIHRvIHN1cHBseSBmbHUg",
+      "title": "SPIMACO Signs Deal to Supply Flu Vaccines in GCC",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IcUp1RmVMSHMxdmRod0NEWGVHSHVaQm50M1ByZFBycndLamplb1ltQ3VpNkw0QUZyaDNEVkJoWU0yS2xXalZabHk2bXE3VkV2Nzg1dWwyMXNTMzJIbjJKWTBhUXc1azhsY3ZFR1JyZjJ0SWs",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-03-27T07:00:00.000Z",
+      "summary": "SPIMACO Signs Deal to Supply Flu Vaccines in GCC  صحيفة مال",
+      "sentiment": "positive",
+      "reach": 1,
+      "risk": [],
+      "themes": [
+        "R&D & clinical",
+        "Partnerships & deals"
+      ],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2027-01-02T11:00:41.365Z"
     },
     {
       "id": "m_c3BpbWFjbyBzaWducyBhZ3JlZW1lbnQgd2l0aCBjYW5z",
