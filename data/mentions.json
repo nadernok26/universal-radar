@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T05:35:13.451Z",
-  "total": 1265,
+  "updatedAt": "2027-01-02T06:38:33.227Z",
+  "total": 1267,
   "items": [
     {
       "id": "m_dGV2YSBwaGFybWFjZXV0aWNhbHMgdXBkYXRlcyBwZW5p",
@@ -60,6 +60,24 @@
         "Spimaco"
       ],
       "collectedAt": "2027-01-02T03:39:45.215Z"
+    },
+    {
+      "id": "m_2YXYrNmE2LMgItiz2KjZidmF2KfZg9mIIiDZidmI2KfZ",
+      "title": "مجلس \"سبيماكو\" يوافق على زيادة رأس مال إيفارما المغربية إلى 250مليون درهم",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpLTVIckxwemJkcnVKczdyUnpuMkdndjdPdVZVUWVEVUJFMTliWmxUZ0t1a1o2MHRiUmdmY2xlOG50QXdmaUV2cDhnYXRwUQ",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2027-01-01T20:13:13.000Z",
+      "summary": "مجلس \"سبيماكو\" يوافق على زيادة رأس مال إيفارما المغربية إلى 250مليون درهم  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "سبىماكو"
+      ],
+      "collectedAt": "2027-01-02T06:38:33.110Z"
     },
     {
       "id": "m_OCDZidmI2YbZidmIIC4uINi52YXZiNmF2YnZhyAi2LPY",
@@ -16501,6 +16519,24 @@
         "سبىماكو"
       ],
       "collectedAt": "2026-12-28T21:13:06.364Z"
+    },
+    {
+      "id": "m_ZWd5cHQgdG8gZXN0YWJsaXNoIHBoYXJtYWNldXRpY2Fs",
+      "title": "Egypt to establish pharmaceutical industry zone in Suez Canal Economic Zone",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2a1BDUEFGc0huWXRlNWJlenFIWnJGaHl6dVRHZWRiWmpDY3dJUTFBZ0UxYWp1UUhwMFRCdWxXR1Q2RTFxeEFLQ2xGbWdkX0FGNXdzZkp3b2MzVUROTjc0QURFeFNtZDhJWk5zVGQxakVBX0t1",
+      "source": "Ahram Online",
+      "author": "",
+      "entity": "Gennvax",
+      "publishedAt": "2024-11-06T08:00:00.000Z",
+      "summary": "Egypt to establish pharmaceutical industry zone in Suez Canal Economic Zone  Ahram Online",
+      "sentiment": "negative",
+      "reach": 4,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "Gennvax"
+      ],
+      "collectedAt": "2027-01-02T06:38:32.443Z"
     },
     {
       "id": "m_2KrZidmB2Kcg2LLYp9mB2YnYsdmI2YbZiSDZidi02YnY",
