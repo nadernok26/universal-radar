@@ -19,8 +19,8 @@
     "Apex Pharma",
     "Spimaco"
   ],
-  "updatedAt": "2027-01-02T00:48:55.929Z",
-  "total": 1256,
+  "updatedAt": "2027-01-02T01:50:10.147Z",
+  "total": 1258,
   "items": [
     {
       "id": "m_cGhhcmNvIHZzIGVsIG1va2F3bG9vbjogMS0xIGRyYXcg",
@@ -15490,6 +15490,24 @@
       ]
     },
     {
+      "id": "m_c3BpbWFjbyBhZGR3YWllaCBhc3NlbWJseSBlbGVjdHMg",
+      "title": "SPIMACO ADDWAIEH Assembly Elects Nine BOD Members",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5waWMwNUdfUy16WllGYUVJUTV6S285bFVGVkR0OWlaem9pQWUxYWNDcVdoWTZYb2FjMlotZGtnYi1xeHpBNm9nYmxVMGEtc3ltOFhLVzhtcV9qaUxaY2s1Tlo4U3hBZmpGNkdDVVR3YjRqVGs",
+      "source": "صحيفة مال",
+      "author": "",
+      "entity": "Spimaco",
+      "publishedAt": "2025-02-27T08:00:00.000Z",
+      "summary": "SPIMACO ADDWAIEH Assembly Elects Nine BOD Members  صحيفة مال",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "spimaco"
+      ],
+      "collectedAt": "2027-01-02T01:50:09.689Z"
+    },
+    {
       "id": "m_2KfZhNiq2LnZhNmJ2YUg2KfZhNi52KfZhNmJOiDZodmp",
       "title": "التعليم العالي: ١٩ ألف طالب يسجلون في تنسيق المرحلة الأولى للقبول بالجامعات",
       "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b324aec51fa495cab78a397aa501bcc&url=https%3A%2F%2Fwww.sis.gov.eg%2FStory%2F298429%2F%25D8%25B1%25D8%25A6%25D9%258A%25D8%25B3-%25D9%2587%25D9%258A%25D8%25A6%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25AF%25D9%2588%25D8%25A7%25D8%25A1-%25D9%258A%25D8%25B3%25D8%25AA%25D9%2582%25D8%25A8%25D9%2584-%25D9%2585%25D9%2585%25D8%25AB%25D9%2584%25D9%258A-%25D8%25B4%25D8%25B1%25D9%2583%25D8%25A9-%25D8%25B3%25D8%25A8%25D9%258A%25D9%2585%25D8%25A7%25D9%2583%25D9%2588-%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B9%25D9%2588%25D8%25AF%25D9%258A%25D8%25A9%3Flang%3Dar&c=14463048573104297029&mkt=en-us",
@@ -19089,6 +19107,24 @@
         "تىفا"
       ],
       "collectedAt": "2027-01-01T23:01:28.796Z"
+    },
+    {
+      "id": "m_2YHYp9ix2YPZiDog2YXZiNin2LnZidivINmI2YbYqtin",
+      "title": "فاركو: مواعيد ونتائج المباريات",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUDcyMDltcjJVWTJCLUJPcVFqcXJCVk9GWlhQMFVtNldjY280Tk52MmkyTk1NRmdwaWRmUWtYU2s5Z2RwdlkxUU5LcXVKekNJTnRTcmhPcGJhQUhRVWplamdLR1R0QQ",
+      "source": "365Scores",
+      "author": "",
+      "entity": "Pharco",
+      "publishedAt": "2023-05-03T10:01:37.000Z",
+      "summary": "فاركو: مواعيد ونتائج المباريات  365Scores",
+      "sentiment": "neutral",
+      "reach": 1,
+      "risk": [],
+      "themes": [],
+      "matched": [
+        "فاركو"
+      ],
+      "collectedAt": "2027-01-02T01:50:09.586Z"
     },
     {
       "id": "m_2KfZhNmJ2YjYqtmJ2YjYqNixINmF2LXYt9mB2Ykg2K3Z",
